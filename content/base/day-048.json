@@ -1,0 +1,233 @@
+{
+  "day": 48,
+  "week": 7,
+  "date_ar": "الثلاثاء 9 فبراير 2027",
+  "theme": "لغة الأرقام والفروق · الشراء أونلاين",
+  "words": [
+    {
+      "w": "by far",
+      "cat": "work",
+      "pos": "expression",
+      "say": "by FAR",
+      "ar": "بفارق كبير",
+      "ex": "This is by far our most popular service.",
+      "ex_ar": "دي بفارق كبير أكتر خدمة مطلوبة عندنا."
+    },
+    {
+      "w": "significantly",
+      "cat": "work",
+      "pos": "adverb",
+      "say": "sig-NIF-uh-kunt-lee",
+      "ar": "بشكل ملحوظ وكبير",
+      "ex": "Returns are significantly lower than last year.",
+      "ex_ar": "المرتجعات أقل بشكل ملحوظ من السنة اللي فاتت."
+    },
+    {
+      "w": "slightly",
+      "cat": "work",
+      "pos": "adverb",
+      "say": "SLYT-lee",
+      "ar": "بشكل بسيط",
+      "ex": "The price is slightly higher this season.",
+      "ex_ar": "السعر أعلى حاجة بسيطة الموسم ده."
+    },
+    {
+      "w": "nowhere near",
+      "cat": "work",
+      "pos": "expression",
+      "say": "NOH-wair NEER",
+      "ar": "ولا قريب حتى من",
+      "ex": "The copy is nowhere near as good.",
+      "ex_ar": "التقليد ولا قريب حتى من جودته."
+    },
+    {
+      "w": "roughly",
+      "cat": "work",
+      "pos": "adverb",
+      "say": "RUF-lee",
+      "ar": "تقريبًا",
+      "ex": "It saves roughly two hours a day.",
+      "ex_ar": "بيوفر ساعتين في اليوم تقريبًا."
+    },
+    {
+      "w": "track an order",
+      "cat": "life",
+      "pos": "expression",
+      "say": "trak un OR-der",
+      "ar": "يتابع طلب أونلاين",
+      "ex": "You can track an order from your phone.",
+      "ex_ar": "تقدر تتابع أي طلب من موبايلك.",
+      "past": "tracked an order"
+    },
+    {
+      "w": "self-checkout",
+      "cat": "life",
+      "pos": "noun",
+      "say": "self CHEK-owt",
+      "ar": "دفع ذاتي من غير كاشير",
+      "ex": "The self-checkout is usually quicker.",
+      "ex_ar": "الدفع الذاتي بيبقى أسرع غالبًا."
+    },
+    {
+      "w": "loyalty card",
+      "cat": "life",
+      "pos": "noun",
+      "say": "LOY-ul-tee kard",
+      "ar": "كارت نقاط",
+      "ex": "My loyalty card gives me a free coffee.",
+      "ex_ar": "كارت النقاط بيديني قهوة مجانية."
+    },
+    {
+      "w": "cash on delivery",
+      "cat": "life",
+      "pos": "expression",
+      "say": "kash ahn di-LIV-uh-ree",
+      "ar": "الدفع عند الاستلام",
+      "ex": "Cash on delivery costs slightly more.",
+      "ex_ar": "الدفع عند الاستلام بيكلف أكتر حاجة بسيطة."
+    },
+    {
+      "w": "wait in line",
+      "cat": "life",
+      "pos": "expression",
+      "say": "wayt in LYN",
+      "ar": "يقف في الطابور",
+      "ex": "We waited in line longer than we shopped.",
+      "ex_ar": "وقفنا في الطابور أكتر ما اشترينا.",
+      "past": "waited in line"
+    }
+  ],
+  "quiz": [
+    [
+      "I don't know the exact number, but ______ 200 people came.",
+      "roughly"
+    ],
+    [
+      "She is ______ the best player. Nobody else comes close.",
+      "by far"
+    ],
+    [
+      "Where is my package? I don't know how to ______ on this website.",
+      "track an order"
+    ],
+    [
+      "I'm only ______ taller than my brother. One centimeter!",
+      "slightly"
+    ],
+    [
+      "With this ______, you collect points every time you shop.",
+      "loyalty card"
+    ]
+  ],
+  "sound": {
+    "title": "gh بتاعة rough و through",
+    "text": "roughly فيها F، و slightly الـ gh ساكتة، و through آخرها oo.",
+    "practice": "roughly · enough · laugh / slightly · through · weigh"
+  },
+  "grammar": {
+    "title": "فروق دقيقة",
+    "text": "by far مع التفضيل. nowhere near مع as ... as. roughly قبل الرقم.",
+    "examples": [
+      [
+        "the best, clearly",
+        "by far the best"
+      ],
+      [
+        "not as good at all",
+        "nowhere near as good"
+      ],
+      [
+        "about 50",
+        "roughly 50"
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "تقرير للإدارة",
+    "lines": [
+      [
+        "Manager",
+        "How does this quarter compare with the last one?"
+      ],
+      [
+        "You",
+        "Online orders are significantly higher, by roughly 30 percent."
+      ],
+      [
+        "Manager",
+        "And the stores?"
+      ],
+      [
+        "You",
+        "Slightly lower. People don't like to wait in line anymore."
+      ],
+      [
+        "Manager",
+        "Which city is doing best?"
+      ],
+      [
+        "You",
+        "Riyadh, by far. Jeddah is nowhere near it yet."
+      ],
+      [
+        "Manager",
+        "What would close the gap?"
+      ],
+      [
+        "You",
+        "Cash on delivery. Jeddah customers ask for it twice as often."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "Compare online shopping with shopping in stores: price, time, quality, returns.",
+    "ar": "استخدم by far و slightly و significantly و nowhere near."
+  },
+  "review": [
+    {
+      "day": 47,
+      "words": [
+        "distinguish",
+        "resemble",
+        "equivalent",
+        "unique selling point",
+        "compatible",
+        "trendy",
+        "timeless",
+        "suit",
+        "go with",
+        "old-fashioned"
+      ]
+    },
+    {
+      "day": 45,
+      "words": [
+        "trade-off",
+        "pros and cons",
+        "weigh up",
+        "narrow down",
+        "opt for",
+        "rip-off",
+        "knockoff",
+        "genuine",
+        "flawless",
+        "clearance sale"
+      ]
+    },
+    {
+      "day": 41,
+      "words": [
+        "monitor",
+        "track record",
+        "benchmark",
+        "evaluate",
+        "insight",
+        "set off",
+        "get away",
+        "road trip",
+        "rest area",
+        "carpool"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "day": 66,
+  "week": 10,
+  "date_ar": "السبت 27 فبراير 2027",
+  "theme": "بنود العقد · الأوراق الرسمية",
+  "words": [
+    {
+      "w": "clause",
+      "cat": "work",
+      "pos": "noun",
+      "say": "KLAWZ",
+      "ar": "بند في عقد",
+      "ex": "A new clause has been added on page four.",
+      "ex_ar": "اتزوّد بند جديد في صفحة أربعة."
+    },
+    {
+      "w": "binding",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "BYN-ding",
+      "ar": "مُلزِم قانونًا",
+      "ex": "The agreement is binding once it's signed.",
+      "ex_ar": "الاتفاق مُلزم أول ما يتمضي."
+    },
+    {
+      "w": "breach",
+      "cat": "work",
+      "pos": "verb",
+      "say": "BREECH",
+      "ar": "يخالف (عقد)",
+      "ex": "They breached the contract by selling to others.",
+      "ex_ar": "خالفوا العقد لما باعوا لغيرنا.",
+      "past": "breached"
+    },
+    {
+      "w": "draft",
+      "cat": "work",
+      "pos": "verb",
+      "say": "DRAFT",
+      "ar": "يكتب مسودة",
+      "ex": "The contract is being drafted by our lawyer.",
+      "ex_ar": "العقد بيتكتب حاليًا عند المحامي.",
+      "past": "drafted"
+    },
+    {
+      "w": "in writing",
+      "cat": "work",
+      "pos": "expression",
+      "say": "in RY-ting",
+      "ar": "كتابةً",
+      "ex": "May I have that in writing, please?",
+      "ex_ar": "ممكن آخد ده مكتوب لو سمحت؟"
+    },
+    {
+      "w": "paperwork",
+      "cat": "life",
+      "pos": "noun",
+      "say": "PAY-per-werk",
+      "ar": "أوراق وإجراءات",
+      "ex": "The paperwork must be submitted by Thursday.",
+      "ex_ar": "الأوراق لازم تتقدم قبل الخميس."
+    },
+    {
+      "w": "renew",
+      "cat": "life",
+      "pos": "verb",
+      "say": "ri-NOO",
+      "ar": "يجدّد",
+      "ex": "My license can be renewed online.",
+      "ex_ar": "رخصتي ممكن تتجدد أونلاين.",
+      "past": "renewed"
+    },
+    {
+      "w": "expire",
+      "cat": "life",
+      "pos": "verb",
+      "say": "ik-SPY-er",
+      "ar": "تنتهي صلاحيته",
+      "ex": "My passport expired while I was abroad.",
+      "ex_ar": "باسبوري خلص وأنا بره.",
+      "past": "expired"
+    },
+    {
+      "w": "residence permit",
+      "cat": "life",
+      "pos": "noun",
+      "say": "REZ-uh-dunss per-mit",
+      "ar": "إقامة",
+      "ex": "His residence permit is being processed.",
+      "ex_ar": "إقامته تحت الإجراء."
+    },
+    {
+      "w": "notarize",
+      "cat": "life",
+      "pos": "verb",
+      "say": "NOH-tuh-ryz",
+      "ar": "يوثّق رسميًا",
+      "ex": "The document has to be notarized.",
+      "ex_ar": "المستند لازم يتوثّق.",
+      "past": "notarized"
+    }
+  ],
+  "quiz": [
+    [
+      "My visa ______ last week, so I have to leave the country.",
+      "expired"
+    ],
+    [
+      "Promises are nice, but I want the agreement ______.",
+      "in writing"
+    ],
+    [
+      "Read every ______ in the contract before you sign.",
+      "clause"
+    ],
+    [
+      "I ______ my gym membership for another year.",
+      "renewed"
+    ],
+    [
+      "You can't change your mind now. The contract is ______.",
+      "binding"
+    ]
+  ],
+  "sound": {
+    "title": "ee و i في الشغل",
+    "text": "breach بـ ee طويلة. والفرق بينها وبين rich مدة الصوت وشكل الشفايف.",
+    "practice": "breach · agree · fee · deal / rich · bridge · fill"
+  },
+  "grammar": {
+    "title": "must be / can be + تصريف تالت",
+    "text": "القواعد والإجراءات الرسمية بتيجي كده كتير.",
+    "examples": [
+      [
+        "You must sign it.",
+        "It must be signed."
+      ],
+      [
+        "We can renew it.",
+        "It can be renewed."
+      ],
+      [
+        "They're reviewing it.",
+        "It's being reviewed."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "مراجعة العقد",
+    "lines": [
+      [
+        "Client",
+        "Clause seven worries me. What does \"exclusive\" mean here?"
+      ],
+      [
+        "You",
+        "It means the product can't be sold to your direct competitors."
+      ],
+      [
+        "Client",
+        "Good. And if the contract is breached?"
+      ],
+      [
+        "You",
+        "Then it can be ended with thirty days' notice."
+      ],
+      [
+        "Client",
+        "I'd like that in writing."
+      ],
+      [
+        "You",
+        "Of course. It's being drafted now, and you'll have it by five."
+      ],
+      [
+        "Client",
+        "Does it need to be notarized?"
+      ],
+      [
+        "You",
+        "Not for this value, but it's binding as soon as both of us sign."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "Explain to a new employee in your country how to renew a permit or license, step by step.",
+    "ar": "استخدم must be و can be و has to be."
+  },
+  "review": [
+    {
+      "day": 65,
+      "words": [
+        "deadlock",
+        "mediator",
+        "win-win",
+        "meet halfway",
+        "give and take",
+        "loan",
+        "interest rate",
+        "mortgage",
+        "debt",
+        "pay off"
+      ]
+    },
+    {
+      "day": 63,
+      "words": [
+        "pushy",
+        "subtle",
+        "tactful",
+        "read the room",
+        "gut feeling",
+        "willpower",
+        "discipline",
+        "give in to",
+        "kick a habit",
+        "persevere"
+      ]
+    },
+    {
+      "day": 59,
+      "words": [
+        "misconception",
+        "downside",
+        "justify",
+        "in the long run",
+        "return on investment",
+        "sedentary",
+        "get in shape",
+        "moderation",
+        "metabolism",
+        "balanced diet"
+      ]
+    }
+  ]
+}

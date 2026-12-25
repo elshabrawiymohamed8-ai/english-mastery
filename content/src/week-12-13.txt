@@ -1,0 +1,530 @@
+# 78 | Choosing the Right Camera
+resolution|n|D B2|دقة الصورة|the amount of detail in an image|A higher resolution needs more storage.|-|high resolution; image resolution; screen resolution|sharpness|-|the resolution of camera is strong > the camera has a high resolution|Resolution can also mean a decision: "a New Year's resolution".
+field of view|x|D B2|مجال رؤية الكاميرا|the area that a camera can see|A wide field of view covers the whole lobby.|-|a wide field of view; a narrow field of view|coverage angle|-|the view field > the field of view|A wider view shows more area but less detail.
+low-light|a|D B2|إضاءة ضعيفة|with very little light|This sensor has excellent low-light performance.|-|low-light performance; low-light conditions|dim|bright|in the weak light > in low-light conditions|The noun has no hyphen: "in low light".
+blind spot|n|D B2|منطقة مش متغطية|an area that you cannot see|There's a blind spot behind the staircase.|-|cover a blind spot; leave a blind spot|gap|-|a blind area for the camera > a blind spot|Also for people: "Punctuality is his blind spot."
+rule out|pv|C B2|يستبعد احتمال|to decide that something is not possible or suitable|We ruled out wireless because of the thick walls.|-|rule out a possibility; rule it out|exclude|consider|rule out from the list > rule out|Good for explaining how you chose.
+rule of thumb|n|C B2|قاعدة تقريبية مجرّبة|a simple guide based on experience|As a rule of thumb, one camera covers one door.|-|as a rule of thumb; a good rule of thumb|general guideline|-|a thumb rule > a rule of thumb|Say it when your answer is approximate.
+bear in mind|x|C B2|خلي في بالك|to remember something important|Bear in mind that night images need extra light.|-|bear in mind that; something to bear in mind|keep in mind|forget|bear in your mind > bear in mind|Softer than "Don't forget".
+tailor-made|a|A B2|متفصّل على احتياجك|made specially for one customer|They wanted a tailor-made solution, not a kit.|-|a tailor-made solution; tailor-made for|bespoke|off-the-shelf|tailored-made > tailor-made|British companies also say "bespoke".
+off-the-shelf|a|A B2|جاهز مش مخصوص|ready to buy, not made specially|An off-the-shelf kit is enough for a small shop.|-|an off-the-shelf product; buy off the shelf|ready-made|tailor-made|from the shelf product > an off-the-shelf product|Hyphens before a noun, none after: "bought off the shelf".
+nitpick|v|B B2|يدقق في تفاهات|to criticize very small, unimportant details|I don't want to nitpick, but the clock is two minutes slow.|I don't want to nitpick, but page two has a typo.|stop nitpicking; nitpick about|find fault|-|nitpick on me > nitpick about it|Use it to soften a small criticism.
+R|How Many Megapixels Do You Need?|Buying guide
+~Clients often begin with a number. "I want eight megapixels everywhere." It sounds safe, and it is usually a mistake.
+~Resolution is only one part of a good image. Suppose you mount an eight-megapixel camera high above a car park with a very wide field of view. You will see every car and be able to identify none of them, because the detail has been spread over a huge area. A cheaper camera pointed at the entrance would give you a clear number plate.
+~Light matters even more. Most incidents happen after sunset, so ask about low-light performance before you ask about megapixels. High-resolution sensors have smaller pixels, and small pixels collect less light.
+~So how should you choose? As a rule of thumb, decide what each camera must do: detect that somebody is there, recognize a person you know, or identify a stranger. Each task needs a different level of detail. Then walk around the site and look for blind spots.
+~Bear in mind that more detail also means more storage and a heavier load on the network. The best camera is rarely the biggest number on the box.
+?Why can't the wide car park camera identify cars?|The detail is spread over too large an area|It has too few megapixels|It is too low
+?Why might a high-resolution camera be worse at night?|Its small pixels collect less light|It uses more electricity|It has a narrow view
+?What should decide the type of camera?|The task it has to do|The client's favourite number|The size of the box
+L|A Consultation in the Showroom|Client conversation
+>Client: I need sixteen cameras, eight megapixels each. How much is that?
+>Omar: I can give you a price now. But may I ask what you need them to see?
+>Client: Everything. It's a furniture warehouse.
+>Omar: Do you need to recognize faces, or just know that somebody is there?
+>Client: At the gate, faces. Inside, I only want to know if anyone enters at night.
+>Omar: Then I'd rule out eight megapixels inside. Four would be plenty, and they're better in low light.
+>Client: So you're selling me something cheaper?
+>Omar: For fourteen of them, yes. I'd put the money into two very good ones at the gate.
+>Client: What about the area behind the racks?
+>Omar: That's your blind spot. I'd add one more there. Shall we look at the floor plan?
+?What does the client need to see at the gate?|People's faces|Car colours|Everything in the warehouse
+?Why does Omar suggest four megapixels inside?|They work better in the dark and are enough for the task|The client has no budget|They are out of stock
+E|That would be plenty = ده هيكون كفاية وزيادة; I'd rule out... = هستبعد; put the money into = نحط الفلوس في
+S|2|Explain to a client with no technical background how to choose a camera. Use a simple example.
+W|A client insists on the highest resolution everywhere. Write a short, tactful email recommending something more suitable.|Dear Mr. Basel, // Thank you for your list. I'd like to suggest one change before we finalize it. Eight megapixels is excellent at the gate, where you need to identify people. Inside the warehouse, however, you only need to know that somebody has entered, and four megapixels would perform better in low light. Bear in mind that this would also halve your storage. The saving could pay for one more camera behind the racks, which is currently a blind spot. Shall I prepare both versions? // Regards, Omar
+P|كلمات من أكتر من مقطع|في resolution النبرة على LU: re-zo-LU-tion. الكلمات اللي آخرها -tion نبرتها دايمًا على المقطع اللي قبلها.|resolution · installation · negotiation · specification · presentation
+# 79 | The Site Survey
+walk-through|n|D B2|جولة معاينة خطوة بخطوة|a visit where you look at each part of a place|We did a walk-through with the site engineer.|-|a site walk-through; a final walk-through|tour|-|make a walk in the site > do a walk-through of the site|It can also explain a process step by step.
+obstruct|v|D B2|يحجب أو يسد|to block a view or a path|A tree obstructs the view from camera six.|-|obstruct the view; obstruct an exit|block|clear|obstruct on the view > obstruct the view|The noun is obstruction.
+mount|v|D B2|يركّب على حيطة أو سقف|to fix something in a high or fixed position|Mount the camera three metres above the floor.|-|wall-mounted; ceiling-mounted; mount on|fix; attach|remove|mount it in the wall > mount it on the wall|The metal part that holds it is also "a mount".
+conduit|n|D C1|ماسورة حماية الكابلات|a pipe that protects cables|All outdoor cables must run inside conduit.|-|metal conduit; run cable through conduit|pipe|-|pronounced "con-dwit" > pronounced "KON-doo-it"|Usually uncountable on site: "ten metres of conduit".
+accessible|a|D B2|يسهل الوصول له|easy to reach or use|The cabinet must be accessible for maintenance.|-|easily accessible; accessible to|reachable|inaccessible|accessible for the public > accessible to the public|Also means suitable for people with disabilities.
+jot down|pv|C B2|يدوّن بسرعة|to write something quickly|Let me jot down the measurements.|-|jot down a few notes; jot it down|note|-|jot down it > jot it down|Friendly and informal.
+thorough|a|C B2|دقيق وشامل|careful and complete|Thank you for such a thorough report.|-|a thorough inspection; be thorough|detailed|careless|a through report > a thorough report|Through and thorough look similar, but THOROUGH has two syllables.
+unforeseen|a|A B2|مش متوقع|not expected|The quote allows 5% for unforeseen costs.|-|unforeseen circumstances; unforeseen costs|unexpected|expected|unforseen > unforeseen|"Due to unforeseen circumstances" is a formal excuse.
+cut corners|x|A B2|يستسهل على حساب الجودة|to do a job badly to save time or money|The last contractor cut corners on the cabling.|-|cut corners on quality; tempted to cut corners|skimp|go the extra mile|cut the corners > cut corners|A serious criticism, so be sure before you say it.
+come in handy|x|B B2|ينفع وقت اللزوم|to be useful at some point|Take a torch. It might come in handy.|A spare ladder always comes in handy on site.|might come in handy; come in very handy|be useful|-|come in hand > come in handy|Informal and very natural.
+R|Forty Minutes That Saved a Month|Site story
+~The client had sent us perfect drawings. "You don't need to visit," he said. "Everything is there." I went anyway.
+~The drawings showed a clean white wall beside the main entrance. In reality, there was a two-metre air conditioning unit on it, installed the previous summer. It obstructed the exact place where we had planned to mount the camera.
+~On the second floor, I found something worse. The ceiling that was "easily accessible" on paper was solid concrete. There was no conduit and no way to add it without drilling through nine walls. Somebody had cut corners twelve years earlier, and nobody had written it down.
+~I took eighty photos and jotted down every measurement. The whole walk-through lasted forty minutes. When I showed the photos to the client, he was quiet, and then he said, "If you had quoted from the drawings, who would have paid for this?" We both knew the answer: we would have argued about it for a month.
+~The revised quote was 14% higher, with a separate line for unforeseen work. He signed it. A thorough survey doesn't make a project more expensive. It only shows you, a little earlier, what it was always going to cost.
+?What was wrong with the drawings?|They didn't match the real building|They were incomplete|They were for another site
+?What did the writer discover on the second floor?|The ceiling couldn't be used for cables|The walls were too thin|The air conditioning was broken
+?What is the writer's conclusion about surveys?|They reveal the true cost early|They make projects expensive|They are only needed for old buildings
+L|Walking Around the Site|Site visit
+>Engineer: This is the loading area. Trucks come in from six in the morning.
+>Dana: Are they always this high? They'd block the camera on that wall.
+>Engineer: Good point. Some are even higher.
+>Dana: Then we should mount it on the opposite pole. Is there power there?
+>Engineer: There's a socket, but it isn't accessible. It's behind the fence.
+>Dana: I'll jot that down. Who has the key to the electrical room?
+>Engineer: The night guard. He starts at seven.
+>Dana: Could you ask him to meet us on Tuesday? I'd rather check it than guess.
+>Engineer: You're very thorough. The last company stayed for ten minutes.
+>Dana: And that's why I'm here, isn't it?
+?Why can't the camera go on the first wall?|Tall trucks would block its view|There is no power|It is too far away
+?What does Dana want to check on Tuesday?|The electrical room|The fence|The trucks
+E|Good point = ملحوظة في محلها; I'd rather check than guess = أفضّل أتأكد بدل ما أخمّن; I'll jot that down = هكتبها عندي
+S|2|You are on a site visit. Describe what you see, what the problems are and what you recommend.
+W|Write a short site survey summary: three findings and one recommendation for each.|Site survey: Al Badr Warehouse, 4 May // 1. Trucks obstruct the view from the north wall. We recommend mounting the camera on the opposite pole. // 2. The electrical room was locked, so we could not check the power supply. We recommend a second visit with the night guard. // 3. There is no conduit on the first floor. We recommend adding forty metres, which is shown as a separate cost. // The survey covered all accessible areas. Any unforeseen work will be discussed with you before it starts.
+P|thorough وthrough وthough|thorough مقطعين: THUR-oh. وthrough زي threw. وthough زي go. التلاتة مختلفين خالص.|a thorough check · go through the door · even though it's late
+# 80 | Network Basics for Sales People
+bandwidth|n|D B2|سعة نقل البيانات|the amount of data that can move through a network|Each camera uses about six megabits of bandwidth.|-|limited bandwidth; use a lot of bandwidth|capacity|-|the bandwidth is slow > the bandwidth is low|Informally it means free time: "I don't have the bandwidth this week."
+throughput|n|D C1|كمية البيانات الفعلية المنقولة|the amount of data or work actually handled in a time|The real throughput is lower than the number on the box.|-|high throughput; measure throughput|output|-|the through put data > the throughput|Bandwidth is the maximum. Throughput is what you really get.
+latency|n|D C1|زمن تأخير الاستجابة|the delay before data arrives|High latency makes remote control of a camera difficult.|-|low latency; reduce latency|delay|-|the late of network > the network latency|Measured in milliseconds.
+configure|v|D B2|يظبط إعدادات الجهاز|to set up a device or program in a certain way|We configure every switch before it leaves the office.|-|configure a switch; configure the settings|set up|-|make a configure > configure|The noun is configuration.
+port|n|D B2|منفذ أو فتحة توصيل|a socket for a cable; a place for ships|Two ports are free for future cameras.|-|a 24-port switch; an open port|socket|-|a door in the switch > a port in the switch|In security, "close unused ports".
+in layman's terms|x|C B2|بلغة بسيطة لغير المتخصصين|in simple, non-technical language|In layman's terms, the road is too narrow for the traffic.|-|explain in layman's terms|in plain English|in technical terms|in layman language terms > in layman's terms|Say "Let me put it simply" if you worry it sounds rude.
+analogy|n|C B2|تشبيه للتوضيح|a comparison that makes something easier to understand|She used an analogy with water pipes.|-|draw an analogy; a useful analogy|comparison|-|make an analog > draw an analogy|Analogies are the best tool in technical sales.
+bottleneck|n|A B2|نقطة اختناق|a place where progress is slowed down|The old switch is the bottleneck.|-|create a bottleneck; remove a bottleneck|obstacle|-|the neck of the bottle in work > the bottleneck|Good for processes too: "Approvals are the bottleneck."
+scalable|a|A C1|قابل للتوسع|able to grow easily|They need a scalable system for ten branches.|-|a scalable solution; highly scalable|expandable|limited|a scaled system (able to grow) > a scalable system|The verb: "scale up".
+sluggish|a|B B2|بطيء وخامل|slower than normal|I always feel sluggish after a heavy lunch.|The software becomes sluggish with more than fifty cameras.|sluggish performance; feel sluggish; sluggish sales|slow|quick|a slug system > a sluggish system|For people, computers and markets.
+R|The Road and the Trucks|Technical explainer
+~A hotel manager calls. The new cameras are excellent, but the picture freezes every evening at eight. Is something wrong with them?
+~Probably not. Here is an analogy that works with almost everybody. Imagine a road between your cameras and your recorder. The bandwidth is the width of the road. Each camera sends trucks, and a high-resolution camera sends bigger trucks. During the day, traffic flows. At eight in the evening, two hundred guests come back to their rooms and start watching films, using the same road.
+~The latency is different. It's the time that one truck needs to arrive. A wide road can still be a long one.
+~In layman's terms, then, the cameras aren't sluggish. There's a bottleneck: one old switch that connects everything. You could buy bigger cameras, and the problem would get worse.
+~The solution costs less than people expect. Give the cameras a road of their own. An engineer can configure a separate network on the same equipment in a couple of hours, or add one more switch if the ports are full.
+~When you explain it like this, clients stop asking, "Why is it broken?" and start asking, "How wide should our road be in five years?" That's a scalable conversation.
+?Why does the picture freeze at eight?|Guests and cameras share the same connection|The cameras overheat|The recorder is full
+?In the analogy, what do bigger trucks represent?|Data from high-resolution cameras|Hotel guests|New switches
+?What solution is suggested?|Separate the camera traffic|Replace the cameras|Turn off the guests' internet
+L|A Technical Question from the Owner|Phone call
+>Owner: My nephew says we need a faster internet line. He says the cameras are slow because of it.
+>Rana: I understand why he thinks that. But your cameras don't use the internet at all.
+>Owner: They don't?
+>Rana: No. They only talk to the recorder inside your building. The internet is for when you watch from home.
+>Owner: So what's slow?
+>Rana: In simple terms, thirty cameras are going through one small door at the same time.
+>Owner: And a bigger internet line won't make that door bigger.
+>Rana: Exactly. You'd pay more every month, and nothing would change.
+>Owner: What would you do?
+>Rana: I'd replace one switch. It's a one-time cost, and it leaves room for ten more cameras.
+?What did the owner's nephew suggest?|A faster internet line|A new switch|Fewer cameras
+?Why won't that help?|The cameras don't use the internet|The line is already fast|The nephew is an engineer
+E|I understand why he thinks that = فاهم ليه هو فاكر كده; In simple terms = ببساطة; it leaves room for = بيسيب مساحة لـ
+S|2|Explain bandwidth, or another technical idea, to someone who isn't technical. Use an analogy.
+W|Explain a technical problem to a client in layman's terms. Use an analogy and suggest a solution.|Dear Mr. Aziz, // You asked why the picture freezes every evening. Think of your network as a road. During the day it's quiet. In the evening, your guests' films and your cameras all use the same road, and there is one narrow bridge in the middle: the old switch in the basement. A faster internet line wouldn't help, because the bridge would still be narrow. We recommend replacing the switch and giving the cameras their own lane. The work takes three hours and can be done at night. // Regards, Rana
+P|حرف W وصوت الـ TH في الآخر|bandwidth: لسانك يطلع بين سنانك في الآخر، من غير ما تقول s.|bandwidth · width · length · both · fourth
+# 81 | Fiber Optics
+fiber optic|a|D B2|ألياف ضوئية|using thin glass threads to carry data as light|We ran a fiber optic cable between the two buildings.|-|a fiber optic cable; fiber optic network|-|copper|fiber optical > fiber optic|The noun is "fiber optics" or simply "fiber". British: fibre.
+splice|v|D C1|يلحم أو يوصل ألياف|to join two ends of cable together|The technician spliced twelve fibers in an hour.|-|splice a cable; a fusion splice|join|cut|slice the fiber together > splice the fiber together|Slice means cut. Splice means join: the opposite!
+signal loss|n|D B2|فقد في الإشارة|when a signal becomes weaker|A dirty connector causes signal loss.|-|reduce signal loss; measure signal loss|attenuation|gain|lose of signal > signal loss|Engineers say "attenuation" and measure it in decibels.
+bend|v|D B1|يثني|to make something curved|Don't bend the fiber too sharply.|-|bend the cable; a sharp bend|curve|straighten|bended > bent|Irregular: bend, bent, bent.
+interference|n|D C1|تشويش|something that disturbs a signal|Fiber isn't affected by electrical interference.|-|electrical interference; cause interference|disturbance|-|interfering in the signal > interference with the signal|For people: "interfere in someone's business".
+carry|v|D B1|ينقل أو يحمل|to take something from one place to another|One fiber can carry the video of 500 cameras.|-|carry data; carry a load|transport|-|carry on the data > carry the data|"Carry on" means continue.
+future-proof|a|A C1|يصلح للمستقبل|designed to be useful for many years|Fiber is a future-proof investment.|-|future-proof a network; a future-proof design|-|obsolete|future-proved > future-proof|Works as a verb too: "to future-proof the building".
+lifespan|n|D B2|العمر الافتراضي|how long something lasts|The cable has a lifespan of 25 years.|-|a long lifespan; an average lifespan|life|-|the age of the cable is 25 years (expected) > the cable has a lifespan of 25 years|Age = how old now. Lifespan = total life.
+outweigh|v|C C1|يفوق في الأهمية|to be more important than something else|The benefits outweigh the extra cost.|-|the advantages outweigh; far outweigh|exceed|-|outweigh on the cost > outweigh the cost|The classic pattern: "The benefits outweigh the risks."
+fragile|a|B B2|هش وسهل الكسر|easily broken|Be careful. That vase is fragile.|People think glass fiber is fragile, but the cable is strong.|a fragile item; handle with care, fragile|delicate|sturdy|breakful > fragile|You'll see it printed on boxes.
+R|Glass or Copper?|Technical comparison
+~Many clients hear the words "glass cable" and imagine something fragile and expensive. Twenty years ago, they would have been right about the price. Today, the comparison looks different.
+~Copper has one hard limit: about 100 metres. Beyond that, the signal becomes too weak. Fiber optic cable carries far more data over several kilometres. In a small shop, this doesn't matter. In a factory with four buildings, it decides everything.
+~Copper also conducts electricity, and that brings two problems: lightning, and interference from motors and power lines. Fiber carries light, so neither can affect it.
+~What about the disadvantages? Fiber can't be bent sharply, and joining it requires a trained technician with a splicing machine. A dirty connector, even one that looks perfectly clean, can cause serious signal loss. And since glass doesn't carry electricity, cameras at the far end need their own power.
+~For distances under 90 metres, copper is still the sensible choice. For everything longer, the benefits of fiber usually outweigh the cost, especially if you consider the lifespan. The cable that you put in the ground this year will probably still be there when the cameras have been replaced three times. Digging is expensive. Glass isn't.
+?What is the main limit of copper?|Distance|Price|Weight
+?Which problem does fiber NOT have?|Electrical interference|Sensitivity to dirt|The need for trained staff
+?What does "Digging is expensive. Glass isn't." suggest?|Install fiber now to avoid repeating the work|Fiber is too cheap to trust|You should never dig
+L|Connecting Four Buildings|Team discussion
+>Hisham: The client wants to connect four buildings. What's the longest distance?
+>Bilal: About 380 metres, from the main gate to building D.
+>Hisham: So copper's out.
+>Bilal: Completely. We'd need three extra switches in the middle, in the sun.
+>Hisham: He thinks fiber is fragile. He asked me what happens if a truck drives over it.
+>Bilal: Nothing, if it's in conduit and at the right depth. I've seen fiber survive things that destroyed the road.
+>Hisham: And the price difference?
+>Bilal: Around 6,000 riyals for the whole site, including the splicing.
+>Hisham: I'd run double the number of fibers he needs. It costs almost nothing now.
+>Bilal: Agreed. He'll thank us in five years.
+?Why isn't copper suitable?|The buildings are too far apart|It is too expensive|The client dislikes it
+?What does Hisham recommend at the end?|Installing extra fibers for the future|Reducing the distance|Using a cheaper cable
+E|So copper's out = يبقى النحاس مستبعد; It costs almost nothing now = تكلفته دلوقتي ولا حاجة; He'll thank us in five years = هيشكرنا بعد ٥ سنين
+S|2|A client thinks fiber is fragile and expensive. Explain when it's the right choice and when it isn't.
+W|Compare fiber and copper for a client with two buildings 250 metres apart. Recommend one.|Dear Ms. Wafaa, // You asked whether we could use normal network cable between the two buildings. Copper works well up to about 100 metres, but your buildings are 250 metres apart, so the signal would be too weak. We therefore recommend fiber. It costs roughly 3,500 riyals more, including splicing, but it isn't affected by lightning or by the motors in your workshop, and its lifespan is over twenty years. Considering the distance, the benefits clearly outweigh the cost. Shall I add it to the quote? // Regards, Bilal
+P|الـ L في آخر الكلمة|في cable وfiber optical وsignal: طرف لسانك يلمس ورا سنانك في الآخر ومتقولش "كيبو".|cable · signal · fragile · reliable · install
+# 82 | Access Control
+credential|n|D C1|وسيلة إثبات هوية|something that proves who you are, such as a card or password|A phone can be used as a credential.|-|access credentials; login credentials|ID|-|my credential are > my credentials are|Usually plural. Also: professional qualifications.
+biometric|a|D C1|بصمة حيوية|using physical features to identify a person|The lab uses biometric readers.|-|biometric data; a biometric reader|-|-|a biometry device of finger > a biometric fingerprint reader|Biometric data is protected by law in many countries.
+grant access|x|D B2|يمنح صلاحية الدخول|to allow someone to enter or use something|The system grants access to staff only.|-|grant access to; be granted access|allow in|deny access|grant access for him to enter > grant him access|The opposite is "deny access".
+tailgating|n|D C1|الدخول ورا حد من غير تصريح|following someone through a secure door without permission|Tailgating is the biggest weakness of this gate.|-|prevent tailgating|piggybacking|-|he entered in his tail > he tailgated him|On the road, it means driving too close behind.
+audit trail|n|D C1|سجل تتبع العمليات|a record that shows who did what and when|The audit trail shows who opened the door at 2:14.|-|keep an audit trail; a complete audit trail|log|-|a trial audit > an audit trail|Trail (path) and trial (test) are different words.
+restrict|v|D B2|يقيّد|to limit something|We restricted access to the server room.|-|restrict access to; restrict movement|limit|allow|restrict from entering him > restrict his access|The adjective: "a restricted area".
+convenience|n|A B2|راحة وسهولة|the quality of being easy and useful|Clients pay more for convenience.|-|for your convenience; at your convenience|ease|inconvenience|for your comfortable > for your convenience|Security and convenience are often a trade-off.
+strike a balance|x|C B2|يوازن بين حاجتين|to find a good middle point between two things|We need to strike a balance between security and speed.|-|strike a balance between; strike the right balance|balance|-|hit a balance > strike a balance|Strike, struck, struck.
+privacy|n|C B2|الخصوصية|the right to keep your personal life and data private|Staff asked about privacy before the training.|-|respect privacy; privacy policy; data privacy|confidentiality|-|the privates of people > people's privacy|Expect this question whenever you sell cameras.
+lock out|pv|B B2|يتقفل عليه الباب برّه|to prevent someone from entering|I locked myself out and had to call my brother.|After five wrong codes, the user is locked out.|lock yourself out; get locked out of|shut out|let in|I closed the door on me outside > I locked myself out|The noun lockout is one word.
+R|The Door That Everyone Held Open|Security case
+~A software company spent 300,000 riyals on biometric readers. Every door recognized fingerprints in half a second. The audit trail was perfect. Three months later, two laptops disappeared, and the system showed that nobody unknown had entered the building.
+~The cameras told a different story. At 8:55 on a rainy morning, a smiling man carrying four cups of coffee walked towards the entrance. An employee held the door for him. Of course she did. She'd been well brought up.
+~This is called tailgating, and no reader can stop it alone. The weak point wasn't the technology. It was politeness.
+~The company's first reaction was to restrict everything: two doors, two fingerprints, no exceptions. Queues grew, and staff started leaving the fire exit open for convenience. Security had become worse.
+~In the end, they struck a better balance. They installed waist-high gates that let one person through at a time. They also gave employees a friendly sentence to use: "Could I ask you to tap your card? We all have to." It sounds small, but people need words that allow them to be polite and careful at once.
+~Good access control isn't about granting or denying access. It's about designing a door that ordinary, kind, busy people will use correctly.
+?How did the thief get in?|An employee held the door open for him|He copied a fingerprint|He broke a window
+?Why did stricter rules make things worse?|Staff found a way around them|The readers stopped working|People resigned
+?What was useful about the sentence given to staff?|It let them be careful without being rude|It frightened thieves|It was short
+L|Cards, Codes or Fingerprints?|Client meeting
+>HR manager: Some of our staff aren't comfortable giving their fingerprints.
+>Yara: That's a fair concern. May I ask where you need the highest level of security?
+>HR manager: Only the pharmacy store and the server room.
+>Yara: Then I wouldn't use biometrics at the main entrance at all. A card or a phone is enough there.
+>HR manager: And if someone loses a card?
+>Yara: You cancel it in ten seconds, and the audit trail shows if anyone tried to use it.
+>HR manager: What about the two sensitive rooms?
+>Yara: Card plus fingerprint. The fingerprint is stored on the card itself, not in our system.
+>HR manager: So we never hold the data?
+>Yara: Exactly. I think that strikes the right balance.
+?Where will fingerprints be used?|In two sensitive rooms only|At every door|At the main entrance
+?How does Yara answer the privacy concern?|The fingerprint stays on the person's own card|The data is deleted daily|Staff can refuse to enter
+E|That's a fair concern = قلق في محله; I wouldn't use... at all = مش هستخدم... خالص; strikes the right balance = بيحقق التوازن المطلوب
+S|2|Should companies use fingerprints or faces to control attendance? Give arguments for both sides.
+W|Write a friendly email to employees explaining new access cards and why nobody should hold the door open.|Dear colleagues, // From Sunday, you'll need your new card to enter the building. It takes one second, and you can also use your phone. We have one request, and we know it feels a little unnatural: please don't hold the door open for someone behind you, even if you know them. Last year, a stranger entered an office near ours in exactly this way. If somebody forgets a card, reception will help within a minute. Your card records the time that you enter. It isn't used to monitor your breaks. If you have any questions about privacy, my door is open. // Hala, HR
+P|نطق ed في الماضي|granted وrestricted آخرهم /id/ عشان الفعل آخره t. وlocked آخرها /t/. وallowed آخرها /d/.|granted · restricted · locked · allowed · denied
+# 83 | Recording, Storage and Data
+storage|n|D B1|تخزين|space for keeping things or data|How much storage do we need for 30 days?|-|cloud storage; storage capacity; run out of storage|space|-|a storage of 8 tera > 8 terabytes of storage|Uncountable.
+capacity|n|D B2|السعة أو القدرة القصوى|the largest amount something can hold or do|The recorder is at full capacity.|-|storage capacity; at full capacity; capacity for|volume|-|the capability of disk is 8TB > the disk's capacity is 8TB|Capability is what you can do. Capacity is how much.
+compress|v|D B2|يضغط حجم|to make a file or thing smaller|The new format compresses video by half.|-|compress a file; compressed video|reduce|expand|press the file > compress the file|The noun is compression.
+retention period|n|D C1|مدة الاحتفاظ بالبيانات|how long data must be kept|The law requires a retention period of 90 days.|-|a 90-day retention period|-|-|the retaining time long > the retention period|Always ask about it before calculating storage.
+retrieve|v|D C1|يسترجع|to find and bring back something stored|It took two hours to retrieve the clip.|-|retrieve data; retrieve a file|recover|store|retrieve back the video > retrieve the video|"Back" isn't needed. It's already in the meaning.
+footage|n|D B2|لقطات فيديو مسجلة|recorded video|The police asked for footage from Tuesday night.|-|security footage; review the footage|recording|-|footages > footage|Uncountable: "a piece of footage", "some footage".
+do the math|x|C B2|يحسبها بنفسه|to calculate something|Do the math: it costs more to wait.|-|if you do the math|calculate|-|make the math > do the math|British English says "do the maths".
+allow for|pv|C B2|يعمل حساب حاجة|to include something in a plan or calculation|We allowed for 20% growth.|-|allow for delays; allow for growth|take into consideration|-|allow to extra cost > allow for extra cost|Different from "allow", meaning permit.
+oversized|a|A B2|أكبر من اللازم|bigger than necessary|An oversized system is wasted money.|-|an oversized jacket; slightly oversized|too large|undersized|over sizing > oversized|Pair: oversized and undersized.
+clutter|n|B B2|كركبة|a lot of untidy things that aren't needed|I spent Friday clearing the clutter from my garage.|A cluttered screen makes guards miss important events.|clear the clutter; full of clutter|mess|order|many clutters > a lot of clutter|Uncountable. The adjective is cluttered.
+R|The Missing Eleven Days|Incident report
+~On 14 April, a client asked us to retrieve footage from 1 April. The police needed it for an investigation. The contract specified a retention period of 30 days. The recorder contained 19.
+~We were asked to explain how this had happened. The answer was in the arithmetic.
+~The storage had been calculated correctly in 2022: sixteen cameras, thirty days, with a small margin. Since then, the client had added five cameras. Two of the originals had been replaced with higher-resolution models. Nobody had recalculated the capacity. The system didn't fail or send an alert. It simply did what recorders do when they're full: it wrote over the oldest video.
+~Three lessons were learned. First, every new camera must be treated as a storage decision, not only a cable. Second, systems should be designed to allow for growth of at least 25%. An oversized disk costs a few hundred riyals. A missing recording can cost a case. Third, the actual number of days stored must be checked every month. It takes a minute.
+~The client has asked who was responsible. The honest answer is that everyone assumed somebody else had done the math.
+?Why was the video missing?|The disk filled up and older video was replaced|The police deleted it|The recorder was broken
+?What had changed since 2022?|More and better cameras had been added|The law had changed|The contract had ended
+?What is the main cause according to the report?|Nobody checked because each thought another had|The equipment was cheap|The client refused to pay
+L|How Much Storage?|Colleagues at work
+>Karim: Can you help me with the storage for the clinic? Twenty cameras, thirty days.
+>Rana: What resolution, and how much movement is there?
+>Karim: Four megapixels. It's quiet at night but very busy in the morning.
+>Rana: Then roughly forty gigabytes per camera per day. Do the math.
+>Karim: Forty times twenty is 800. Times thirty, that's 24 terabytes. That's huge!
+>Rana: With the new compression, you can halve it.
+>Karim: So twelve. Should I quote for twelve?
+>Rana: Never quote for the exact number. Allow for growth. What if they add a floor?
+>Karim: Sixteen, then.
+>Rana: Sixteen. And write the number of days in the contract, not the number of terabytes. That's what the client cares about.
+?How much storage will Karim quote for?|16 terabytes|12 terabytes|24 terabytes
+?What should be written in the contract?|The number of days|The size of the disks|The price per terabyte
+E|roughly = تقريبًا; Do the math = احسبها; Never quote for the exact number = متسعّرش أبدًا على الرقم بالظبط
+S|2|Describe a time when a small detail was forgotten and caused a big problem. What did people learn?
+W|Write a short incident report: what happened, why, and three actions to prevent it.|What happened: On 14 April, footage from 1 April could not be retrieved, although the agreed retention period is 30 days. // Why: Five cameras had been added since 2022, but the storage capacity had not been recalculated. The recorder was therefore overwriting video after 19 days. // Actions: 1. Two additional disks were installed on 16 April, and the system now stores 41 days. 2. A storage check has been added to the monthly maintenance list. 3. Every request for a new camera will include a storage calculation. // We apologize for the gap and have informed the client in writing.
+P|إدغام الكلام: do the math|في الكلام السريع the بتتنطق خفيفة جدًا "ذَ". والنبرة على math.|do the math · on the way · at the end · in the loop
+# 84 | Reading a Tender
+compliance|n|A C1|الالتزام بالمواصفات أو القوانين|the act of following rules or requirements|The compliance sheet has 140 lines.|-|full compliance with; ensure compliance|conformity|breach|compliance to > compliance with|The verb is comply WITH.
+bill of quantities|n|D B2|جدول الكميات|a list of all the materials and work in a project|The bill of quantities is missing the brackets.|-|price the bill of quantities; BOQ|-|-|the bill of quantity items > the bill of quantities|People usually say "the BOQ".
+bid|n|A B2|عطاء أو عرض في مناقصة|an offer to do work for a particular price|We submitted our bid an hour before the deadline.|-|submit a bid; win a bid; a competitive bid|tender|-|we bidded > we bid|The verb doesn't change: bid, bid, bid.
+subcontractor|n|A B2|مقاول باطن|a company hired by the main contractor|The civil work is done by a subcontractor.|-|hire a subcontractor|-|main contractor|a sub-constructor > a subcontractor|Ask who approves your invoices: the client or the contractor?
+clarification|n|C B2|توضيح|an explanation that makes something clear|We sent eleven clarification questions.|-|seek clarification; a request for clarification|explanation|-|ask a clarify > ask for clarification|Tenders have a deadline for clarifications.
+ambiguous|a|C C1|يحتمل أكتر من معنى|having more than one possible meaning|The wording in section 3 is ambiguous.|-|an ambiguous answer; deliberately ambiguous|unclear|clear|a mysterious sentence > an ambiguous sentence|The noun is ambiguity.
+discrepancy|n|C C1|اختلاف أو تعارض بين رقمين|a difference between things that should be the same|There's a discrepancy between the drawing and the BOQ.|-|a discrepancy between; notice a discrepancy|inconsistency|match|a different between them > a discrepancy between them|Very useful in finance and tenders.
+qualify|v|A B2|يتأهل أو يستوفي الشروط|to have what is needed to do or get something|Only four companies qualified for the second stage.|-|qualify for; qualify as|be eligible|fail|qualify to the tender > qualify for the tender|"To qualify a lead" means to check that it's serious.
+last-minute|a|C B2|في آخر لحظة|done just before it is too late|A last-minute change cost us the weekend.|-|a last-minute change; at the last minute|-|early|in the last minute > at the last minute|Adjective before a noun; "at the last minute" after a verb.
+pull an all-nighter|x|B B2|يسهر طول الليل يشتغل|to work or study all night|I pulled an all-nighter before my final exam.|The team pulled an all-nighter to finish the bid.|pull an all-nighter|stay up all night|-|make an all night > pull an all-nighter|Informal.
+R|Page 47|Assessment article
+~The tender documents for the new courthouse were 212 pages long. Five companies wanted the job. Four of them went straight to the bill of quantities, filled in their prices and started looking for discounts.
+~The fifth, a firm of nine people, gave the document to its newest employee and asked her to read everything, slowly, with a pen. On page 47, in a paragraph about paint, Mai found a sentence that didn't belong there: "All door controllers shall continue to operate for eight hours without mains power." The BOQ listed batteries for one hour. There was a discrepancy worth roughly 190,000 riyals.
+~What should they do? If they priced for one hour, they'd be cheaper but wouldn't be in compliance. If they priced for eight, they'd be the most expensive bid on the table. They could also say nothing and hope to discuss it after signing. Plenty of companies do.
+~Instead, they sent a request for clarification, and the ministry had to share the answer with every bidder: eight hours. Two companies withdrew. Another made a last-minute change and got its sums wrong. The small firm had already found a supplier with the right battery at a good price.
+~They won, though they weren't the cheapest. "The documents aren't ambiguous by accident," the owner told me. "They're long. Those are two different problems, and only one of them has a solution: read."
+?What did most companies do first?|They filled in their prices|They read every page|They asked questions
+?What did Mai find?|A requirement that didn't match the list of materials|A mistake in the paint price|A secret discount
+?What happened after the clarification question?|All bidders learned the real requirement|The ministry cancelled the tender|Only Mai's company got the answer
+?What does the owner believe about long tenders?|Careful reading solves most problems|They are written to trick people|Small companies should avoid them
+L|Reviewing the Bid|Internal meeting
+>Sara: We have two days left. Where are we?
+>Tarek: The technical part is done. We're in compliance with everything except two lines.
+>Sara: Which two?
+>Tarek: The warranty. They want five years, and the manufacturer gives three.
+>Sara: Could we cover the last two ourselves?
+>Tarek: We could, but we'd have to allow for it in the price. Around 2%.
+>Sara: And the other one?
+>Tarek: The wording is ambiguous. It says "all entrances". Does that include the roof?
+>Sara: Don't guess. Has the deadline for clarifications passed?
+>Tarek: It's tomorrow at noon.
+>Sara: Then send it tonight. I'd rather look careful than surprised.
+?What is the problem with the warranty?|The manufacturer offers a shorter one|It costs too much for the client|Nobody has read it
+?What will Tarek do tonight?|Ask the client for clarification|Change the price|Call the manufacturer
+?What does Sara mean by her last sentence?|It's better to ask now than to face problems later|She doesn't like surprises at parties|The client will be angry
+E|Where are we? = وصلنا لفين؟; We could, but... = ممكن بس; Don't guess = متخمنش
+S|2|Describe a tender, project or exam that you prepared for. What went well, and what would you change?
+W|Write three clarification questions for a tender. They should be polite, numbered and easy to answer.|Dear Sir or Madam, // Thank you for the tender documents. We would be grateful for clarification on the following points. // 1. Section 3.2 mentions "all entrances". Does this include the roof door and the service tunnel? // 2. Page 47 requires eight hours of battery operation, while item 114 of the bill of quantities lists one hour. Which requirement applies? // 3. Is a three-year manufacturer's warranty acceptable if the bidder covers years four and five? // We would appreciate your reply before the deadline of 12 May. // Yours faithfully, Tarek
+P|مكان النبرة في الكلمات الطويلة|في discrepancy النبرة على CREP: dis-CREP-an-cy. وفي ambiguous على BIG: am-BIG-yoo-us.|discrepancy · ambiguous · compliance · clarification
+# 85 | Negotiating with a Manufacturer
+rebate|n|A C1|خصم بيرجع بعد الشراء|money returned after you buy a certain amount|We get a 4% rebate at the end of the year.|-|an annual rebate; claim a rebate|refund|-|a rebound of money > a rebate|A discount comes before you pay, a rebate after.
+volume discount|n|A B2|خصم كميات|a lower price for buying a lot|The volume discount starts at 500 units.|-|offer a volume discount|bulk discount|-|discount by the volume of sound > volume discount|Ask for the full table: "What are the price breaks?"
+minimum order quantity|n|A B2|أقل كمية للطلب|the smallest amount you can order|The minimum order quantity is 200.|-|a high minimum order quantity; MOQ|-|-|the less quantity to order > the minimum order quantity|Shortened to MOQ, letter by letter.
+lead time|n|A B2|المدة من الطلب للتسليم|the time between ordering and receiving|The lead time is six weeks from Shenzhen.|-|a short lead time; reduce the lead time|waiting time|-|the leading time > the lead time|Pronounced LEED, like leader.
+free of charge|x|A B2|مجانًا|without paying|They sent two samples free of charge.|-|provide free of charge|for free|at a cost|free from charge > free of charge|More formal than "for free".
+on the understanding that|x|C C1|على أساس إن|only if something is agreed|We'll pay early on the understanding that prices stay fixed.|-|on the understanding that|provided that|-|on the understand that > on the understanding that|A polite, firm way to set a condition.
+in return|x|C B2|في المقابل|as an exchange for something|What would you offer in return?|-|in return for; give in return|in exchange|-|in the return > in return|The most useful question after any request.
+unit price|n|A B2|سعر الوحدة|the price of one item|The unit price falls to 210 above 1,000 pieces.|-|a low unit price|price per piece|total price|the price of one of unit > the unit price|Compare unit prices, not totals.
+prototype|n|D C1|نموذج أولي|the first example of a new product|They let us test a prototype for a month.|-|build a prototype; test a prototype|model|final product|a proto of the device > a prototype|Ask what may still change before launch.
+haggle|v|B B2|يفاصل|to argue about the price of something small|I love haggling in the old market.|We don't haggle over 20 riyals with a good supplier.|haggle over the price|bargain|-|haggle the price > haggle over the price|More informal than negotiate; often about small amounts.
+R|What Else Could You Give Me?|Buyer's notebook
+~When I started buying for a distributor, I thought that negotiation meant one question: "Can you go lower?" Manufacturers have heard it ten times before breakfast, and they have an answer ready.
+~An older buyer taught me to leave the unit price until last. "The price belongs to their finance department," she said. "Everything else belongs to the person in front of you."
+~So I started asking different questions. If we paid within fifteen days, what could you offer in return? If the minimum order quantity can't be changed, could it be spread over three models? Would you hold stock for us in Dubai, so that our lead time falls from six weeks to one? Could we have twenty units free of charge for demonstrations? How about a rebate if we pass 5,000 pieces?
+~On my first trip with this method, the unit price didn't move by a cent. But we came home with twenty free samples, a shorter lead time and an extra year of warranty. Our finance manager put a value on all of it: just under 9%.
+~I still haggle in the market on Fridays, because it's fun. At work, I'd rather make a longer list.
+?Why did the older buyer advise leaving the price until last?|The other person has more freedom with other terms|Prices are always fixed|It is impolite to discuss money
+?What did the writer achieve on the first trip?|Benefits worth almost 9%|A lower unit price|A smaller order
+?What does the phrase "make a longer list" mean here?|Negotiate many different points|Order more products|Write more emails
+L|A Video Call with the Factory|Negotiation
+>Omar: We're happy with the quality. Before we order, I'd like to look at the whole package.
+>Ms. Lin: Of course. I should say that the price is already very low.
+>Omar: I understand, so let's leave the price for now. What's the lead time?
+>Ms. Lin: Thirty-five days.
+>Omar: If we gave you a forecast every quarter, could you prepare stock in advance?
+>Ms. Lin: With a forecast, perhaps twenty days.
+>Omar: That would help a lot. And samples?
+>Ms. Lin: We normally charge for them.
+>Omar: What if we paid for them, and you returned the money after the first order?
+>Ms. Lin: That I can do, on the understanding that you order within three months.
+>Omar: Agreed. Shall we put those two points in writing?
+?What does Omar offer in return for faster delivery?|A regular forecast|A higher price|Early payment
+?What is agreed about samples?|They will be refunded after an order within three months|They are free|They can't be sent
+E|let's leave the price for now = نسيب السعر دلوقتي; That I can do = دي أقدر أعملها; Shall we put that in writing? = نكتب ده؟
+S|2|Negotiate with a factory. The price is fixed. Ask for four other things, and offer something in return for each.
+W|Write to a manufacturer. Accept the price, but ask for three other improvements and offer something in return.|Dear Ms. Lin, // Thank you for your revised quotation. We can accept the unit price, on the understanding that we look at the rest of the package together. Firstly, could the lead time be reduced to twenty days? In return, we would send you a rolling forecast every quarter. Secondly, we'd like ten demonstration units free of charge with the first order of 1,000. Finally, if our yearly volume passes 5,000 units, would you consider a rebate of 3%? I believe that these points would help both of us grow. // Best regards, Omar
+P|الصوت الطويل ee|lead time تتنطق LEED. لو قلتها قصيرة زي led معناها رصاص أو مصباح.|lead · leave · meet · fee · agree
+# 86 | Planning a Project
+timeline|n|D B2|جدول زمني|a plan that shows when things will happen|The timeline is tight but realistic.|-|a project timeline; a tight timeline|schedule|-|the line of time > the timeline|"Schedule" is more detailed than "timeline".
+phase|n|D B2|مرحلة|one part of a process|Phase one covers the ground floor.|-|the first phase; in phases|stage|-|a face of the project > a phase of the project|"To phase out" means to stop using something slowly.
+prerequisite|n|D C1|شرط لازم يحصل الأول|something that must happen first|Power is a prerequisite for testing.|-|a prerequisite for|requirement|-|prerequisite of > prerequisite for|Say it when another team must finish before you.
+dependency|n|D C1|اعتماد مهمة على مهمة|a situation in which one task needs another|Our biggest dependency is the ceiling contractor.|-|a key dependency; dependency on|reliance|independence|dependence task > a dependency|List dependencies in every project plan.
+contingency|n|A C1|احتياطي للطوارئ|a plan or money for unexpected problems|We keep a 5% contingency.|-|a contingency plan; contingency budget|backup|-|an emergency of money > a contingency budget|"Do we have a contingency plan?" is a great meeting question.
+squeeze in|pv|C B2|يحشر في الجدول|to find time for something in a busy schedule|Can you squeeze in a site visit on Thursday?|-|squeeze in a meeting; squeeze someone in|fit in|-|squeeze me in the schedule time > squeeze me in|Friendly way to ask a busy person.
+realistic|a|C B2|واقعي|sensible and possible|Is the end of June realistic?|-|a realistic plan; be realistic about|practical|unrealistic|a real plan (possible) > a realistic plan|A polite challenge: "How realistic is that date?"
+meet a requirement|x|A B2|يستوفي متطلب|to be good enough for what is needed|The plan meets every requirement except cost.|-|meet all the requirements|satisfy|fall short of|achieve to the requirement > meet the requirement|Meet also goes with deadlines, needs and targets.
+hold up|pv|A B2|يعطّل أو يأخّر|to delay something|The permit is holding up the whole project.|-|hold up the project; get held up|delay|speed up|hold up on us > hold us up|"Sorry, I got held up" explains why you're late.
+juggle|v|B B2|يوفّق بين كذا حاجة|to manage several things at the same time|She juggles two jobs and three children.|He's juggling four sites this month.|juggle work and family; juggle several projects|balance|-|juggle between tasks > juggle tasks|From the circus: keeping many balls in the air.
+R|The Plan Is Wrong. Make One Anyway.|Project management
+~No project that I've ever managed has followed its plan. Ceilings were late. Permits were lost. Once, a site was closed for a week because somebody had found a very old and possibly important wall.
+~So why plan at all? Because a plan isn't a prediction. It's a list of what you believe today, and its real value is that it shows you quickly when one of those beliefs turns out to be false.
+~A useful plan answers three questions. What are the phases, and how will we know that each one is finished? "Cabling complete" is weak. "All 64 points tested and signed" is strong. Second, what are the dependencies? If the power supply is a prerequisite for testing, and it belongs to another contractor, then you don't control your own finish date, and your client should know that from the first week. Third, what will we do when something goes wrong? Not if. When.
+~That's why experienced managers include a contingency, in both time and money, and say so openly. Some clients object. "Are you planning to be late?" The best answer I've heard is: "No. I'm planning to tell you the truth. If nothing holds us up, you'll get five days back."
+?According to the writer, what is the main value of a plan?|It shows early when an assumption is wrong|It predicts the finish date|It impresses the client
+?Why is "Cabling complete" weak?|It can't be measured clearly|It is too long|It is the wrong phase
+?How does the manager answer the client's objection?|By explaining that the reserve is honesty|By removing the reserve|By promising to finish late
+L|The Weekly Project Call|Conference call
+>Yousef: Let's go through the timeline. Phase one should finish on Thursday. Is that still realistic?
+>Bilal: For us, yes. But we're waiting for the electrician. No power, no testing.
+>Yousef: When is he supposed to finish?
+>Bilal: Last Sunday.
+>Yousef: I see. So he's already holding us up. Has the client been told?
+>Bilal: Not officially.
+>Yousef: I'll write to them today. What can we do in the meantime?
+>Bilal: We could squeeze in the car park. It doesn't depend on anybody.
+>Yousef: Perfect. If the power comes on Wednesday, can you test in one day?
+>Bilal: In two. One day isn't realistic with sixty-four points.
+>Yousef: Then I'll tell the client Saturday, and explain why.
+?What is delaying the testing?|The electrician hasn't finished|The cables are missing|The client hasn't paid
+?What will Bilal's team do while they wait?|Work on the car park|Take a break|Test half the points
+E|Is that still realistic? = لسه ده واقعي؟; in the meantime = في الوقت ده; It doesn't depend on anybody = مش مرتبط بحد
+S|2|Present a project timeline to a client: the phases, the dependencies and your plan if something goes wrong.
+W|Another contractor is delaying your work. Write to the client: be factual, don't blame, and offer a plan.|Dear Mr. Bandar, // I'd like to flag a change to the timeline. Phase one was planned to finish on Thursday. The cabling is complete, but testing can't start until there is power on the second floor, and we understand that this is now expected on Wednesday. As a result, phase one will be finished on Saturday. To save time, we have moved our team to the car park, which has no dependencies. If the power is ready by Wednesday, the final handover date of 30 June will not change. I'll confirm on Wednesday evening. // Regards, Yousef
+P|الـ schwa: الصوت الكسلان|الحروف المش منبورة بتبقى "أَ" خفيفة: contingency = kun-TIN-jun-see. ركّز على المقطع القوي وبس.|contingency · dependency · realistic · requirement
+# 87 | Clarifying in Meetings
+get straight|x|C B2|يفهم حاجة بالظبط|to understand something clearly|Let me get this straight: the date hasn't changed?|-|let me get this straight; get the facts straight|understand|-|let me take this straight > let me get this straight|Friendly tone matters. It can sound angry.
+as far as I know|x|C B2|على حد علمي|based on the information I have|As far as I know, the order has left.|-|as far as I know|to my knowledge|-|so far I know > as far as I know|It protects you if the information has changed.
+digress|v|C C1|يخرج عن الموضوع|to talk about something unrelated|I digress. Let's go back to the budget.|-|but I digress; digress from|go off topic|stick to the point|I'm digressing out > I digress|"But I digress" is a charming way to return.
+sidetracked|a|C B2|مشتت عن الموضوع|taken away from the main subject|We got sidetracked by the logo discussion.|-|get sidetracked; easily sidetracked|distracted|focused|get side track > get sidetracked|Use it to bring a meeting back gently.
+circle back|pv|C B2|نرجع للنقطة دي بعدين|to return to a subject later|Can we circle back to the warranty question?|-|circle back to|come back to|-|circle back on that point later again > circle back to that point|Modern office English. "Come back to" is safer.
+on the same page|x|C B2|متفقين وفاهمين نفس الحاجة|having the same understanding|Let's make sure we're on the same page.|-|be on the same page; get on the same page|in agreement|-|in the same page > on the same page|Always ON.
+assumption|n|A B2|افتراض|something you believe without proof|The plan is based on one assumption.|-|make an assumption; a false assumption|belief|fact|I made an assume > I made an assumption|"What are we assuming?" is a powerful question.
+overlap|v|D B2|يتداخل|to cover part of the same area or time|The two cameras overlap by two metres.|-|overlap with; an overlap between|coincide|-|the works are overlapping on each others > the tasks overlap|Also a noun: "There's an overlap between our roles."
+demarcation|n|D C1|حد فاصل بين مسؤوليتين|a clear line between two areas or responsibilities|We need a clear demarcation between IT and security.|-|a line of demarcation; a clear demarcation|boundary|-|the mark between works > the demarcation|"Demarcation point" is where the provider's cable ends.
+beat around the bush|x|B B2|يلف ويدور|to avoid saying something directly|Stop beating around the bush. Did you break it?|I won't beat around the bush: we're over budget.|don't beat around the bush|avoid the point|get to the point|turn around the bush > beat around the bush|British English: "beat about the bush".
+R|The Most Expensive Nod|Communication
+~In a meeting in Doha some years ago, a consultant said, "And of course the cabinets will be ready by then." Eleven people nodded. I was one of them.
+~Six weeks later, there were no cabinets. The consultant had assumed that we were supplying them. We had assumed that the contractor was. The contractor, as far as I know, had assumed that somebody else was worrying about it. The delay cost more than the cabinets.
+~Nodding is the most dangerous gesture in business, because it has at least four meanings. "I agree." "I understand." "I'm still listening." "I'm lost, but I don't want to say so." In a room with several native languages, the fourth is more common than anyone admits.
+~These days, I ask the question that feels stupid. "Let me get this straight. Who is supplying the cabinets, and by when?" Sometimes people smile, because the answer is obvious to them. About once a month, there's a long silence, and I know that I've just saved somebody a great deal of money.
+~You don't need perfect English to do this. You need one sentence: "Can I check that we're on the same page?" Then name a thing, a person and a date.
+?What went wrong in Doha?|Everybody thought someone else was responsible|The cabinets were too expensive|The consultant forgot the meeting
+?Which meaning of a nod does the writer consider most risky?|"I don't understand, but I won't say it"|"I agree"|"I'm listening"
+?What three things should you confirm?|A thing, a person and a date|A price, a place and a reason|A name, a number and an email
+L|Bringing the Meeting Back|Team meeting
+>Hana: So the client wants the report in Arabic and English, and that reminds me, did anyone see the new logo?
+>Karim: I did. The colour is terrible.
+>Sara: Can I stop us there? I think we're getting sidetracked.
+>Hana: Sorry, you're right.
+>Sara: Let me get this straight. Two languages, by Thursday. Who's translating?
+>Karim: I thought Hana was.
+>Hana: I'm writing it. I assumed that you'd translate it.
+>Sara: OK, so nobody is. Karim, could you do it if Hana finishes by Tuesday?
+>Karim: Yes, that works.
+>Sara: Great. Now we're on the same page. We can circle back to the logo at the end.
+?What problem did Sara discover?|Nobody was going to translate the report|The report was finished|The client wants a new logo
+?When will Hana finish her part?|By Tuesday|By Thursday|Today
+E|Can I stop us there? = ممكن نقف هنا لحظة؟; I assumed that you'd translate it = افترضت إنك هتترجمه; that works = مناسب
+S|2|A meeting is confusing. Interrupt politely, clarify who does what, and bring it back to the topic.
+W|Write a follow-up email that removes every assumption from this meeting: names, tasks and dates.|Hi all, // Thanks for a quick meeting. Just to make sure that we're on the same page, here is what we agreed. // Hana will write the report in Arabic by Tuesday at noon. Karim will translate it into English by Thursday morning. I'll check both versions and send them to the client on Thursday before four. We're assuming that the client doesn't need printed copies. I'll confirm that today. // We didn't have time for the logo, so I'll circle back to it next week. If anything here is different from what you understood, please tell me now. // Sara
+P|ربط الكلمات ببعض|get this straight · on the same page: آخر حرف ساكن بيلزق في اللي بعده. قولها كأنها كلمة واحدة.|get it straight · on a tight timeline · as far as I know
+# 88 | Wireless Networks
+coverage gap|n|D B2|منطقة من غير تغطية|an area where there is no signal|There's a coverage gap near the lifts.|-|find a coverage gap; close a coverage gap|dead zone|full coverage|a gab of coverage > a coverage gap|People also say "a dead zone".
+access point|n|D B2|نقطة بث واي فاي|a device that connects wireless devices to a network|Each access point serves forty users.|-|install an access point; a wireless access point|-|-|a point of accessing > an access point|Shortened to AP.
+encrypt|v|D C1|يشفّر|to protect data by changing it into code|All video is encrypted before it leaves the camera.|-|encrypt data; encrypted traffic|encode|decrypt|crypted > encrypted|The noun is encryption.
+intermittent|a|D C1|متقطع|stopping and starting again|Intermittent faults are the hardest to find.|-|an intermittent fault; intermittent connection|irregular|constant|an interrupted fault > an intermittent fault|Tell support if a problem is constant or intermittent.
+line of sight|n|D C1|خط رؤية مباشر|a clear path between two points|The wireless link needs a clear line of sight.|-|a clear line of sight; in line of sight|-|-|a sight line view > line of sight|Trees grow! Check it again after a year.
+pinpoint|v|C C1|يحدد بدقة|to find the exact position or cause|We couldn't pinpoint the source of the noise.|-|pinpoint the cause; pinpoint the location|identify|-|pin the point of the problem > pinpoint the problem|More exact than find or identify.
+hit or miss|x|C B2|يصيب ويخيب|sometimes good and sometimes bad|The Wi-Fi in the garden is hit or miss.|-|a bit hit or miss|unpredictable|consistent|hit and miss (US) > hit or miss|Informal and very natural about quality.
+guarantee uptime|x|A C1|يضمن التشغيل المستمر|to promise that a system will keep working|We guarantee 99.5% uptime.|-|guarantee uptime of|-|downtime|guarantee for the up time > guarantee uptime|Downtime is the opposite and costs money.
+over the phone|x|C B1|في التليفون|by telephone|I'd rather not discuss prices over the phone.|-|explain over the phone; order over the phone|by phone|in person|on phone talk > over the phone|"On the phone" = talking now. "Over the phone" = by that method.
+glitch|n|B B2|عطل بسيط ومؤقت|a small, temporary problem|A glitch in the app charged me twice.|A software glitch opened the gate at midnight.|a technical glitch; a minor glitch|fault|-|a glitch problem in > a glitch in|Smaller than a malfunction.
+R|The Ghost of Room 214|Troubleshooting story
+~Every night, for three weeks, the wireless camera outside Room 214 disappeared at 9:15 and came back at 9:40. Staff began to joke about a ghost.
+~Intermittent faults are the worst kind, because they're never there when you are. The first technician came at eleven in the morning, found nothing and wrote "No fault found". The second replaced the camera. That night, at 9:15, the new one disappeared.
+~The third technician, Salma, asked a different question. She didn't ask what was wrong with the camera. She asked what happened in the building at 9:15.
+~She sat in the corridor with a laptop and a sandwich. At 9:14, a cleaner pushed a tall metal trolley out of the lift and parked it, as he did every night, directly between the camera and the access point. He cleaned the floor for twenty-five minutes. Then he took the trolley away.
+~Radio waves don't like metal. The camera had never been broken. It had simply lost its line of sight.
+~The repair took four minutes: Salma moved the access point one metre to the left. In her report, under "root cause", she wrote: "Trolley." The hotel has framed it.
+?Why did the first technician find nothing?|He came at the wrong time of day|He didn't check the camera|He was not qualified
+?What did Salma do differently?|She looked for a pattern in the building|She replaced the access point|She stopped the cleaner
+?What was the real cause?|A metal object blocked the signal|A software glitch|A faulty camera
+L|Support Call About the Wi-Fi|Telephone support
+>Caller: Hi, the wireless in our meeting room is terrible.
+>Support: I'm sorry to hear that. Is it always bad, or does it come and go?
+>Caller: It comes and goes. Mondays are the worst.
+>Support: Interesting. What's different on Mondays?
+>Caller: Nothing. Well, we have the big team meeting. About sixty people.
+>Support: I think you've just pinpointed the problem. That room has one access point, and it's designed for thirty.
+>Caller: So it isn't a fault?
+>Support: No, there are simply too many phones for one device. Adding a second one would solve it.
+>Caller: Can you do it before next Monday?
+>Support: Let me check the diary. I can send someone on Wednesday morning.
+?What clue helped the support agent?|The problem is worst when sixty people meet|The room is old|The caller changed the password
+?What is the solution?|A second access point|A new internet line|A smaller meeting
+E|does it come and go? = بيروح وييجي؟; What's different on Mondays? = إيه المختلف يوم الاثنين؟; Let me check the diary = خليني أشوف المواعيد
+S|2|Tell the story of a strange technical problem. Build some suspense, and explain the cause at the end.
+W|Write a report about an intermittent fault: the symptoms, how you found the pattern, the cause and the solution.|Symptoms: The camera outside Room 214 lost its connection every evening for about 25 minutes. Two earlier visits took place in the morning, and no fault was found. // Investigation: Since the fault was intermittent but always occurred at the same time, I observed the corridor between 21:00 and 22:00. // Cause: A metal cleaning trolley was parked between the camera and the access point, which blocked the signal. // Solution: The access point was moved one metre to the left. The camera has been stable for ten days. // Recommendation: Ask about daily routines before replacing equipment.
+P|الأرقام والأوقات بصوت عالي|9:15 = nine fifteen أو quarter past nine. و9:40 = nine forty أو twenty to ten.|nine fifteen · twenty to ten · half past seven · 99.5 percent
+# 89 | Alarms and Intrusion
+intruder|n|D B2|متسلل|a person who enters a place illegally|The intruder was detected in six seconds.|-|detect an intruder; an intruder alarm|trespasser|-|a thief entered = always > an intruder may not steal|A burglar steals. An intruder enters.
+false alarm|n|D B2|إنذار كاذب|a warning about something that isn't real|A cat caused the false alarm.|-|reduce false alarms; a false alarm|-|-|a wrong alarm > a false alarm|Also for worries: "It was a false alarm. She's fine."
+trigger|v|D B2|يشغّل أو يتسبب في|to make something start|Smoke triggers the sprinklers.|-|trigger an alarm; trigger a reaction|activate|stop|trigger on the alarm > trigger the alarm|Also a noun: "What was the trigger?"
+sensor|n|D B1|حساس|a device that reacts to light, heat or movement|The door sensor needs a new battery.|-|a motion sensor; a heat sensor|detector|-|a sensitive device > a sensor|Sensitive is the adjective: "too sensitive".
+perimeter|n|D C1|محيط أو سور المكان|the outside edge of an area|Fences protect the perimeter.|-|perimeter security; along the perimeter|boundary|centre|the parameter of the site > the perimeter of the site|Parameter is a setting or limit. Perimeter is an edge.
+vigilant|a|D C1|يقظ ومنتبه|watching carefully for danger|Guards can't stay vigilant for twelve hours.|-|remain vigilant; vigilant about|alert|careless|be vigil > be vigilant|Formal. "Keep an eye out" is the everyday version.
+desensitized|a|C C1|فقد الإحساس من كتر التكرار|no longer reacting because it happens too often|Staff became desensitized to the alarm.|-|become desensitized to|used to|sensitive|desensitized from > desensitized to|Describes people who ignore constant warnings.
+deterrent|n|A C1|رادع|something that stops people from doing something|A visible camera is a strong deterrent.|-|act as a deterrent; a deterrent to|discouragement|incentive|a preventer > a deterrent|The verb is deter: "Cameras deter thieves."
+better safe than sorry|x|B B2|الاحتياط واجب|it is wise to be careful|Take an umbrella. Better safe than sorry.|We added a second lock. Better safe than sorry.|better safe than sorry|-|-|better safe from sorry > better safe than sorry|A complete sentence on its own.
+keep an eye on|x|B B1|يراقب أو يخلي باله من|to watch or take care of something|Could you keep an eye on my bag?|Please keep an eye on gate three.|keep an eye on; keep a close eye on|watch|ignore|put your eye on > keep an eye on|Very common and polite in small requests.
+R|The Alarm Nobody Heard|Analysis
+~At 2:07 a.m., the alarm in a jewellery warehouse was triggered. The guard looked at the panel, sighed and pressed "Reset". At 2:11, it sounded again. He pressed the button again. By 2:30, the intruders had left with goods worth four million.
+~The guard was blamed, naturally. But the investigators asked for the records of the previous month. The alarm had sounded 412 times. The causes were wind, cats, a loose door and, on one occasion, a balloon. Every single one had been a false alarm.
+~Imagine a colleague who shouts "Fire!" fourteen times a day. How long would you keep running? The guard hadn't been lazy. He had been trained, by the system itself, to ignore it. Psychologists would say that he'd become desensitized.
+~There's a common belief that more sensors mean more security. Up to a point, that's true. Beyond it, each additional alert makes every other alert weaker. Nobody can remain vigilant when everything is urgent.
+~After the robbery, the company removed a third of its sensors, moved others away from the doors and added software that sends an alarm only when two different devices agree. The average is now three alerts a week. When the panel sounds, the guard stands up.
+?Why did the guard ignore the alarm?|Hundreds of false alarms had taught him to|He was asleep|He was working with the thieves
+?What is the writer's main point about sensors?|Too many alerts reduce security|More sensors are always better|Sensors should be replaced by guards
+?How does the new system reduce false alarms?|Two devices must confirm the same event|It only works at night|It calls the police first
+L|The Alarm at Three in the Morning|Phone conversation
+>Guard: Mr. Sami? Sorry to wake you. The perimeter alarm went off again.
+>Sami: Is anybody there?
+>Guard: No. I walked around twice. It's the third time this week.
+>Sami: Which zone?
+>Guard: Zone four, by the trees.
+>Sami: It's windy tonight, isn't it?
+>Guard: Very.
+>Sami: I bet the branches are triggering the sensor. Leave it on, though. Better safe than sorry.
+>Guard: Shall I check every time it sounds?
+>Sami: Please do. And keep an eye on the camera there. I'll have the trees cut tomorrow, and we'll adjust the sensitivity.
+?What is probably causing the alarm?|Tree branches moving in the wind|An intruder|A broken camera
+?What does Sami NOT want the guard to do?|Turn off the zone|Check the area|Watch the camera
+E|Sorry to wake you = آسف إني صحيتك; I bet... = أراهن إن; I'll have the trees cut = هخلي حد يقص الشجر
+S|2|Do cameras and alarms really prevent crime, or do they only record it? Give your opinion with examples.
+W|A client complains about constant false alarms and wants to turn the system off. Reply and offer a plan.|Dear Mr. Osama, // Forty alerts a week would make anybody want to switch the system off, and I don't blame you. However, please leave it on for now, because the back gate has no other protection. Our records show that 31 of last week's alarms came from one sensor beside the trees. On Tuesday, we'll move it, cut the branches and set the system to react only when two sensors agree. After that, you should receive no more than two or three alerts a week. If you don't, I'll come and look at it myself. // Regards, Sami
+P|حرف V مش F|vigilant وperimeter وover: V فيها صوت من الزور. حط إيدك على رقبتك وحس بالاهتزاز.|vigilant · over · device · very · leave
+# 90 | Service Failures and Escalation
+service level agreement|n|A C1|اتفاقية مستوى الخدمة|a contract that defines the quality and speed of a service|The service level agreement promises a reply in two hours.|-|sign a service level agreement; SLA|-|-|an agreement for level service > a service level agreement|Everyone says SLA.
+downtime|n|D B2|وقت توقف النظام|time when a system isn't working|One hour of downtime costs them 40,000.|-|reduce downtime; planned downtime|outage|uptime|the down time was in long > the downtime was long|For people, downtime means time to relax.
+workforce|n|A B2|القوى العاملة|all the people who work for a company|A third of the workforce is on night shift.|-|a skilled workforce; reduce the workforce|staff|-|the working forces > the workforce|Singular: "The workforce is young."
+aftermath|n|C C1|ما بعد الأزمة|the period after a bad event|In the aftermath of the outage, two clients left.|-|in the aftermath of; the immediate aftermath|consequences|-|after the math of > in the aftermath of|Only for bad events.
+damage control|n|C C1|احتواء الضرر|action to reduce the bad effects of something|We spent the week doing damage control.|-|do damage control; in damage-control mode|-|-|control of damages work > damage control|From ships, now used in business and politics.
+own up to|pv|C B2|يعترف بغلطته|to admit that you did something wrong|She owned up to the mistake immediately.|-|own up to a mistake|admit|cover up|own up of > own up to|Shows more courage than "admit".
+cover up|pv|C B2|يداري أو يخبّي غلطة|to hide a mistake or crime|He tried to cover up the error.|-|cover up a mistake; a cover-up|conceal|own up to|cover on the mistake > cover up the mistake|The noun is cover-up.
+swift|a|A C1|سريع وحاسم|quick, without delay|Thank you for your swift response.|-|a swift response; swift action|prompt|slow|a swift car > a fast car|Used for actions and replies, not for vehicles.
+last straw|n|B B2|القشة اللي قصمت ضهر البعير|the final problem that makes you lose patience|The broken lift was the last straw, so we moved.|The third late delivery was the last straw for them.|be the last straw|final straw|-|the last straw which broke the back of camel > the last straw|English has the camel too: "the straw that broke the camel's back".
+vent|v|B B2|يفضفض ويطلّع غضبه|to express strong feelings freely|I called my sister just to vent.|Let the client vent for two minutes before you reply.|vent your anger; need to vent|let off steam|hold back|went my anger > vent my anger|A vent is also an opening for air in a cabinet.
+R|Tuesday, 4:52 a.m.|Crisis diary
+~At 4:52 a.m., our monitoring centre went dark. Ninety-one sites lost their connection at once. For three hours and eighteen minutes, nobody was watching them.
+~By eight, we knew the cause. One of our own engineers had installed an update without testing it first. He came to my office before I could ask. "It was me," he said. I've thought about that moment a lot. He could have covered it up. The system had been unstable for weeks, and everybody would have believed him.
+~We had a choice too. Our service level agreement required us to report any downtime of more than four hours. This was less. Legally, we could have said nothing.
+~We called all ninety-one clients the same morning. We said what had happened, how long it had lasted, and that it had been our fault. Some needed to vent, and we let them. One said that it was the last straw, and he left. One sent us flowers, which I still can't explain.
+~In the aftermath, we made two changes. No update is installed without a test and a second pair of eyes. And the engineer who had owned up to the mistake was asked to write the new procedure. Who else would have done it so carefully?
+?Was the company required to report the problem?|No, it was shorter than the limit|Yes, immediately|Yes, after eight hours
+?Why does the writer admire the engineer?|He admitted the mistake when he could have hidden it|He fixed it quickly|He had warned them
+?Why was he chosen to write the procedure?|His experience would make him careful|It was a punishment|Nobody else was free
+L|Calling a Client After an Outage|Difficult phone call
+>Dina: Good morning, Mr. Hazem. I'm calling with some bad news, and I'd like you to hear it from me.
+>Hazem: Go on.
+>Dina: Last night, our monitoring stopped for just over three hours. Your site wasn't being watched during that time.
+>Hazem: Three hours? What if something had happened?
+>Dina: Nothing did. We've checked every recording. But you're right, it could have.
+>Hazem: Whose fault was it?
+>Dina: Ours. An update wasn't tested properly.
+>Hazem: Well. I appreciate the honesty, but I'm not happy.
+>Dina: I wouldn't be either. You'll have a written report by four, and this month's fee is waived.
+>Hazem: Send me the report, and then we'll talk.
+?What was the effect on Mr. Hazem's site?|It wasn't monitored for three hours|It was robbed|The cameras were damaged
+?How does Mr. Hazem react?|He respects the honesty but is still unhappy|He cancels immediately|He says it doesn't matter
+E|I'd like you to hear it from me = حابب تسمعها مني أنا; I wouldn't be either = وأنا كمان مكنتش هبقى راضي; this month's fee is waived = رسوم الشهر ده علينا
+S|2|Call a client and give bad news. Say what happened, take responsibility, and explain what happens next.
+W|Write to all clients about a system failure that was your fault. Be honest, short and clear about next steps.|Dear client, // On Tuesday, between 4:52 and 8:10 a.m., our monitoring centre was offline, and your site was not being watched. The cause was an update that we had not tested properly. This was our mistake. // We have checked the recordings from your site, and nothing unusual happened. Since then, we have changed our procedure: every update is now tested and approved by two engineers. // We will not charge you for this month. If you would like to talk about it, please call me directly. We know that you trusted us to be awake, and we're sorry. // Dina
+P|نبرة الأخبار الوحشة|في الأخبار السيئة انزل بصوتك في آخر الجملة، وابطأ، وخد نفس قبل الكلمة المهمة.|I'm calling with some bad news. · It was our fault. · I'm sorry.
+# 91 | At the Exhibition
+booth|n|A B2|جناح في معرض|a small area where a company shows its products|Our booth is near the main entrance.|-|visit our booth; an exhibition booth|stand|-|a both in the exhibition > a booth in the exhibition|British English says "stand".
+foot traffic|n|A B2|حركة الزوار|the number of people walking through a place|Corner booths get more foot traffic.|-|heavy foot traffic; increase foot traffic|footfall|-|the traffic of legs > foot traffic|Retail clients want cameras that measure it.
+giveaway|n|A B2|هدية دعائية|something given for free to attract customers|Our giveaway was a tiny screwdriver.|-|a free giveaway|freebie|-|a gift away > a giveaway|Useful giveaways stay on people's desks.
+elevator pitch|n|C B2|تقديم سريع في دقيقة|a very short description of your business|My elevator pitch lasts twenty seconds.|-|prepare an elevator pitch|-|-|a pitch of lift > an elevator pitch|End it with a question, not a full stop.
+strike up a conversation|x|C B2|يفتح كلام مع حد|to start talking to a stranger|She strikes up conversations easily.|-|strike up a conversation with|start talking|-|open a talk with > strike up a conversation with|Past: struck up.
+swap|v|C B1|يتبادل|to exchange one thing for another|We swapped business cards.|-|swap cards; swap places; swap stories|exchange|keep|swap by > swap for|Informal. "Exchange" is more formal.
+jam-packed|a|B B2|زحمة على الآخر|completely full|The beach was jam-packed on Friday.|The hall was jam-packed until six.|jam-packed with people|crowded|empty|a jam packing > jam-packed|Stronger than packed.
+interoperable|a|D C1|يشتغل مع أنظمة تانية|able to work with other systems|Buyers want interoperable devices.|-|interoperable with; interoperable systems|compatible|proprietary|inter-operation able > interoperable|The noun is interoperability. A mouthful!
+proprietary|a|D C1|خاص بشركة واحدة|owned and controlled by one company|Proprietary software locks clients in.|-|proprietary software; a proprietary system|exclusive|open|a property system > a proprietary system|Clients fear it. Explain how they can leave.
+qualified lead|n|A B2|عميل محتمل جاد|a possible customer who has been checked|We left with 32 qualified leads.|-|generate qualified leads|-|cold lead|a quality lead (checked) > a qualified lead|Ask about budget, need, decision-maker and time.
+R|Two Hundred Business Cards|Assessment article
+~On the last evening of the exhibition, my colleague Ziad emptied a bag onto the hotel bed. Two hundred and six business cards. He photographed them and sent the picture to our director. "Best show ever!"
+~I had nineteen.
+~Ziad's method was simple. Our booth was on a corner with heavy foot traffic, and he stood in front of it with a bowl of chocolate. Anyone who took one swapped a card for it. It was fast, cheerful and exhausting.
+~I'd learned a different method from an Italian competitor, of all people. She never stood behind a table. She stood beside it, struck up conversations and asked everyone the same question: "What are you hoping to find here today?" I tried the same thing. If the answer had nothing to do with us, I told the visitor which booth might help and wished them luck. If it did, I put my phone away and talked for ten minutes. Afterwards, I wrote three words on the back of the card.
+~In the following month, Ziad sent 206 emails and received four replies. I made nineteen calls. Seven became meetings, and two became clients. One of my calls began like this: "You're the man whose nephew was getting married."
+~To be fair to Ziad, one of his four replies turned into our biggest order of the year. He mentions it often. Even so, he's kept his bag at home since then. A card isn't a lead. It's a piece of paper with a door in it, and somebody has to knock.
+?How did Ziad collect so many cards?|He exchanged them for chocolate|He talked to each person for ten minutes|He visited other booths
+?What did the writer do when a visitor wasn't suitable?|Directed them to another company|Gave them a brochure|Asked for their card anyway
+?Why was writing three words useful?|It helped to make the follow-up call personal|It was a translation|It showed the price
+?How does the writer treat Ziad's result at the end?|He admits that one contact was very valuable|He says that it was a complete failure|He doesn't mention it
+L|A Visitor at the Booth|Exhibition conversation
+>Rasha: Hello! What are you hoping to find today?
+>Visitor: Honestly? Somewhere to sit down.
+>Rasha: That I can offer. Please. Where have you come from?
+>Visitor: Abha. I manage three hospitals there. I've seen forty booths, and they all look the same.
+>Rasha: I won't show you a product, then. What's the thing that annoys you most at work?
+>Visitor: Visitors. We don't know who's in the building after ten at night.
+>Rasha: How do you register them now?
+>Visitor: On paper. And our doors are from one company and our cameras from another.
+>Rasha: Do they talk to each other?
+>Visitor: They don't even say hello.
+>Rasha: That's exactly what we do. We make different systems work together. May I call you on Sunday, after you've rested?
+>Visitor: Sunday's good. And thank you for the chair.
+?What is the visitor's main problem?|Not knowing who is in the hospitals late at night|Old cameras|A small budget
+?Why doesn't Rasha show a product?|The visitor is tired of seeing similar products|She has none left|The product isn't ready
+?What does "They don't even say hello" mean?|The systems aren't connected|The staff are impolite|The companies are competitors
+E|What are you hoping to find? = بتدور على إيه؟; That I can offer = دي أقدر أوفرها; Do they talk to each other? = الأنظمة دي متوصلة ببعض؟
+S|2|Give your elevator pitch in twenty seconds. Then start a conversation with a tired visitor at your booth.
+W|Write a follow-up email to someone you met at an exhibition. Show that you remember the conversation.|Dear Mr. Awad, // I hope your feet have recovered! We met on Tuesday, when you needed a chair more than a brochure. You told me that you don't know who is in your hospitals after ten at night, and that your doors and cameras "don't even say hello". // I've been thinking about it. Last year we connected two similar systems for a clinic in Taif without replacing either of them. Would you like to speak to its security manager? I could also visit you in Abha during the week of the 14th. Which would be more useful? // Kind regards, Rasha
+P|كلام طبيعي في المعارض|اسأل ونغمتك نازلة في أسئلة Wh: What are you hoping to find? وطالعة في Yes/No: May I call you?|What brings you here? · May I ask your name? · Is it your first time?

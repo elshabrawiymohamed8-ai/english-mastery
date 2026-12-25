@@ -1,0 +1,234 @@
+{
+  "day": 72,
+  "week": 11,
+  "date_ar": "الجمعة 5 مارس 2027",
+  "theme": "متابعة من غير إزعاج · نقط تحوّل",
+  "words": [
+    {
+      "w": "recap",
+      "cat": "work",
+      "pos": "verb",
+      "say": "REE-kap",
+      "ar": "يلخّص اللي حصل بسرعة",
+      "ex": "Let me recap what we agreed yesterday.",
+      "ex_ar": "خليني ألخّص اللي اتفقنا عليه امبارح.",
+      "past": "recapped"
+    },
+    {
+      "w": "prompt",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "PRAHMPT",
+      "ar": "سريع وفي وقته",
+      "ex": "Thank you for your prompt reply.",
+      "ex_ar": "شكرًا على ردك السريع."
+    },
+    {
+      "w": "overdue",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "oh-ver-DOO",
+      "ar": "فات ميعاد سداده",
+      "ex": "I asked whether the payment was overdue.",
+      "ex_ar": "سألت إذا كان ميعاد الدفع فات."
+    },
+    {
+      "w": "outstanding",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "owt-STAN-ding",
+      "ar": "لسه متسددش / أو ممتاز",
+      "ex": "There are two outstanding invoices.",
+      "ex_ar": "فيه فاتورتين لسه متسددوش."
+    },
+    {
+      "w": "flag",
+      "cat": "work",
+      "pos": "verb",
+      "say": "FLAG",
+      "ar": "ينبّه لمشكلة",
+      "ex": "I just wanted to flag one small issue.",
+      "ex_ar": "كنت بس عايز أنبّهك لحاجة صغيرة.",
+      "past": "flagged"
+    },
+    {
+      "w": "turning point",
+      "cat": "life",
+      "pos": "noun",
+      "say": "TER-ning poynt",
+      "ar": "نقطة تحوّل",
+      "ex": "Losing that job was a turning point for me.",
+      "ex_ar": "خسارة الشغل ده كانت نقطة تحوّل في حياتي."
+    },
+    {
+      "w": "looking back",
+      "cat": "life",
+      "pos": "expression",
+      "say": "LOOK-ing BAK",
+      "ar": "لما أبص ورايا",
+      "ex": "Looking back, I had nothing to fear.",
+      "ex_ar": "لما أبص ورايا، مكانش فيه حاجة تخوّف."
+    },
+    {
+      "w": "in hindsight",
+      "cat": "life",
+      "pos": "expression",
+      "say": "in HYND-syt",
+      "ar": "بعد ما عرفنا اللي حصل",
+      "ex": "In hindsight, I should have asked for help.",
+      "ex_ar": "دلوقتي بعد ما عرفت، كان لازم أطلب مساعدة."
+    },
+    {
+      "w": "take for granted",
+      "cat": "life",
+      "pos": "expression",
+      "say": "tayk for GRAN-tid",
+      "ar": "ياخد حاجة كأنها مضمونة",
+      "ex": "I took my health for granted until I got sick.",
+      "ex_ar": "كنت فاكر صحتي مضمونة لحد ما تعبت.",
+      "past": "took for granted"
+    },
+    {
+      "w": "eventually",
+      "cat": "life",
+      "pos": "adverb",
+      "say": "i-VEN-choo-uh-lee",
+      "ar": "في النهاية بعد وقت",
+      "ex": "We eventually found the right partner.",
+      "ex_ar": "في النهاية لقينا الشريك المناسب."
+    }
+  ],
+  "quiz": [
+    [
+      "The book was due back last week. It's ______.",
+      "overdue"
+    ],
+    [
+      "It took five years, but she ______ became a doctor.",
+      "eventually"
+    ],
+    [
+      "Meeting my wife was the ______ of my life.",
+      "turning point"
+    ],
+    [
+      "Clean water is a gift that people often ______.",
+      "take for granted"
+    ],
+    [
+      "She noticed a mistake in the report and ______ it to the team.",
+      "flagged"
+    ]
+  ],
+  "sound": {
+    "title": "eventually و actually",
+    "text": "بتتنطق choo-uh-lee بسرعة. ومعنى eventually (في النهاية) مش (احتمال).",
+    "practice": "eventually · actually · usually · gradually"
+  },
+  "grammar": {
+    "title": "نقل السؤال: asked if / asked what",
+    "text": "السؤال المنقول ترتيبه زي الجملة العادية، من غير do / did ومن غير علامة استفهام.",
+    "examples": [
+      [
+        "\"Are you free?\"",
+        "He asked if I was free."
+      ],
+      [
+        "\"Where do you live?\"",
+        "She asked where I lived."
+      ],
+      [
+        "\"Did it arrive?\"",
+        "They asked if it had arrived."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "متابعة فاتورة متأخرة",
+    "lines": [
+      [
+        "You",
+        "Hi Lina, I hope you're well. I'm just calling to flag invoice 204."
+      ],
+      [
+        "Client",
+        "Oh? I thought it had been paid."
+      ],
+      [
+        "You",
+        "It's ten days overdue, I'm afraid. It may have been missed."
+      ],
+      [
+        "Client",
+        "My colleague asked if the bank details had changed."
+      ],
+      [
+        "You",
+        "They haven't. Shall I send them again?"
+      ],
+      [
+        "Client",
+        "Please. Are there any other outstanding invoices?"
+      ],
+      [
+        "You",
+        "No, just this one. Let me recap: 4,200 riyals, by Thursday."
+      ],
+      [
+        "Client",
+        "Perfect. Thanks for being so prompt."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "Tell me about a turning point in your life. Looking back, what would you tell your younger self?",
+    "ar": "اتكلم دقيقتين، واستخدم eventually و in hindsight."
+  },
+  "review": [
+    {
+      "day": 71,
+      "words": [
+        "regarding",
+        "as per",
+        "at your earliest convenience",
+        "attachment",
+        "forward",
+        "comfort zone",
+        "once in a lifetime",
+        "thrilling",
+        "take up",
+        "passionate about"
+      ]
+    },
+    {
+      "day": 69,
+      "words": [
+        "partnership",
+        "exclusive",
+        "vendor",
+        "outsource",
+        "long-standing",
+        "file a claim",
+        "coverage",
+        "reimburse",
+        "deductible",
+        "policyholder"
+      ]
+    },
+    {
+      "day": 65,
+      "words": [
+        "deadlock",
+        "mediator",
+        "win-win",
+        "meet halfway",
+        "give and take",
+        "loan",
+        "interest rate",
+        "mortgage",
+        "debt",
+        "pay off"
+      ]
+    }
+  ]
+}

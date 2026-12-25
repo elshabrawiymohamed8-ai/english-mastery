@@ -1,0 +1,227 @@
+{
+  "day": 15,
+  "week": 3,
+  "date_ar": "الخميس 7 يناير 2027",
+  "theme": "الفصال والأسعار · أكل بره البيت",
+  "words": [
+    {
+      "w": "bargain",
+      "cat": "work",
+      "pos": "verb",
+      "say": "BAR-gun",
+      "ar": "يفاصل في السعر",
+      "ex": "He bargained and got a lower price.",
+      "ex_ar": "فاصل وأخد سعر أقل.",
+      "past": "bargained"
+    },
+    {
+      "w": "charge",
+      "cat": "work",
+      "pos": "verb",
+      "say": "CHARJ",
+      "ar": "ياخد مقابل / يحاسب على",
+      "ex": "They charged us 200 riyals for delivery.",
+      "ex_ar": "حاسبونا على التوصيل بـ 200 ريال.",
+      "past": "charged"
+    },
+    {
+      "w": "overpriced",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "oh-ver-PRYST",
+      "ar": "أغلى من قيمته",
+      "ex": "The first offer was clearly overpriced.",
+      "ex_ar": "أول عرض كان واضح إنه أغلى من قيمته."
+    },
+    {
+      "w": "in bulk",
+      "cat": "work",
+      "pos": "expression",
+      "say": "in BULK",
+      "ar": "بالجملة",
+      "ex": "They bought in bulk and saved a lot.",
+      "ex_ar": "اشتروا بالجملة ووفّروا كتير."
+    },
+    {
+      "w": "cost-effective",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "KAWST i-FEK-tiv",
+      "ar": "موفّر مقابل اللي بتدفعه",
+      "ex": "We chose the most cost-effective option.",
+      "ex_ar": "اخترنا أكتر اختيار موفّر."
+    },
+    {
+      "w": "crave",
+      "cat": "life",
+      "pos": "verb",
+      "say": "KRAYV",
+      "ar": "نفسه جدًا في (أكل)",
+      "ex": "I craved something sweet last night.",
+      "ex_ar": "كان نفسي في حاجة حلوة امبارح بالليل.",
+      "past": "craved"
+    },
+    {
+      "w": "leftovers",
+      "cat": "life",
+      "pos": "noun",
+      "say": "LEFT-oh-verz",
+      "ar": "بواقي الأكل",
+      "ex": "We ate the leftovers for lunch.",
+      "ex_ar": "أكلنا بواقي الأكل على الغدا."
+    },
+    {
+      "w": "takeout",
+      "cat": "life",
+      "pos": "noun",
+      "say": "TAYK-owt",
+      "ar": "أكل تيك أواي",
+      "ex": "She brought takeout home on Friday.",
+      "ex_ar": "جابت أكل تيك أواي للبيت يوم الجمعة."
+    },
+    {
+      "w": "starving",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "STAR-ving",
+      "ar": "ميت من الجوع",
+      "ex": "I was starving after the match.",
+      "ex_ar": "كنت ميت من الجوع بعد الماتش."
+    },
+    {
+      "w": "eat out",
+      "cat": "life",
+      "pos": "phrasal verb",
+      "say": "eet OWT",
+      "ar": "ياكل بره",
+      "ex": "We ate out twice last week.",
+      "ex_ar": "أكلنا بره مرتين الأسبوع اللي فات.",
+      "past": "ate out"
+    }
+  ],
+  "quiz": [
+    [
+      "I didn't cook. I ordered ______ from the Indian restaurant.",
+      "takeout"
+    ],
+    [
+      "A coffee for 60 riyals? That is ______!",
+      "overpriced"
+    ],
+    [
+      "I had no breakfast and no lunch. I'm ______!",
+      "starving"
+    ],
+    [
+      "We cooked too much, so we have ______ for tomorrow.",
+      "leftovers"
+    ],
+    [
+      "The hotel ______ me twice by mistake, so I asked for my money back.",
+      "charged"
+    ]
+  ],
+  "sound": {
+    "title": "حرف G وحرف J",
+    "text": "في bargain الـ g زي الجيم المصري. في charge زي الجيم المعطشة.",
+    "practice": "bargain · get · gave / charge · large · job"
+  },
+  "grammar": {
+    "title": "أفعال شاذة: buy, bring, think",
+    "text": "الأفعال دي ماضيها بصوت awt: bought, brought, thought.",
+    "examples": [
+      [
+        "I buy it here.",
+        "I bought it here."
+      ],
+      [
+        "She brings lunch.",
+        "She brought lunch."
+      ],
+      [
+        "We think so.",
+        "We thought so."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "العميل بيفاصل",
+    "lines": [
+      [
+        "Customer",
+        "Honestly, I think your price is overpriced."
+      ],
+      [
+        "You",
+        "How much did you pay last time?"
+      ],
+      [
+        "Customer",
+        "I bought ten units for 4,000, and they didn't charge for delivery."
+      ],
+      [
+        "You",
+        "If you buy in bulk, I can give you the same deal."
+      ],
+      [
+        "Customer",
+        "I thought you didn't bargain!"
+      ],
+      [
+        "You",
+        "We do for good customers. It's more cost-effective for both of us."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "Tell me about the last thing you bought. Did you bargain? How much did you pay?",
+    "ar": "استخدم bought و paid و thought."
+  },
+  "review": [
+    {
+      "day": 14,
+      "words": [
+        "productive",
+        "workload",
+        "prioritize",
+        "accomplish",
+        "take a break",
+        "get used to",
+        "commute",
+        "on a daily basis",
+        "procrastinate",
+        "work-life balance"
+      ]
+    },
+    {
+      "day": 12,
+      "words": [
+        "assist",
+        "handle",
+        "resolve",
+        "escalate",
+        "supervisor",
+        "landlord",
+        "lease",
+        "move in",
+        "furnished",
+        "utility bill"
+      ]
+    },
+    {
+      "day": 8,
+      "words": [
+        "get back to",
+        "hang up",
+        "put on hold",
+        "voicemail",
+        "clarify",
+        "tidy up",
+        "household chores",
+        "spill",
+        "mess",
+        "wipe"
+      ]
+    }
+  ]
+}

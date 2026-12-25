@@ -1,0 +1,225 @@
+{
+  "day": 22,
+  "week": 4,
+  "date_ar": "الخميس 14 يناير 2027",
+  "theme": "أعطال المنتج · جوه الشقة",
+  "words": [
+    {
+      "w": "malfunction",
+      "cat": "work",
+      "pos": "noun",
+      "say": "mal-FUNK-shun",
+      "ar": "خلل / عطل فني",
+      "ex": "There was a malfunction in the screen.",
+      "ex_ar": "كان فيه خلل في الشاشة."
+    },
+    {
+      "w": "troubleshoot",
+      "cat": "work",
+      "pos": "verb",
+      "say": "TRUB-ul-shoot",
+      "ar": "يدوّر على سبب العطل ويحله",
+      "ex": "We troubleshot the system together.",
+      "ex_ar": "دوّرنا مع بعض على سبب العطل في السيستم.",
+      "past": "troubleshot"
+    },
+    {
+      "w": "technician",
+      "cat": "work",
+      "pos": "noun",
+      "say": "tek-NISH-un",
+      "ar": "فني",
+      "ex": "The technician didn't find any damage.",
+      "ex_ar": "الفني ملقاش أي تلف."
+    },
+    {
+      "w": "spare part",
+      "cat": "work",
+      "pos": "noun",
+      "say": "spair PART",
+      "ar": "قطعة غيار",
+      "ex": "There weren't any spare parts in stock.",
+      "ex_ar": "مكانش فيه أي قطع غيار في المخزن."
+    },
+    {
+      "w": "warranty",
+      "cat": "work",
+      "pos": "noun",
+      "say": "WOR-un-tee",
+      "ar": "ضمان مكتوب",
+      "ex": "The warranty didn't cover water damage.",
+      "ex_ar": "الضمان مكانش بيغطي تلف المياه."
+    },
+    {
+      "w": "renovate",
+      "cat": "life",
+      "pos": "verb",
+      "say": "REN-uh-vayt",
+      "ar": "يجدّد (مبنى)",
+      "ex": "They renovated the kitchen last year.",
+      "ex_ar": "جدّدوا المطبخ السنة اللي فاتت.",
+      "past": "renovated"
+    },
+    {
+      "w": "spacious",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "SPAY-shus",
+      "ar": "واسع",
+      "ex": "The bedroom was bright and spacious.",
+      "ex_ar": "أوضة النوم كانت منوّرة وواسعة."
+    },
+    {
+      "w": "cramped",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "KRAMPT",
+      "ar": "ضيّق ومخنوق",
+      "ex": "The old office was cramped and dark.",
+      "ex_ar": "المكتب القديم كان ضيّق وضلمة."
+    },
+    {
+      "w": "ceiling",
+      "cat": "life",
+      "pos": "noun",
+      "say": "SEE-ling",
+      "ar": "سقف (من جوه)",
+      "ex": "There was a crack in the ceiling.",
+      "ex_ar": "كان فيه شرخ في السقف."
+    },
+    {
+      "w": "basement",
+      "cat": "life",
+      "pos": "noun",
+      "say": "BAYSS-ment",
+      "ar": "بدروم",
+      "ex": "We didn't use the basement for storage.",
+      "ex_ar": "مستخدمناش البدروم للتخزين."
+    }
+  ],
+  "quiz": [
+    [
+      "Ten people worked in one small room. It was really ______.",
+      "cramped"
+    ],
+    [
+      "The ______ was so high that I couldn't change the light.",
+      "ceiling"
+    ],
+    [
+      "My TV broke after a month, but it was under ______, so I paid nothing.",
+      "warranty"
+    ],
+    [
+      "They ______ the old house and gave it a new kitchen and floors.",
+      "renovated"
+    ],
+    [
+      "A ______ came and fixed the internet.",
+      "technician"
+    ]
+  ],
+  "sound": {
+    "title": "حرف C اللي بيتنطق S",
+    "text": "قبل e و i و y حرف c بيتنطق S. وفي spacious بيبقى SH.",
+    "practice": "ceiling · center · city / spacious · special"
+  },
+  "grammar": {
+    "title": "didn't + الفعل الأصلي",
+    "text": "بعد didn't الفعل بيرجع لأصله. متقولش didn't worked.",
+    "examples": [
+      [
+        "It worked.",
+        "It didn't work."
+      ],
+      [
+        "He found it.",
+        "He didn't find it."
+      ],
+      [
+        "They paid.",
+        "They didn't pay."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "جهاز فيه عطل",
+    "lines": [
+      [
+        "Customer",
+        "The machine stopped yesterday. There was a strange noise first."
+      ],
+      [
+        "You",
+        "Did you see any message on the screen?"
+      ],
+      [
+        "Customer",
+        "No, I didn't see anything."
+      ],
+      [
+        "You",
+        "OK. Our technician can troubleshoot it today."
+      ],
+      [
+        "Customer",
+        "I didn't keep the receipt. Is the warranty still valid?"
+      ],
+      [
+        "You",
+        "Yes, don't worry. We have your details in the system."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "Describe your first apartment or room. What was there? What wasn't there?",
+    "ar": "استخدم There was و There were و There wasn't."
+  },
+  "review": [
+    {
+      "day": 21,
+      "words": [
+        "win over",
+        "hesitate",
+        "make an offer",
+        "walk away",
+        "mutual",
+        "host",
+        "feast",
+        "treat",
+        "bring along",
+        "homemade"
+      ]
+    },
+    {
+      "day": 19,
+      "words": [
+        "upgrade",
+        "add-on",
+        "bundle",
+        "throw in",
+        "free trial",
+        "cut down on",
+        "dehydrated",
+        "nutritious",
+        "allergic",
+        "go bad"
+      ]
+    },
+    {
+      "day": 15,
+      "words": [
+        "bargain",
+        "charge",
+        "overpriced",
+        "in bulk",
+        "cost-effective",
+        "crave",
+        "leftovers",
+        "takeout",
+        "starving",
+        "eat out"
+      ]
+    }
+  ]
+}

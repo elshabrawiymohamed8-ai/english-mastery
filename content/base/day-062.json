@@ -1,0 +1,235 @@
+{
+  "day": 62,
+  "week": 9,
+  "date_ar": "الثلاثاء 23 فبراير 2027",
+  "theme": "إنقاذ صفقة صعبة · مشاكل النوم",
+  "words": [
+    {
+      "w": "tackle",
+      "cat": "work",
+      "pos": "verb",
+      "say": "TAK-ul",
+      "ar": "يواجه مشكلة ويشتغل عليها",
+      "ex": "Let's tackle the hardest objection first.",
+      "ex_ar": "خلينا نواجه أصعب اعتراض الأول.",
+      "past": "tackled"
+    },
+    {
+      "w": "turn around",
+      "cat": "work",
+      "pos": "phrasal verb",
+      "say": "TERN uh-rownd",
+      "ar": "يقلب الوضع للأحسن",
+      "ex": "One honest call turned around the whole deal.",
+      "ex_ar": "مكالمة صريحة واحدة قلبت الصفقة كلها للأحسن.",
+      "past": "turned around"
+    },
+    {
+      "w": "common ground",
+      "cat": "work",
+      "pos": "noun",
+      "say": "KAH-mun GROWND",
+      "ar": "أرضية مشتركة",
+      "ex": "Find common ground before you talk about money.",
+      "ex_ar": "دوّر على أرضية مشتركة قبل ما تتكلم في الفلوس."
+    },
+    {
+      "w": "on the fence",
+      "cat": "work",
+      "pos": "expression",
+      "say": "ahn thuh FENSS",
+      "ar": "لسه مقررش / واقف في النص",
+      "ex": "He's still on the fence, so don't push.",
+      "ex_ar": "لسه مقررش، فمتضغطش عليه."
+    },
+    {
+      "w": "tip the scales",
+      "cat": "work",
+      "pos": "expression",
+      "say": "tip thuh SKAYLZ",
+      "ar": "يرجّح الكفة",
+      "ex": "Free training could tip the scales.",
+      "ex_ar": "التدريب المجاني ممكن يرجّح الكفة.",
+      "past": "tipped the scales"
+    },
+    {
+      "w": "insomnia",
+      "cat": "life",
+      "pos": "noun",
+      "say": "in-SAHM-nee-uh",
+      "ar": "أرق",
+      "ex": "Coffee after five could cause insomnia.",
+      "ex_ar": "القهوة بعد الساعة خمسة ممكن تسبب أرق."
+    },
+    {
+      "w": "sleep-deprived",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "SLEEP di-pryvd",
+      "ar": "محروم من النوم",
+      "ex": "You make worse decisions when you're sleep-deprived.",
+      "ex_ar": "بتاخد قرارات أسوأ لما تكون محروم من النوم."
+    },
+    {
+      "w": "snore",
+      "cat": "life",
+      "pos": "verb",
+      "say": "SNOR",
+      "ar": "يشخّر",
+      "ex": "My roommate snored so loudly that I moved out.",
+      "ex_ar": "زميل السكن كان بيشخّر جامد لدرجة إني مشيت.",
+      "past": "snored"
+    },
+    {
+      "w": "restless",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "REST-less",
+      "ar": "قلقان ومش عارف يهدا",
+      "ex": "The baby was restless all night.",
+      "ex_ar": "البيبي كان قلقان طول الليل."
+    },
+    {
+      "w": "refreshed",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "ri-FRESHT",
+      "ar": "فايق ومرتاح",
+      "ex": "I'd wake up refreshed if I slept earlier.",
+      "ex_ar": "كنت هصحى فايق لو نمت بدري."
+    }
+  ],
+  "quiz": [
+    [
+      "I slept nine hours, and I woke up feeling ______.",
+      "refreshed"
+    ],
+    [
+      "My father ______ so loudly last night that nobody slept.",
+      "snored"
+    ],
+    [
+      "She hasn't decided yet. She's still ______.",
+      "on the fence"
+    ],
+    [
+      "He can't fall asleep at night. He suffers from ______.",
+      "insomnia"
+    ],
+    [
+      "The team was losing, but a new coach ______ the season.",
+      "turned around"
+    ]
+  ],
+  "sound": {
+    "title": "تجميعة sk و sn و sl",
+    "text": "من غير حركة قبلها: snore مش isnore.",
+    "practice": "scales · snore · sleep · skeptical · stamina"
+  },
+  "grammar": {
+    "title": "might / may / could للاحتمال",
+    "text": "لو مش متأكد 100% استخدمهم بدل will. وبعدهم الفعل من غير to.",
+    "examples": [
+      [
+        "sure",
+        "He'll sign."
+      ],
+      [
+        "maybe",
+        "He might sign."
+      ],
+      [
+        "maybe not",
+        "He may not sign this month."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "إنقاذ الصفقة",
+    "lines": [
+      [
+        "Manager",
+        "The Al Noor deal looks dead. Can we turn it around?"
+      ],
+      [
+        "You",
+        "I think we might. The owner is on the fence, not against us."
+      ],
+      [
+        "Manager",
+        "What's holding him back?"
+      ],
+      [
+        "You",
+        "His accountant. If we tackled the payment terms, she could support it."
+      ],
+      [
+        "Manager",
+        "Do you have any common ground with her?"
+      ],
+      [
+        "You",
+        "Yes. She hates surprises, and our price is fixed for two years."
+      ],
+      [
+        "Manager",
+        "That could tip the scales."
+      ],
+      [
+        "You",
+        "Exactly. I may need your approval for a smaller first payment."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "Describe a deal or project that looked lost. What might have saved it? What could you do next time?",
+    "ar": "استخدم might و could و may لكل الاحتمالات."
+  },
+  "review": [
+    {
+      "day": 61,
+      "words": [
+        "indecisive",
+        "have second thoughts",
+        "get cold feet",
+        "commitment",
+        "peace of mind",
+        "checkup",
+        "blood pressure",
+        "diagnose",
+        "chronic",
+        "immune system"
+      ]
+    },
+    {
+      "day": 59,
+      "words": [
+        "misconception",
+        "downside",
+        "justify",
+        "in the long run",
+        "return on investment",
+        "sedentary",
+        "get in shape",
+        "moderation",
+        "metabolism",
+        "balanced diet"
+      ]
+    },
+    {
+      "day": 55,
+      "words": [
+        "rapport",
+        "break the ice",
+        "small talk",
+        "first impression",
+        "come across as",
+        "bustling",
+        "vibrant",
+        "cosmopolitan",
+        "hectic",
+        "quaint"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "day": 63,
+  "week": 9,
+  "date_ar": "الأربعاء 24 فبراير 2027",
+  "theme": "الذوق في البيع · تغيير العادات",
+  "words": [
+    {
+      "w": "pushy",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "PUSH-ee",
+      "ar": "لحوح ومزعج في البيع",
+      "ex": "If a salesperson is pushy, I walk out.",
+      "ex_ar": "لو البياع لحوح، بمشي."
+    },
+    {
+      "w": "subtle",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "SUT-ul",
+      "ar": "غير مباشر / بيتلاحظ بالعافية",
+      "ex": "She gave him a subtle hint about the price.",
+      "ex_ar": "ادّته تلميح غير مباشر عن السعر."
+    },
+    {
+      "w": "tactful",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "TAKT-ful",
+      "ar": "لبق",
+      "ex": "There's a more tactful way to say no.",
+      "ex_ar": "فيه طريقة ألبق تقول بيها لأ."
+    },
+    {
+      "w": "read the room",
+      "cat": "work",
+      "pos": "expression",
+      "say": "reed thuh ROOM",
+      "ar": "يفهم جو القعدة والناس",
+      "ex": "If you read the room, you'll know when to stop.",
+      "ex_ar": "لو فهمت جو القعدة هتعرف تقف إمتى.",
+      "past": "read the room"
+    },
+    {
+      "w": "gut feeling",
+      "cat": "work",
+      "pos": "noun",
+      "say": "GUT fee-ling",
+      "ar": "إحساس داخلي",
+      "ex": "My gut feeling says they'll call tomorrow.",
+      "ex_ar": "إحساسي بيقول إنهم هيتصلوا بكرة."
+    },
+    {
+      "w": "willpower",
+      "cat": "life",
+      "pos": "noun",
+      "say": "WIL-pow-er",
+      "ar": "قوة إرادة",
+      "ex": "If willpower were enough, we'd all be thin.",
+      "ex_ar": "لو الإرادة كفاية كنا كلنا بقينا رفيعين."
+    },
+    {
+      "w": "discipline",
+      "cat": "life",
+      "pos": "noun",
+      "say": "DISS-uh-plin",
+      "ar": "انضباط",
+      "ex": "Discipline matters more than motivation.",
+      "ex_ar": "الانضباط أهم من الحماس."
+    },
+    {
+      "w": "give in to",
+      "cat": "life",
+      "pos": "phrasal verb",
+      "say": "giv IN too",
+      "ar": "يستسلم لـ (إغراء أو ضغط)",
+      "ex": "I gave in to temptation and ate the cake.",
+      "ex_ar": "استسلمت للإغراء وأكلت الكيكة.",
+      "past": "gave in to"
+    },
+    {
+      "w": "kick a habit",
+      "cat": "life",
+      "pos": "expression",
+      "say": "kik uh HAB-it",
+      "ar": "يبطّل عادة وحشة",
+      "ex": "It's easier to kick a habit with a friend.",
+      "ex_ar": "أسهل تبطّل عادة وحشة مع صاحب.",
+      "past": "kicked a habit"
+    },
+    {
+      "w": "persevere",
+      "cat": "life",
+      "pos": "verb",
+      "say": "per-suh-VEER",
+      "ar": "يثابر",
+      "ex": "If you persevere, the results will come.",
+      "ex_ar": "لو ثابرت النتايج هتيجي.",
+      "past": "persevered"
+    }
+  ],
+  "quiz": [
+    [
+      "He called me nine times in two days. He's so ______!",
+      "pushy"
+    ],
+    [
+      "The difference in color is ______. You have to look closely.",
+      "subtle"
+    ],
+    [
+      "He failed three times, but he ______ and finally passed.",
+      "persevered"
+    ],
+    [
+      "I wanted to stay on my diet, but I ______ the smell of pizza.",
+      "gave in to"
+    ],
+    [
+      "I have no proof. It's just a ______.",
+      "gut feeling"
+    ]
+  ],
+  "sound": {
+    "title": "B و T الساكتين",
+    "text": "في subtle و doubt و debt الـ b ساكتة.",
+    "practice": "subtle · doubt · debt · climb · comb"
+  },
+  "grammar": {
+    "title": "مراجعة أنواع الشرط",
+    "text": "حقيقة: if + مضارع، مضارع. ممكن: will. خيال: if + ماضي، would.",
+    "examples": [
+      [
+        "always",
+        "If you push, people leave."
+      ],
+      [
+        "possible",
+        "If you push him, he'll leave."
+      ],
+      [
+        "imaginary",
+        "If you pushed him, he'd leave."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "تقييم مقابلة مع عميل",
+    "lines": [
+      [
+        "Manager",
+        "What's your gut feeling about today?"
+      ],
+      [
+        "You",
+        "Positive, but I nearly lost them when I mentioned the contract."
+      ],
+      [
+        "Manager",
+        "What happened?"
+      ],
+      [
+        "You",
+        "The owner looked at his watch. I read the room and changed the subject."
+      ],
+      [
+        "Manager",
+        "Good. If you'd continued, you would have sounded pushy."
+      ],
+      [
+        "You",
+        "Exactly. I asked about his son's business instead."
+      ],
+      [
+        "Manager",
+        "Very tactful. So what's next?"
+      ],
+      [
+        "You",
+        "If he hasn't called by Sunday, I'll send a short, friendly message."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "Weekly mission: role-play a full sales call. The client is skeptical, then indecisive. Win them without being pushy.",
+    "ar": "سجّل 3 دقايق بالدورين، واستخدم If سبع مرات و10 كلمات من الأسبوع."
+  },
+  "review": [
+    {
+      "day": 62,
+      "words": [
+        "tackle",
+        "turn around",
+        "common ground",
+        "on the fence",
+        "tip the scales",
+        "insomnia",
+        "sleep-deprived",
+        "snore",
+        "restless",
+        "refreshed"
+      ]
+    },
+    {
+      "day": 60,
+      "words": [
+        "appeal to",
+        "relate to",
+        "storytelling",
+        "social proof",
+        "authentic",
+        "burnout",
+        "cope with",
+        "anxious",
+        "mindful",
+        "unplug"
+      ]
+    },
+    {
+      "day": 56,
+      "words": [
+        "call to action",
+        "leave an impression",
+        "field questions",
+        "poised",
+        "memorable",
+        "relocate",
+        "settle down",
+        "outskirts",
+        "amenities",
+        "cost of living"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,523 @@
+# 121 | Precision and Nuance
+nuance|n|C C1|فرق دقيق في المعنى|a very small difference in meaning or feeling|The nuance was lost in translation.|-|a subtle nuance; capture the nuance|subtlety|-|a new once > a nuance|French origin: NYOO-ahns.
+connotation|n|C C1|إيحاء الكلمة|the feeling or idea that a word suggests|"Cheap" has a negative connotation.|-|a negative connotation; positive connotations|association|literal meaning|the connection of the word is bad > the word has a negative connotation|Denotation = dictionary meaning. Connotation = feeling.
+convey|v|C C1|ينقل معنى أو إحساس|to communicate an idea or feeling|His tone conveyed more than his words.|-|convey a message; convey a sense of|express|conceal|convey to him that a message > convey a message to him|More elegant than "send".
+blunt|a|C C1|صريح لدرجة الجفاف|very direct, perhaps too direct|To be blunt, the plan won't work.|-|to be blunt; a blunt answer|direct|tactful|a sharp-not man > a blunt man|"To be blunt" prepares the listener.
+imply|v|C C1|يلمّح|to suggest without saying directly|Are you implying that we knew?|-|imply that; an implied promise|suggest|state|he inferred to me that > he implied that|The speaker implies. The listener infers.
+granular|a|D C1|تفصيلي جدًا|with a lot of small details|The system gives granular control over permissions.|-|granular control; a granular report|detailed|broad|a grain detail > granular detail|Fashionable in technology and reporting.
+tolerance range|n|D C1|هامش الخطأ المسموح|how much difference from the target is acceptable|The voltage is within the tolerance range.|-|within the tolerance range|margin|-|the range of tolerating > the tolerance range|Precision has a price, so ask how much you need.
+word choice|n|C B2|اختيار الألفاظ|the words a person decides to use|Poor word choice nearly cost us the client.|-|careful word choice|wording|-|the choosing of word > word choice|Also called "diction" in formal English.
+leeway|n|A C1|مساحة حرية في التصرف|freedom to decide|The contract gives us some leeway on dates.|-|give someone leeway; some leeway|latitude|-|a lee way of > some leeway in|Uncountable. More formal than "wiggle room".
+read between the lines|x|B C1|يفهم اللي مش متقال|to find a hidden meaning|Reading between the lines, I think she's unhappy there.|Read between the lines: they have no budget.|read between the lines|infer|take at face value|read the between lines > read between the lines|The opposite: "take it at face value".
+R|Eleven Ways to Say No|Language and power
+~A supplier once wrote to me: "We will certainly look into this." I waited for three weeks before an older colleague took pity on me. "That's a no," he said.
+~English is full of these doors that look open. "It's an interesting idea" may mean that it's interesting; more often it means that nobody will mention it again. "With the greatest respect" conveys very little respect. "I'm sure it's my fault" is seldom an apology. None of these sentences is a lie. The information is simply stored in a different place: in the word choice, the pause, or what has been left out.
+~Learners sometimes find this dishonest. I don't think it is. Being blunt is efficient, but it leaves the other person no leeway. An implied refusal lets both sides walk away with their dignity, and perhaps return in the autumn.
+~The difficulty is that connotation isn't in the dictionary. "Slim" and "skinny" describe the same waist, and only one of them is a compliment. A "cheap" solution and an "economical" one may cost exactly the same. You learn these nuances the way you learn the moods of a relative, through long exposure and occasional embarrassment.
+~Here is a modest exercise. For one week, whenever you receive a polite sentence, ask yourself two questions. What did the writer say? And what would the writer have said if we'd been friends for twenty years? Read between the lines, but do so with humility. Now and then, "It's an interesting idea" means precisely that.
+?What did the supplier's sentence really mean?|The request wouldn't be granted|They needed three weeks|They were very interested
+?How does the writer defend indirect language?|It allows people to refuse without humiliation|It is faster|It is always more honest
+?What does the last sentence warn against?|Assuming that every polite phrase hides something|Being too polite|Trusting old friends
+L|What Did She Mean?|Conversation after a meeting
+>Karim: That went well! She said it was "a very brave proposal".
+>Sara: Karim, that isn't a compliment.
+>Karim: It isn't?
+>Sara: When a director calls something brave, she's implying that it's risky.
+>Karim: But she smiled.
+>Sara: She did, and then she asked who else had seen it. Read between the lines.
+>Karim: So she wants it changed before the others see it.
+>Sara: I'd say so. She could have been blunt in front of the whole team, and she chose not to be.
+>Karim: Should I ask her directly?
+>Sara: Try something like, "Is there a part you'd feel more comfortable with if we changed it?" It gives her some leeway.
+>Karim: Why can't people just say what they mean?
+>Sara: She did. You were listening to the words.
+?What did "brave" suggest?|The proposal carries risks|The proposal is excellent|Karim is courageous
+?Why did the director avoid criticizing openly?|To protect Karim in front of others|She wasn't sure|She hadn't read it
+E|I'd say so = أعتقد كده; she chose not to be = اختارت متبقاش كده; You were listening to the words = كنت سامع الكلام مش المعنى
+S|3|Give five ways to refuse a request, from the most blunt to the most diplomatic. Explain when you'd use each one.
+W|A colleague asks you to approve a weak report. Write two replies: one blunt, one diplomatic. Then explain which you'd send.|Blunt: "This isn't ready. The numbers on page two are wrong, and there's no conclusion." // Diplomatic: "Thanks for getting this to me early. The structure is clear. Before it goes to the board, I'd want to check the figures on page two, and I think readers will be looking for a stronger conclusion. Could we spend ten minutes on it this afternoon?" // I'd send the second one, although it's longer. Both convey the same facts, but the first implies that my colleague is careless, and he'd remember that long after the report was forgotten. If the building were on fire, I'd choose the first.
+P|التنغيم بيغيّر المعنى|interesting ممكن تبقى إعجاب (نغمة عالية) أو رفض مؤدب (نغمة مسطحة). قولها بالطريقتين.|It's an interesting idea. · That's very brave. · I'm sure it's fine.
+# 122 | Leading With Vision
+vision|n|A C1|رؤية للمستقبل|a clear idea of the future you want|A vision without a budget is a dream.|-|a clear vision; share a vision|-|-|he has a sight for company > he has a vision for the company|Also eyesight: "night vision".
+inspire|v|C B2|يلهم|to make someone want to do something good|Nobody was ever inspired by a spreadsheet.|-|inspire confidence; inspire someone to|motivate|discourage|inspire from him > be inspired by him|The noun is inspiration.
+steer|v|A C1|يوجّه|to guide in a direction|She steered the company through the crisis.|-|steer the discussion; steer clear of|guide|-|stir the company > steer the company|"Steer clear of" means avoid.
+top-down|a|A C1|من فوق لتحت|decided by leaders, then passed down|A top-down decision rarely survives the first site visit.|-|a top-down approach|-|bottom-up|up-to-down approach > a top-down approach|The opposite is bottom-up.
+buy-in|n|A C1|اقتناع وتأييد الفريق|agreement and support|We need the technicians' buy-in.|-|get buy-in from|support|resistance|the buying in of team > the team's buy-in|Not about money. It's about belief.
+clarity|n|C C1|وضوح|the quality of being clear|Clarity is a form of kindness.|-|a lack of clarity; provide clarity|-|confusion|the clearness of plan > the clarity of the plan|For ideas and for images.
+roadmap|n|D B2|خارطة طريق|a plan with steps over time|The product roadmap covers two years.|-|a product roadmap; follow the roadmap|plan|-|a map of roads for project > a roadmap|One word in business.
+rally|v|A C1|يوحّد الناس حول هدف|to bring people together for a goal|She rallied the team after the loss.|-|rally around; rally support|unite|divide|really the team > rally the team|Prices can rally too: rise after falling.
+overarching|a|A C1|شامل فوق كل حاجة|most important because it includes everything|Our overarching aim is trust.|-|an overarching goal|general|minor|the over arch goal > the overarching goal|Formal. Good for strategy documents.
+follow in someone's footsteps|x|B C1|يمشي على خطاه|to do the same as someone before you|She followed in her father's footsteps and became a doctor.|He followed in the founder's footsteps.|follow in his footsteps|-|-|follow the steps of his feet > follow in his footsteps|Don't forget IN.
+R|The Speech He Didn't Give|Leadership
+~When Hassan took over his father's company, everybody expected a speech. He'd prepared one. It had a vision in it, with three pillars and an overarching goal, and his consultants were very proud of it.
+~He walked into the warehouse, looked at sixty people who had known him since he was in short trousers, and put the paper back in his pocket. "What would you change," he asked, "if you were me?"
+~Nobody answered. In that building, decisions had always been top-down. A question from the owner sounded like a trap. So he waited. The silence, he told me, was the longest minute of his life. Then a driver said that the loading door had been broken since 2017.
+~It was repaired by the evening. The next morning there were eleven suggestions on his desk, and one of them saved more money in a year than the consultants had cost.
+~It'd be easy to conclude that leaders don't need a vision. Hassan disagrees. "They wanted to know where we were going," he says. "But they weren't going to follow anyone who couldn't fix a door." He did present his roadmap in the end, six months later. By then, half of it had been written by the people in the room, and there was no need to ask for their buy-in, since it was already theirs.
+~He hasn't followed in his father's footsteps, exactly. The old man used to say that a captain never asks the passengers for directions. Hassan's answer is that they aren't passengers.
+?Why was there silence after Hassan's question?|Employees weren't used to being asked|They had no ideas|They disliked him
+?What was the significance of repairing the door?|It proved that he listened and acted|It saved a lot of money|It pleased the consultants
+?What does "they aren't passengers" mean?|Employees take part in moving the company|Employees should leave|The company has no customers
+L|Winning the Team's Support|Leadership meeting
+>Hassan: I'd like to move support to a 24-hour schedule by June.
+>Nour: May I be frank? The team will hear only one word: nights.
+>Hassan: What should they hear?
+>Nour: Why. We lost two hospitals because nobody answered at 3 a.m. They don't know that.
+>Hassan: I assumed that everyone knew.
+>Nour: You knew. There's a lack of clarity between this room and that one.
+>Hassan: All right. Suppose I explain it. What would get their buy-in?
+>Nour: Let them design the schedule. You decide what's needed, and they decide how.
+>Hassan: And if they come up with something I don't like?
+>Nour: If every call is answered, why wouldn't you like it?
+>Hassan: You've got me there. Will you steer the discussion?
+>Nour: No. They'll expect you to, so you should sit at the back.
+?What information had not reached the team?|Two clients left because of unanswered night calls|The schedule had changed|Hassan was leaving
+?What does Nour suggest?|The team should create the schedule itself|Hassan should write it|They should cancel the plan
+E|May I be frank? = ممكن أكون صريح؟; Suppose I explain it = افترض إني شرحت; You've got me there = دي مسكتني فيها
+S|3|Announce a difficult change to your team. Explain why before what, and invite them to design how.
+W|Write a one-page vision for a team or company that contains no empty words. Every sentence must be checkable.|By December 2028, a hospital that calls us at three in the morning will speak to an engineer within sixty seconds. // Today, that takes until eight o'clock, and it cost us two clients last year. // To get there, we'll do three things. This summer, the support team will design its own night schedule. By the end of the year, every engineer will be able to see any site from home. During 2028, we'll train four technicians a quarter to solve the ten most common faults by phone. // What won't change is the name on the door or the size of the team. If you read this in December 2028, please call us at three in the morning. If nobody answers, we've failed.
+P|الوقفة قبل الكلمة المهمة|القائد بيسكت قبل الكلمة المهمة مش بعدها: What would you change | if you were ME?|What we need | is clarity. · They aren't passengers. · Why, | not what.
+# 123 | Delegation and Trust
+micromanage|v|A C1|يتدخل في كل تفصيلة|to control every small detail of others' work|Good engineers leave when they're micromanaged.|-|micromanage a team|control|delegate|he is micro manager on me > he micromanages me|Noun: micromanagement.
+empower|v|A C1|يدي صلاحية وثقة|to give someone the power to act|Technicians are empowered to give refunds up to 500.|-|empower employees to|enable|restrict|power the staff > empower the staff|Empty without real authority behind it.
+autonomy|n|A C1|استقلالية|freedom to make your own decisions|Autonomy matters more to engineers than titles.|-|a high degree of autonomy|independence|control|he has an autonomous > he has autonomy|Adjective: autonomous, as in "an autonomous vehicle".
+entrust|v|C C1|يأتمن حد على حاجة|to give someone responsibility for something important|She was entrusted with the keys.|-|entrust someone with|hand over|-|entrust him the keys > entrust him with the keys|Entrust a person WITH a thing.
+second-guess|v|C C1|يشكك في قرارات غيره بعدين|to criticize a decision after it's made|Don't second-guess the team on site.|-|second-guess a decision|question|trust|guess second his decision > second-guess his decision|Also about yourself: "Stop second-guessing yourself."
+admin rights|n|D B2|صلاحيات مدير النظام|full control over a computer system|Only two people have admin rights.|-|grant admin rights|privileges|-|the rights of administrating > admin rights|Delegation, in digital form.
+escalation path|n|D C1|مسار التصعيد|the steps for passing a problem up|Print the escalation path for the night shift.|-|follow the escalation path|-|-|the road for escalate > the escalation path|Names and numbers, not departments.
+judgment call|n|A C1|قرار حسب التقدير الشخصي|a decision based on experience, not rules|It was a judgment call, and I'd make it again.|-|make a judgment call|-|-|a call of judge > a judgment call|British spelling: judgement.
+check in with|pv|C B2|يطمّن على حد بسرعة|to talk briefly to see how things are|I check in with each site on Sundays.|-|check in with someone|touch base|-|check in on him by control > check in with him|Friendly. "Check up on" sounds like control.
+let go|x|B B2|يسيب ويتخلى|to stop holding or controlling|He finds it hard to let go now that the kids have moved out.|We had to let two people go. (= dismiss them)|let go of; learn to let go|release|hold on|leave it go > let it go|Careful: "let someone go" means end their job.
+R|The Man Who Answered Every Email|Management psychology
+~On holiday in Turkey, with his feet in the sea, Bassam approved the colour of a cable tie. He showed me the message himself. "They need me," he said, and it took him a year to hear what was wrong with that sentence.
+~Micromanagers are rarely bad people. They're usually former experts who were promoted because they did the job better than anyone else, and who now watch others do it slightly worse. Every correction feels like help. "I'd just change this one thing." But a person who has been corrected nine times doesn't improve. He waits for the tenth.
+~What changed Bassam was arithmetic. He counted his decisions for a week: 212. He then marked the ones that only he could have made. There were six.
+~So he drew a line. Below 5,000 riyals, the engineer on site decides, and the decision isn't second-guessed afterwards, even when it's wrong. Above that, they call. In the first month, somebody made a judgment call that cost 3,100. Bassam says that he had to leave the building and walk around the block. He said nothing. "If I'd said one word," he explained, "I'd have had my 212 emails back by Thursday."
+~Delegating work is easy. What's hard to hand over is the right to be wrong. Yet without that, autonomy is only a decoration, and the word "empower" belongs on a poster.
+~He went back to Turkey this summer. On the third day, he became anxious because nobody had written. He checked in with his deputy. "Is everything all right?" he asked. "I think so," she answered. "Is there anything you need?"
+?What does the cable tie example show?|Bassam controlled even tiny details|The team was careless|He enjoyed his holiday
+?Why didn't Bassam comment on the 3,100-riyal mistake?|Criticism would have made the team depend on him again|He didn't notice it|The engineer was his friend
+?According to the writer, what is hardest to delegate?|Permission to make mistakes|Difficult tasks|Holidays
+L|Handing Over a Project|One-to-one meeting
+>Bassam: I'd like you to take over the marina project.
+>Reem: All of it? Or all of it until something goes wrong?
+>Bassam: Ha. That's fair. All of it.
+>Reem: Then I need to know where the limits are.
+>Bassam: Anything under 20,000 is your decision. Anything that affects the opening date, you call me first.
+>Reem: And if I decide something you wouldn't have done?
+>Bassam: I'll bite my tongue. If I don't, remind me of this conversation.
+>Reem: How often do you want a report?
+>Bassam: Let's check in on Tuesdays, ten minutes. If there's nothing to say, cancel it.
+>Reem: And the client? He still calls you.
+>Bassam: I'll tell him today that he's been entrusted to someone better organized.
+?What is Reem worried about?|That Bassam will take control again|That the project is too small|That the client won't pay
+?When must she contact Bassam first?|When the opening date may change|Before every purchase|Every morning
+E|That's fair = عندك حق; I'll bite my tongue = همسك لساني; remind me of this conversation = فكّرني بالكلام ده
+S|3|Delegate a project to someone in your team: define the result, the limits, the budget and the way you'll check in.
+W|Write a delegation message that gives real authority: the goal, three limits, support, and what you won't do.|Hi Reem, // From today, the marina project is yours. The goal is a signed handover before 15 May with fewer than ten snags. How you get there is up to you. // There are three limits. Please call me before you agree to anything above 20,000 riyals, anything that moves the opening date, or anything that reduces safety. Everything else is your decision, and I won't second-guess it. // I've told the client and the consultant, and you now have admin rights to the project folder. Let's talk for ten minutes on Tuesdays. If you'd rather not, just cancel. // I'll probably find it hard to stay out of your way. Feel free to tell me when I don't manage it. // Bassam
+P|فعل ولا اسم؟|بعض الكلمات النبرة بتتحرك: REcord (اسم)، reCORD (فعل). PROject وproJECT. PERmit وperMIT.|a REcord, to reCORD · a PERmit, to perMIT · an INcrease, to inCREASE
+# 124 | Reading the Market
+market penetration|n|A C1|نسبة التغلغل في السوق|how much of a market a product has reached|Market penetration in villas is below 10%.|-|increase market penetration|-|-|the entering of market > market penetration|Compare with market share: who else is there?
+saturated|a|A C1|مشبّع|completely full, with no room for more|The market for cheap cameras is saturated.|-|a saturated market|full|untapped|a satisfied market > a saturated market|From chemistry: a saturated solution.
+untapped|a|A C1|لسه محدش استغله|available but not yet used|Farms are an untapped market.|-|untapped potential; an untapped market|unexploited|saturated|un-taped market > an untapped market|Tap: to take from a source.
+emerging|a|A C1|ناشئ|starting to become important|Drones are an emerging technology.|-|emerging markets; an emerging trend|developing|established|an emergency market > an emerging market|Emergency means a crisis!
+barrier to entry|n|A C1|عائق دخول السوق|something that makes it hard to start in a market|Certification is a barrier to entry.|-|a high barrier to entry|obstacle|-|a wall for entering > a barrier to entry|Barrier TO something.
+disrupt|v|A C1|يقلب السوق؛ يعطّل|to change an industry completely; to interrupt|Subscription pricing disrupted the software market.|-|disrupt a market; disrupt the service|transform|preserve|interrupt the market (change it) > disrupt the market|Good for start-ups, bad for train services.
+rule-based|a|D C1|مبني على قواعد ثابتة|following fixed instructions, not learning|A rule-based alarm reacts to movement only.|-|a rule-based system|-|adaptive|a base of rules system > a rule-based system|Compare: rule-based and AI-based.
+speculate|v|C C1|يخمّن من غير دليل كافي|to guess without enough facts|I'd rather not speculate about their reasons.|-|speculate about; pure speculation|guess|know|I spectate that > I speculate that|"I don't want to speculate, but..." is usually followed by speculation.
+in light of|x|C C1|في ضوء|because of; considering|In light of the new law, we changed the design.|-|in light of recent events|given|regardless of|in the light from > in light of|British English: "in the light of".
+a drop in the ocean|x|B C1|نقطة في بحر|a very small amount compared with what's needed|My donation was a drop in the ocean.|Ten clients are a drop in the ocean.|a drop in the ocean|-|-|a point in the sea > a drop in the ocean|American English: "a drop in the bucket".
+R|Where Nobody Is Fishing|Market analysis
+~There's a stretch of road in the south of the city with fourteen shops that sell cameras. The market there is saturated. Margins are thin, everybody undercuts everybody, and at the end of the street a man sells tea to all of them. He's the only one making decent money.
+~When people talk about finding opportunities, they usually look at size. How big is the market? It's a poor question on its own, since a big market is often big because everyone is already standing in it.
+~A more useful question is: who has the problem and hasn't been offered a solution? In 2021, a small firm in Qassim noticed that date farms were losing equipment at night: pumps, cables, even engines. Farms are enormous, they have no electricity at the edges, and the mobile signal is hit or miss. For large suppliers, these were barriers to entry. For the small firm, they were a fence, and it was on the right side of it.
+~It built a solar-powered camera on a trailer and rented it out by the month. The first year brought nine farms, a drop in the ocean. By the third, there were two hundred, and a competitor finally arrived, with a glossier product and no idea how to talk to a farmer.
+~I wouldn't want to speculate about how long the advantage will last. Untapped markets don't remain untapped. But the owner isn't worried. In light of what he's learned, he's stopped asking which market is large. "I ask which customer is tired of explaining himself," he says.
+?Why does the writer mention the tea seller?|To show how little profit the camera shops make|To recommend selling tea|To describe the street
+?What made farms attractive to the small firm?|Difficulties that kept larger suppliers away|High prices|Good mobile signal
+?What does the owner mean by a customer "tired of explaining himself"?|One whose needs no supplier has understood|One who talks too much|One who is angry about prices
+L|Entering a New Market|Strategy discussion
+>Lamia: So, should we go into smart homes? Everybody says it's the future.
+>Ziad: It may well be. But look at the street. Twenty companies, the same three products.
+>Lamia: You think it's saturated?
+>Ziad: At the cheap end, definitely. The barrier to entry is a van and a ladder.
+>Lamia: And at the top?
+>Ziad: That's different. Architects are looking for someone who'll come in at the design stage.
+>Lamia: How many architects are we talking about?
+>Ziad: Perhaps forty who matter. If six of them trusted us, that's sixty villas a year.
+>Lamia: Forty people. That's not a market. That's a dinner.
+>Ziad: Exactly. So let's invite them.
+?What does Ziad think of the cheap smart home market?|It's full, and anyone can enter it|It has great potential|It is too technical
+?What does Lamia mean by "That's a dinner"?|The group is small enough to meet personally|She is hungry|Architects are expensive
+E|It may well be = جايز جدًا; who matter = اللي ليهم تأثير; come in at the design stage = يدخل من مرحلة التصميم
+S|3|Analyse a market you know: who's in it, what the barriers are, and where the untapped opportunity is.
+W|Write a market analysis (130 words) recommending whether your company should enter a new segment.|We considered three segments: low-cost homes, luxury villas and date farms. // The low-cost segment is saturated. More than twenty companies compete there, margins are below 10%, and the only barrier to entry is a van. We recommend steering clear of it. // Luxury villas are more attractive, yet decisions are made by about forty architects, and none of them knows us. Entering this segment would take at least a year of patient work. // Farms appear to be largely untapped. Losses from theft are considerable, few suppliers are willing to work without mains power, and we already own a solar-powered design. In light of this, we recommend a six-month trial with ten farms in Qassim. If fewer than five of them renew, we should stop. The total risk is 85,000 riyals.
+P|الجمل اللي فيها مقارنة|ارفع النبرة على طرفي المقارنة: a BIG market, but a CROWDED one.|It's not a MARKET. It's a DINNER. · The CHEAP end, not the TOP.
+# 125 | Artificial Intelligence at Work
+machine learning|n|D C1|تعلّم الآلة|when computers improve from data|Machine learning reduced false alarms by half.|-|a machine learning model|-|-|the machine teaching > machine learning|A branch of AI, not a synonym for it.
+training data|n|D C1|بيانات التدريب|examples used to teach an AI system|The training data came from European streets.|-|biased training data|-|-|the data of exercise > the training data|Poor data in, poor results out.
+unsupervised|a|D C1|من غير إشراف|without anyone watching|Never leave the system unsupervised in week one.|-|leave unsupervised; unsupervised learning|unattended|supervised|without supervising man > unsupervised|Used for children and algorithms!
+obsolete|a|D C1|عفا عليه الزمن|no longer used because something better exists|Will guards become obsolete?|-|become obsolete; make something obsolete|outdated|current|absolute technology > obsolete technology|Absolute means complete. Similar sound, different word.
+augment|v|D C1|يعزّز ويكمّل|to improve by adding something|The tool augments the guard. It doesn't replace him.|-|augment reality; augment the team|enhance|reduce|argument the team > augment the team|"Augmented reality" comes from it.
+human error|n|D B2|خطأ بشري|a mistake made by a person|Most outages are caused by human error.|-|due to human error; reduce human error|-|-|a mistake of human being > human error|Uncountable, and often an excuse.
+ethical|a|C C1|أخلاقي|connected with what is morally right|That raises an ethical question.|-|an ethical question; ethical concerns|moral|unethical|an ethic problem > an ethical problem|Legal and ethical aren't the same thing.
+hype|n|C C1|ضجة دعائية|too much excitement and advertising|Look past the hype.|-|believe the hype; marketing hype|exaggeration|-|a hope around AI > a hype around AI|Verb too: "They hyped the launch."
+here to stay|x|C B2|هيفضل موجود|permanent, not a temporary fashion|Remote work is here to stay.|-|be here to stay|permanent|temporary|here for staying > here to stay|Useful in opinion texts.
+jack of all trades|x|B C1|بتاع كله|a person who can do many things but none perfectly|My uncle is a jack of all trades. He'll fix your sink.|A small firm needs a jack of all trades.|a jack of all trades|all-rounder|specialist|Jack for all the trades > a jack of all trades|Full saying: "...and master of none".
+R|The New Colleague Who Never Sleeps|Technology essay
+~We installed our first AI system in a control room in 2023. The operators named it Fahim, "the one who understands", and I suspect that they meant it unkindly.
+~In its first week, Fahim reported eleven intruders in the car park. They were shopping trolleys. It had been taught with training data from northern Europe, where, it seems, trolleys behave differently. It had also never seen a man in a thobe, and for two days it classified half the city as "unknown object". You may laugh, but the implications weren't funny. A system learns what it's shown, and somebody chose what to show it.
+~By the third month, things had changed. Fahim no longer looked at trolleys. It watched 240 screens at once, without coffee, and passed the interesting minutes to a human. The operators, who had been afraid of becoming obsolete, found that they were doing the part of the job they'd always liked: thinking.
+~There's a great deal of hype about machines that replace people. What I've seen is less dramatic and, to my mind, more interesting. Human error hasn't disappeared. It has moved. Nobody misses an intruder at four in the morning any more. Instead, we worry that somebody will trust the screen too much and stop looking out of the window.
+~The technology is here to stay, and I'm glad of it. But when clients ask me whether they can leave it unsupervised, I tell them about the trolleys. It's a brilliant colleague. It has read everything and been nowhere.
+?Why did the system make mistakes at first?|Its examples came from a different environment|It was switched off at night|The operators gave it false information
+?How did the operators' work change?|They focused on judging important events|They lost their jobs|They watched more screens
+?What new risk does the writer describe?|People may rely on the system too much|The system may become tired|Trolleys may be stolen
+?What does "It has read everything and been nowhere" suggest?|It has information but no real experience|It should travel|It reads too slowly
+L|Will I Lose My Job?|Staff meeting
+>Guard: Let me ask what everyone's thinking. Is this thing going to replace us?
+>Areej: Some tasks, yes. I won't pretend otherwise.
+>Guard: Which ones?
+>Areej: Watching an empty corridor for nine hours. Do you enjoy that?
+>Guard: Nobody does. But it's what I'm paid for.
+>Areej: You're paid for what you do when it stops being empty.
+>Guard: And the company won't use it to cut the team?
+>Areej: They've put it in writing: no redundancies for two years. After that, I honestly can't promise.
+>Guard: I appreciate that. What should I learn, then?
+>Areej: How it goes wrong. The person who knows when not to trust it will always have a job here.
+?How does Areej answer the main question?|Honestly, including what she doesn't know|She avoids it|She promises that nothing will change
+?What skill will be most valuable, in her view?|Recognizing the system's mistakes|Typing quickly|Watching corridors
+E|I won't pretend otherwise = مش هدّعي غير كده; it's what I'm paid for = ده اللي باخد مرتب عليه; when not to trust it = إمتى متثقش فيه
+S|3|Which parts of your job could a machine do well? Which parts couldn't it do, and why?
+W|Write a balanced text (130 words): "AI will replace security guards." To what extent do you agree?|The claim is half true, and the interesting half is the one that is usually forgotten. Machines are already better than people at watching. They don't blink or get bored, and they can follow 200 screens at once. If a guard's job consisted only of looking, it would be obsolete by now. // It doesn't, however. A guard notices that a visitor is nervous, calms an angry driver and decides in two seconds whether a child is lost or merely exploring. These are judgment calls, and no amount of training data has yet taught a system to make them reliably. // I therefore expect the number of guards to fall and the quality of their work to rise. Whether they are paid accordingly isn't a technical question. It's an ethical one.
+P|أسماء التقنية|AI = ay-EYE. وdata ليها نطقين صح: DAY-ta وDAH-ta. اختار واحد والتزم بيه.|AI · machine learning · data · algorithm · obsolete
+# 126 | Thinking Critically (Assessment)
+flaw|n|C C1|عيب في فكرة أو تصميم|a mistake or weakness in something|There's a flaw in that argument.|-|a design flaw; a fatal flaw|weakness|strength|a flow in the plan > a flaw in the plan|Flow = movement. Flaw = weakness.
+premise|n|C C1|الافتراض اللي الحجة مبنية عليه|the idea that an argument is based on|The premise is wrong, so the conclusion is too.|-|a false premise; the basic premise|assumption|-|the promise of his argument > the premise of his argument|"Premises" (plural) means a building: "on the premises".
+hypothesis|n|D C1|فرضية|an idea to be tested|Our hypothesis is that heat causes the fault.|-|test a hypothesis|theory|-|a hypothetic > a hypothesis|Plural: hypotheses.
+plausible|a|C C1|معقول ويتصدق|that seems likely to be true|It's a plausible explanation, but it's not proved.|-|a plausible explanation|believable|implausible|a possible-looking > plausible|Weaker than "probable".
+correlate|v|D C1|يرتبط إحصائيًا|to change together|Complaints correlate with response time.|-|correlate with; closely correlated|be linked|-|correlate to cause > correlate with, not cause|"Correlation isn't causation." Learn it by heart.
+play devil's advocate|x|C C1|يعارض عشان يختبر الفكرة|to argue the other side in order to test an idea|Let me play devil's advocate for a minute.|-|play devil's advocate|-|-|be the lawyer of devil > play devil's advocate|Say it first, so nobody thinks that it's your real opinion.
+scrutinize|v|C C1|يفحص بدقة|to examine very carefully|The committee scrutinized every line.|-|scrutinize a contract|examine|glance at|scrutiny the file > scrutinize the file|Noun: scrutiny, as in "under scrutiny".
+jump to conclusions|x|C C1|يستنتج بسرعة من غير دليل|to decide before knowing all the facts|Let's not jump to conclusions.|-|jump to conclusions|assume|-|jump on the conclusion > jump to conclusions|Usually negative: "Don't jump to..."
+downstream|a|A C1|في المراحل اللي بعد كده|happening later in a process|The error caused downstream delays.|-|downstream effects|later|upstream|under the stream > downstream|From rivers. Upstream = earlier.
+sleep on it|x|B B2|ينام ويفكر للصبح|to wait until tomorrow before deciding|Don't buy the car tonight. Sleep on it.|It's a big contract, so let's sleep on it.|sleep on it|think it over|decide now|sleep over it > sleep on it|Friendly advice, and usually good.
+R|The Airplanes That Came Back|Assessment essay
+~During the Second World War, military engineers examined the aircraft that returned from battle and drew a small mark for every bullet hole. A pattern emerged. The wings and the body were covered with holes, whereas the engines had hardly any. The conclusion seemed obvious: strengthen the wings.
+~A statistician named Abraham Wald looked at the same drawing and recommended the opposite. Put the armour, he said, where there are no holes.
+~His colleagues must have wondered whether he'd misread the paper. He hadn't. He had scrutinized the premise. Every plane in the study had one thing in common: it had come home. The holes didn't show where aircraft were hit. They showed where an aircraft could be hit and still fly. The ones that had been struck in the engine were at the bottom of the sea, and nobody was drawing marks on them.
+~It's one of the most useful stories I know, because the flaw is so natural. We study successful companies and copy their habits, forgetting the companies that had the same habits and failed. We survey our clients about our service, and we don't notice that the ones who hated it have already left. We say that old buildings were built to last, while standing in front of the three that did.
+~None of these conclusions is stupid. Each is perfectly plausible, and that's precisely why it survives. A bad argument that sounds bad does little harm.
+~So before a decision that matters, I've got into the habit of asking a slightly strange question: "Who isn't in this room?" Which clients, which projects, which years? Somebody then has to play devil's advocate, a role which should be rotated, since whoever plays it for too long stops being invited to lunch.
+~And if the answer still looks obvious at six in the evening, I sleep on it. Obvious things are usually still there in the morning.
+?Why did Wald recommend protecting areas without holes?|Planes hit there never returned|Those areas were cheaper|The engineers had miscounted
+?What error do the three modern examples share?|They ignore the cases that aren't visible|They use old data|They trust experts too much
+?Why does the writer consider plausible errors dangerous?|People don't question what sounds reasonable|They are difficult to understand|They are always deliberate
+?What does the writer's question "Who isn't in this room?" aim to reveal?|Missing evidence|Colleagues who are late|Unpaid clients
+L|Testing an Idea|Team debate
+>Hisham: Sites with our new recorder have 60% fewer faults. I say we recommend it to everyone.
+>Rana: Let me play devil's advocate. Which sites received the new recorder?
+>Hisham: The ones that upgraded this year.
+>Rana: So the ones with new buildings, clean cabinets and a bigger budget.
+>Hisham: Mostly, yes.
+>Rana: Then how do we know that it's the recorder and not the air conditioning?
+>Hisham: Hmm. We don't. It's plausible, though.
+>Rana: Very. It might even be true. But I wouldn't put that number in front of a client yet.
+>Hisham: How would you test it?
+>Rana: Five old sites, same room, same dust. Only the recorder changes.
+>Hisham: That'll take three months.
+>Rana: And we'd be right for the next ten years.
+?What flaw does Rana find?|The new recorders were installed in better conditions|The number is too low|The clients weren't asked
+?What is Rana's attitude to the claim?|It may be true but isn't proved|It's certainly false|It should be used immediately
+?What test does she propose?|Changing only the recorder at old sites|Installing new air conditioning|Asking more clients
+E|It might even be true = جايز تطلع صح كمان; I wouldn't put that in front of a client yet = مش هعرض ده على عميل دلوقتي; Only the recorder changes = المسجل بس هو اللي بيتغير
+S|3|Take a belief from your industry that "everybody knows". Play devil's advocate and test it in two minutes.
+W|Analyse this argument in 130 words and find the flaw: "90% of our clients are satisfied, so our service is excellent."|The conclusion doesn't follow from the evidence. The survey was sent to current clients, and people who are dissatisfied tend to leave. In other words, those who might have answered "no" are no longer on the list. The figure tells us that people who stayed are generally happy to have stayed, which is hardly surprising. // There is a second difficulty. We don't know how many clients replied. If it was 40 out of 400, the silent 360 are at least as interesting as the rest. // This doesn't mean that the service is poor. It may well be excellent. To find out, we should call twenty clients who left during the past year, ask each of them one question, and scrutinize the answers before we congratulate ourselves.
+P|الاعتراض بلطف|ارفع صوتك على الكلمة المشككة بس: It's PLAUSible. It MIGHT be true. How do we KNOW?|It might even be true. · How do we know that? · Let's not jump to conclusions.
+# 127 | The Art of Persuasion
+sway|v|C C1|يأثر على رأي حد|to influence someone's opinion|The site visit swayed the committee.|-|sway someone's opinion; easily swayed|influence|-|swing his opinion to > sway his opinion|Trees sway in the wind, and committees do too.
+appeal|n|C C1|جاذبية؛ نداء|a quality that attracts people; a request|The appeal of the plan is its simplicity.|-|broad appeal; make an appeal for|attraction|-|the appealing of > the appeal of|In law: to ask a higher court to decide again.
+credibility|n|C C1|المصداقية|the quality of being believed and trusted|One false number destroys your credibility.|-|build credibility; lose credibility|trustworthiness|-|the credible of him > his credibility|Hard to win, easy to lose.
+rhetorical question|n|C C1|سؤال مش مستني إجابة|a question that doesn't need an answer|He began with a rhetorical question.|-|ask a rhetorical question|-|-|a theoretical question > a rhetorical question|"Who wouldn't want that?" is an example.
+counterargument|n|C C1|الحجة المضادة|an argument against another argument|Answer the counterargument before they raise it.|-|anticipate a counterargument|objection|-|an opposite argue > a counterargument|Mentioning it makes you look stronger, not weaker.
+frame|v|C C1|يصيغ الموضوع بزاوية معينة|to present something in a particular way|Frame it as a saving, not as a cost.|-|frame the question; how you frame it|present|-|put frame to the idea > frame the idea|Same facts, different window.
+compelled|a|C C1|حاسس إنه لازم|feeling that you must do something|I feel compelled to mention the risk.|-|feel compelled to|obliged|-|I am compelling to say > I feel compelled to say|Compelling = strong. Compelled = forced.
+proof of concept|n|D C1|تجربة تثبت إن الفكرة شغالة|a small test that shows an idea works|Start with a proof of concept at one gate.|-|run a proof of concept|pilot|-|a prove of the concept > a proof of concept|Shortened to POC.
+at stake|x|A C1|على المحك|that may be lost or won|There's a lot at stake in this tender.|-|a lot at stake; what's at stake|at risk|-|on the stake > at stake|Not "steak", which is meat!
+soft spot|n|B C1|نقطة ضعف عاطفية|a special liking for someone or something|My father has a soft spot for cats.|The owner has a soft spot for local suppliers.|have a soft spot for|fondness|-|a smooth spot > a soft spot|Have a soft spot FOR.
+R|Three Doors Into a Decision|Rhetoric
+~More than two thousand years ago, a Greek teacher named Aristotle noticed that there are three ways to persuade someone, and nobody has found a fourth since.
+~The first is through logic: numbers, reasons, evidence. Engineers love this door. They walk through it carrying forty slides and are puzzled when nobody follows.
+~The second is through emotion. This doesn't mean making people cry. It means showing them what's at stake for a human being. "Response time will be reduced by 38%" is logic. "Your night nurse won't have to walk to the car park alone" is the same project, framed differently.
+~The third is the one that we tend to forget: the character of the speaker. Before people judge your argument, they judge you. Do you know what you're talking about? Would you tell me if it were a bad idea? Your credibility walks into the room before you do.
+~Good persuaders use all three, though rarely in equal measure. They also do something that surprises beginners. They raise the counterargument themselves. "You may be thinking that this is expensive. It is." The effect is remarkable. An objection which the listener was holding like a stone has been taken gently out of his hand.
+~Is this manipulation? It can be. The tools that sway a committee towards a good decision will also sway it towards a bad one. I feel compelled to add that the difference lies in a simple test. Would you be comfortable if the other person knew exactly what you were doing? If so, carry on. If not, you may still win the argument, but I wouldn't call it persuasion.
+?What mistake do engineers often make?|They rely only on logic|They become too emotional|They talk about themselves
+?What is the effect of raising the counterargument yourself?|It weakens the listener's resistance|It confuses people|It makes the presentation longer
+?What test separates persuasion from manipulation?|Whether you'd be happy for them to know your method|Whether you win|Whether you use numbers
+L|Preparing for the Board|Rehearsal
+>Mona: "The system has a return on investment of fourteen months."
+>Hisham: Good. That's for the finance director. What about the others?
+>Mona: The others can read, can't they?
+>Hisham: The chairman used to be a surgeon. What does he care about?
+>Mona: Patients.
+>Hisham: So give him one patient.
+>Mona: There was a woman in March who waited outside a locked door for six minutes.
+>Hisham: Start there. And what's the strongest argument against us?
+>Mona: That they paid for a new system only four years ago.
+>Hisham: Then say it before he does.
+>Mona: "You replaced this in 2022, and I'd be annoyed too."
+>Hisham: Perfect. Now I believe everything that comes after it.
+?Why does Hisham want a patient's story?|The chairman was a doctor|The number is wrong|The story is funny
+?How will Mona deal with the main objection?|She'll mention it herself first|She'll hope nobody raises it|She'll offer a discount
+E|give him one patient = احكيله عن مريض واحد; say it before he does = قولها قبل ما يقولها; Now I believe everything that comes after it = دلوقتي هصدق كل اللي بعدها
+S|3|Persuade a board to approve a project in ninety seconds. Use one number, one person and one counterargument.
+W|Write a persuasive paragraph (130 words) for a sceptical board. Use logic, emotion and character, and answer one objection.|In March, a woman in labour waited for six minutes outside a door that nobody could open. She and her daughter are well. We were lucky. // You replaced this system only four years ago, and if I were on this board, I'd be annoyed to see it on the agenda again. The equipment itself is fine. What it can't do is open every door on a route at once, because in 2022 nobody asked it to. // A small addition would solve this for 64,000 riyals, less than the hospital spends on parking signs. We suggest a proof of concept on a single route. If it doesn't reduce the time from six minutes to under one, we'll remove it at our own expense, and I'll come here and say that I was wrong.
+P|الثلاثيات|تلات حاجات ورا بعض بيثبتوا في الدماغ. النغمة طالعة، طالعة، نازلة: one number, one person, one promise.|numbers, reasons, evidence · safe, simple, fast · yesterday, today, tomorrow
+# 128 | Handling Tough Objections
+pushback|n|A C1|اعتراض ومقاومة|negative reaction to an idea|We expected some pushback on the price.|-|get pushback from|resistance|support|a back push > pushback|Verb: push back.
+defuse|v|C C1|ينزع فتيل التوتر|to make a situation less tense|A short apology defused the situation.|-|defuse the tension; defuse a bomb|calm|inflame|diffuse the tension > defuse the tension|Diffuse means spread. Even natives confuse them.
+concede|v|C C1|يسلّم بنقطة|to admit that something is true, unwillingly|I concede that we were slow.|-|concede a point; concede that|admit|insist|consider that you're right > concede that you're right|Noun: concession.
+rebuttal|n|C C1|رد يفنّد الحجة|an argument that proves another one wrong|Her rebuttal was calm and complete.|-|a strong rebuttal|counterargument|-|a rebuttle > a rebuttal|Verb: rebut. Formal.
+smokescreen|n|A C1|ستار يخفي السبب الحقيقي|something that hides the real reason|Price was only a smokescreen.|-|use as a smokescreen|cover|-|a smoke screen TV > a smokescreen|Look behind it with questions.
+underlying|a|C C1|الكامن ورا الظاهر|real but not immediately obvious|What's the underlying concern?|-|the underlying cause; an underlying problem|root|superficial|the under laying reason > the underlying reason|A great adjective for any analysis.
+legacy system|n|D C1|نظام قديم لسه شغال|an old system still in use|Their legacy system runs on Windows XP.|-|support a legacy system|-|-|a system of heritage > a legacy system|Polite word for "ancient".
+backward compatible|a|D C1|بيشتغل مع الإصدارات القديمة|able to work with older versions|The new readers are backward compatible.|-|fully backward compatible|-|-|compatible to back > backward compatible|Reduces the fear of change.
+probe|v|C C1|يسأل بعمق عشان يفهم|to ask questions to find hidden information|Probe gently before you answer.|-|probe for information|explore|-|prove for reasons > probe for reasons|Prove = show it's true. Probe = search.
+elephant in the room|x|B C1|المشكلة اللي الكل شايفها ومحدش بيقولها|a big problem that everyone avoids mentioning|Their divorce was the elephant in the room.|The late delivery was the elephant in the room.|address the elephant in the room|-|-|the elephant on the room > the elephant in the room|Name it kindly, and everyone relaxes.
+R|"We're Happy With Our Current Supplier"|Advanced sales
+~There are four sentences that end most sales conversations. "It's too expensive." "Send me some information." "We need to think about it." And the most polite of them all: "We're happy with our current supplier."
+~Beginners answer these objections. Experienced people wonder whether they're objections at all. Quite often, they're a smokescreen, and the underlying concern is standing quietly behind it, hoping not to be noticed.
+~Consider the last one. A purchasing manager told me that he was perfectly happy with his supplier. I conceded the point at once. "Then you shouldn't change," I said. "May I ask what they do well?" He listed three things with real warmth, and I wrote them down, because they were good. Then he paused. "The only thing is..."
+~I've come to believe that "The only thing is" are the four most valuable words in sales, and that you can't get them by pushing. Pushback produces pushback. If I'd offered a rebuttal, he would have defended his supplier, and by defending him, he would have convinced himself.
+~What came after the pause was the elephant in the room. The supplier belonged to his cousin. The service had been poor for years. He couldn't say so to anyone in his own company, and he'd just said it to a stranger with a notebook.
+~We didn't replace the cousin. We took over one building that he'd never wanted anyway, and the legacy system stayed where it was. Family dinners, I'm told, have improved.
+~An objection isn't a wall. Probe a little, gently, and you generally discover that it's a curtain.
+?What do experienced salespeople suspect about common objections?|They hide the real reason|They are always true|They mean the client is rude
+?Why did the writer agree with the client at first?|Arguing would have made the client defend his supplier|He had no better product|He wanted to leave
+?What was the real problem?|The supplier was a relative, and the service was bad|The price was too high|The supplier was too good
+?What did the final solution protect?|The family relationship|The old price|The writer's reputation
+L|Behind the Price Objection|Negotiation
+>Client: It's simply too expensive. There's nothing more to say.
+>Tarek: I understand. Before I go, may I ask one question?
+>Client: Go on.
+>Tarek: If the price were exactly what you hoped, would you sign today?
+>Client: Well, no. Not today.
+>Tarek: So there's something else.
+>Client: Look, we changed systems three years ago. It was a nightmare. People still talk about it.
+>Tarek: What was the worst part?
+>Client: For two days, nobody could enter the building. Including me.
+>Tarek: I see. What if nothing were switched off? Our readers are backward compatible, so both systems could run side by side for a month.
+>Client: And if we hate it?
+>Tarek: Then you take ours off the wall, and nobody has been locked out.
+>Client: You should have started with that.
+>Tarek: I didn't know that was the problem until a minute ago.
+?What question revealed that price wasn't the real issue?|Would you sign if the price were right?|What is your budget?|Who is your supplier?
+?What is the client really afraid of?|Another chaotic change of system|High running costs|Losing his job
+E|There's nothing more to say = مفيش كلام تاني; So there's something else = يبقى فيه حاجة تانية; side by side = جنب بعض
+S|3|A client says: "We're happy with our current supplier." Respond without attacking the supplier, and find the real concern.
+W|Write a reply to this email: "Your offer is too expensive. We've decided to stay with our current supplier."|Dear Mr. Nabil, // Thank you for letting me know, and for answering at all, since many people don't. // If your current supplier serves you well, staying is a sensible decision, and I won't try to argue you out of it. I do have one question, purely so that I can learn from this. If our price had been the same as theirs, would your decision have been different? // If the answer is yes, I'll know that we need to look at our costs. If it's no, I'd be very interested to hear what we missed. // Either way, I wish you a quiet year with no faults. Should that change, you have my number. // Kind regards, Tarek
+P|defuse وdiffuse|defuse = dee-FYOOZ. وdiffuse (فعل) = dih-FYOOZ. قريبين جدًا، فاهتم بالكتابة أكتر.|defuse the tension · concede a point · probe gently · the underlying reason
+# 129 | Managing Risk
+mitigate|v|A C1|يخفف من أثر الخطر|to make something less harmful|A second supplier mitigates the risk.|-|mitigate a risk; mitigate the impact|reduce|worsen|litigate the risk > mitigate the risk|Litigate means go to court!
+exposure|n|A C1|حجم التعرض للخطر|the state of being open to risk|Our exposure to one client is too high.|-|limit our exposure; exposure to risk|vulnerability|protection|the exposition to risk > exposure to risk|Also publicity: "good exposure for the brand".
+worst-case scenario|n|C C1|أسوأ احتمال|the worst thing that could happen|In the worst-case scenario, we lose a week.|-|plan for the worst-case scenario|-|best case|the most bad case > the worst-case scenario|Calculate it, and fear usually shrinks.
+liability|n|A C1|مسؤولية قانونية|legal responsibility|The contract limits our liability.|-|accept liability; limited liability|responsibility|-|the ability to law > liability|Informally: a person or thing that causes problems.
+single point of failure|n|D C1|نقطة لو وقعت وقع النظام كله|one part whose failure stops everything|The old switch is a single point of failure.|-|eliminate a single point of failure|weak link|redundancy|one point for failing > a single point of failure|People can be one too!
+fail-safe|a|D C1|بيرجع لوضع آمن لو عطل|designed to become safe when it fails|Fire doors must be fail-safe.|-|a fail-safe design|-|-|safe from failing > fail-safe|Fail-safe opens. Fail-secure stays locked.
+likelihood|n|C C1|احتمالية|how probable something is|What's the likelihood of rain on handover day?|-|the likelihood of; in all likelihood|probability|-|the likely of > the likelihood of|"In all likelihood" = very probably.
+err on the side of caution|x|C C1|ياخد الاحتياط|to choose the safer option|Let's err on the side of caution and add two days.|-|err on the side of caution|be careful|take a chance|error on the side > err on the side of caution|Err rhymes with her or hair.
+complacent|a|C C1|مطمّن زيادة عن اللزوم|too satisfied, so you stop being careful|After six quiet months, we became complacent.|-|grow complacent|overconfident|vigilant|complaisant about > complacent about|Success is its most common cause.
+put all your eggs in one basket|x|B C1|يحط كل البيض في سلة واحدة|to depend on only one thing|Apply to several schools. Don't put all your eggs in one basket.|With one big client, all our eggs are in one basket.|put all your eggs in one basket|-|diversify|put the eggs in same basket all > put all your eggs in one basket|Exactly the same image as in Arabic.
+R|Our Best Client Was Our Biggest Problem|Risk analysis
+~In 2018, 61% of our revenue came from a single developer. We were proud of this. We had his photograph in the reception.
+~A new accountant, two weeks into the job, asked what would happen if he stopped calling. People laughed. He was a friend. He'd been to our children's weddings. She wrote down "friend" and asked again.
+~When you manage risk for a living, you learn to separate two questions. What's the likelihood? And what's the impact? The likelihood of losing our friend was small. The impact was the end of the company. Multiply a small number by a catastrophe, and it's worth a meeting.
+~We'd grown complacent, as people do when things go well. We'd have never accepted a network with a single point of failure. We'd built the whole company around one.
+~Nothing dramatic followed, and that's rather the point. We set a limit of 25% for any client and took three years to reach it. We turned down two of his projects, which was painful, and he was offended, briefly. We erred on the side of caution when it would've been far more pleasant to err on the side of money.
+~In 2022, his group was restructured. The new management brought in its own suppliers, and our friend, very embarrassed, came to tell us in person. We lost 19% of our revenue in one afternoon. It was a hard year. It wasn't the last one.
+~His photograph is still in the reception. It's just that it now has eleven others around it.
+?What was the danger in 2018?|The company depended on one client|The client was dishonest|The accountant was inexperienced
+?What does multiplying likelihood by impact show?|Unlikely events can still deserve attention|Most risks can be ignored|Accountants worry too much
+?How did the company reduce its exposure?|It limited each client's share and refused some work|It ended the friendship|It raised its prices
+?What does "It wasn't the last one" mean?|The company survived|The client came back|More clients were lost
+L|What Could Go Wrong?|Risk workshop
+>Suha: Let's list what could stop the project. No idea is too silly.
+>Bilal: The equipment arrives late.
+>Suha: Likelihood?
+>Bilal: High. It's happened on two of the last five.
+>Suha: Impact?
+>Bilal: Two weeks. We can work on other floors.
+>Suha: High and medium, then. What else?
+>Karim: Bilal gets ill.
+>Bilal: I feel fine, thank you.
+>Suha: No, that's a good one. Who else can program the panel?
+>Karim: Nobody.
+>Suha: So Bilal is our single point of failure. How do we mitigate that?
+>Bilal: I could teach Karim. Three mornings, perhaps.
+>Suha: Do it this week. In the worst-case scenario, we've trained someone for nothing.
+?Why is Bilal's possible illness a serious risk?|Only he has a necessary skill|He is often ill|He is the project manager
+?What action do they decide on?|Karim will learn to program the panel|They'll hire a new engineer|They'll delay the project
+E|No idea is too silly = مفيش فكرة سخيفة; What else? = وإيه كمان؟; for nothing = من غير فايدة
+S|3|Present the three biggest risks of a project you know: likelihood, impact and how you'd mitigate each one.
+W|Write a risk section for a proposal: three risks with likelihood, impact and mitigation.|1. Late delivery of equipment. Likelihood: high. Impact: up to two weeks. Mitigation: we'll order within five days of signature and begin with the floors for which we already hold stock. // 2. Limited access during office hours. Likelihood: medium. Impact: low. Mitigation: noisy work will take place after 6 p.m., and the plan has been agreed with your facilities team. // 3. Failure of the existing network. Likelihood: low. Impact: severe, since the main switch is a single point of failure. Mitigation: we recommend a second switch. If you prefer not to install one, we'd ask you to confirm in writing that you accept the risk. // We have added four days to the schedule. If none of these events occurs, you'll receive the site early.
+P|صوت /z/ بين حرفين علة|scenario = suh-NAIR-ee-oh. وrisk نبرتها قصيرة. وcaution = KAW-shun.|worst-case scenario · mitigate the risk · err on the side of caution
+# 130 | Privacy and Regulation
+regulation|n|A C1|لائحة أو قانون منظم|an official rule|New regulations come into force in March.|-|strict regulations; comply with regulations|rule|-|the regular of government > the government regulation|Regulations are rules. Regulation is control in general.
+comply|v|A C1|يلتزم بقانون|to obey a rule|All sites must comply with the law.|-|comply with|obey|violate|comply to the rules > comply with the rules|Comply WITH, always.
+consent|n|C C1|موافقة صريحة|permission given freely|You need written consent to use their photo.|-|give your consent; informed consent|permission|refusal|a concept from him > his consent|Silence isn't consent.
+anonymize|v|D C1|يخفي هوية البيانات|to remove details that identify people|Faces are anonymized before the video is shared.|-|anonymize the data|-|identify|make it unknown name > anonymize it|Blurred faces are the simplest form.
+data protection|n|D B2|حماية البيانات الشخصية|laws and actions that keep personal data safe|Data protection isn't only an IT problem.|-|data protection laws|-|-|the protecting to datas > data protection|Look up your country's law before you give advice.
+proportionate|a|C C1|متناسب مع الهدف|the right size for the purpose|Is a camera in the staff kitchen proportionate?|-|a proportionate response|reasonable|excessive|proportional with a goal > proportionate to the goal|The key word in privacy decisions.
+penalty|n|A B2|غرامة أو عقوبة|a punishment for breaking a rule|The penalty for late reporting is severe.|-|a heavy penalty; pay a penalty|punishment|reward|a penalty of football only > a contract penalty|Also in contracts: "a penalty clause".
+gray area|n|C C1|منطقة رمادية مش واضحة|a situation in which the rules aren't clear|Audio recording is a legal gray area.|-|a legal gray area|-|-|a gray place > a gray area|British spelling: grey area.
+intrusive|a|C C1|متطفّل على الخصوصية|affecting private life in an unwelcome way|Staff found the new cameras intrusive.|-|intrusive questions; feel intrusive|invasive|discreet|an intruding feeling camera > an intrusive camera|Related to intruder.
+mind your own business|x|B B2|خليك في حالك|don't ask about private things|When she asked about my salary, I wanted to say, "Mind your own business!"|He was told, rather rudely, to mind his own business.|mind your own business|-|interfere|see your business > mind your own business|Rude. The gentle version: "I'd rather not say."
+R|The Camera in the Kitchen|Ethics and law
+~The client's request sounded reasonable. Food was disappearing from the staff fridge, and he wanted a camera in the kitchen. "It's my building," he pointed out.
+~It was, and in many countries that wouldn't have settled the matter. Data protection laws differ, and I'm no lawyer, but most of them circle around the same four questions, and I've found them useful even where nobody requires them.
+~What exactly is the purpose? "Security" isn't a purpose; it's a mood. "To find out who takes the food" is one. Is the camera necessary for it, or would something less intrusive do? Is it proportionate? Filming thirty people at their only quiet moment of the day, for the sake of a few sandwiches, is rather like using a crane to lift a cup. And do people know? A camera that's announced is a rule. A hidden one is an accusation.
+~I put these questions to the client. He was silent for a while, and then somewhat annoyed, since it's uncomfortable to be asked for a reason in your own kitchen.
+~In the end, we didn't sell him a camera. We suggested a second fridge with small lockers. It cost less than the installation would have, and the thefts stopped, along with the gossip.
+~My sales manager wasn't amused. "We're a camera company," he reminded me. True. But the following year, the client had to design a system for a clinic, where the penalties for getting privacy wrong are considerable. He called the only supplier who had ever told him not to buy something.
+?Why isn't "security" a sufficient purpose?|It is too vague|It is illegal|It's too expensive
+?What does the crane comparison illustrate?|A measure much bigger than the problem|The weight of a camera|A technical difficulty
+?What was the long-term result of refusing the sale?|The client trusted the company with a sensitive project|The client was lost|The sales manager resigned
+L|A Difficult Request|Client meeting
+>Client: Can the cameras record sound as well?
+>Yara: Technically, yes. Legally, it's a gray area, and in some places it's simply forbidden.
+>Client: It's only in the reception.
+>Yara: Where people talk about their health. This is a clinic.
+>Client: I hadn't thought of that. We've had arguments there, and I want proof of who started them.
+>Yara: Would video without sound be enough?
+>Client: Probably. You can usually see who's shouting.
+>Yara: Then I'd leave the microphone off and put up a clear sign. And I'd check with your lawyer in any case.
+>Client: How long should we keep the video?
+>Yara: As long as the regulation demands, and not a day longer. Every extra day is something you could lose.
+?Why is sound recording a problem in this place?|Patients discuss private matters|The microphones are weak|The reception is noisy
+?What principle does Yara give about storage?|Keep data only as long as necessary|Keep everything forever|Delete it daily
+E|I hadn't thought of that = دي مجتش في بالي; in any case = على كل حال; not a day longer = ولا يوم زيادة
+S|3|Your manager wants cameras in a place where they'd be intrusive. Argue for a proportionate alternative.
+W|Write a short, clear camera policy for employees: purpose, places, who can see the footage, how long it's kept and rights.|Why we have cameras: to protect people and equipment. We don't use them to measure performance or breaks. // Where they are: at entrances, in the warehouse and in the car park. There are none in the kitchen, the prayer room, the changing rooms or the offices, and none of them records sound. // Who can see the footage: two named security officers. Anyone else, including directors, must make a written request with a reason. // How long we keep it: 30 days. After that, it's deleted automatically, unless it's needed for an investigation. // Your rights: you can ask to see footage of yourself, and other people will be anonymized. If a camera feels intrusive, tell Hala, who'll answer within a week.
+P|proportionate|pro-POR-shun-ut (صفة آخرها ut خفيفة). زي: appropriate, accurate, certificate.|proportionate · appropriate · accurate · deliberate · private
+# 131 | The Cloud
+subscription model|n|A C1|نموذج الاشتراكات|selling a service for regular payments|We moved to a subscription model in 2023.|-|switch to a subscription model|-|one-time purchase|the model of subscribe > the subscription model|Finance teams love the predictable income.
+on-premises|a|D C1|داخل مبنى الشركة|kept in the company's own building|They prefer an on-premises server.|-|an on-premises solution|in-house|cloud-based|on-premise (strictly) > on-premises|Often shortened to "on-prem".
+hybrid|a|D C1|هجين|combining two different things|A hybrid system keeps video locally and alerts in the cloud.|-|a hybrid solution; a hybrid car|mixed|-|a hybird system > a hybrid system|Cars, work schedules, networks: all can be hybrid.
+latency-sensitive|a|D C1|بيتأثر بأي تأخير|badly affected by delay|Door control is latency-sensitive.|-|a latency-sensitive application|-|-|sensitive from latency > latency-sensitive|That's why doors shouldn't wait for the cloud.
+vendor lock-in|n|A C1|الارتباط الإجباري بمورد|being unable to change supplier easily|Clients worry about vendor lock-in.|-|avoid vendor lock-in|dependence|flexibility|locking of the vendor > vendor lock-in|Explain the exit before they ask.
+migrate|v|D C1|ينقل بيانات أو أنظمة|to move systems or data|We migrated 40 sites in a weekend.|-|migrate to the cloud|move|-|immigrate to cloud > migrate to the cloud|Birds migrate too.
+reluctance|n|C C1|تردد وعدم رغبة|unwillingness|I understand your reluctance.|-|with great reluctance; reluctance to|hesitation|eagerness|the reluctant of him > his reluctance|Noun of reluctant, from day 1!
+peace dividend|n|A C1|عائد بييجي من توقف مشكلة|a benefit from the end of a problem|Fewer night calls were the peace dividend of the upgrade.|-|enjoy a peace dividend|-|-|a divided peace > a peace dividend|Originally political: money saved when wars end.
+trade in|pv|A B2|يبدّل القديم ويدفع الفرق|to give an old thing as part payment for a new one|You can trade in your old recorder.|-|trade in a car; a trade-in offer|exchange|-|trade the old by new > trade in the old one for a new one|Noun: a trade-in.
+head in the clouds|x|B C1|سرحان ومش واقعي|not realistic, always dreaming|He forgot his keys again. His head is in the clouds.|We need a plan, not heads in the clouds.|have your head in the clouds|-|down-to-earth|his head on clouds > his head is in the clouds|The opposite: down-to-earth.
+R|Whose Computer Is It?|Technology explained
+~Somebody once defined the cloud as "other people's computers", and nobody has improved on it. The phrase sounds like a joke, but it contains the whole decision.
+~If your video lives in your own building, you own the machine, the electricity bill and the problem. When a disk fails on Friday night, it's your Friday night. If it lives in the cloud, somebody else worries about disks, and you worry about somebody else.
+~Neither option is wise or foolish in itself. A chain of ninety pharmacies, each with four cameras and nobody technical, will probably be happier in the cloud. A hospital with 800 cameras would need an internet connection the size of a river, and its doors can't wait half a second for permission from another continent. Functions that are latency-sensitive belong close to the wall they're controlling.
+~That's why hybrid systems have become so common. The heavy, urgent things stay on the premises, while the light, shareable things travel.
+~Clients rarely ask about any of this. What they ask, with a certain reluctance, as though it might be rude, is: "What if we want to leave?" It's the best question in the room. With a subscription model, you can stop paying, but can you take your recordings with you, and in what format? Vendor lock-in seldom looks like a lock. It looks like convenience, for about three years.
+~So I bring it up myself. I show the client the exit first, and then the building. Oddly enough, people who've seen the exit tend to stay.
+?What does "It's your Friday night" mean?|You must solve the problem yourself|You can enjoy the weekend|Disks fail only on Fridays
+?Why shouldn't door control depend on the cloud?|Delays would make doors slow|It costs too much|Doors have no cameras
+?Why does the writer show clients "the exit first"?|Knowing that they can leave builds trust|The exit is near the entrance|He wants them to leave
+L|Cloud or Local?|Technical consultation
+>Client: Our head office wants everything in the cloud. I'm not convinced.
+>Rana: What's your main concern?
+>Client: The internet at our sites drops twice a week.
+>Rana: Then cameras that depend on it would be blind twice a week.
+>Client: That's what I told them. They think I'm old-fashioned.
+>Rana: There's a middle way. The video is recorded on site, and only the alerts go to the cloud.
+>Client: So if the line fails...
+>Rana: Nothing's lost. The recordings stay where they are, and the alerts arrive a little late.
+>Client: Can head office still watch from Cairo?
+>Rana: Yes, when the line's up. They'd see exactly what you see.
+>Client: Could you put that on one page? With a picture. They like pictures.
+?Why doesn't the client want a cloud-only system?|The internet connection is unreliable|It's too modern|Head office is against it
+?What solution does Rana suggest?|A hybrid system|A faster internet line|No cloud at all
+E|There's a middle way = فيه حل وسط; when the line's up = لما الخط يكون شغال; They like pictures = بيحبوا الصور
+S|3|Compare owning something with paying for it monthly: software, a car or a system. When is each one better?
+W|Write a one-page recommendation: cloud, on-premises or hybrid? Include the client's biggest worry and an exit plan.|For your 32 sites, we recommend a hybrid system. // Video will be recorded on site, because the internet connection drops about twice a week, and recordings that depend on it would have gaps. Alerts and reports will be sent to the cloud, so that head office can follow all of the sites from one screen. // The doors will be controlled locally. A door that waits for an answer from another country is a door that people learn to hold open. // You mentioned your worry about vendor lock-in. The recordings are saved in a standard format, and they remain yours. If you end the subscription, we'll hand over all of the data within thirty days, and any qualified company can continue from there. This is stated in clause 8. We hope that you'll never need it.
+P|عناقيد الحروف|clouds = klowdz. وmonths = munths (الناس بتقولها munts). وclothes = klohz.|clouds · months · clothes · sixths · depths
+# 132 | Starting a Business
+entrepreneur|n|A B2|رائد أعمال|a person who starts businesses|An entrepreneur sees a problem and gets excited.|-|a young entrepreneur|founder|employee|an enterpriser > an entrepreneur|French: on-truh-pruh-NUR.
+bootstrap|v|A C1|يبدأ بفلوسه من غير مستثمر|to start a company without outside money|They bootstrapped the firm with their savings.|-|bootstrap a business|self-fund|-|boots trap company > bootstrap a company|From "pull yourself up by your bootstraps".
+venture|n|A C1|مشروع تجاري فيه مخاطرة|a new and risky business|Her first venture failed in a year.|-|a joint venture; a new venture|enterprise|-|an adventure company > a business venture|Adventure is for travel, venture for business.
+stakes|n|A C1|حجم اللي ممكن تكسبه أو تخسره|what you can win or lose|The stakes were higher the second time.|-|high stakes; raise the stakes|-|-|the steaks are high > the stakes are high|Compare "at stake".
+pivot|v|A C1|يغيّر اتجاه الشركة|to change the direction of a business|They pivoted from alarms to software.|-|pivot to|shift|persist|pivoting the company into other thing > pivot to something else|From basketball: turning on one foot.
+minimum viable product|n|D C1|أبسط نسخة تنفع للبيع|the simplest version that people will use|The minimum viable product had one button.|-|build a minimum viable product; MVP|prototype|-|the less product for life > a minimum viable product|Sports fans know another MVP.
+overestimate|v|C C1|يبالغ في التقدير|to think something is bigger or easier than it is|Founders overestimate the first year.|-|overestimate demand|overrate|underestimate|over estimate from > overestimate|The full saying adds: "...and underestimate the tenth."
+burn rate|n|A C1|سرعة صرف الكاش|how fast a new company spends its money|With that burn rate, we have five months.|-|a high burn rate|-|-|the rate for burning money fire > the burn rate|"Runway" is how many months you have left.
+grit|n|C C1|مثابرة وصلابة|courage and determination over time|Talent helps, but grit decides.|-|show grit; true grit|determination|-|a great of him > his grit|Literally small stones, or sand on the road.
+learn the ropes|x|B C1|يتعلم أصول الشغلانة|to learn how a job is done|It took me a month to learn the ropes in the kitchen.|New engineers learn the ropes on small sites.|learn the ropes; show someone the ropes|-|-|learn the ribs > learn the ropes|From sailing ships.
+R|What the Podcast Leaves Out|Entrepreneurship
+~I enjoy podcasts about founders as much as anyone. There's usually a garage in them, and a moment of despair just before the advertisement.
+~My own venture had no garage. It had a borrowed desk in my brother-in-law's flower shop, where I sold network cabinets between bunches of roses. I'd bootstrapped it with 40,000 riyals and a confidence that I can now only admire.
+~Let me describe two things that podcasts leave out. The first is boredom. Between the exciting beginning and the exciting success, there are about four years of Tuesdays. You call people who don't call back. You learn the ropes of customs forms. It isn't despair, which at least has some drama in it. It's just Tuesday.
+~The second is luck. In my third year, a competitor's warehouse flooded in the same week that I'd received 200 cabinets by mistake. I'd overestimated demand, and I was wondering how to break it to my wife. On Sunday, eleven people called me. By Thursday, I was a genius. I've been invited to speak about my "strategy" several times since then.
+~I don't want to be falsely modest. When the luck came, I was there, at the borrowed desk, with my phone charged, and that counts for something. Call it grit if you like. But I've known people who had more of it than I did and whose competitors' warehouses remained perfectly dry.
+~So when young people ask me whether they should start, I don't talk about passion. I ask what their burn rate would be, who'd be hurt if it failed, and whether they can stand Tuesdays.
+?What does "four years of Tuesdays" represent?|Long periods of dull, ordinary work|Weekly meetings|A failed business plan
+?What made the writer's company successful in the third year?|A competitor's accident while he had extra stock|A brilliant strategy|A new investor
+?What is the writer's attitude to his own success?|Honest about luck, but recognizing his persistence|Proud and certain|Embarrassed and regretful
+L|Should I Quit My Job?|Friends talking
+>Karim: I've decided. I'm going to resign and start my own company.
+>Hana: Congratulations! Doing what?
+>Karim: Maintenance for small shops. Nobody looks after them.
+>Hana: Do any of them pay you already?
+>Karim: Not yet. But everyone I've asked says that it's a great idea.
+>Hana: People always say that. Has anyone said, "Here's my money"?
+>Karim: No.
+>Hana: What if you found three who'd pay before you resigned? You could do it on Fridays.
+>Karim: That's not very romantic.
+>Hana: Neither is the rent. If three shops sign, I'll help you write your resignation letter.
+>Karim: And if they don't?
+>Hana: Then you've saved yourself a year, and nobody needs to know but me.
+?What does Hana think of people saying "It's a great idea"?|It doesn't prove that they'd pay|It's strong evidence|It's impolite
+?What test does she suggest?|Finding three paying clients first|Asking more friends|Borrowing money
+E|I've decided = خلاص قررت; That's not very romantic = مش رومانسي خالص; Neither is the rent = ولا الإيجار كمان
+S|3|Pitch a small business idea in two minutes: the problem, the first three clients, the cost and the biggest risk.
+W|Write an honest letter of advice (140 words) to a friend who wants to start a company.|Dear Karim, // You asked me whether you should do it, and I've been avoiding the question, so here's my attempt. // Your idea is good, but ideas are cheap, and I'd worry less about it than about your Tuesdays. Most days won't be exciting. You'll be filling in forms and calling people who said that they'd call you. If you can picture that and still want it, that's a better sign than any amount of passion. // Please do two things before you resign. Find three shops that will pay you, not praise you. And work out how many months you could survive with no income at all. If the answer is fewer than nine, wait. // If you do start, I'll be your first unpaid employee on Fridays. I make terrible coffee, but I'm good with invoices. // Hana
+P|entrepreneur|on-truh-pruh-NUR. قسمها ٤ حتت وركز على الأخيرة. والـ t خفيفة.|entrepreneur · venture · bootstrap · minimum viable product
+# 133 | Choosing Words Under Pressure (Assessment)
+composure|n|C C1|رباطة جأش|calm control of your feelings|She kept her composure on live television.|-|keep your composure; lose your composure|calm|panic|the compose of him > his composure|Adjective: composed.
+candid|a|C C1|صريح بصدق|honest and open|Thank you for being so candid.|-|a candid conversation; be candid about|frank|guarded|a candied answer > a candid answer|Warmer than blunt.
+retract|v|C C1|يسحب كلامه|to take back something you said|The newspaper retracted the story.|-|retract a statement|withdraw|confirm|re-tract back > retract|Official. In conversation: "I take that back."
+off the record|x|C C1|بيني وبينك مش للنشر|not to be published or repeated|Off the record, we aren't ready.|-|speak off the record|confidentially|on the record|out of the record > off the record|With journalists, assume that nothing is.
+spokesperson|n|A C1|متحدث رسمي|a person who speaks for an organization|A spokesperson confirmed the news.|-|a company spokesperson|representative|-|a speaking person > a spokesperson|Neutral form of spokesman and spokeswoman.
+backlash|n|C C1|رد فعل غاضب|a strong negative public reaction|The change caused a backlash online.|-|face a backlash; a backlash against|reaction|approval|a back slash > a backlash|A backslash is this character: \
+system-wide|a|D C1|على مستوى النظام كله|affecting the whole system|It was a system-wide failure.|-|a system-wide outage|-|local|in all system > system-wide|Similar: company-wide, nationwide, worldwide.
+root access|n|D C1|أعلى صلاحية في النظام|complete control of a computer system|The attacker gained root access.|-|gain root access|-|-|the access of roots > root access|Like admin rights, but deeper.
+phrase|v|C C1|يصيغ|to express in particular words|How should I phrase this?|-|phrase it carefully; badly phrased|word|-|how to say it in phrase? > how should I phrase it?|An excellent question for a colleague.
+put your foot in it|x|B C1|يقول حاجة محرجة من غير قصد|to say something embarrassing by accident|I asked about her husband and really put my foot in it.|He put his foot in it by mentioning the old price.|put your foot in it|-|-|put my leg in it > put my foot in it|American: "put your foot in your mouth".
+R|Ninety Seconds on the Radio|Assessment article
+~At ten to eight in the morning, a spokesperson for a payment company learned that her firm's machines had stopped working all over the country. At eight, she was live on the radio.
+~You might expect her to have said that the company "takes this matter extremely seriously". Every company does, apparently, and no one's ever been comforted by it. What she said was: "If you're standing at a petrol station and your card isn't working, it's our fault, not yours. Please don't try again, as you could be charged twice. Cash works. So do bank transfers. I don't know yet when it'll be fixed, and I'll be back here at nine to tell you what I know then."
+~I've used the recording in training sessions ever since. Consider what's in it. She spoke to one person, at one petrol station, and not to "our valued customers". She gave people something to do. She was candid about what she didn't know, and she promised a time and not a result. She kept her composure without sounding cold.
+~The presenter tried to push her. "So your system was attacked?" It would've been easy to speculate, or to snap at him. "I don't know that," she said, "and I'd rather be slow than wrong."
+~There was no backlash. By the evening, people were quoting her with something close to affection, on a day when a third of the country hadn't been able to buy lunch.
+~She told me afterwards that she'd phrased the first sentence in the lift. She had imagined her mother at a till, embarrassed, with a queue behind her. "I wasn't talking to the public," she said. "I was telling my mother that it wasn't her fault."
+?Why does the writer criticize the phrase "takes this matter seriously"?|It's empty and helps nobody|It's impolite|It's grammatically wrong
+?What did she promise the listeners?|To return with news at a certain time|To solve the problem by nine|To pay them back
+?How did she react to the question about an attack?|She refused to guess|She confirmed it|She became angry
+?What was the secret of her first sentence?|She imagined speaking to a person she loved|She'd rehearsed it for days|Her manager had written it
+L|An Interview Goes Wrong|Radio interview
+>Presenter: So your cameras were watching people in their homes?
+>Dina: I can see why it might look like that. Let me explain what happened, because it matters.
+>Presenter: It's a simple question. Yes or no?
+>Dina: Then the simple answer is no. But 214 customers had a camera that somebody could have opened, and that's bad enough.
+>Presenter: Could have, or did?
+>Dina: We've found no sign that anybody did. If that changes, I'll say so publicly.
+>Presenter: How did you let this happen?
+>Dina: We sent out an update too quickly. I wish I had a more impressive answer.
+>Presenter: What should your customers do right now?
+>Dina: Nothing. We've already closed it. But if you'd like to talk to a human being, we've put forty people on the phones until midnight.
+>Presenter: And are you going to compensate them?
+>Dina: Yes. I don't want to announce a number on the radio that I'd have to retract tomorrow.
+?How does Dina deal with the yes-or-no question?|She answers it and adds an important fact|She refuses to answer|She attacks the presenter
+?What caused the problem?|An update that was released too fast|An employee's crime|A customer's mistake
+?Why doesn't she give a figure for compensation?|She isn't certain of it yet|There will be no compensation|The presenter interrupts her
+E|I can see why it might look like that = فاهمة ليه ممكن يبان كده; that's bad enough = وده في حد ذاته كفاية; I'll say so publicly = هعلن ده
+S|3|You're on live radio after a failure. Answer three hostile questions with composure and without empty phrases.
+W|Write a public statement (110 words) after a serious mistake. No empty phrases, no passive voice to hide behind.|On Monday, we sent an update to 214 home cameras. We hadn't tested it properly, and for eleven hours, a stranger with some technical knowledge could have opened them. // We've checked every connection made during that time, and we've found no sign that anybody did. If we discover something different, we'll tell you here, on the same page and in the same size of letters. // If you own one of these cameras, we've already written to you, and you don't have to do anything. If you're worried, call us on 9200 1234. Forty of our people will be answering until midnight. // From now on, no update will leave this building until two engineers have tried to break it. We let you down, and we know it.
+P|التحكم في النفس تحت الضغط|خد نفس قبل الإجابة، وابدأ الجملة بصوت أوطى من السائل. السرعة بتبان خوف.|Then the simple answer is no. · I'd rather be slow than wrong. · I don't know that.

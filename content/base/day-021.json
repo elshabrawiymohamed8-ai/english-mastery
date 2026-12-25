@@ -1,0 +1,230 @@
+{
+  "day": 21,
+  "week": 3,
+  "date_ar": "الأربعاء 13 يناير 2027",
+  "theme": "كسب العميل · عزومة في البيت",
+  "words": [
+    {
+      "w": "win over",
+      "cat": "work",
+      "pos": "phrasal verb",
+      "say": "win OH-ver",
+      "ar": "يكسب حد لصفه",
+      "ex": "His honesty won over the client.",
+      "ex_ar": "أمانته كسبت العميل لصفه.",
+      "past": "won over"
+    },
+    {
+      "w": "hesitate",
+      "cat": "work",
+      "pos": "verb",
+      "say": "HEZ-uh-tayt",
+      "ar": "يتردد",
+      "ex": "She hesitated for a moment, then signed.",
+      "ex_ar": "اترددت لحظة، وبعدين مضت.",
+      "past": "hesitated"
+    },
+    {
+      "w": "make an offer",
+      "cat": "work",
+      "pos": "expression",
+      "say": "mayk un OFF-er",
+      "ar": "يقدّم عرض بسعر",
+      "ex": "They made an offer that surprised us.",
+      "ex_ar": "قدّموا عرض فاجئنا.",
+      "past": "made an offer"
+    },
+    {
+      "w": "walk away",
+      "cat": "work",
+      "pos": "phrasal verb",
+      "say": "wawk uh-WAY",
+      "ar": "ينسحب من الصفقة",
+      "ex": "He walked away because of the price.",
+      "ex_ar": "انسحب بسبب السعر.",
+      "past": "walked away"
+    },
+    {
+      "w": "mutual",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "MYOO-choo-ul",
+      "ar": "متبادل",
+      "ex": "There was mutual respect between us.",
+      "ex_ar": "كان فيه احترام متبادل بينا."
+    },
+    {
+      "w": "host",
+      "cat": "life",
+      "pos": "verb",
+      "say": "HOHST",
+      "ar": "يستضيف",
+      "ex": "We hosted my cousins for the weekend.",
+      "ex_ar": "استضفنا ولاد عمي في الويك إند.",
+      "past": "hosted"
+    },
+    {
+      "w": "feast",
+      "cat": "life",
+      "pos": "noun",
+      "say": "FEEST",
+      "ar": "وليمة",
+      "ex": "My aunt made a feast for ten people.",
+      "ex_ar": "خالتي عملت وليمة لعشر أشخاص."
+    },
+    {
+      "w": "treat",
+      "cat": "life",
+      "pos": "verb",
+      "say": "TREET",
+      "ar": "يعزم حد على حسابه",
+      "ex": "He treated us to dinner.",
+      "ex_ar": "عزمنا على العشا.",
+      "past": "treated"
+    },
+    {
+      "w": "bring along",
+      "cat": "life",
+      "pos": "phrasal verb",
+      "say": "bring uh-LONG",
+      "ar": "يجيب معاه",
+      "ex": "She brought along her new neighbor.",
+      "ex_ar": "جابت معاها جارتها الجديدة.",
+      "past": "brought along"
+    },
+    {
+      "w": "homemade",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "hohm-MAYD",
+      "ar": "معمول في البيت",
+      "ex": "The homemade bread was still warm.",
+      "ex_ar": "العيش البيتي كان لسه سخن."
+    }
+  ],
+  "quiz": [
+    [
+      "You paid last time. Tonight I want to ______ you to dinner.",
+      "treat"
+    ],
+    [
+      "She ______ before she answered because she wasn't sure.",
+      "hesitated"
+    ],
+    [
+      "I love my wife's family, and they love me. The feeling is ______.",
+      "mutual"
+    ],
+    [
+      "The price was too high, so we ______ and bought from another shop.",
+      "walked away"
+    ],
+    [
+      "The table was full of food. It was a real ______.",
+      "feast"
+    ]
+  ],
+  "sound": {
+    "title": "حرف H لازم يتسمع",
+    "text": "h نفَس خفيف من غير احتكاك، أخف من الحاء والخاء. وفي honest و hour بتبقى ساكتة.",
+    "practice": "host · home · hesitate · help / honest · hour"
+  },
+  "grammar": {
+    "title": "مراجعة الأفعال الشاذة",
+    "text": "احفظها بالصوت مش بالكتابة: win-won, bring-brought, feel-felt, say-said.",
+    "examples": [
+      [
+        "I win.",
+        "I won."
+      ],
+      [
+        "He says no.",
+        "He said no."
+      ],
+      [
+        "We feel good.",
+        "We felt good."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "صفقة كانت هتضيع",
+    "lines": [
+      [
+        "Manager",
+        "I heard the client almost walked away."
+      ],
+      [
+        "You",
+        "He did! He hesitated because of the price."
+      ],
+      [
+        "Manager",
+        "So how did you win him over?"
+      ],
+      [
+        "You",
+        "I treated him to lunch, and I listened more than I spoke."
+      ],
+      [
+        "Manager",
+        "And then?"
+      ],
+      [
+        "You",
+        "He made an offer, we met in the middle, and he signed."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "Weekly mission: tell the story of a deal you won. Who was the client? What did they say? How did you win them over?",
+    "ar": "سجّل دقيقتين، واستخدم 10 أفعال شاذة و8 كلمات من الأسبوع."
+  },
+  "review": [
+    {
+      "day": 20,
+      "words": [
+        "target",
+        "commission",
+        "bonus",
+        "quota",
+        "fall short",
+        "groceries",
+        "aisle",
+        "expiration date",
+        "on sale",
+        "checkout"
+      ]
+    },
+    {
+      "day": 18,
+      "words": [
+        "competitor",
+        "match a price",
+        "undercut",
+        "stand out",
+        "market share",
+        "bland",
+        "savory",
+        "crispy",
+        "tender",
+        "rotten"
+      ]
+    },
+    {
+      "day": 14,
+      "words": [
+        "productive",
+        "workload",
+        "prioritize",
+        "accomplish",
+        "take a break",
+        "get used to",
+        "commute",
+        "on a daily basis",
+        "procrastinate",
+        "work-life balance"
+      ]
+    }
+  ]
+}

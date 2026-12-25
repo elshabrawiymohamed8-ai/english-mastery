@@ -1,0 +1,233 @@
+{
+  "day": 73,
+  "week": 11,
+  "date_ar": "السبت 6 مارس 2027",
+  "theme": "التعامل مع الإدارة · نقاش ومواضيع جدلية",
+  "words": [
+    {
+      "w": "align on",
+      "cat": "work",
+      "pos": "phrasal verb",
+      "say": "uh-LYN ahn",
+      "ar": "يتفق ويبقى على نفس الخط",
+      "ex": "We should align on the message before the call.",
+      "ex_ar": "لازم نتفق على الرسالة قبل المكالمة.",
+      "past": "aligned on"
+    },
+    {
+      "w": "stakeholder",
+      "cat": "work",
+      "pos": "noun",
+      "say": "STAYK-hohl-der",
+      "ar": "طرف له مصلحة أو رأي في القرار",
+      "ex": "Every stakeholder who matters was in the room.",
+      "ex_ar": "كل طرف مهم كان موجود في الأوضة."
+    },
+    {
+      "w": "transparent",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "tranz-PAIR-unt",
+      "ar": "شفاف وواضح",
+      "ex": "Clients trust companies that are transparent.",
+      "ex_ar": "العملاء بيثقوا في الشركات الشفافة."
+    },
+    {
+      "w": "accountable",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "uh-KOWN-tuh-bul",
+      "ar": "مسؤول ويتحاسب",
+      "ex": "We need one person who is accountable for this.",
+      "ex_ar": "محتاجين شخص واحد يبقى مسؤول عن ده."
+    },
+    {
+      "w": "deliverable",
+      "cat": "work",
+      "pos": "noun",
+      "say": "di-LIV-er-uh-bul",
+      "ar": "حاجة محددة لازم تتسلّم",
+      "ex": "The main deliverable is a report that anyone can read.",
+      "ex_ar": "المطلوب الأساسي تقرير أي حد يقدر يقراه."
+    },
+    {
+      "w": "controversial",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "kahn-truh-VER-shul",
+      "ar": "مثير للجدل",
+      "ex": "It's a topic that is always controversial.",
+      "ex_ar": "ده موضوع دايمًا مثير للجدل."
+    },
+    {
+      "w": "biased",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "BY-ust",
+      "ar": "متحيّز",
+      "ex": "I may be biased, but my city is the best.",
+      "ex_ar": "يمكن أكون متحيّز، بس مدينتي الأحسن."
+    },
+    {
+      "w": "perspective",
+      "cat": "life",
+      "pos": "noun",
+      "say": "per-SPEK-tiv",
+      "ar": "وجهة نظر / منظور",
+      "ex": "Travel gave me a perspective that I didn't have.",
+      "ex_ar": "السفر ادّاني منظور مكانش عندي."
+    },
+    {
+      "w": "debatable",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "di-BAY-tuh-bul",
+      "ar": "قابل للنقاش",
+      "ex": "Whether that's true is debatable.",
+      "ex_ar": "صحة الكلام ده قابلة للنقاش."
+    },
+    {
+      "w": "beg to differ",
+      "cat": "life",
+      "pos": "expression",
+      "say": "beg too DIF-er",
+      "ar": "اسمحلي أختلف",
+      "ex": "I beg to differ. The data says otherwise.",
+      "ex_ar": "اسمحلي أختلف. البيانات بتقول غير كده.",
+      "past": "begged to differ"
+    }
+  ],
+  "quiz": [
+    [
+      "He always votes for his friends. He's completely ______.",
+      "biased"
+    ],
+    [
+      "The new law is very ______. Half the country hates it.",
+      "controversial"
+    ],
+    [
+      "The company is ______ about its prices. Nothing is hidden.",
+      "transparent"
+    ],
+    [
+      "If something goes wrong, who will be ______?",
+      "accountable"
+    ],
+    [
+      "Try to see it from her ______, not only from yours.",
+      "perspective"
+    ]
+  ],
+  "sound": {
+    "title": "كلمات طويلة",
+    "text": "قسّمها، ودوّر على المقطع القوي، وابدأ من الآخر.",
+    "practice": "controVERsial · acCOUNTable · transPARent · deLIVerable"
+  },
+  "grammar": {
+    "title": "who / which / that / whose",
+    "text": "لوصف حد أو حاجة في نفس الجملة. who للناس، which للأشياء، whose للملكية.",
+    "examples": [
+      [
+        "I met a man. He owns it.",
+        "I met the man who owns it."
+      ],
+      [
+        "We use an app. It's free.",
+        "We use an app which is free."
+      ],
+      [
+        "Her son works here.",
+        "She's the woman whose son works here."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "اجتماع مع الإدارة",
+    "lines": [
+      [
+        "Manager",
+        "Before we begin, let's align on the goal of this project."
+      ],
+      [
+        "You",
+        "It's to win back the clients who left us last year."
+      ],
+      [
+        "Manager",
+        "Who's accountable for it?"
+      ],
+      [
+        "You",
+        "I am. The first deliverable is a list of everyone who cancelled, with the reason."
+      ],
+      [
+        "Manager",
+        "Some stakeholders think we should just cut prices."
+      ],
+      [
+        "You",
+        "With respect, I beg to differ. Price was the reason for only one in five."
+      ],
+      [
+        "Manager",
+        "Interesting perspective. Be transparent about that number tomorrow."
+      ],
+      [
+        "You",
+        "I will. It's the slide which matters most."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "Give your opinion on: \"Remote work is better than office work.\" Then argue for the opposite side.",
+    "ar": "دقيقة لكل رأي، واستخدم who و which و that."
+  },
+  "review": [
+    {
+      "day": 72,
+      "words": [
+        "recap",
+        "prompt",
+        "overdue",
+        "outstanding",
+        "flag",
+        "turning point",
+        "looking back",
+        "in hindsight",
+        "take for granted",
+        "eventually"
+      ]
+    },
+    {
+      "day": 70,
+      "words": [
+        "finalize",
+        "sign off on",
+        "amend",
+        "settle on",
+        "mutually beneficial",
+        "maintenance",
+        "appliance",
+        "install",
+        "inspect",
+        "overcharge"
+      ]
+    },
+    {
+      "day": 66,
+      "words": [
+        "clause",
+        "binding",
+        "breach",
+        "draft",
+        "in writing",
+        "paperwork",
+        "renew",
+        "expire",
+        "residence permit",
+        "notarize"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "day": 76,
+  "week": 11,
+  "date_ar": "الثلاثاء 9 مارس 2027",
+  "theme": "التطور في الشغل · الصمود وقت الأزمات",
+  "words": [
+    {
+      "w": "ask for a raise",
+      "cat": "work",
+      "pos": "expression",
+      "say": "ask for uh RAYZ",
+      "ar": "يطلب زيادة مرتب",
+      "ex": "I should have asked for a raise last year.",
+      "ex_ar": "كان المفروض أطلب زيادة السنة اللي فاتت.",
+      "past": "asked for a raise"
+    },
+    {
+      "w": "promotion",
+      "cat": "work",
+      "pos": "noun",
+      "say": "pruh-MOH-shun",
+      "ar": "ترقية",
+      "ex": "If I had applied, I might have got the promotion.",
+      "ex_ar": "لو كنت قدّمت كان ممكن آخد الترقية."
+    },
+    {
+      "w": "appraisal",
+      "cat": "work",
+      "pos": "noun",
+      "say": "uh-PRAY-zul",
+      "ar": "تقييم أداء",
+      "ex": "My annual appraisal is next Wednesday.",
+      "ex_ar": "تقييمي السنوي الأربعاء الجاي."
+    },
+    {
+      "w": "qualification",
+      "cat": "work",
+      "pos": "noun",
+      "say": "kwah-luh-fuh-KAY-shun",
+      "ar": "مؤهل",
+      "ex": "Experience can matter more than qualifications.",
+      "ex_ar": "الخبرة ممكن تبقى أهم من المؤهلات."
+    },
+    {
+      "w": "resign",
+      "cat": "work",
+      "pos": "verb",
+      "say": "ri-ZYN",
+      "ar": "يستقيل",
+      "ex": "She resigned after she had found a better job.",
+      "ex_ar": "استقالت بعد ما كانت لقت شغل أحسن.",
+      "past": "resigned"
+    },
+    {
+      "w": "resilient",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "ri-ZIL-yunt",
+      "ar": "بيقوم بعد أي وقعة",
+      "ex": "Hard years made her more resilient.",
+      "ex_ar": "السنين الصعبة خلتها أقوى."
+    },
+    {
+      "w": "bounce back",
+      "cat": "life",
+      "pos": "phrasal verb",
+      "say": "BOWNSS bak",
+      "ar": "يرجع يقف على رجله",
+      "ex": "The business bounced back within a year.",
+      "ex_ar": "الشغل رجع وقف على رجله في سنة.",
+      "past": "bounced back"
+    },
+    {
+      "w": "hardship",
+      "cat": "life",
+      "pos": "noun",
+      "say": "HARD-ship",
+      "ar": "شدّة / ظروف صعبة",
+      "ex": "They had been through real hardship.",
+      "ex_ar": "كانوا عدّوا بظروف صعبة بجد."
+    },
+    {
+      "w": "against all odds",
+      "cat": "life",
+      "pos": "expression",
+      "say": "uh-GENST awl AHDZ",
+      "ar": "رغم إن كل الظروف ضده",
+      "ex": "Against all odds, they won the contract.",
+      "ex_ar": "رغم كل الظروف، كسبوا العقد."
+    },
+    {
+      "w": "persistent",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "per-SISS-tunt",
+      "ar": "مُصِر ومبيستسلمش",
+      "ex": "If he hadn't been persistent, we would have lost.",
+      "ex_ar": "لو مكانش مُصِر كنا خسرنا."
+    }
+  ],
+  "quiz": [
+    [
+      "He called every week for a year. He's very ______.",
+      "persistent"
+    ],
+    [
+      "After the injury, she ______ and won gold the next season.",
+      "bounced back"
+    ],
+    [
+      "I wasn't happy there, so I ______ and left in May.",
+      "resigned"
+    ],
+    [
+      "Doctors said he would never walk, but ______, he ran a marathon.",
+      "against all odds"
+    ],
+    [
+      "She did great work, so she got a ______ to team leader.",
+      "promotion"
+    ]
+  ],
+  "sound": {
+    "title": "should have = shoulda",
+    "text": "في الكلام السريع have بتبقى uh: SHOOD-uh, WOOD-uh, COOD-uh.",
+    "practice": "should have asked · would have gone · could have won"
+  },
+  "grammar": {
+    "title": "الشرط التالت: ندم على الماضي",
+    "text": "if + had + تصريف تالت، والنتيجة would have + تصريف تالت.",
+    "examples": [
+      [
+        "I didn't ask. I didn't get it.",
+        "If I had asked, I would have got it."
+      ],
+      [
+        "He was late. We lost.",
+        "If he had been on time, we'd have won."
+      ],
+      [
+        "regret",
+        "I should have called earlier."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "طلب زيادة مرتب",
+    "lines": [
+      [
+        "You",
+        "Thank you for the appraisal. There's one more thing I'd like to discuss."
+      ],
+      [
+        "Manager",
+        "Go ahead."
+      ],
+      [
+        "You",
+        "I took on the Al Noor account last year, and it has grown by 40 percent."
+      ],
+      [
+        "Manager",
+        "True. If you hadn't stepped in, we would have lost them."
+      ],
+      [
+        "You",
+        "Thank you. With that in mind, I'd like to ask for a raise."
+      ],
+      [
+        "Manager",
+        "What figure did you have in mind?"
+      ],
+      [
+        "You",
+        "Twelve percent. I've outlined the reasons on one page."
+      ],
+      [
+        "Manager",
+        "I appreciate how well you've prepared. Give me until Monday."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "What do you regret in your career? What would have happened if you had chosen differently?",
+    "ar": "استخدم If I had... I would have... 4 مرات."
+  },
+  "review": [
+    {
+      "day": 75,
+      "words": [
+        "proposal",
+        "executive summary",
+        "outline",
+        "scope",
+        "allocate",
+        "hilarious",
+        "awkward",
+        "ironic",
+        "crack a joke",
+        "burst out laughing"
+      ]
+    },
+    {
+      "day": 73,
+      "words": [
+        "align on",
+        "stakeholder",
+        "transparent",
+        "accountable",
+        "deliverable",
+        "controversial",
+        "biased",
+        "perspective",
+        "debatable",
+        "beg to differ"
+      ]
+    },
+    {
+      "day": 69,
+      "words": [
+        "partnership",
+        "exclusive",
+        "vendor",
+        "outsource",
+        "long-standing",
+        "file a claim",
+        "coverage",
+        "reimburse",
+        "deductible",
+        "policyholder"
+      ]
+    }
+  ]
+}

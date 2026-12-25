@@ -1,0 +1,233 @@
+{
+  "day": 74,
+  "week": 11,
+  "date_ar": "الأحد 7 مارس 2027",
+  "theme": "أدوات الربط · الأخبار والسوشيال ميديا",
+  "words": [
+    {
+      "w": "nevertheless",
+      "cat": "work",
+      "pos": "linking word",
+      "say": "nev-er-thuh-LESS",
+      "ar": "ومع ذلك",
+      "ex": "The offer was low. Nevertheless, we accepted it.",
+      "ex_ar": "العرض كان قليل، ومع ذلك وافقنا."
+    },
+    {
+      "w": "therefore",
+      "cat": "work",
+      "pos": "linking word",
+      "say": "THAIR-for",
+      "ar": "لذلك",
+      "ex": "Costs have risen; therefore, prices will change.",
+      "ex_ar": "التكاليف زادت، لذلك الأسعار هتتغيّر."
+    },
+    {
+      "w": "whereas",
+      "cat": "work",
+      "pos": "linking word",
+      "say": "wair-AZ",
+      "ar": "بينما (للمقارنة)",
+      "ex": "Jeddah grew by 9%, whereas Riyadh grew by 14%.",
+      "ex_ar": "جدة نمت 9%، بينما الرياض نمت 14%."
+    },
+    {
+      "w": "furthermore",
+      "cat": "work",
+      "pos": "linking word",
+      "say": "FER-ther-mor",
+      "ar": "علاوة على ذلك",
+      "ex": "It's faster. Furthermore, it uses less power.",
+      "ex_ar": "أسرع، وعلاوة على ذلك بيستهلك كهربا أقل."
+    },
+    {
+      "w": "consequently",
+      "cat": "work",
+      "pos": "linking word",
+      "say": "KAHN-suh-kwent-lee",
+      "ar": "وبالتالي",
+      "ex": "He missed the deadline and consequently lost the deal.",
+      "ex_ar": "فوّت الميعاد وبالتالي خسر الصفقة."
+    },
+    {
+      "w": "rumor",
+      "cat": "life",
+      "pos": "noun",
+      "say": "ROO-mer",
+      "ar": "إشاعة",
+      "ex": "There's a rumor that they're closing two branches.",
+      "ex_ar": "فيه إشاعة إنهم هيقفلوا فرعين."
+    },
+    {
+      "w": "headline",
+      "cat": "life",
+      "pos": "noun",
+      "say": "HED-lyn",
+      "ar": "عنوان خبر",
+      "ex": "The headline was shocking, but the story wasn't.",
+      "ex_ar": "العنوان كان صادم، بس الخبر لأ."
+    },
+    {
+      "w": "go viral",
+      "cat": "life",
+      "pos": "expression",
+      "say": "goh VY-rul",
+      "ar": "ينتشر بسرعة على النت",
+      "ex": "His video went viral overnight.",
+      "ex_ar": "الفيديو بتاعه انتشر في ليلة.",
+      "past": "went viral"
+    },
+    {
+      "w": "exaggerate",
+      "cat": "life",
+      "pos": "verb",
+      "say": "ig-ZAJ-uh-rayt",
+      "ar": "يبالغ",
+      "ex": "People exaggerate online to get attention.",
+      "ex_ar": "الناس بتبالغ أونلاين عشان تلفت النظر.",
+      "past": "exaggerated"
+    },
+    {
+      "w": "misleading",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "miss-LEE-ding",
+      "ar": "مضلّل",
+      "ex": "The photo was real, but the caption was misleading.",
+      "ex_ar": "الصورة كانت حقيقية، بس التعليق كان مضلّل."
+    }
+  ],
+  "quiz": [
+    [
+      "The video ______: ten million views in one day!",
+      "went viral"
+    ],
+    [
+      "He said he caught a two-meter fish. I think he ______.",
+      "exaggerated"
+    ],
+    [
+      "My brother loves football, ______ I prefer tennis.",
+      "whereas"
+    ],
+    [
+      "It's only a ______. Nobody has confirmed it.",
+      "rumor"
+    ],
+    [
+      "I read the ______, but I didn't read the whole article.",
+      "headline"
+    ]
+  ],
+  "sound": {
+    "title": "وقفة بعد أداة الربط",
+    "text": "قول الأداة، وقف لحظة، وبعدين كمّل. ده بيدّيك وقت تفكّر.",
+    "practice": "Nevertheless, // we accepted. · Therefore, // I suggest..."
+  },
+  "grammar": {
+    "title": "although / despite",
+    "text": "although بعدها جملة كاملة. despite بعدها اسم أو فعل بـ ing.",
+    "examples": [
+      [
+        "It was late, but we stayed.",
+        "Although it was late, we stayed."
+      ],
+      [
+        "It rained, but they came.",
+        "Despite the rain, they came."
+      ],
+      [
+        "He was ill, but he worked.",
+        "Despite being ill, he worked."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "إشاعة عن الشركة",
+    "lines": [
+      [
+        "Customer",
+        "I read a headline that said your company was in trouble."
+      ],
+      [
+        "You",
+        "I saw it too. It went viral, but it's misleading."
+      ],
+      [
+        "Customer",
+        "So it's just a rumor?"
+      ],
+      [
+        "You",
+        "One office closed, whereas four new ones opened. They left that part out."
+      ],
+      [
+        "Customer",
+        "Although I trust you, my boss is nervous."
+      ],
+      [
+        "You",
+        "I understand. Therefore, I've prepared our real numbers for him."
+      ],
+      [
+        "Customer",
+        "That will help. He tends to exaggerate small risks."
+      ],
+      [
+        "You",
+        "Despite the noise, this has been our strongest year."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "Talk about a news story you've followed. What was true? What was misleading? What do you think?",
+    "ar": "اربط كلامك بـ although و despite و therefore و whereas."
+  },
+  "review": [
+    {
+      "day": 73,
+      "words": [
+        "align on",
+        "stakeholder",
+        "transparent",
+        "accountable",
+        "deliverable",
+        "controversial",
+        "biased",
+        "perspective",
+        "debatable",
+        "beg to differ"
+      ]
+    },
+    {
+      "day": 71,
+      "words": [
+        "regarding",
+        "as per",
+        "at your earliest convenience",
+        "attachment",
+        "forward",
+        "comfort zone",
+        "once in a lifetime",
+        "thrilling",
+        "take up",
+        "passionate about"
+      ]
+    },
+    {
+      "day": 67,
+      "words": [
+        "ballpark figure",
+        "wiggle room",
+        "lowball",
+        "reasonable",
+        "non-negotiable",
+        "subscription",
+        "auto-renewal",
+        "hidden fees",
+        "opt out of",
+        "fine print"
+      ]
+    }
+  ]
+}

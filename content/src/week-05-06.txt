@@ -1,0 +1,347 @@
+# 29 | Before the Meeting · Family
+agenda|C B1|a list of things to discuss in a meeting|I'll share the agenda one day before the meeting.|set the agenda; the first item on the agenda|plan|-|an agenda (for writing notes) > a notebook or planner|In Arabic "agenda" can be a diary. In English it is a list of topics.
+attend|C B1|to be present at an event|Three engineers attended the technical training.|attend a meeting; attend a conference|go to; be present at|miss|attend to the meeting > attend the meeting|"Attend to" means to deal with something.
+take minutes|C B2|to write down what people say and decide in a meeting|Who is taking minutes today?|take the minutes; send the minutes|take notes|-|write the minutes of time > take the minutes|Always plural. It has nothing to do with time!
+brief|C B2|to give someone necessary information; short|Let me brief you before the client arrives.|brief the team; a brief summary|inform|-|brief to the team > brief the team|The noun is briefing: "a morning briefing".
+participant|C B1|a person who takes part in something|Each participant received a certificate.|an active participant; all participants|attendee|-|a participant of the meeting (verb) > participate in the meeting|The verb is participate IN.
+sibling|B B1|a brother or sister|-|older siblings; three siblings|brother or sister|-|I have two brothers siblings > I have two siblings|Useful when you don't want to say how many of each.
+in-laws|B B1|the family of your husband or wife|-|visit the in-laws; my mother-in-law|-|-|my family in law > my in-laws|Plural: "two brothers-in-law", not "brother-in-laws".
+raise|B B1|to take care of a child until they are an adult; to increase|The supplier raised its prices in January.|raise children; raise prices; raise a question|bring up|lower|The prices raised > The prices rose|You raise something. Things rise by themselves.
+relative|B B1|a member of your family|-|a close relative; a distant relative|family member|stranger|my parents (all family) > my relatives|Parents means only your mother and father.
+close-knit|B B2|having strong relationships and helping each other|We're a small, close-knit sales team.|a close-knit family; a close-knit team|tight-knit|distant|a closed family > a close-knit family|The K in knit is silent.
+R|Does This Meeting Need You?|Office article
+~Think about the last meeting you attended. How many participants really spoke? In most companies, three people talk and seven check their phones.
+~A good meeting starts before anyone enters the room. Someone writes an agenda with questions, not topics. "Prices" is a topic. "Should we raise our prices in April?" is a question, and people can prepare an answer.
+~Next, invite fewer people. If somebody only needs the result, brief them later or send the minutes. Ask one person to take minutes, but don't ask for every word. Decisions, names and dates are enough.
+~Small, close-knit teams sometimes think that they don't need any of this. "We're like a family," they say. But even families forget who promised to buy the bread. Write it down.
+?What is better on an agenda, according to the writer?|Questions|Topics|Names
+?What should the minutes include?|Decisions, names and dates|Everything people said|Only the agenda
+?Why does the writer mention families and bread?|To show that everyone forgets without notes|To say that meetings need food|To describe his own family
+L|Arriving Late to a Meeting
+?Why was the speaker late?|He was speaking to a client|He was in traffic|He forgot the time
+?How many people were at the meeting in total?|Twelve|Ten|Two
+E|Did I miss anything? = فاتني حاجة؟; We were just going over the agenda = كنا لسه بنراجع جدول الأعمال; Is someone taking minutes? = فيه حد بيكتب المحضر؟
+W|Write an agenda email for a 30-minute meeting. Include three questions to discuss.|Dear all, // Our weekly meeting is on Tuesday at ten. Please think about these questions before you attend. One: should we raise the price of maintenance contracts? Two: who will brief the new technicians? Three: what do we need before the hospital visit? Hana will take the minutes. // See you there, Omar
+# 30 | Giving Opinions in a Meeting · Arguments and Making Up
+bring up|C B1|to start talking about a subject|She brought up the payment delay at the end.|bring up a topic; bring up an issue|mention|avoid|bring up about the price > bring up the price|Also means raise a child.
+point out|C B1|to tell someone something they may not have noticed|He pointed out an error on page three.|point out a mistake; point out that|draw attention to|overlook|point me out the mistake > point out the mistake to me|A polite way: "May I point out one thing?"
+suggest|C B1|to say an idea for others to consider|I suggest sending two technicians.|suggest a solution; suggest doing|propose|-|I suggest you to wait > I suggest waiting|Never "suggest to do". Use -ing or that + clause.
+disagree|C B1|to have a different opinion|I respectfully disagree with that estimate.|disagree with someone; disagree about|differ|agree|I'm disagree > I disagree|It is a verb, not an adjective. No "am".
+go over|C B1|to check or discuss something carefully|Let's go over the quote line by line.|go over the details; go over the numbers|review|skip|go over on the plan > go over the plan|Also means exceed: "We went over budget."
+argue|B B1|to speak angrily because you disagree; to give reasons|He argued that cheaper cable costs more later.|argue with someone; argue about; argue that|quarrel|agree|argue him > argue with him|In formal English, argue means to give reasons, with no anger.
+make up|B B1|to become friends again after an argument; to invent|-|make up with a friend; make up a story|reconcile|fall out|make up him > make up with him|Three meanings: be friends again, invent, and cosmetics (make-up).
+hold a grudge|B B2|to stay angry about something from the past|He lost the tender, but he didn't hold a grudge.|hold a grudge against someone|resent|forgive|hold a grudge from him > hold a grudge against him|The preposition is AGAINST.
+forgive|B B1|to stop being angry with someone|Clients forgive mistakes, but not silence.|forgive someone for; forgive and forget|pardon|blame|forgive me on > forgive me for|Irregular: forgave, forgiven.
+stubborn|B B2|refusing to change your opinion|The buyer was stubborn about the delivery date.|a stubborn person; stubborn about|inflexible|flexible|hard-headed > stubborn|A stubborn problem is difficult to fix.
+R|How to Disagree with Your Boss|Career advice
+~You are in a meeting. Your manager suggests an idea, and you know it won't work. What do you do? Many people say nothing and complain later. A few argue in front of everybody. Both choices are risky.
+~Start by showing that you understood. "I see why the discount is attractive." Then point out a fact, not a feeling. "When we went over last year's numbers, discounts didn't increase orders." Finish with an alternative. "I suggest testing it in one city first."
+~Notice the difference between "You're wrong" and "I see it differently". The first attacks a person. The second opens a discussion.
+~If your manager still disagrees, accept the decision and support it. Don't be stubborn, and don't hold a grudge. You brought it up honestly, and good managers remember that, even when they say no.
+?What is the first step when you disagree?|Show that you understand the idea|Give your alternative|Ask for a private meeting
+?What does the writer recommend using as support?|Facts|Emotions|Other people's opinions
+?What should you do if the manager says no?|Accept it and support the decision|Raise it again in the next meeting|Tell your colleagues
+L|A Respectful Disagreement
+?Why does the speaker disagree with the price cut?|The profit is already small|The clients didn't ask for it|The manager refused
+?What will probably come next?|Another suggestion|A vote|A price cut
+E|I see your point, but... = فاهم وجهة نظرك بس; pointed out a problem = لفت النظر لمشكلة; I'd like to bring up another idea = حابب أطرح فكرة تانية
+W|A colleague suggests cutting all prices by 10%. Write a polite email to disagree and suggest something else.|Hi Rami, // Thanks for your idea. I see why a lower price is attractive, but I'd like to point out one thing. Our margin on cameras is only 12%, so a 10% cut would leave almost nothing. I suggest offering free training instead. It costs us little, and clients value it. Can we go over the numbers tomorrow? // Omar
+# 31 | Sharing the Work · Personality
+deadline|A B1|the latest time by which something must be finished|The tender deadline is Sunday at noon.|meet a deadline; miss a deadline; a tight deadline|due date|-|the deadline of the project is finished > the deadline has passed|"A tight deadline" gives you little time.
+assign|A B1|to give someone a job or responsibility|I've assigned two engineers to your project.|assign a task to; assign someone to|give|-|assign to him a task > assign him a task|The noun is assignment.
+delegate|A B2|to give part of your work to someone else|A good manager delegates the task and the authority.|delegate tasks; delegate to|hand over|do it yourself|delegate him the work > delegate the work to him|As a noun, a delegate represents a group at a conference.
+responsible for|A B1|having the duty to do or take care of something|Who is responsible for the cabling?|be responsible for; directly responsible for|in charge of|-|responsible of > responsible for|The most common mistake in CVs: always FOR.
+progress report|A B1|a document that says how work is developing|We send the client a weekly progress report.|write a progress report; a weekly progress report|status update|-|a report for the progress > a progress report|Keep it short: done, next, problems.
+considerate|B B2|thinking about other people's feelings and needs|It was considerate of you to call before the visit.|considerate of others; a considerate neighbor|thoughtful|inconsiderate|a considerable person > a considerate person|Considerable means large: "a considerable amount".
+selfish|B B1|thinking only about yourself|-|a selfish decision; selfish behaviour|self-centred|generous|he is a self person > he is selfish|The opposite is selfless.
+generous|B B1|happy to give money, time or help|The supplier offered generous payment terms.|a generous offer; generous with|giving|mean|generous in his time > generous with his time|Generosity is the noun.
+jealous|B B1|unhappy because someone has what you want|-|jealous of someone; make someone jealous|envious|content|jealous from him > jealous of him|The preposition is OF.
+easygoing|B B1|relaxed and not easily upset|Our new project manager is easygoing but organized.|an easygoing person; easygoing about|laid-back|uptight|an easy person > an easygoing person|"An easy person" sounds wrong. Say easygoing.
+R|The Manager Who Did Everything|Management story
+~When Hisham became sales manager, he used to do everything himself. He wrote every quote, joined every call and checked every email. "It's faster if I do it," he said. He was generous with his time and never complained. He also worked until ten every night.
+~Then he had an operation and stayed at home for two weeks. Before he left, he had no choice. He assigned the hotels to Mona and the schools to Karim, and he made each of them responsible for one weekly progress report.
+~When he came back, he expected a disaster. Instead, he found that no deadline had passed, and Mona had closed a deal that he had been chasing for months.
+~"I thought I was being considerate by not giving them more work," Hisham says. "In fact, I was a little selfish. I was enjoying the feeling that nobody could do it without me."
+?Why did Hisham do all the work himself?|He believed it was quicker|His team was lazy|His boss asked him to
+?What happened while he was away?|The team did well|The team missed deadlines|Mona left the company
+?What did Hisham realize about himself?|He liked feeling necessary|He was a poor salesperson|He was too generous with money
+L|Dividing the Tasks
+?What was the team's old problem?|They were often late|They had too few clients|They didn't write reports
+?Who looks after the hotel clients?|Ali|Hana|The manager
+E|We used to miss every deadline = كنا بنتأخر عن كل ميعاد; we should delegate more = لازم نوزع الشغل أكتر; Who is responsible for...? = مين المسؤول عن؟
+W|Assign three tasks to three people in a short team message. Give each task a deadline.|Hi team, // Here is the plan for the clinic project. Mona, you're responsible for the quote. Please send it by Tuesday. Karim, could you visit the site and draw a floor plan by Wednesday? Ali, please check the stock today. I'll write the progress report on Thursday. If a deadline is too tight, tell me now. // Hisham
+# 32 | New Ideas · Engagements and Weddings
+brainstorm|C B1|to think of many ideas quickly in a group|We brainstormed names for the new service.|brainstorm ideas; a brainstorming session|think up|-|make a brainstorm > have a brainstorming session|Rule number one: no criticism during brainstorming.
+come up with|C B1|to think of an idea or solution|The engineer came up with a cheaper design.|come up with an idea; come up with a plan|think of|-|come with an idea > come up with an idea|Don't forget "up". Without it, the meaning changes.
+feasible|A B2|possible and likely to work|A two-week installation isn't feasible.|a feasible plan; technically feasible|workable|impossible|a feasibility plan (meaning possible) > a feasible plan|A feasibility study checks whether a project is possible.
+drawback|A B2|a disadvantage|The only drawback is the battery life.|a major drawback; the main drawback|disadvantage|advantage|a drawback in the system from price > a drawback of the system|Naming one drawback makes you sound honest.
+alternative|A B1|another choice|If fiber is too expensive, wireless is an alternative.|an alternative to; a good alternative|option|-|an alternative of > an alternative to|Also an adjective: "an alternative supplier".
+get engaged|B B1|to agree to marry someone|-|get engaged to|-|break up|engaged with him > engaged to him|"Engaged" also means busy (a phone line) or very interested.
+guest list|B B1|a list of invited people|We need the guest list for the launch event.|on the guest list; make a guest list|-|-|the list of invited > the guest list|Security teams use guest lists to give access.
+invitation|B B1|a request to come to an event|Thank you for the invitation to the exhibition.|accept an invitation; decline an invitation; send invitations|-|-|I send you an invite (formal) > I'm sending you an invitation|Invite as a noun is informal.
+celebrate|B B1|to do something special for a happy event|We celebrated the contract with a team lunch.|celebrate a birthday; celebrate success|-|-|celebrate with the birthday > celebrate the birthday|No preposition for the event.
+congratulate|B B1|to tell someone you are happy about their success|The CEO congratulated the team on the award.|congratulate someone on|praise|-|congratulate you for the job > congratulate you on the job|Say "Congratulations!" with an S, always.
+R|Twenty Ideas in Fifteen Minutes|Team method
+~Most brainstorming sessions fail for the same reason. Someone comes up with an idea, and somebody else immediately explains the drawback. After two minutes, nobody wants to speak.
+~Here is a better method. For the first five minutes, everybody writes ideas alone, in silence. There is no discussion. Then each person reads one idea aloud, and somebody writes it on the board. Strange ideas are welcome. Nobody is allowed to say "but".
+~In the last five minutes, the group chooses. Mark each idea with a number from one to three. How feasible is it? How useful is it? Add the numbers, and keep the best two. If the first one fails, the second is your alternative.
+~One small company used this method while planning a customer event. The winning idea came from the driver: hold it at a customer's site instead of a hotel. The guest list was shorter, the cost was half, and three visitors became clients.
+?Why do many sessions fail?|People criticize ideas too early|People have no ideas|There is too much time
+?What happens in the first five minutes?|People write silently|People vote|People discuss the drawbacks
+?What does the driver's idea show?|Good ideas can come from anyone|Drivers should lead meetings|Hotels are never useful
+L|Coming Up with Ideas
+?What is the problem with home visits?|Travel costs|Lack of staff|Customers don't like them
+?What will they do tomorrow?|Discuss the video call idea|Visit customers|Choose a new manager
+E|Which one is the most feasible? = أنهي فكرة أسهل في التنفيذ؟; Is there an alternative? = فيه بديل؟; Let's brainstorm the details = تعالوا نفكر في التفاصيل
+W|Your company wants more customers. Suggest two ideas. Give one advantage and one drawback of each.|I came up with two ideas. The first is a free security check for small shops. It is feasible because our technicians have free mornings, but the drawback is the cost of travel. The second is a short online video every week. It is cheaper, but it needs time before people notice it. As a first step, I suggest the free checks.
+# 33 | Managing Meeting Time · Old Friends
+postpone|C B1|to change an event to a later time|The client postponed the handover to next week.|postpone a meeting; postpone until|put off|bring forward|postpone to do > postpone doing|More formal than put off.
+run late|C B1|to be behind the planned time|I'm running late. Please start without me.|be running late; the meeting ran late|be delayed|be on time|I'm late running > I'm running late|Send this message BEFORE the meeting starts.
+wrap up|C B2|to finish something|Let's wrap up. We have five minutes left.|wrap up a meeting; wrap things up|finish|start|wrap up from the meeting > wrap up the meeting|"To wrap up, ..." is good for ending a presentation.
+time-consuming|A B2|taking a lot of time|Counting the stock by hand is time-consuming.|a time-consuming process; extremely time-consuming|lengthy|quick|a time consumer job > a time-consuming job|Use it to sell software that saves time.
+efficient|A B1|working well without wasting time or energy|The new software makes our support more efficient.|an efficient system; energy-efficient|productive|inefficient|efficient = effective > effective gets results; efficient wastes nothing|Efficient: fast and cheap. Effective: it works.
+lose touch|B B1|to stop communicating with someone|We lost touch with the buyer after he changed jobs.|lose touch with|lose contact|keep in touch|lose the touch with > lose touch with|"Lost touch with reality" means has unrealistic ideas.
+run into|B B1|to meet someone by chance; to have a problem|We ran into a problem with the old cables.|run into a friend; run into trouble|bump into|-|I ran into with him > I ran into him|Two uses: people (by chance) and problems.
+childhood|B B1|the time when you were a child|-|a happy childhood; a childhood friend|youth|adulthood|in my childhood time I was > in my childhood, I was|"A childhood dream" is a dream you had as a child.
+nostalgic|B B2|feeling happy and a little sad about the past|-|feel nostalgic; nostalgic for the past|sentimental|-|nostalgic to the past > nostalgic for the past|The noun is nostalgia.
+reunion|B B1|a meeting of people after a long time|-|a family reunion; a school reunion|gathering|-|a reunion for work (weekly) > a meeting|False friend: a weekly work "réunion" is a meeting.
+R|The 25-Minute Meeting|Company blog
+~Last year, our weekly meeting used to run late every single time. It was planned for one hour, but we usually wrapped up after ninety minutes. People were hungry, and nobody remembered the decisions.
+~In January, we tried an experiment. We cut the meeting to 25 minutes. At first, it was a disaster. While we were discussing the second point, the time ended. Two topics were postponed, and one manager was angry.
+~But something changed in the third week. People arrived prepared. They sent reports before the meeting instead of reading them aloud, which had been the most time-consuming part. If two people ran into a disagreement, they agreed to talk about it later, alone.
+~We save about ten working hours a week as a team. The meetings are more efficient, and nobody feels nostalgic about the old ones.
+?What was the problem in the past?|Meetings were too long and unclear|Nobody attended|There were no managers
+?What happened in the first weeks of the experiment?|They couldn't finish the topics|Everyone was happy|They stopped meeting
+?What used to take the most time?|Reading reports aloud|Waiting for people|Arguing about lunch
+L|A Meeting That Went On Too Long
+?What was the speaker doing while waiting?|Checking reports|Calling clients|Drinking coffee
+?What do they decide?|To finish the key points quickly|To move the meeting to another day|To invite more people
+E|the last meeting ran late = الاجتماع اللي قبله طوّل; Should we postpone this one? = نأجل ده؟; let's wrap up the main points = نخلص النقط المهمة
+W|You're running late for a client meeting. Write a short message. Then write one to postpone it completely.|Hello Mr. Sami, I'm running about fifteen minutes late because of an accident on the ring road. Please start with the floor plan, and I'll join you soon. I'm sorry. // Hello Mr. Sami, unfortunately I'm still stuck, and I don't want to waste your time. Could we postpone our meeting until tomorrow at ten? I'll wrap it up in thirty minutes.
+# 34 | Reaching Agreement · Trust and Friendship
+consensus|C B2|general agreement in a group|We reached a consensus on the design.|reach a consensus; a broad consensus|agreement|disagreement|a consensus of all people agree > a consensus|Consensus doesn't mean that everyone loves it, only that everyone can accept it.
+majority|C B1|more than half of a group|The majority of our clients pay on time.|the vast majority; a majority of|most|minority|the majority of people is > the majority of people are|With plural nouns, use a plural verb.
+approve|A B1|to officially accept a plan or request|The consultant approved the drawings.|approve a budget; approve a request; approve of|accept|reject|approve on the plan > approve the plan|Approve something = say yes officially. Approve OF = think it's good.
+reject|A B1|to say no to something|They rejected the proposal because it was incomplete.|reject an offer; reject an idea|turn down|accept|refuse the proposal by the committee > reject the proposal|Refuse is for actions ("refused to sign"). Reject is for ideas and offers.
+compromise|A B2|an agreement where each side gives up something|We compromised: they paid earlier, and we reduced the price.|reach a compromise; compromise on|middle ground|-|compromise in the price > compromise on the price|Careful: a "compromised" password is a stolen one.
+count on|B B1|to trust someone to help|You can count on our support team at night.|count on someone; count on it|rely on|doubt|count for him > count on him|"Don't count on it" means it probably won't happen.
+let down|B B1|to disappoint someone who trusted you|The old supplier let us down twice.|let someone down; feel let down|disappoint|support|let down him > let him down|Put the person in the middle.
+keep a promise|B B1|to do what you said you would do|He kept his promise and delivered on Sunday.|keep a promise; keep your word|honor|break a promise|do my promise > keep my promise|Make a promise, keep a promise, break a promise.
+gossip|B B1|talk about other people's private lives|-|spread gossip; office gossip|rumors|-|many gossips > a lot of gossip|Uncountable. "A gossip" is a person who gossips.
+open up|B B1|to talk freely about your feelings; to become available|The buyer opened up about his real budget.|open up to someone; open up opportunities|share|hide your feelings|open up for me > open up to me|Good questions make clients open up.
+R|A Partner You Can Count On|Business interview
+~Interviewer: You have worked with the same distributor for eleven years. What's the secret?
+~Lamia: We disagree a lot. (laughs) But we always reach a compromise. In 2020 they wanted us to buy double the normal quantity. The majority of my team wanted to reject the idea. I called the owner, and he opened up. He told me honestly that they had a problem with cash.
+~Interviewer: What did you do?
+~Lamia: I approved half of it, and he gave us sixty more days to pay. He remembered that. The next year, when chips were hard to find, he kept 300 units for us. Other clients were waiting for months.
+~Interviewer: So trust is worth more than price?
+~Lamia: Price is important. But a cheap supplier who lets you down in a crisis isn't cheap. I need people who keep their promises, especially when it costs them something.
+?What did the distributor want in 2020?|A much larger order|Faster delivery|A new contract
+?What did Lamia get in return for helping?|More time to pay|A lower price|Free products
+?How did the distributor repay her later?|He saved products for her during a shortage|He gave her money|He introduced her to new clients
+L|Finding the Middle Ground
+?What does the majority want?|A different supplier|A lower salary|A longer meeting
+?What compromise do they reach?|Keep the supplier but ask for a lower price|Use two suppliers|Wait for another month
+E|let's compromise = نوصل لحل وسط; Can I count on you? = أقدر أعتمد عليك؟; I won't let you down = مش هخذلك
+W|Two departments disagree about a delivery date. Write a message suggesting a compromise.|Dear Mona and Karim, // The client wants the cameras on 1 June, but the warehouse can't approve that date. I suggest a compromise. We deliver half of the order on 1 June and the rest a week later. The client can start work, and the warehouse has enough time. Can I count on both of you to confirm today? // Hisham
+# 35 | After the Meeting · People Who Influenced You
+summarize|C B1|to give the main points in a short form|Let me summarize what we agreed.|summarize the main points; briefly summarize|sum up|expand|summarize about the meeting > summarize the meeting|The noun is summary. British spelling: summarise.
+action item|C B2|a task that someone must do after a meeting|The first action item is the site survey.|list the action items; assign an action item|task|-|actions items > action items|Each one needs a name and a date.
+take over|A B2|to take control or responsibility from someone|Hana is taking over your account from June.|take over a project; take over from someone|assume control|hand over|take over from the project > take over the project|The noun takeover means buying another company.
+in the loop|C B2|having the latest information about something|Please keep me in the loop on the customs issue.|keep someone in the loop; out of the loop|informed|in the dark|keep me on the loop > keep me in the loop|Friendly and very common in office emails.
+set up|A B1|to arrange or prepare something; to start a business|We set up the server room in two days.|set up a meeting; set up a company; set up equipment|arrange; install|take down|setup the camera (verb) > set up the camera|Verb: two words. Noun: one word, "the setup".
+role model|B B1|a person you admire and want to copy|-|a good role model; a role model for|example|-|a model role for me > a role model for me|"She's my role model" is warmer than "I like her."
+look up to|B B1|to admire and respect someone|New employees look up to the senior engineers.|look up to someone|admire|look down on|I look up for him > I look up to him|Look up a word = search for it. Look up TO a person = respect.
+take after|B B2|to be similar to an older family member|-|take after your father|resemble|-|I take after with my dad > I take after my dad|Only for family members.
+upbringing|B B2|the way your parents raised you|-|a strict upbringing; a happy upbringing|childhood|-|my growing by parents > my upbringing|From "bring up" a child.
+bond|B B2|a strong connection between people|Shared problems create a bond between teams.|a strong bond; form a bond|connection|-|a bound between us > a bond between us|In finance, a bond is a type of investment.
+R|The Man Who Repaired Radios|Assessment story
+~I grew up above a small repair shop. My uncle Saeed owned it. He fixed radios, fans and anything with a wire. I look up to many people in business, but he was my first role model.
+~People brought him broken things and also their problems. While he was working, he listened. He never interrupted. When they finished, he used to summarize their story in one sentence, and they always said, "Yes, exactly." I didn't understand then that this was a skill.
+~One day, a man wanted to pay him for a repair. My uncle refused. "It wasn't broken," he said. "The battery was in the wrong way." The man came back for twenty years, and he brought his neighbours.
+~My upbringing wasn't rich, but it was full of lessons. Today I run a team of twelve people. After every client meeting, I summarize what I heard in one sentence and wait. When the client says, "Yes, exactly," I know I've done my job. My mother says I take after my uncle. I hope she's right.
+?What did people like about Saeed besides his repairs?|He listened to them carefully|He gave them money|He told funny stories
+?Why did he refuse the money?|He hadn't really repaired anything|The man was a relative|The radio was too old
+?What result did his honesty have?|The man stayed a customer and brought others|He lost money|He closed the shop
+?What does the writer do that comes from his uncle?|Repeats the client's needs in one sentence|Repairs equipment himself|Refuses payment
+L|Closing the Meeting
+?What is Hana's new responsibility?|The Riyadh clients|The budget|The training
+?When will the manager get the summary?|By three o'clock|Tomorrow morning|After the training
+?Who will contact the supplier?|The speaker|Ali|Hana
+E|can you summarize the main points? = ممكن تلخص أهم النقط؟; keep me in the loop = خليني متابع معاكم; Hana is taking over = هنا هتستلم
+W|Describe a person who influenced you. What did they use to say or do? Write 80 to 100 words.|My first manager, Mr. Adel, influenced me more than anyone. He used to arrive before everybody else and make tea for the team. I looked up to him because he never shouted. Once, I lost an important client, and I was waiting for him to blame me. Instead, he asked, "What did you learn?" We wrote three points together, and he kept the paper. A year later, he gave it back to me and told me to take over the whole region. I still have that paper in my desk.
+# 36 | Sales Goals · Planning a Trip
+objective|A B1|something you plan to achieve|Our main objective is to enter the healthcare market.|a clear objective; achieve an objective|goal|-|objective = target number > target is the number; objective is the aim|As an adjective, objective means based on facts.
+milestone|A B2|an important point in a project or life|The first milestone is the end of the cabling.|reach a milestone; a project milestone|landmark|-|mile-stone of payments > payment milestones|Projects often have a payment at each milestone.
+set a goal|A B1|to decide what you want to achieve|We set a goal of twenty site visits a month.|set a realistic goal; set yourself a goal|aim for|-|put a goal > set a goal|In Arabic we "put" goals. In English we SET them.
+achievable|A B1|possible to reach|Ten per cent growth is achievable this year.|an achievable goal; easily achievable|realistic|unrealistic|an achieve goal > an achievable goal|Part of SMART goals: the A means achievable.
+forecast|A B2|a statement about what will probably happen|The sales forecast for June is 400,000 riyals.|a sales forecast; a weather forecast|prediction|-|a forecast about sales > a sales forecast|The past form is forecast (or forecasted).
+itinerary|B B2|a detailed plan of a trip|The supplier sent us an itinerary for the factory visit.|a travel itinerary; plan an itinerary|travel plan|-|the plane schedule of my trip > my itinerary|Pronounced eye-TIN-uh-rair-ee.
+book in advance|B B1|to reserve something before you need it|Book your exhibition stand in advance.|book a hotel in advance; book well in advance|reserve early|-|book from before > book in advance|"Well in advance" means a long time before.
+accommodation|B B1|a place to stay, such as a hotel|The price includes flights and accommodation.|book accommodation; cheap accommodation|lodging|-|an accommodation > accommodation|British English: uncountable. Double C and double M!
+destination|B B1|the place you are going to|The final destination of the shipment is Tabuk.|a popular destination; reach your destination|end point|starting point|my distance is Dubai > my destination is Dubai|Used for people, shipments and network packets.
+budget|A B1|a plan of how much money you can spend|Do you have a budget in mind?|a tight budget; over budget; stay within budget|-|-|a budged > a budget|"Do you have a budget in mind?" is a key sales question.
+R|Goals That Survive January|Planning article
+~Every January, sales teams set big goals. By March, most people can't remember them. Why?
+~One reason is that the goals are results, not actions. "I'm going to sell two million" is an objective, but you can't do it on a Tuesday morning. "I'm going to visit three new contractors every week" is something you control.
+~Another reason is distance. A yearly goal feels far away, like a destination on a long road trip. You need milestones. Divide the year into twelve parts, and decide what you will have at the end of each one. If you miss a milestone, change the plan, not the goal.
+~Finally, check that the goal is achievable. Look at your forecast honestly. A goal that is 10% above last year pushes people. A goal that is 100% above makes them laugh.
+~Put your actions on one page, and read it every Sunday. That page is your itinerary.
+?What kind of goal does the writer prefer?|One about actions you control|One about total sales|One for five years
+?What should you do if you miss a milestone?|Adjust the plan|Reduce the goal|Stop measuring
+?What is the risk of a goal that is much too high?|People don't take it seriously|People work too hard|The company loses money
+L|The Plan for Next Quarter
+?How will the speaker reach the target?|By visiting three clients every week|By reducing prices|By hiring new staff
+?What must be ready by the end of April?|Four accounts|Ten accounts|The forecast
+E|What are your objectives? = إيه أهدافك؟; Is that achievable? = ده ممكن يتحقق؟; What's the first milestone? = إيه أول مرحلة؟
+W|Write your plan for the next three months: one objective, two actions and one milestone.|My main objective for the next three months is to win two hospital projects. I'm going to do two things. First, I'm going to visit every hospital in my area and speak to the facility manager. Second, I'm going to invite them to see our system at a clinic. The first milestone is six visits before the end of the month. I think it's achievable.
+# 37 | Company Growth · At the Airport
+expand|A B1|to become bigger or make something bigger|We're expanding into the western region.|expand a business; expand into a market|grow|shrink|expand to the market > expand into the market|The noun is expansion.
+growth|A B1|an increase in size, number or importance|We expect strong growth in smart home systems.|rapid growth; sales growth; growth rate|increase|decline|a big growing in sales > strong growth in sales|Growth is the noun. Grow is the verb.
+strategy|A B1|a long-term plan to achieve something|Our strategy is to work with contractors, not end users.|a marketing strategy; develop a strategy|plan|-|a strategic for sales > a strategy for sales|Strategy = the big plan. Tactic = one small step.
+potential|A B2|possible in the future; ability to develop|This client has the potential to become our largest account.|a potential client; growth potential; reach your potential|possible|actual|a potential for client > a potential client|Works as both noun and adjective.
+long-term|A B1|lasting far into the future|We want a long-term partner, not a one-time sale.|a long-term contract; in the long term|lasting|short-term|a long-time plan > a long-term plan|"In the long term" (no hyphen when it's a noun).
+boarding pass|B B1|the card you show to get on a plane|-|show your boarding pass; print a boarding pass|-|-|a board pass > a boarding pass|You get it when you check in.
+layover|B B2|a stop between two flights|-|a two-hour layover; a layover in Dubai|stopover|direct flight|a transit of 2 hours > a two-hour layover|British English says stopover for a longer stop.
+carry-on|B B1|a bag you take with you onto the plane|I keep the demo camera in my carry-on.|a carry-on bag|hand luggage|checked bag|a handbag (small suitcase) > a carry-on|A handbag is a woman's purse.
+check in|B B1|to register at a hotel or airport|Check in at the reception desk before you go to the site.|check in online; check in at a hotel|register|check out|check in in the hotel > check in at the hotel|The noun is check-in.
+aisle seat|B B1|a seat next to the walkway|-|request an aisle seat|-|window seat|a corridor seat > an aisle seat|The S is silent in aisle.
+R|Growing Too Fast|Business analysis
+~In 2022, a security company in Alexandria won three big projects in one month. The owner was delighted. She decided to expand immediately, and she opened two new branches in Cairo and Tanta.
+~On paper, the strategy was good. The market had potential, and competitors were slow. But growth needs more than demand. The company had eight technicians for three cities. They spent half their time on the road, and clients waited for two weeks. The Tanta branch closed after five months.
+~The owner didn't give up. She changed her long-term plan. Now, before she opens a branch, she asks three questions. Do we have a trained team there? Will the first six months be paid for? Who will manage it when I'm not there?
+~The Cairo branch is doing well today, and she thinks a third one will open next year. "Expanding is like flying," she says. "Anybody can buy a ticket. But you need a pilot."
+?Why did the Tanta branch close?|There weren't enough technicians|There were no clients|The rent was too high
+?What does the owner check before opening a new branch now?|People, money and management|Location and price|Competitors' plans
+?What does "you need a pilot" mean here?|Every branch needs a capable manager|Travel is important in business|Growth is dangerous
+L|At the Airport Desk
+?What kind of seat does the traveller want?|An aisle seat|A window seat|Any seat
+?How long is the stop in Jeddah?|Two hours|One hour|All night
+E|Can I take this as a carry-on? = ينفع آخد دي معايا في الطيارة؟; Will there be a layover? = هيكون فيه ترانزيت؟; Aisle, please = على الممر لو سمحت
+W|Where will your company be in five years? Write your predictions and one risk.|I think our company will expand into two new regions in the next five years. Demand for smart systems will probably double, and we have the potential to become one of the top three suppliers. Our strategy will focus on long-term service contracts. However, there is a risk. If we grow faster than our technical team, the quality of our service will fall.
+# 38 | Potential Clients · At Customs
+pipeline|A B2|the list of sales that you are working on|There are three hospitals in my pipeline.|a sales pipeline; in the pipeline; a strong pipeline|-|-|the client is on my pipeline > the client is in my pipeline|"In the pipeline" also means "being planned".
+lead|A B1|information about a possible customer|We got forty leads from the exhibition.|a sales lead; follow up on a lead; a hot lead|contact|-|a leader from the exhibition > a lead from the exhibition|A hot lead is ready to buy soon. A cold lead isn't.
+conversion rate|A B2|the percentage of leads that become customers|Our conversion rate rose from 15% to 22%.|a high conversion rate; improve the conversion rate|-|-|the rate of converting is 20 > the conversion rate is 20%|Conversion rate = customers divided by leads.
+outreach|A B2|the activity of contacting new people|Our email outreach starts after the holiday.|do outreach; an outreach campaign|contact|-|make an out reach > do outreach|The verb is two words: reach out.
+referral|A B2|when someone recommends you to another person|Half of our new clients come through referrals.|a client referral; ask for a referral|recommendation|-|a refer from my client > a referral from my client|The easiest time to ask is right after a success.
+customs|D B1|the place where goods are checked when entering a country|The switches are waiting for customs clearance.|clear customs; go through customs; customs duty|border control|-|the custom is closed > customs is closed|Always with S. A custom is a tradition.
+declare|B B2|to say officially what you are bringing or earning|You must declare electronic equipment at the border.|declare goods; nothing to declare|state|conceal|declare about my goods > declare my goods|"Anything to declare?" is what the officer asks.
+currency exchange|B B1|changing the money of one country for another|-|a currency exchange office; the exchange rate|-|-|change the coins > exchange currency|The number itself is the "exchange rate".
+connecting flight|B B1|a second flight you take to complete a trip|-|miss a connecting flight; a connecting flight to|connection|direct flight|a flight connect > a connecting flight|"I missed my connection" is a natural short form.
+jet lag|B B1|tiredness after flying across time zones|-|suffer from jet lag; get over jet lag|-|-|I have a jet lag > I have jet lag|Uncountable: no "a".
+R|Two Hours a Week|Sales article
+~Ask a salesperson why the pipeline is empty, and you'll hear the same answer: "I was busy with my current clients." It's true, and it's also the problem. When those projects finish, there's nothing behind them.
+~Rasha sells network equipment in Dammam. Every Monday and Wednesday, from nine to ten, she does outreach. She doesn't check email, and she doesn't take calls. This month she's contacting engineering offices, and next month she's focusing on private schools.
+~She writes five personal messages an hour, not fifty copies. "Fifty copies bring me one lead," she says. "Five good messages bring me one too, and that person actually remembers my name."
+~Her best source, however, costs nothing. After every successful handover, she asks one question: "Who else do you know with this problem?" About one client in three gives her a referral, and her conversion rate on referrals is above 60%.
+?Why do many salespeople have an empty pipeline?|They only work on existing projects|They don't like calls|They have too many leads
+?How is Rasha's outreach different?|She sends fewer but more personal messages|She sends hundreds of emails|She only calls friends
+?When does she ask for referrals?|After finishing a job well|During the first meeting|When sales are low
+L|Following Up Leads
+?How did the speaker get one of the leads?|Through a recommendation|At an exhibition|From an old client list
+?What is the conversion rate?|About one in five|About one in two|About one in ten
+E|How is your pipeline? = أخبار العملاء المحتملين إيه؟; Where did they come from? = جم منين؟; I'm working on it = بشتغل عليها
+W|Write a message to a happy client asking for a referral. Be polite and make it easy to say no.|Hello Eng. Majed, // I'm glad the new system is working well at your school. I have a small question. Do you know another school that has the same problem with visitor control? If someone comes to mind, I'd be grateful for a referral. If not, that's completely fine. Thank you again for your trust. // Rasha
+# 39 | Describing Numbers · Sightseeing
+boost|A B1|to increase or improve something|The new website boosted online requests by 40%.|boost sales; boost confidence; a big boost|increase|reduce|boost up the sales > boost sales|Also a noun: "a boost in sales".
+maintain|A B2|to keep something at the same level or in good condition|We maintain over 300 systems across the kingdom.|maintain quality; maintain contact; maintain equipment|keep|neglect|maintain on the level > maintain the level|The noun is maintenance (not "maintainance").
+decline|A B2|to become less; to politely refuse|Demand for analog cameras is declining.|a sharp decline; decline an offer|fall|rise|decline from 10% (meaning by) > decline by 10%|Two meanings: go down, and say no politely.
+fluctuate|A C1|to go up and down often|Copper prices fluctuate every week.|prices fluctuate; fluctuate between|vary|stay stable|The prices are fluctuated > The prices fluctuate|Use it for prices, temperature and voltage.
+steady|A B1|happening at a regular, even rate|We've seen steady growth since 2023.|steady growth; a steady job; steady progress|stable|irregular|a study increase > a steady increase|The adverb is steadily: "grew steadily".
+sightseeing|B B1|visiting famous places as a tourist|After the exhibition, we went sightseeing.|go sightseeing; a day of sightseeing|touring|-|make sightseeing > go sightseeing|Go + -ing for activities: go shopping, go swimming.
+souvenir|B B1|something you buy to remember a place|-|buy souvenirs; a souvenir shop|keepsake|-|a souvenir for Egypt > a souvenir from Egypt|From French: "remember".
+guided tour|B B1|a visit where someone explains the place|The factory offers a guided tour for partners.|take a guided tour; join a guided tour|-|-|a tour with a guidance > a guided tour|"Tour of" a place: "a guided tour of the factory".
+breathtaking|B B2|extremely beautiful or surprising|-|a breathtaking view; absolutely breathtaking|stunning|ordinary|a breath-taken view > a breathtaking view|Very strong. Don't use it for small things.
+off the beaten path|B B2|far from places that many people visit|-|a village off the beaten path|remote|touristy|out of the beaten path > off the beaten path|British English says "off the beaten track".
+R|Reading a Sales Chart|Report extract
+~The chart shows our monthly sales for last year. At first sight, it looks like a mountain road, but there are three clear parts.
+~From January to April, sales grew at a steady rate of about 4% a month. The main reason was the school season, when many buildings are prepared for the next year.
+~From May to August, sales fluctuated. They rose sharply in May because of one hotel project, fell in June and then declined again by 15% in July. This is normal. Many decision makers travel in the summer, and projects are postponed.
+~From September, sales recovered. The free-installation offer boosted orders by 22% in October, and we maintained that level until December.
+~What is going to happen this year? We expect a similar pattern. To reduce the summer decline, we're going to launch maintenance contracts in May. They'll bring steady revenue even when nobody is buying new systems.
+?What helped sales in the first four months?|Schools preparing their buildings|A hotel project|Free installation
+?Why did sales fall in the summer?|Many buyers were away|Prices went up|A competitor arrived
+?What is the purpose of maintenance contracts?|To have regular income in slow months|To replace free installation|To find new hotels
+L|Explaining the Numbers
+?Why did sales fall in February?|Two large clients paused their orders|The weather was bad|Prices increased
+?What is the plan for March?|Sell products together in a package|Hire more people|Reduce all prices
+E|Walk me through the numbers = اشرحلي الأرقام خطوة خطوة; there was a decline = كان فيه انخفاض; boost March = نرفع مبيعات مارس
+W|Describe your company's sales last year in three stages. Use at least four words from today.|In the first quarter, our sales grew at a steady rate because of two school projects. In the summer, they fluctuated. June was good, but there was a sharp decline in July when many clients travelled. In September, a new offer boosted our orders, and we maintained that level until the end of the year. Next summer, we're going to offer maintenance contracts to avoid the same decline.
+# 40 | Ambition and Persistence · Luggage and Insurance
+motivated|B B1|wanting to work hard and succeed|Commission keeps the team motivated.|highly motivated; stay motivated|driven|unmotivated|I'm motivating to work > I'm motivated to work|Motivated = the person. Motivating = the thing.
+ambitious|B B1|wanting to be successful; difficult but exciting|It's an ambitious plan for a small company.|an ambitious goal; an ambitious person|driven|unambitious|I have ambitious > I am ambitious|Ambition is the noun: "a man of great ambition".
+determined|B B1|not letting anything stop you|She was determined to win the airport tender.|determined to succeed|resolute|hesitant|determined on win > determined to win|Followed by TO + verb.
+setback|A B2|a problem that delays progress|The customs delay was a serious setback.|suffer a setback; a minor setback|obstacle|breakthrough|a step-back in the project > a setback in the project|A setback is temporary. It isn't a failure.
+overcome|A B2|to successfully deal with a problem|We overcame the signal problem with a second antenna.|overcome a difficulty; overcome a fear|conquer|give in to|overcomed > overcame|Come, came, come. Overcome, overcame, overcome.
+pack light|B B1|to travel with few things|-|always pack light|-|overpack|pack lightly weight > pack light|Good travel advice for short business trips.
+luggage allowance|B B2|the weight of bags you may take on a plane|The samples are over my luggage allowance.|exceed the luggage allowance|baggage allowance|-|two luggages > two pieces of luggage|Luggage is uncountable.
+lost and found|B B1|a place where lost things are kept|-|check the lost and found; at lost and found|lost property|-|the lost office > the lost and found|British English says "lost property".
+travel insurance|B B1|protection against problems when you travel|Travel insurance covers our engineers abroad.|buy travel insurance|-|-|assurance for travel > travel insurance|The preposition is FOR or AGAINST: "insurance against theft".
+unpack|B B1|to take things out of a bag or box|We unpacked the servers and checked each one.|unpack a suitcase; unpack boxes|empty|pack|unpack out the bag > unpack the bag|Also: explain in detail. "Let me unpack that idea."
+R|The Tender We Lost Four Times|Success story
+~In 2019, a small company in Medina wanted to win a hospital contract. It was an ambitious target, because the company had only nine employees.
+~The first tender was rejected because a document was missing. The second was too expensive. The third time, they came second. After the fourth setback, two employees left, and the owner's brother told him to forget hospitals.
+~But Yasser was determined. He asked the hospital's purchasing manager for one hour. He didn't complain. He asked, "If you were us, what would you improve?" The manager was surprised, and he opened a file. He showed Yasser that every winning company had a certified engineer.
+~Yasser sent two of his engineers to a six-month course. It was expensive, but the team was motivated. In 2023, they won the contract.
+~"If we had won the first time, we would have failed," Yasser says today. "We weren't ready. Every rejection was a free lesson."
+?Why was the first tender rejected?|A document was missing|The price was too high|They came second
+?What did Yasser do after the fourth rejection?|He asked for advice|He complained to the hospital|He left the company
+?What was the company missing?|A certified engineer|More employees|A better price
+L|After a Difficult Month
+?How does the speaker feel?|Disappointed but ready to improve|Angry with the manager|Too tired to continue
+?How many deals do they expect from ten visits?|At least three|All ten|One
+E|Last month was a setback = الشهر اللي فات كان انتكاسة; I'm determined to fix it = مصمم أصلح ده; we overcame worse = عدّينا أصعب من كده
+W|Write about a setback in your work and how you overcame it. Use "If..., I will..." in the last sentence.|Two years ago, I lost my biggest client because our delivery was late three times. It was a painful setback, and I felt responsible. I was determined to win them back. I met the warehouse manager, and we changed the way we plan deliveries. After six months of good results, I visited the client with the numbers, and he gave us a small order. If we continue like this, I will win the full contract again.
+# 41 | Measuring Performance · A Road Trip
+monitor|D B1|to watch and check something over time|The guards monitor sixty cameras from one room.|monitor progress; monitor a system; closely monitor|track|ignore|monitor on the system > monitor the system|As a noun, a monitor is a screen.
+track record|A B2|all the past successes or failures of a person or company|Their track record in airports is excellent.|a proven track record; a strong track record|history|-|a tracking record > a track record|"A proven track record" is a favourite in tenders.
+benchmark|A B2|a standard used to compare things|Industry benchmarks show that we respond faster.|set a benchmark; against a benchmark|standard|-|compare to the benchmark mark > compare to the benchmark|Also a test of a computer's speed.
+evaluate|A B2|to judge how good or useful something is|We're evaluating three recorders this week.|evaluate a supplier; evaluate performance|assess|-|evaluate about the results > evaluate the results|The noun is evaluation.
+insight|A B2|a clear, deep understanding of something|The data gave us an insight into visitor behaviour.|gain insight; a useful insight; insight into|understanding|-|an insight about > an insight into|The preposition is INTO.
+set off|B B1|to start a journey; to make an alarm ring|A cat set off the alarm at 3 a.m.|set off early; set off an alarm|leave|arrive|set off to travel from > set off for|Very useful in security: "What set off the alarm?"
+get away|B B1|to go somewhere to rest; to escape|The thief got away through the back door.|get away for the weekend; get away from|escape|stay|get away of work > get away from work|A getaway is a short holiday.
+road trip|B B1|a long journey by car|-|go on a road trip; a road trip across|car journey|-|make a road trip > go on a road trip|Go ON a trip, not "make" a trip.
+rest area|B B1|a place beside a big road where drivers can stop|Solar cameras protect rest areas on the highway.|stop at a rest area|service area|-|a rest room on the road > a rest area|A restroom is a toilet in American English.
+carpool|B B2|to share a car ride with others|Our team carpools to the industrial area.|carpool to work|share a ride|drive alone|we do a car pool with each others > we carpool|Saves fuel, and it's a good time for English podcasts.
+R|Choosing a Supplier with Your Head|Procurement guide
+~Before you sign with a new supplier, evaluate them on paper, not on feelings. A friendly salesperson and a nice lunch are pleasant, but they don't deliver cameras.
+~Start with the track record. Ask for three clients from the last two years, and call them. Ask one question: "What went wrong, and how did they fix it?" If the answer is "nothing ever went wrong", call another client.
+~Next, set your benchmarks before you see the offers. For example: delivery within fourteen days, defects below 1%, a reply to emails within one working day. When the offers arrive, compare each supplier with your benchmarks, not with each other.
+~After you sign, continue to monitor the numbers every month. You will gain insights that no brochure can give you. Perhaps one supplier is excellent in winter and slow in summer. Perhaps the cheapest one costs you the most hours.
+~Good buying is slow at the start and fast later.
+?What should you ask a supplier's clients?|How problems were solved|How much they paid|How friendly the salesperson was
+?When should you set your benchmarks?|Before seeing the offers|After comparing offers|After signing
+?What does the writer mean by "the cheapest one costs you the most hours"?|Low prices can create extra work|Cheap suppliers charge by the hour|You should pay more for delivery
+L|Assessing a Supplier
+?What is wrong with this supplier?|Their prices are too high|Their delivery is slow|They have no experience
+?What did the customer data show?|Speed matters more than price|Price matters most|Clients want more products
+E|Their track record is good = سجلهم كويس; What did the data tell you? = البيانات قالتلك إيه؟; One insight = ملاحظة مهمة
+W|Compare two suppliers for your manager. Say which one you recommend and why.|I evaluated two suppliers this week. Supplier A has a strong track record in hospitals and delivers in ten days, but its prices are 8% above our benchmark. Supplier B is cheaper, but two clients told me that it was often late. I recommend Supplier A. If we order every quarter, they will give us a 5% discount. We should monitor their delivery times during the first three months.
+# 42 | Getting Results · Life Abroad
+stick to|A B1|to continue with a plan, rule or subject|Let's stick to the original design.|stick to the plan; stick to the budget|keep to|abandon|stick with the plan's rule on > stick to the plan|"Stick to the point" means don't change the subject.
+adjust|A B2|to change something slightly|The technician adjusted the angle of the camera.|adjust the settings; adjust to a change|modify|-|adjust on the new system > adjust to the new system|Adjust something = change it. Adjust TO = get used to.
+ahead of schedule|A B2|earlier than planned|We finished the second floor ahead of schedule.|two weeks ahead of schedule|early|behind schedule|before the schedule > ahead of schedule|Clients love this phrase. Use it when it's true.
+behind schedule|A B2|later than planned|The civil works are behind schedule.|fall behind schedule; three days behind schedule|late|ahead of schedule|late from the schedule > behind schedule|Give a reason and a recovery plan with it.
+deliver results|A B2|to achieve what was promised or expected|This strategy delivers results within six months.|consistently deliver results|succeed|fall short|deliver a good result to happen > deliver good results|A strong phrase for your CV.
+homesick|B B1|sad because you are away from home|-|feel homesick; homesick for|-|-|I'm sick for my home > I'm homesick|Homesick FOR a place or people.
+culture shock|B B2|confusion when you live in a new culture|-|experience culture shock|-|-|a cultural choke > culture shock|It happens at work too, when you change company.
+adapt to|B B2|to change so that you can live or work in a new situation|Our software adapts to low light automatically.|adapt to change; adapt quickly to|adjust to|resist|adopt to the weather > adapt to the weather|Adopt means to take and start using: "adopt a new policy".
+open-minded|B B1|willing to consider new ideas|We need an open-minded client for this pilot project.|stay open-minded about|receptive|narrow-minded|an opened mind person > an open-minded person|Ask politely: "Are you open to another option?"
+unforgettable|B B1|impossible to forget|-|an unforgettable experience; an unforgettable trip|memorable|forgettable|unforgetable > unforgettable|Double T. A sincere word for a great trip.
+R|My First Year Far from Home|Assessment story
+~When I moved from Mansoura to Dammam in 2018, I thought it would be easy. The language was the same, I already had a job, and I was open-minded. I was wrong about one thing.
+~The first two months were exciting. Everything was new. In the third month, I felt homesick. It was a kind of culture shock, even between two Arab countries. The working hours were different, people used different words, and on Fridays I sat alone in a small room.
+~My colleague Suresh, from India, noticed. He had lived abroad for sixteen years. "Don't wait to feel at home," he told me. "Build one habit every week." So I did. The first week I found a café. The second week I joined a football group. The third week I learned the names of everyone on my floor.
+~By the end of the year, I had adapted. At work, we finished our biggest project ahead of schedule, and I celebrated with people who had been strangers in January.
+~I still miss my mother's cooking. But if a new employee looks lonely in the third month, I know exactly what to say.
+?What did the writer expect before moving?|That it would be simple|That he would feel lonely|That the language would be a problem
+?When did the difficult period start?|After about two months|In the first week|At the end of the year
+?What was Suresh's advice?|Create small new habits regularly|Call home every day|Wait patiently until it gets better
+?How has the experience changed the writer?|He can help newcomers|He wants to go home|He prefers working alone
+L|The Half-Year Review
+?How is the project going?|It is late, but improving|It is early|It is exactly on time
+?What will the team change?|The delivery dates|The whole plan|The team members
+?How confident is the speaker about June?|Confident, if things stay the same|Not confident at all|Completely certain
+E|we're catching up = بنعوّض التأخير; We'll stick to the plan = هنلتزم بالخطة; If nothing changes = لو مفيش حاجة اتغيرت
+W|Write a project update of 80 to 100 words: what is ahead, what is behind, and what you will do.|Dear Mr. Bandar, // Here is the update for the school project. The cabling is complete, and we finished it four days ahead of schedule. However, the gate barriers are behind schedule because the shipment is still at customs. We expect it on Monday. We will stick to the handover date of 30 June, but we need to adjust the plan. Two extra technicians will join the team next week. If the barriers arrive by Tuesday, we will deliver everything on time. I'll send you another update on Wednesday. // Regards, Yousef

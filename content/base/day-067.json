@@ -1,0 +1,233 @@
+{
+  "day": 67,
+  "week": 10,
+  "date_ar": "الأحد 28 فبراير 2027",
+  "theme": "الكلام في الأرقام بأدب · الاشتراكات",
+  "words": [
+    {
+      "w": "ballpark figure",
+      "cat": "work",
+      "pos": "noun",
+      "say": "BAWL-park fig-yer",
+      "ar": "رقم تقريبي",
+      "ex": "Could you give me a ballpark figure?",
+      "ex_ar": "ممكن تديني رقم تقريبي؟"
+    },
+    {
+      "w": "wiggle room",
+      "cat": "work",
+      "pos": "noun",
+      "say": "WIG-ul room",
+      "ar": "مساحة للتفاوض",
+      "ex": "Is there any wiggle room on the price?",
+      "ex_ar": "فيه أي مساحة للتفاوض في السعر؟"
+    },
+    {
+      "w": "lowball",
+      "cat": "work",
+      "pos": "verb",
+      "say": "LOH-bawl",
+      "ar": "يعرض سعر واطي قوي",
+      "ex": "They lowballed us, so we didn't reply.",
+      "ex_ar": "عرضوا رقم واطي جدًا، فمردّيناش.",
+      "past": "lowballed"
+    },
+    {
+      "w": "reasonable",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "REE-zun-uh-bul",
+      "ar": "معقول",
+      "ex": "I'm sure we could agree on a reasonable price.",
+      "ex_ar": "متأكد إننا نقدر نتفق على سعر معقول."
+    },
+    {
+      "w": "non-negotiable",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "nahn nuh-GOH-shuh-bul",
+      "ar": "غير قابل للتفاوض",
+      "ex": "Safety standards are non-negotiable.",
+      "ex_ar": "معايير الأمان مش قابلة للتفاوض."
+    },
+    {
+      "w": "subscription",
+      "cat": "life",
+      "pos": "noun",
+      "say": "sub-SKRIP-shun",
+      "ar": "اشتراك",
+      "ex": "I'd like to cancel my subscription, please.",
+      "ex_ar": "عايز ألغي اشتراكي لو سمحت."
+    },
+    {
+      "w": "auto-renewal",
+      "cat": "life",
+      "pos": "noun",
+      "say": "AW-toh ri-noo-ul",
+      "ar": "تجديد تلقائي",
+      "ex": "Would you mind turning off the auto-renewal?",
+      "ex_ar": "ممكن توقف التجديد التلقائي بعد إذنك؟"
+    },
+    {
+      "w": "hidden fees",
+      "cat": "life",
+      "pos": "noun",
+      "say": "HID-un feez",
+      "ar": "رسوم مستخبية",
+      "ex": "I was told there were no hidden fees.",
+      "ex_ar": "قالولي مفيش رسوم مستخبية."
+    },
+    {
+      "w": "opt out of",
+      "cat": "life",
+      "pos": "phrasal verb",
+      "say": "ahpt OWT uv",
+      "ar": "يلغي اشتراكه في",
+      "ex": "You may opt out of these messages at any time.",
+      "ex_ar": "تقدر تلغي الرسايل دي في أي وقت.",
+      "past": "opted out of"
+    },
+    {
+      "w": "fine print",
+      "cat": "life",
+      "pos": "noun",
+      "say": "fyn PRINT",
+      "ar": "التفاصيل المكتوبة بخط صغير",
+      "ex": "It was mentioned in the fine print.",
+      "ex_ar": "كانت مكتوبة بالخط الصغير."
+    }
+  ],
+  "quiz": [
+    [
+      "I don't need an exact number. Just give me a ______.",
+      "ballpark figure"
+    ],
+    [
+      "He offered me 2,000 for a car worth 9,000. He really ______ me.",
+      "lowballed"
+    ],
+    [
+      "The rule is ______. We can't change it for anyone.",
+      "non-negotiable"
+    ],
+    [
+      "The hotel looked cheap, but the ______ doubled the bill.",
+      "hidden fees"
+    ],
+    [
+      "Always read the ______ at the bottom of the contract.",
+      "fine print"
+    ]
+  ],
+  "sound": {
+    "title": "نغمة الأدب",
+    "text": "الطلب المؤدب صوته بيطلع وينزل بنعومة. لو على وتيرة واحدة بيبان أمر.",
+    "practice": "Would you mind...? · Could you possibly...? · I was wondering..."
+  },
+  "grammar": {
+    "title": "الطلب بأدب: 3 درجات",
+    "text": "كل ما الجملة تطول تبقى ألطف. وبعد Would you mind الفعل بـ ing.",
+    "examples": [
+      [
+        "direct",
+        "Send me the file."
+      ],
+      [
+        "polite",
+        "Could you send me the file?"
+      ],
+      [
+        "very polite",
+        "Would you mind sending me the file?"
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "طلب خصم بشكل راقي",
+    "lines": [
+      [
+        "Customer",
+        "Could you give me a ballpark figure for fifty seats?"
+      ],
+      [
+        "You",
+        "Somewhere around forty thousand a year."
+      ],
+      [
+        "Customer",
+        "I see. I was wondering if there's any wiggle room."
+      ],
+      [
+        "You",
+        "On the price, very little. On the terms, quite a lot."
+      ],
+      [
+        "Customer",
+        "Would you mind explaining that?"
+      ],
+      [
+        "You",
+        "If you paid yearly, I could add ten seats at no cost."
+      ],
+      [
+        "Customer",
+        "That sounds reasonable. And there are no hidden fees?"
+      ],
+      [
+        "You",
+        "None. Everything is on one page, and there's no fine print."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "Ask for five things politely: a discount, more time, a meeting, a document, and a correction.",
+    "ar": "كل طلب بطريقتين: Could you... و Would you mind...ing."
+  },
+  "review": [
+    {
+      "day": 66,
+      "words": [
+        "clause",
+        "binding",
+        "breach",
+        "draft",
+        "in writing",
+        "paperwork",
+        "renew",
+        "expire",
+        "residence permit",
+        "notarize"
+      ]
+    },
+    {
+      "day": 64,
+      "words": [
+        "leverage",
+        "counteroffer",
+        "concession",
+        "bottom line",
+        "hold firm",
+        "withdraw",
+        "deposit",
+        "transaction",
+        "account balance",
+        "overdraft"
+      ]
+    },
+    {
+      "day": 60,
+      "words": [
+        "appeal to",
+        "relate to",
+        "storytelling",
+        "social proof",
+        "authentic",
+        "burnout",
+        "cope with",
+        "anxious",
+        "mindful",
+        "unplug"
+      ]
+    }
+  ]
+}

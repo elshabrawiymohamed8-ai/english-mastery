@@ -1,0 +1,234 @@
+{
+  "day": 69,
+  "week": 10,
+  "date_ar": "الثلاثاء 2 مارس 2027",
+  "theme": "شراكات وموردين · التأمين",
+  "words": [
+    {
+      "w": "partnership",
+      "cat": "work",
+      "pos": "noun",
+      "say": "PART-ner-ship",
+      "ar": "شراكة",
+      "ex": "The partnership was announced in January.",
+      "ex_ar": "الشراكة اتعلنت في يناير."
+    },
+    {
+      "w": "exclusive",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "iks-KLOO-siv",
+      "ar": "حصري",
+      "ex": "We were offered exclusive rights in the region.",
+      "ex_ar": "اتعرضت علينا حقوق حصرية في المنطقة."
+    },
+    {
+      "w": "vendor",
+      "cat": "work",
+      "pos": "noun",
+      "say": "VEN-der",
+      "ar": "مورّد",
+      "ex": "Three vendors were invited to present.",
+      "ex_ar": "اتعزم تلات موردين يقدّموا عروضهم."
+    },
+    {
+      "w": "outsource",
+      "cat": "work",
+      "pos": "verb",
+      "say": "OWT-sorss",
+      "ar": "يسند شغل لشركة بره",
+      "ex": "Customer support has been outsourced.",
+      "ex_ar": "خدمة العملاء اتسندت لشركة بره.",
+      "past": "outsourced"
+    },
+    {
+      "w": "long-standing",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "lawng STAN-ding",
+      "ar": "قديم ومستمر",
+      "ex": "They are one of our long-standing clients.",
+      "ex_ar": "هم من عملاءنا القدام المستمرين."
+    },
+    {
+      "w": "file a claim",
+      "cat": "life",
+      "pos": "expression",
+      "say": "fyl uh KLAYM",
+      "ar": "يقدّم مطالبة للتأمين",
+      "ex": "I filed a claim the day after the accident.",
+      "ex_ar": "قدّمت مطالبة تاني يوم الحادثة.",
+      "past": "filed a claim"
+    },
+    {
+      "w": "coverage",
+      "cat": "life",
+      "pos": "noun",
+      "say": "KUV-er-ij",
+      "ar": "تغطية تأمينية",
+      "ex": "Dental coverage isn't included.",
+      "ex_ar": "تغطية الأسنان مش ضمن التأمين."
+    },
+    {
+      "w": "reimburse",
+      "cat": "life",
+      "pos": "verb",
+      "say": "ree-im-BERSS",
+      "ar": "يرد لك مصاريف دفعتها",
+      "ex": "You'll be reimbursed within ten days.",
+      "ex_ar": "هيترد لك المبلغ في خلال عشر أيام.",
+      "past": "reimbursed"
+    },
+    {
+      "w": "deductible",
+      "cat": "life",
+      "pos": "noun",
+      "say": "di-DUK-tuh-bul",
+      "ar": "المبلغ اللي بتتحمله قبل التأمين",
+      "ex": "The deductible is 500 riyals per visit.",
+      "ex_ar": "بتتحمل 500 ريال في كل زيارة."
+    },
+    {
+      "w": "policyholder",
+      "cat": "life",
+      "pos": "noun",
+      "say": "PAH-luh-see-hohl-der",
+      "ar": "صاحب وثيقة التأمين",
+      "ex": "Only the policyholder can change the address.",
+      "ex_ar": "صاحب الوثيقة بس اللي يقدر يغيّر العنوان."
+    }
+  ],
+  "quiz": [
+    [
+      "I paid for the taxi, and the company ______ me later.",
+      "reimbursed"
+    ],
+    [
+      "After the fire, they ______ with their insurance company.",
+      "filed a claim"
+    ],
+    [
+      "The company ______ its cleaning to a small local firm.",
+      "outsourced"
+    ],
+    [
+      "This interview is ______. You won't see it on any other channel.",
+      "exclusive"
+    ],
+    [
+      "Does your insurance ______ include eye tests?",
+      "coverage"
+    ]
+  ],
+  "sound": {
+    "title": "الضغط في ship و age",
+    "text": "partnership و coverage: الضغط على أول مقطع، والآخر ضعيف (ij).",
+    "practice": "COVerage · PARTnership · LEVerage · MORTgage · LUGgage"
+  },
+  "grammar": {
+    "title": "have something done",
+    "text": "لما حد تاني يعمل الحاجة لك: have + الحاجة + تصريف تالت.",
+    "examples": [
+      [
+        "A mechanic fixed it.",
+        "I had my car fixed."
+      ],
+      [
+        "They'll install it.",
+        "We'll have it installed."
+      ],
+      [
+        "Someone checks it.",
+        "We have it checked yearly."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "نقاش شراكة",
+    "lines": [
+      [
+        "Client",
+        "We've had the same vendor for nine years. Why change?"
+      ],
+      [
+        "You",
+        "Maybe you shouldn't. Long-standing partnerships are valuable."
+      ],
+      [
+        "Client",
+        "That's not what I expected to hear!"
+      ],
+      [
+        "You",
+        "Let me ask, though: what do you have done by them, and what do you do yourself?"
+      ],
+      [
+        "Client",
+        "They supply. We have the repairs done by someone else."
+      ],
+      [
+        "You",
+        "What if both were covered by one contract?"
+      ],
+      [
+        "Client",
+        "Would it have to be exclusive?"
+      ],
+      [
+        "You",
+        "No. Start with repairs only, and keep your vendor."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "What do you do yourself, and what do you have done by others? Talk about home, car and work.",
+    "ar": "استخدم have + حاجة + تصريف تالت 5 مرات."
+  },
+  "review": [
+    {
+      "day": 68,
+      "words": [
+        "stall",
+        "bluff",
+        "ultimatum",
+        "tactic",
+        "on the table",
+        "fraud",
+        "scam",
+        "identity theft",
+        "suspicious",
+        "verify"
+      ]
+    },
+    {
+      "day": 66,
+      "words": [
+        "clause",
+        "binding",
+        "breach",
+        "draft",
+        "in writing",
+        "paperwork",
+        "renew",
+        "expire",
+        "residence permit",
+        "notarize"
+      ]
+    },
+    {
+      "day": 62,
+      "words": [
+        "tackle",
+        "turn around",
+        "common ground",
+        "on the fence",
+        "tip the scales",
+        "insomnia",
+        "sleep-deprived",
+        "snore",
+        "restless",
+        "refreshed"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "day": 41,
+  "week": 6,
+  "date_ar": "الثلاثاء 2 فبراير 2027",
+  "theme": "قياس الأداء · رحلة بالعربية",
+  "words": [
+    {
+      "w": "monitor",
+      "cat": "work",
+      "pos": "verb",
+      "say": "MAH-nuh-ter",
+      "ar": "يراقب / يتابع",
+      "ex": "We monitored the results every week.",
+      "ex_ar": "تابعنا النتايج كل أسبوع.",
+      "past": "monitored"
+    },
+    {
+      "w": "track record",
+      "cat": "work",
+      "pos": "noun",
+      "say": "TRAK rek-erd",
+      "ar": "سجل النجاحات السابقة",
+      "ex": "He has an excellent track record in sales.",
+      "ex_ar": "عنده سجل ممتاز في المبيعات."
+    },
+    {
+      "w": "benchmark",
+      "cat": "work",
+      "pos": "noun",
+      "say": "BENCH-mark",
+      "ar": "معيار للمقارنة",
+      "ex": "Last year's result is our benchmark.",
+      "ex_ar": "نتيجة السنة اللي فاتت هي المعيار بتاعنا."
+    },
+    {
+      "w": "evaluate",
+      "cat": "work",
+      "pos": "verb",
+      "say": "i-VAL-yoo-ayt",
+      "ar": "يقيّم",
+      "ex": "They evaluated three suppliers.",
+      "ex_ar": "قيّموا تلات موردين.",
+      "past": "evaluated"
+    },
+    {
+      "w": "insight",
+      "cat": "work",
+      "pos": "noun",
+      "say": "IN-syt",
+      "ar": "فهم عميق مفيد",
+      "ex": "The data gave us a useful insight.",
+      "ex_ar": "البيانات ادّتنا فهم مفيد."
+    },
+    {
+      "w": "set off",
+      "cat": "life",
+      "pos": "phrasal verb",
+      "say": "set OFF",
+      "ar": "يبدأ الرحلة",
+      "ex": "We're setting off at sunrise.",
+      "ex_ar": "هنبدأ الرحلة مع الشروق.",
+      "past": "set off"
+    },
+    {
+      "w": "get away",
+      "cat": "life",
+      "pos": "phrasal verb",
+      "say": "get uh-WAY",
+      "ar": "يسافر ويغيّر جو",
+      "ex": "I need to get away for a few days.",
+      "ex_ar": "محتاج أغيّر جو كام يوم.",
+      "past": "got away"
+    },
+    {
+      "w": "road trip",
+      "cat": "life",
+      "pos": "noun",
+      "say": "ROHD trip",
+      "ar": "رحلة بالعربية",
+      "ex": "The road trip to Abha will take ten hours.",
+      "ex_ar": "رحلة أبها بالعربية هتاخد عشر ساعات."
+    },
+    {
+      "w": "rest area",
+      "cat": "life",
+      "pos": "noun",
+      "say": "REST air-ee-uh",
+      "ar": "استراحة على الطريق",
+      "ex": "We'll stop at the next rest area.",
+      "ex_ar": "هنقف في الاستراحة الجاية."
+    },
+    {
+      "w": "carpool",
+      "cat": "life",
+      "pos": "verb",
+      "say": "KAR-pool",
+      "ar": "يتشارك عربية مع ناس",
+      "ex": "We carpooled to save gas.",
+      "ex_ar": "ركبنا مع بعض في عربية واحدة عشان نوفر بنزين.",
+      "past": "carpooled"
+    }
+  ],
+  "quiz": [
+    [
+      "Three of us work in the same building, so we ______ every morning.",
+      "carpool"
+    ],
+    [
+      "Judges will ______ each project and give it a score.",
+      "evaluate"
+    ],
+    [
+      "I'm tired of driving. Let's stop at a ______.",
+      "rest area"
+    ],
+    [
+      "We ______ at five in the morning and arrived before lunch.",
+      "set off"
+    ],
+    [
+      "He sold for ten years and never missed a target. What a ______!",
+      "track record"
+    ]
+  ],
+  "sound": {
+    "title": "كلمة اسم وفعل",
+    "text": "RECord اسم، و reCORD فعل. الضغط هو اللي بيفرّق.",
+    "practice": "REcord / reCORD · INcrease / inCREASE · PREsent / preSENT"
+  },
+  "grammar": {
+    "title": "when / after / before للمستقبل",
+    "text": "بعدهم مضارع بسيط، مش will. و will في الجزء التاني.",
+    "examples": [
+      [
+        "I arrive. I call.",
+        "I'll call when I arrive."
+      ],
+      [
+        "We finish. We eat.",
+        "We'll eat after we finish."
+      ],
+      [
+        "You go. Check it.",
+        "Check it before you go."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "تقييم مورّد",
+    "lines": [
+      [
+        "You",
+        "Before we sign, we should evaluate two more suppliers."
+      ],
+      [
+        "Manager",
+        "What about this one? Their track record is good."
+      ],
+      [
+        "You",
+        "True, but their prices are above our benchmark."
+      ],
+      [
+        "Manager",
+        "What did the customer data tell you?"
+      ],
+      [
+        "You",
+        "One insight: clients care more about speed than price."
+      ],
+      [
+        "Manager",
+        "Interesting. Let's monitor delivery times for a month."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "Plan a road trip with a friend. When will you set off? What will you do when you arrive?",
+    "ar": "استخدم when و after و before مع المستقبل."
+  },
+  "review": [
+    {
+      "day": 40,
+      "words": [
+        "motivated",
+        "ambitious",
+        "determined",
+        "setback",
+        "overcome",
+        "pack light",
+        "luggage allowance",
+        "lost and found",
+        "travel insurance",
+        "unpack"
+      ]
+    },
+    {
+      "day": 38,
+      "words": [
+        "pipeline",
+        "lead",
+        "conversion rate",
+        "outreach",
+        "referral",
+        "customs",
+        "declare",
+        "currency exchange",
+        "connecting flight",
+        "jet lag"
+      ]
+    },
+    {
+      "day": 34,
+      "words": [
+        "consensus",
+        "majority",
+        "approve",
+        "reject",
+        "compromise",
+        "count on",
+        "let down",
+        "keep a promise",
+        "gossip",
+        "open up"
+      ]
+    }
+  ]
+}

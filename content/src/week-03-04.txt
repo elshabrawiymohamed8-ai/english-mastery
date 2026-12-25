@@ -1,0 +1,347 @@
+# 15 | Bargaining · Eating Out
+bargain|A B2|to discuss a price to make it lower; a good price|They bargained for an hour over the installation fee.|bargain over the price; bargain with a seller|haggle|-|bargain the price with him > bargain with him over the price|As a noun, a bargain is something bought cheaply.
+charge|A B1|to ask for a price for something|We don't charge for the first site visit.|charge a fee; free of charge; extra charge|bill|-|They charged from me 50 > They charged me 50|You also charge a battery.
+overpriced|A B2|costing more than it should|The hotel said our maintenance plan was overpriced.|an overpriced product; slightly overpriced|too expensive|reasonably priced|over price > overpriced|A strong word. Buyers use it to push the price down.
+in bulk|A B2|in large quantities|Installers buy connectors in bulk.|buy in bulk; order in bulk|in large quantities|individually|buy by bulk > buy in bulk|"Bulk discount" is the discount for large orders.
+cost-effective|A B2|giving good results for the money spent|Fiber is more cost-effective over long distances.|a cost-effective solution; highly cost-effective|economical|wasteful|a cost-effect way > a cost-effective way|More professional than cheap.
+crave|B B2|to want something very strongly|-|crave sugar; crave attention|long for|dislike|I crave for chocolate > I crave chocolate|The noun is craving: "I had a craving for sushi."
+leftovers|B B1|food that was not eaten and can be eaten later|-|eat leftovers; heat up leftovers|remains|-|a leftover (for all the food) > leftovers|Usually plural. The adjective is leftover: "leftover rice".
+takeout|B B1|food you buy in a restaurant and eat elsewhere|We ordered takeout for the team working late.|order takeout; get takeout|takeaway|home cooking|take away food out > takeout|British English says takeaway.
+starving|B B1|very hungry|-|absolutely starving|very hungry|full|very starving > absolutely starving|Informal exaggeration. In the news, it has its real, serious meaning.
+eat out|B B1|to eat in a restaurant, not at home|We ate out with the supplier's team on the last evening.|eat out regularly|dine out|eat in|eat outside (in a restaurant) > eat out|"Eat outside" means in the open air.
+R|How to Answer "It's Too Expensive"|Sales advice
+~"You're overpriced." Every salesperson hears this sentence. Many of them panic and offer a discount immediately. That teaches the client one thing: bargaining works.
+~Try asking a question first. "Compared to what?" is a good one. Sometimes the client is comparing your full service with a product in a box. He may not know that the other company charges extra for delivery, setup and training.
+~Next, talk about the total cost, not the price. A cheaper camera that breaks down twice is not cost-effective. Show the numbers over three years.
+~If you still need to reduce the price, get something in return. "If you buy in bulk, I can do 7%." "If you pay upfront, I can include the cables." Now it isn't a gift. It is a deal, and both sides respect it.
+?What is the danger of giving a discount immediately?|The client learns to push for more|The client leaves|The company loses its products
+?Why does the writer suggest asking "Compared to what?"|To check whether the comparison is fair|To make the client angry|To change the subject
+?What should you do when you reduce the price?|Ask for something in exchange|Apologize|Say it is a gift
+L|A Client Who Bargains
+?What did the client get free last time?|Delivery|Training|Installation
+?What is the condition for the same price?|Buying a large quantity|Paying in cash|Signing today
+E|How much did you pay last time? = دفعت كام المرة اللي فاتت؟; I can give you the same deal = أقدر أعملك نفس العرض; cost-effective for both of us = أوفر لينا إحنا الاتنين
+W|A client says your price is too high. Reply politely and offer one deal with a condition.|Dear Mr. Fahad, // Thank you for your honest feedback. Our price includes delivery, setup and one year of support, so it may look higher than others. However, if you buy in bulk, 30 units or more, we can offer 7% off. I believe this is the most cost-effective option for you. // Regards, Omar
+# 16 | Business Numbers · Cooking
+profit margin|A B2|the difference between cost and selling price, as a percentage|Our profit margin on cables is only 8%.|a healthy profit margin; a low profit margin|markup|-|a margin of profit 8% > a profit margin of 8%|Margin is a percentage of the price. Markup is a percentage of the cost.
+revenue|A B2|the money a company receives from sales|Service contracts bring in a third of our revenue.|annual revenue; generate revenue|income|expenses|Our revenue is 10% after costs (profit) > Our profit is 10%|Revenue is before costs. Profit is after costs.
+expense|A B1|money that you spend on something|Travel is our second biggest expense.|cut expenses; travel expenses|cost|income|expences > expenses|The adjective is expensive.
+break even|A B2|to make no profit and no loss|The new branch broke even after eight months.|break even in the first year|cover costs|make a loss|We broke evenly > We broke even|"The break-even point" is a useful noun.
+invest|A B1|to put money or time into something to get a result|They invested in a central monitoring room.|invest in training; invest time|put money into|withdraw|invest on > invest in|You can invest time and energy too.
+ingredient|B B1|one of the foods used to make a dish|-|fresh ingredients; the main ingredient|component|-|the ingredients for this dish are consist of > the ingredients of this dish are|"Trust is the key ingredient in sales" is a natural image.
+recipe|B B1|instructions for cooking something|-|follow a recipe; a family recipe|instructions|-|receipt of cake > recipe for a cake|Receipt is the paper from a shop. Recipe is for food.
+chop|B B1|to cut into small pieces with a knife|-|chop onions; finely chopped|cut|-|chop the bread > slice the bread|Slice means thin flat pieces. Chop means small pieces.
+stir|B B1|to mix a liquid with a spoon|-|stir the soup; keep stirring|mix|-|steer the coffee > stir the coffee|"Stir up trouble" means to cause problems.
+seasoning|B B2|salt, spices or herbs that give taste|-|add seasoning; check the seasoning|spices|-|season (salt) > seasoning|"Seasoned" also means experienced: "a seasoned engineer".
+R|Busy, but Not Rich|Business story
+~Tamer opened a small shop for network equipment in 2021. In the first year, his revenue was 900,000 riyals. His friends congratulated him. But in December, he looked at his bank account and felt sick. There was almost nothing in it.
+~He sat down with an accountant, who put the numbers on one page. The goods had cost 780,000. Rent, salaries and other expenses were 115,000. The profit was 5,000 riyals. After a full year of work, Tamer had only just broken even.
+~"Your problem isn't sales," the accountant said. "It's your profit margin."
+~Tamer changed two things. He stopped selling the cheapest routers, because he earned nothing on them, and he invested in a technician who could install and configure systems. The next year, his revenue was lower, but his profit was twenty times higher.
+?What did Tamer discover in December?|He had made almost no profit|He had lost his customers|He had forgotten to pay rent
+?What was the real problem according to the accountant?|He earned too little on each sale|He didn't sell enough|His rent was too high
+?What happened in the second year?|He sold less but earned much more|He sold more routers|He closed the shop
+L|The Monthly Results
+?What was good last month?|Revenue increased|The profit margin increased|Expenses decreased
+?What reduced the profit?|Discounts and delivery costs|New staff|A lost client
+E|how did we do last month? = عملنا إيه الشهر اللي فات؟; The delivery expense went up = تكلفة التوصيل زادت; We almost broke even = يا دوب غطينا التكلفة
+W|Write a short summary of a good or bad month at work. Use revenue, expense and profit margin.|Last month our revenue went up by 12%, but our profit margin fell from 18% to 14%. There were two reasons. We gave large discounts to close deals before the end of the month, and our delivery expenses increased. This month we plan to offer fewer discounts and send orders together.
+# 17 | A Popular Product · At a Restaurant
+sell out|A B1|to sell all of something, so none is left|The four-camera kit sold out in ten days.|sell out quickly; tickets sold out|run out|be in stock|The product is selling out from us > We've sold out of the product|"Sorry, we're sold out" is the phrase in shops.
+best-seller|A B1|a product that sells more than others|This router has been our best-seller since May.|a top best-seller; become a best-seller|top seller|slow seller|the most seller > the best-seller|Used for books and products.
+stock up on|A B2|to buy a lot of something to use later|We stocked up on hard disks before the price increase.|stock up on supplies|build up stock|run low on|stock up with from > stock up on|Usually before a busy season or a price change.
+launch|A B1|to start selling a new product|The manufacturer will launch the new series in Dubai.|launch a product; a product launch|introduce|discontinue|lunch the product > launch the product|Lunch is food. Launch rhymes with "paunch": the vowel is different.
+demand|A B1|how much people want something|Demand for solar cameras is growing fast.|high demand; meet demand; in demand|need|supply|demand on cameras > demand for cameras|Supply and demand always go together.
+portion|B B1|the amount of food for one person|-|a large portion; a small portion|serving|-|a big potion > a big portion|Also a part: "a large portion of the budget".
+refill|B B1|to fill something again|-|a free refill; refill a glass|top up|empty|Can I refill again? > Can I have a refill?|Also a noun: "Would you like a refill?"
+split the bill|B B1|to divide the cost of a meal between people|-|split the bill equally|share the cost|pay for everyone|divide the ticket > split the bill|To pay for someone, say "It's on me."
+tip|B B1|extra money for good service; a useful piece of advice|Here's a tip: call the buyer on Sunday morning.|leave a tip; a useful tip|gratuity; advice|-|give a baksheesh > leave a tip|Two common meanings: money and advice.
+make a reservation|B B1|to arrange to have a table or room kept for you|I made a reservation for six people near the client's office.|make a reservation for two; cancel a reservation|book a table|-|make a reservation to 8 o'clock > make a reservation for 8 o'clock|British English often says "book a table".
+R|Too Much of a Good Thing|Business article
+~When a new product is popular, the first feeling is joy. The second is often panic.
+~A distributor in Cairo launched a small video doorbell last spring. The company had stocked up on 500 units, which looked like plenty. They sold out in nine days. Demand kept growing, but the next shipment needed seven weeks. Customers called every hour. Some of them bought a different brand.
+~The sales manager learned three lessons. First, count requests, not only sales. If fifty people ask for a product before it arrives, that is information. Second, talk to the supplier early and ask how fast they can send more. Third, be honest. "We've sold out, but you can reserve one for 15 May" is better than "Maybe next week".
+~The doorbell is still their best-seller. But now they place the second order before the first one arrives.
+?How long did 500 units last?|Nine days|Seven weeks|Fifty days
+?What does "count requests, not only sales" mean?|Notice interest before people buy|Only sell to people who ask|Count your stock every day
+?What does the company do differently now?|It orders more before the first shipment arrives|It sells fewer brands|It asks customers to pay in advance
+L|Celebrating at a Restaurant
+?What does the friend say about the food?|There is too much of it|It is cold|It is expensive
+?Why does the speaker want to pay for both?|To celebrate a successful launch|Because the friend forgot his money|It is the friend's birthday
+E|Let's split the bill = نقسم الحساب; No way = مستحيل؛ مش هيحصل; Me neither = ولا أنا
+W|A product is out of stock. Write a message to a client: explain, give a date and offer an alternative.|Hello Ms. Rasha, // The video doorbell you asked about has sold out because demand was very high. The next shipment arrives on 15 May, and I can reserve two units for you. If you need them earlier, we have a similar model in stock at the same price. Which option do you prefer? // Tarek
+# 18 | Competition · Describing Food
+competitor|A B1|a company or person you compete with|Our main competitor opened an office in Khobar.|a main competitor; stay ahead of competitors|rival|partner|a competitive opened > a competitor opened|Never insult a competitor in front of a client.
+match a price|A B2|to offer the same price as someone else|We can match their price if the specifications are the same.|match a competitor's price|equal|-|match with their price > match their price|"We'll match any price" is a common shop promise.
+undercut|A B2|to sell more cheaply than someone else|They undercut us by 15% to win the tender.|undercut a competitor; undercut prices|charge less than|-|undercutted > undercut|The past form does not change: undercut, undercut.
+stand out|A B1|to be easy to notice because of being different or better|Our after-sales service makes us stand out.|stand out from the crowd; stand out from competitors|be noticeable|blend in|stand out of the others > stand out from the others|Use FROM: "stand out from the crowd".
+market share|A B2|the percentage of total sales that one company has|They have a 30% market share in access control.|gain market share; lose market share|-|-|our share of market is > our market share is|Often used with increase, gain, lose and hold.
+bland|B B2|without much taste|His presentation was a bit bland. It needed a story.|bland food; a bit bland|tasteless|spicy|blank food > bland food|Also for boring colours, speeches and designs.
+savory|B B2|salty or spicy, not sweet|-|savory snacks; a savory dish|salty|sweet|a salty dish (meaning not sweet) > a savory dish|Salty often means too much salt. British spelling: savoury.
+crispy|B B1|hard, dry and pleasant to bite|-|crispy bread; golden and crispy|crunchy|soggy|crisby > crispy|Crisp also means clear: "a crisp image".
+tender|B B1|soft and easy to cut; a formal offer for a contract|We submitted a tender for the airport project.|tender meat; submit a tender|soft; bid|tough|make a tender to the project > submit a tender for the project|In your work, the second meaning is the important one.
+rotten|B B1|old and bad (food)|-|rotten fruit; smell rotten|spoiled|fresh|the milk is rotten > the milk has gone sour|Use rotten for fruit, eggs, meat and wood.
+R|Losing on Price, Winning on Trust|Sales story
+~In April, a competitor undercut us by 18% on a school project. My manager asked if we could match the price. I looked at the numbers. We couldn't, not without losing money.
+~So I asked the school for ten minutes. I didn't say anything bad about the other company. I only asked the principal, "What happens if a camera stops working during exams?" He didn't know. I showed him our record: 94% of problems solved on the same day, and three schools he could call.
+~He thanked me, but he chose the cheaper offer. I was disappointed.
+~In September, my phone rang. It was the principal. The other company had taken nine days to repair one recorder. "We'd like to talk again," he said.
+~You can't always win on price. But if you stand out for something that matters, clients remember you.
+?Why didn't the company match the price?|They would lose money|The manager refused to discuss it|The school didn't ask
+?How did the salesperson talk about the competitor?|They avoided criticizing them|They said the products were bad|They showed their mistakes
+?Why did the principal call in September?|The cheaper company's service was slow|The price had gone up|The school needed more cameras
+L|A Competitor Cuts the Price
+?How did the company respond to the competitor?|It offered a year of free support|It reduced its price by 10%|It did nothing
+?What was the result?|One customer returned|They lost more customers|Both customers returned
+E|Our competitor undercut us = المنافس نزل عن سعرنا; stand out = نتميز; And did it work? = وجابت نتيجة؟
+W|Explain how your company stands out from its competitors. Don't criticize anyone. Write 60 to 80 words.|Many companies sell cameras, so we have to stand out in other ways. We answer support calls within thirty minutes, and we keep spare parts for every system we install. Some competitors may undercut our prices, but our clients know that a cheap system is expensive when it stops working. That is why our market share has grown every year.
+# 19 | Increasing the Sale · Healthy Eating
+upgrade|D B1|to improve something or get a better version|We upgraded the network from copper to fiber.|upgrade a system; upgrade to the latest version|improve|downgrade|upgrade for the new version > upgrade to the new version|Also a noun: "a free upgrade".
+add-on|A B2|an extra product or service added to the main one|Remote monitoring is a popular add-on.|an optional add-on; sell add-ons|extra|-|an adding > an add-on|Offer add-ons after the client agrees to the main product.
+bundle|A B2|a group of products sold together for one price|The bundle includes four cameras, a recorder and a disk.|a starter bundle; buy as a bundle|package|-|boundle > bundle|Also a verb: "We bundle the software with the recorder."
+throw in|A B2|to add something free to a deal|We'll throw in a year of cloud storage.|throw in for free|include free|-|throw in it for free > throw it in for free|Informal, and perfect at the end of a negotiation.
+free trial|A B1|a period when you can test a product without paying|Start with a 30-day free trial of the software.|a free trial; sign up for a free trial|test period|-|a free try > a free trial|Trial is a noun. Try is a verb.
+cut down on|B B1|to do or use less of something|The new system cut down on false alarms.|cut down on sugar; cut down on costs|reduce|increase|cut down from sugar > cut down on sugar|Cut down on = less. Cut out = stop completely.
+dehydrated|B B2|not having enough water in your body|-|feel dehydrated; become dehydrated|thirsty|hydrated|I am dehydration > I am dehydrated|Important for technicians who work outside in summer.
+nutritious|B B2|containing things your body needs|-|a nutritious meal; highly nutritious|healthy|-|nutrious > nutritious|Nutritious describes food. Healthy describes food and people.
+allergic|B B1|having a bad physical reaction to something|-|allergic to nuts; an allergic reaction|sensitive|-|allergic from dust > allergic to dust|As a joke: "I'm allergic to Monday meetings."
+go bad|B B1|to become unsafe to eat|-|the milk went bad|spoil|stay fresh|the food became bad > the food went bad|Also for relationships: "The partnership went bad."
+R|The Right Time to Offer More|Sales article
+~A man buys a new phone. The seller says, "Would you like a case for 40 riyals?" He says yes. Later, he drops the phone, and the case saves it. Was that seller pushy? No. He was helpful.
+~An add-on is good when it solves a problem that the customer will really have. It is bad when it only helps the seller reach a target. Customers feel the difference quickly.
+~Timing matters too. If you talk about extras before the client has chosen the main product, he feels confused. Wait until he says yes, and then offer one thing, not five. A bundle can make the choice easier: "Most hotels take this package. It includes the disk and one year of support."
+~A free trial is another honest way. Let the client use the better version for a month. If it helps, he will ask to upgrade. If it doesn't, you have lost nothing and he trusts you more.
+?When is an add-on a good idea?|When it prevents a real problem|When the seller needs money|When the customer is confused
+?When should you offer extras?|After the client chooses the main product|At the start of the conversation|Before showing the price
+?Why does the writer like free trials?|They let the product prove its value|They are cheap|They force the client to buy
+L|A Little Extra, Without Pressure
+?Why did the client in the example upgrade?|The basic plan was too limited|The price went down|Her trial was cancelled
+?What was included for free?|Training|Delivery|Reports
+E|What did you use the most? = إيه أكتر حاجة استخدمتها؟; the basic plan was limited = الباقة الأساسية كانت محدودة; I threw in the training = ضفت التدريب هدية
+W|Write a message to a client who finished a free trial. Ask one question and suggest an upgrade.|Hello Ms. Amal, // Your free trial finished yesterday. I noticed that your team used the reports every day. Did they save you time? If so, I suggest the Plus bundle, because it includes unlimited reports. If you upgrade this week, I can throw in two hours of training. // Best, Ziad
+# 20 | Targets and Commission · At the Supermarket
+target|A B1|a result that you are trying to reach|Our target this quarter is 1.2 million riyals.|hit a target; miss a target; set a target|goal|-|achieve to the target > achieve the target|You hit, meet, miss or exceed a target.
+commission|A B2|money you earn for each sale you make|She earns 3% commission on every project.|earn commission; a 5% commission|percentage|fixed salary|a commission from 5% > a 5% commission|"To commission a system" has a second meaning: test it and put it into service.
+bonus|A B1|extra money as a reward|The team received a bonus after the airport project.|an annual bonus; a performance bonus|reward|penalty|I took a bonus > I got a bonus|The plural is bonuses.
+quota|A B2|an amount that someone must sell or do|Each salesperson has a quota of eight new accounts.|meet your quota; exceed the quota|required amount|-|my quote is 8 sales > my quota is 8 sales|A quote is a price. A quota is a required number.
+fall short|A B2|to not reach an amount or standard|We fell short of our target by 4%.|fall short of a target; fall short of expectations|miss|exceed|fall short from the target > fall short of the target|A softer way to say "we failed".
+groceries|B B1|food and other things you buy at a supermarket|-|buy groceries; a bag of groceries|food shopping|-|I bought a grocery > I bought groceries|Grocery (singular) is used in "grocery store".
+aisle|B B1|a long space between rows of shelves or seats|We need one camera for each aisle in the supermarket.|the next aisle; an aisle seat|passage|-|pronounced "ay-zel" > pronounced "I'll"|The S is silent: it sounds like "I'll".
+expiration date|B B1|the date after which something should not be used|Check the expiration date of the software license.|check the expiration date; past its expiration date|expiry date|-|the end date of milk > the expiration date of the milk|British English says "expiry date".
+on sale|B B1|available at a lower price; available to buy|The old model is on sale until the end of the month.|go on sale; buy on sale|discounted|full price|in sale > on sale|"For sale" only means that someone is selling it.
+checkout|B B1|the place where you pay in a shop|Most thefts happen near the checkout.|at the checkout; the checkout process|cash desk|-|I check out in the checkout > I pay at the checkout|The verb is two words: check out.
+R|A Salary or a Commission?|Discussion
+~Two friends work in sales. Nadia has a fixed salary and a small annual bonus. Hatem has a low salary and a high commission. In a good month, Hatem earns twice as much as Nadia. In a bad one, he worries about the rent.
+~"I sleep well," says Nadia. "When a client isn't ready, I tell them to wait. I don't need to push."
+~"I'm motivated every morning," says Hatem. "When I hit my target, I feel it in my pocket." He admits that there is a dark side. Last December he fell short of his quota by one sale, and he pressured a client to sign. The client cancelled in January.
+~Some companies now mix the two systems. They pay a fair salary, and they give commission only when the client is still happy after six months. It isn't perfect, but it rewards the right kind of sale.
+?What is the disadvantage of Hatem's system?|His income is not stable|He works longer hours|He can't choose his clients
+?What happened after Hatem pressured a client?|The deal was cancelled|He got a promotion|The client complained to Nadia
+?What does the mixed system reward?|Clients who stay satisfied|The highest number of calls|The fastest sales
+L|The End of the Month
+?Did the speaker reach the target?|No, they missed it by one sale|Yes, easily|No, they missed it by three sales
+?What was different this month?|They called each client twice and kept notes|They offered a discount|They worked at weekends
+E|Did you hit your target? = حققت التارجت؟; I fell short by one sale = نقصني بيعة واحدة; I kept notes = كنت بكتب ملاحظات
+W|Did you hit your last target? Explain what happened and what you will do next time.|Last quarter my target was fifteen new accounts, and I fell short by two. I started well, but I spent too much time on one large client who never signed. I still earned some commission, but I didn't get the bonus. Next time I will divide my week better and follow up with small clients too.
+# 21 | Winning the Client · A Dinner at Home
+win over|A B2|to get someone's support or trust|The live demo won over the IT manager.|win over a client; win someone over|persuade|lose|win over on him > win him over|Often used when the person was against you at first.
+hesitate|A B1|to stop for a moment before acting because you are not sure|Don't hesitate to call me if you have questions.|hesitate to ask; hesitate before|pause|act quickly|I hesitate in buying > I hesitate to buy|"Please don't hesitate to contact me" is a classic email ending.
+make an offer|A B1|to say how much you will pay or what you will give|The buyer made an offer of 85,000.|make an offer; make someone an offer|propose|withdraw an offer|do an offer > make an offer|You make, accept, refuse or withdraw an offer.
+walk away|A B2|to leave a negotiation or situation|If the margin is below 10%, we walk away.|walk away from a deal|leave|stay|walk away of the deal > walk away from the deal|Know your walk-away point before you negotiate.
+mutual|A B2|felt or shared by two people or groups|We built the partnership on mutual respect.|mutual respect; mutual benefit; a mutual friend|shared|one-sided|mutual between both of us > mutual|"The feeling is mutual" means "I feel the same."
+host|B B1|to invite people and take care of them|We're hosting a training day for installers.|host an event; host a dinner|entertain|-|host for guests > host guests|In IT, a host is a computer that provides services.
+feast|B B2|a large, special meal|-|a wedding feast; prepare a feast|banquet|-|a fist for guests > a feast for guests|As a verb: "We feasted on grilled fish."
+treat|B B1|to pay for something nice for someone|Let me treat you to coffee after the meeting.|treat someone to dinner; a special treat|pay for|-|treat you a lunch > treat you to lunch|"My treat" means "I'm paying."
+bring along|B B1|to take someone or something with you|Bring along a sample of the cable.|bring along a friend|take with you|leave behind|bring along with you a friend > bring along a friend|Informal and friendly.
+homemade|B B1|made at home, not in a shop|-|homemade bread; homemade food|handmade|factory-made|made home food > homemade food|One word, no space.
+R|Dinner Before Business|Assessment article
+~When Mark, a British sales director, came to Riyadh for the first time, he had a plan: three days, six meetings, two signed contracts. On the first evening, a possible partner, Abu Khalid, invited him to dinner. Mark hesitated. He wanted to prepare his slides.
+~He went anyway. Abu Khalid hosted eleven people. There was a feast of rice, lamb and homemade bread. They talked about football, children and the desert. Nobody mentioned contracts, and Mark went back to his hotel at midnight, confused.
+~On the second day he tried to talk about prices. Abu Khalid smiled and changed the subject. On the third day, at the airport, he called. "Come back next month," he said, "and bring along your engineer. We'll talk about the project."
+~Mark returned, and they signed within a week. "I thought the dinner was a break from the negotiation," he says now. "It was the negotiation. He wanted to know if there could be mutual trust."
+?Why did Mark hesitate about the dinner?|He wanted to work on his presentation|He didn't like the food|He didn't know the address
+?What did people discuss at the dinner?|Personal topics|Contract details|Prices
+?What happened on the third day?|Abu Khalid invited him to return|They signed the contract|Mark walked away from the deal
+?What did Mark finally understand?|The dinner was a way to build trust|He should have refused the invitation|Slides are more important than people
+L|A Deal That Was Nearly Lost
+?Why did the client hesitate?|Because of the price|Because of the delivery|Because of a competitor
+?How did the speaker win him over?|By listening more than talking|By giving a big discount|By sending a brochure
+?What happened at the end?|They agreed on a price in the middle|The client walked away|The manager changed the offer
+E|I heard the client almost walked away = سمعت إن العميل كان هيمشي; I treated him to lunch = عزمته على الغدا; we met in the middle = وصلنا لحل وسط
+W|Tell the story of a deal you won, in 80 to 100 words. Use the past tense.|Last winter I met the owner of a small hotel chain. He liked our system, but he hesitated because of the price, and he almost walked away. I didn't push him. I invited him to see another hotel that used our cameras, and I let the manager there answer his questions. That visit won him over. He made an offer, I asked for a longer contract, and we agreed. We now have mutual trust, and he has introduced me to two new clients.
+# 22 | Product Faults · Inside a Flat
+malfunction|D B2|when a machine does not work correctly|A sensor malfunction caused forty false alarms.|a system malfunction; a sensor malfunction|fault|-|The device is malfunction > The device is malfunctioning|Formal and technical. In conversation: "It isn't working properly."
+troubleshoot|D B2|to look for the cause of a technical problem and fix it|Our engineer can troubleshoot the network remotely.|troubleshoot a problem; troubleshoot a network|diagnose|-|troubleshooted > troubleshot|The noun is troubleshooting: "a troubleshooting guide".
+technician|D B1|a person who works with machines or technical equipment|Two technicians will install the cameras on Monday.|a qualified technician; send a technician|-|-|a technical will come > a technician will come|Technical is an adjective. Technician is the person.
+spare part|D B1|a part you use to replace a broken one|We keep spare parts for all our gate barriers.|order spare parts; genuine spare parts|replacement part|-|spare pieces > spare parts|Clients love hearing "We have it in stock."
+warranty|A B1|a written promise to repair or replace a product|The recorder has a three-year warranty.|under warranty; a two-year warranty|guarantee|-|in warranty > under warranty|"Out of warranty" is the opposite.
+renovate|B B2|to repair and improve an old building|The hotel is being renovated, so we can hide the cables.|renovate a house; newly renovated|restore|-|renew the house > renovate the house|Renew is for contracts and licenses.
+spacious|B B1|large, with plenty of room|The server room is spacious and well cooled.|a spacious flat; bright and spacious|roomy|cramped|a wide flat > a spacious flat|Wide is only about distance from side to side.
+cramped|B B2|not having enough space|The technicians worked in a cramped cabinet.|a cramped office; feel cramped|tight|spacious|a tight room for people > a cramped room|Cramp (noun) is a sudden muscle pain.
+ceiling|B B1|the top inside surface of a room|We mounted the dome camera on the ceiling.|a high ceiling; a false ceiling; ceiling-mounted|-|floor|the roof of my room > the ceiling of my room|The roof is outside. The ceiling is inside.
+basement|B B1|the part of a building below the ground|There is no mobile signal in the basement.|a basement car park; in the basement|lower floor|attic|under-ground floor > basement|Weak signal in basements is a common sales opportunity.
+R|Before You Call the Technician|User guide
+~Your camera has stopped working. Don't panic. About half of all problems can be solved in five minutes. Follow these steps.
+~Step 1: Look at the light. No light usually means no power. Check that the cable is connected, and try another socket.
+~Step 2: Restart. Unplug the camera, wait twenty seconds and plug it in again. It sounds too simple, but it works surprisingly often.
+~Step 3: Check the network. If other devices in the same room are offline too, the camera isn't the problem.
+~Step 4: Look around. Did somebody renovate the ceiling or move furniture last week? Cables are often damaged during building work.
+~If the malfunction continues, call us. A technician will troubleshoot it with you on the phone and bring any spare parts we need. Please don't open the camera yourself. If you do, the warranty is no longer valid.
+?What does no light usually mean?|There is no electricity|The network is down|The camera is recording
+?Why does the guide ask about building work?|It can damage cables|It makes too much noise|It blocks the view
+?What happens if you open the camera?|You lose the warranty|You can fix it faster|You get a new one
+L|A Faulty Machine
+?What happened before the machine stopped?|It made a strange noise|A message appeared|The power went off
+?Why isn't the missing receipt a problem?|The company has the client's details|The machine is new|The repair is free for everyone
+E|There was a strange noise = كان فيه صوت غريب; Is the warranty still valid? = الضمان لسه ساري؟; We have your details = بياناتك عندنا
+W|Write simple instructions for a client: three steps to try before calling a technician.|If a camera malfunctions, please try these three steps first. First, check that the cable is connected and the light is on. Second, unplug the camera, wait twenty seconds and plug it in again. Third, check whether other devices are online. If the problem continues, call us and a technician will visit you the same day.
+# 23 | Admitting Mistakes · Around the Building
+root cause|D B2|the real, basic reason for a problem|The root cause was a damaged fiber connector.|find the root cause; root cause analysis|underlying reason|symptom|the reason root > the root cause|Fix the root cause, not only the symptom.
+oversight|A B2|a mistake because you did not notice something|Leaving the tax out was an oversight. I'm sorry.|a simple oversight; due to an oversight|omission|-|It was an overseen > It was an oversight|A calm, professional word for a small mistake.
+blame|A B1|to say that someone is responsible for something bad|Nobody blamed the driver for the delay.|blame someone for; take the blame|accuse|praise|blame on him the delay > blame him for the delay|Blame a person FOR something, or blame something ON a person.
+admit|A B1|to agree that something is true, often unwillingly|He admitted that the estimate was wrong.|admit a mistake; admit to doing|confess|deny|admit in my mistake > admit my mistake|Admitting a mistake early builds trust.
+take responsibility|A B1|to accept that something is your duty or fault|I take full responsibility for the wrong delivery.|take responsibility for; take full responsibility|be accountable|blame others|take the responsibility of > take responsibility for|No "the" in this phrase, and the preposition is FOR.
+lobby|B B1|a large area just inside a big building|We'll put two cameras in the lobby.|a hotel lobby; meet in the lobby|entrance hall|-|meet you on the lobby > meet you in the lobby|"To lobby" means to try to influence a government.
+emergency exit|B B1|a door for leaving quickly in danger|Every emergency exit needs a door sensor.|block an emergency exit; the nearest emergency exit|fire exit|entrance|exit of emergency > emergency exit|Access control must always unlock these doors in a fire.
+elevator|B B1|a machine that carries people between floors|The elevator needs a special flat camera cable.|take the elevator; get in the elevator|lift|stairs|ride the elevator to up > take the elevator up|British English says lift.
+hallway|B B1|a long narrow area with doors to rooms|One wide-angle camera covers the whole hallway.|down the hallway; at the end of the hallway|corridor|-|in the end of the hallway > at the end of the hallway|Corridor is more common in offices and hospitals.
+floor plan|D B1|a drawing of a building seen from above|Send me the floor plan, and I'll mark the camera positions.|draw a floor plan; the second-floor plan|layout|-|the map of the floor > the floor plan|Always ask for it before a site survey.
+R|Three Sentences That Save a Relationship|Workplace article
+~When something goes wrong, most people explain. "The system was slow." "The warehouse didn't tell me." "I was new." The client hears only one message: it isn't my problem.
+~There is a better way, and it takes three sentences. First, admit it: "We delivered the wrong model. That was our oversight." Second, take responsibility for the next step: "I'm going to exchange it today." Third, explain how you will stop it happening again: "From now on, two people check every order."
+~Notice what is missing. There is no blame, no long story and no "but". The word "but" destroys an apology.
+~The third sentence is the most important one, and it is only possible if you find the root cause. A tired employee is not a root cause. A process that lets one tired employee send the wrong box is.
+?What do clients hear when we only explain?|We don't accept the problem as ours|We are working hard|We need more time
+?Why should you avoid "but" in an apology?|It cancels the apology|It is bad grammar|It is too formal
+?What does the writer say about the tired employee?|The process is the real problem|He should lose his job|He should write the apology
+L|Who Is Responsible?
+?Why did the mistake happen?|Two orders had the same name|The page was missing|The driver was new
+?How did the customer react?|He accepted the explanation|He cancelled the order|He asked for a refund
+E|It was an oversight = كان سهو; Did you find the root cause? = لقيت السبب الأساسي؟; I took responsibility = اتحملت المسؤولية
+W|You made a mistake with a client's order. Write a three-part apology: admit it, fix it, prevent it.|Dear Mr. Walid, // We sent you indoor cameras instead of outdoor ones. That was our oversight, and I take responsibility for it. The correct cameras will reach you tomorrow morning, and our driver will collect the others. From now on, a second person will check every order before it leaves. // I'm sorry for the inconvenience, Omar
+# 24 | An Angry Customer · City Life
+dissatisfied|A B2|not happy with something|Dissatisfied clients rarely complain. They just leave.|dissatisfied with the service; a dissatisfied customer|unhappy|satisfied|dissatisfied from > dissatisfied with|More formal than unhappy. Good for reports.
+insist on|A B2|to say strongly that you must have or do something|The client insisted on a written guarantee.|insist on doing; insist on quality|demand|give up on|insist to speak > insist on speaking|Followed by a noun or -ing.
+threaten|A B2|to say you will do something bad|They threatened to cancel the contract.|threaten to leave; threaten legal action|warn|-|threaten him by cancel > threaten to cancel|The noun is threat: "a security threat".
+legitimate|A B2|fair and reasonable; allowed by law|That's a legitimate concern, and I'll check it.|a legitimate complaint; a legitimate reason|valid|unjustified|legitimated concern > legitimate concern|Pronounced with "-mut" at the end: li-JIT-uh-mut.
+unacceptable|A B1|so bad that it should not be allowed|A three-week delay is unacceptable.|completely unacceptable; unacceptable behaviour|not good enough|acceptable|inacceptable > unacceptable|Strong. Use it about a situation, not a person.
+downtown|B B1|in or to the central business area of a city|The bank's new branch is downtown.|go downtown; downtown Cairo|in the city centre|in the suburbs|go to the downtown > go downtown|American English. British: "the city centre".
+suburb|B B2|an area outside the centre where people live|We cover the city and its suburbs.|live in the suburbs; a quiet suburb|outskirts|city centre|a suburban of Riyadh > a suburb of Riyadh|Suburban is the adjective.
+neighborhood|B B1|an area of a town and its people|Several villas in the neighborhood use our system.|a quiet neighborhood; in the neighborhood|area|-|neighbors is quiet > the neighborhood is quiet|A neighbor is a person. British spelling: neighbourhood.
+landmark|B B2|a building or place that is easy to recognize|Is there a landmark near the site?|a famous landmark; a local landmark|monument|-|a famous sign of the city > a famous landmark|Very useful for giving directions.
+skyscraper|B B1|a very tall modern building|Skyscrapers need fiber between the floors.|a glass skyscraper|tower|-|a sky-scrapper > a skyscraper|Scrape means rub: it "rubs" the sky.
+R|Listen, Then Lead|Customer service article
+~An angry customer usually wants two things: to be heard and to be helped. The order matters. If you offer a solution in the first ten seconds, he will repeat his story, louder.
+~So let him finish. Don't say, "Calm down." Write down his key words, and use them: "You waited for three hours, and nobody called you. That's unacceptable." Suddenly he is not fighting you any more.
+~Next, decide if the complaint is legitimate. Most are. Some aren't: a few people threaten bad reviews to get something free. You can be polite and firm at the same time. "I understand that you insist on a full refund. What I can do is replace the item today."
+~Finally, give a clear next step and a time. A dissatisfied customer who gets a fast, fair answer often becomes more loyal than one who never had a problem.
+?Why shouldn't you offer a solution immediately?|The customer first needs to feel heard|You need your manager's permission|Solutions are expensive
+?What does the writer say about using the customer's words?|It shows that you listened|It makes the customer angrier|It saves time
+?What should you do when a demand isn't fair?|Stay polite and offer what is possible|Accept it to avoid a bad review|End the call
+L|Calming an Angry Client
+?What did the driver do wrong?|He left the boxes outside|He arrived a day late|He was rude on the phone
+?What does the client want?|To speak to a manager|A full refund|A new driver
+E|I hear you = أنا سامعك وفاهمك; your complaint is legitimate = شكوتك في محلها; I'll stay on the line = هفضل معاك على الخط
+W|Reply to this complaint: "I waited three hours for your technician and nobody called me!"|Dear Ms. Hala, // You waited for three hours and nobody called you. That is unacceptable, and I'm sorry. Your complaint is completely legitimate. I spoke to the team, and a technician will visit you tomorrow at nine. I will call you myself at 8:30 to confirm. There is no charge for this visit. // Regards, Sami
+# 25 | Making It Right · Old and New Buildings
+make up for|A B2|to do something good to reduce the effect of something bad|We extended the warranty to make up for the delay.|make up for a mistake; make up for lost time|compensate for|-|make up the delay > make up for the delay|"Make up" alone can mean invent, or become friends again.
+goodwill|A B2|friendly feelings between a business and its customers|As a gesture of goodwill, we won't charge for the visit.|a gesture of goodwill; build goodwill|kindness|hostility|a good will gesture from us > a gesture of goodwill|"As a gesture of goodwill" means you help without admitting fault.
+waive|A B2|to not ask for a fee or not use a rule|We can waive the setup fee for annual contracts.|waive a fee; waive a right|give up|enforce|wave the fee > waive the fee|Same sound as wave, but different spelling and meaning.
+store credit|A B1|money you can only use in the same shop|We offer a refund or store credit.|get store credit; issue store credit|voucher|cash refund|credit store > store credit|Often offered when the return period has ended.
+exchange|A B1|to give something back and get a different one|You can exchange the camera for the outdoor model.|exchange A for B; exchange ideas|swap|keep|exchange it by another > exchange it for another|"In exchange for" is useful in negotiations.
+construction site|D B1|a place where something is being built|Wireless cameras are ideal for a construction site.|on a construction site; a busy construction site|building site|-|in the construction site > on the construction site|We say ON site.
+demolish|B B2|to completely destroy a building|They demolished the old factory to build a mall.|demolish a building; partly demolished|knock down|build|demolish down the house > demolish the house|You can demolish an argument too.
+abandoned|B B2|left empty and no longer used|Thieves hid the equipment in an abandoned warehouse.|an abandoned building; abandoned cars|deserted|occupied|a leaved house > an abandoned house|You can abandon a plan or a project too.
+collapse|B B2|to fall down suddenly|Negotiations collapsed over the payment terms.|the roof collapsed; prices collapsed|fall down|stand firm|The building was collapsed > The building collapsed|No passive: things collapse by themselves.
+vacant|B B2|empty and available to use|The third floor is vacant until June.|a vacant room; a vacant position|empty|occupied|an empty job > a vacant position|The noun is vacancy: "a job vacancy".
+R|A Small Gesture|Short story
+~The new tower was still a construction site when Dana's team started work. They had to finish the cables on eight floors before the ceilings were closed.
+~On floor six, they made a mistake. One technician drilled through a water pipe. Water ran for twenty minutes and damaged the paint in two rooms. Nobody was hurt, but the main contractor, Mr. Osama, was furious.
+~Dana didn't wait for his invoice. The same evening, she called a painter and paid him. She also waived the fee for two extra access points that Mr. Osama had asked for the week before. "It won't make up for the mess," she said, "but please take it as a gesture of goodwill."
+~He was silent for a moment. "On my last project," he said, "a supplier flooded a whole floor and then disappeared."
+~Six months later, Mr. Osama had a second tower. He didn't ask for three quotes. He called Dana.
+?What damaged the paint?|Water from a broken pipe|A fire|A collapsed ceiling
+?What did Dana do before being asked?|She paid for the repair|She sent an apology letter|She called her lawyer
+?Why did Mr. Osama call Dana for the second tower?|She took care of her mistake|She was the cheapest|He had no other suppliers
+L|Keeping the Client Happy
+?What does the client choose?|An exchange|A full refund|A repair
+?What extra does the company give?|50 riyals to spend in the store|Free cups|A 50% discount
+E|We'll waive the fee = هنعفيك من الرسوم; That's fair = ده عدل; to make up for the trouble = تعويضًا عن المشكلة
+W|Write to a client after a mistake. Offer a gesture of goodwill and explain what you will do.|Dear Mr. Osama, // I'm sorry about the damage on the sixth floor. Our painter will repair both rooms tomorrow, at our cost. As a gesture of goodwill, we will also waive the fee for the two extra access points. I know this doesn't make up for the lost time, but we want to finish this project well together. // Dana
+# 26 | Company Policy · Giving Directions
+terms and conditions|A B1|the rules of an agreement or purchase|Please read the terms and conditions before you sign.|accept the terms and conditions; standard terms and conditions|rules|-|the conditions and terms > the terms and conditions|Often shortened to "T&Cs" or "terms".
+eligible|A B2|allowed to have or do something because you meet the rules|Partners with ten sales are eligible for a higher discount.|eligible for a refund; eligible to apply|qualified|ineligible|eligible to a refund > eligible for a refund|Eligible FOR a thing, eligible TO do.
+exception|A B1|a person or thing that is not included in a rule|We made an exception because of your long partnership.|make an exception; with the exception of|special case|rule|do an exception > make an exception|"Just this once" often follows it.
+proof of purchase|A B2|a document that shows you bought something|A receipt or bank message is proof of purchase.|show proof of purchase; require proof of purchase|receipt|-|a prove of purchase > proof of purchase|Proof is the noun. Prove is the verb.
+valid|A B1|legally or officially acceptable|This quote is valid for 30 days.|a valid ticket; valid until; a valid reason|acceptable|expired|valid to 30 days > valid for 30 days|Valid FOR a period, valid UNTIL a date.
+roundabout|B B1|a circular place where roads meet|-|go around the roundabout; at the roundabout|traffic circle|-|enter from the roundabout > take the second exit at the roundabout|Use "exit" with it: "Take the third exit."
+intersection|B B1|a place where two roads cross|We installed number plate cameras at the intersection.|a busy intersection; at the next intersection|crossroads; junction|-|in the intersection turn > turn at the intersection|British English says junction or crossroads.
+pedestrian|B B2|a person who is walking in the street|The software can tell pedestrians from cars.|a pedestrian crossing; a pedestrian area|walker|driver|a walking man in the road > a pedestrian|A common word in traffic camera projects.
+dead end|B B2|a road with no way out; a situation with no progress|The negotiation reached a dead end.|come to a dead end; a dead-end job|no through road|way forward|a closed end > a dead end|"A dead-end job" has no future.
+give directions|B B1|to tell someone how to reach a place|Can you give the driver directions to Gate 4?|give directions to; ask for directions|explain the way|-|give me the direction of > give me directions to|Always plural: directions.
+R|Finding the Site|Email
+~Subject: Directions for Thursday
+~Hi Bilal,
+~The client asked me to give you directions, because the map application shows the wrong gate.
+~Take King Fahd Road north and leave at exit 9. At the roundabout, take the second exit. Go straight for about two kilometres until you see a large blue water tower. It's a good landmark. Turn right at the next intersection. Don't take the first street after it, because it's a dead end.
+~The site has a pedestrian gate and a truck gate. Use the truck gate, and show your ID. Your visitor permit is valid until six o'clock, and they won't make an exception, so please finish before then.
+~One more thing: the client asked if the old recorder is eligible for a free replacement. Please take a photo of the serial number. We'll need that and the proof of purchase.
+~Thanks, Sara
+?Why did Sara write directions?|The map application is not correct|Bilal has no phone|The road is closed
+?What should Bilal do at the roundabout?|Take the second exit|Turn right|Go back
+?Why must Bilal finish before six?|His permit ends then|The client goes home|The road closes
+L|After the Return Period
+?Why couldn't the client return it earlier?|She was in hospital|She lost the receipt|She was travelling
+?What can the client get?|Store credit|Cash|A new item
+E|Did you bring proof of purchase? = معاك إثبات الشراء؟; I'm afraid = للأسف; Could you make an exception? = ممكن تستثنيني؟
+W|Write directions from a well-known place in your city to your office. Mention one landmark.|From the main station, drive north on Olaya Street for three kilometres. At the big roundabout, take the third exit. You will see a tall glass tower on your left, which is a good landmark. Turn right at the next intersection. Our building is the second one after the pharmacy. The visitors' entrance is at the back.
+# 27 | Temporary and Permanent Fixes · Places and Nature
+prevent|D B1|to stop something from happening|Surge protectors prevent damage from lightning.|prevent damage; prevent someone from doing|avoid|cause|prevent him to enter > prevent him from entering|Prevent + person + FROM + -ing.
+recurring|D B2|happening again and again|The client reported a recurring network failure.|a recurring problem; recurring revenue|repeated|one-time|a repeating problem > a recurring problem|"Recurring revenue" (monthly contracts) is good news.
+temporary|D B1|lasting for a short time only|We installed a temporary camera during the repair.|a temporary solution; a temporary contract|short-term|permanent|temporal solution > temporary solution|Pronounced TEM-puh-rair-ee.
+permanent|D B1|lasting for a long time or forever|A new power line is the only permanent solution.|a permanent solution; a permanent job|lasting|temporary|a permanently fix > a permanent fix|Compare: a permanent job and a temporary job.
+workaround|D B2|a way to avoid a problem without really fixing it|As a workaround, we recorded to a memory card.|find a workaround; a temporary workaround|quick fix|permanent solution|a turnaround (meaning quick fix) > a workaround|A favourite word in IT support.
+scenery|B B1|the natural things you see around you|-|beautiful scenery; mountain scenery|landscape|-|beautiful sceneries > beautiful scenery|Uncountable: no plural.
+peaceful|B B1|quiet and calm|-|a peaceful village; feel peaceful|calm|noisy|a piece-full place > a peaceful place|From peace, not piece.
+remote|D B1|far away; done from a distance|We offer remote support for sites in the desert.|a remote area; remote access; remote work|distant|nearby|a far area from us remote > a remote area|"Remote access" means connecting from another place.
+coastal|B B2|near the sea|Coastal sites need cameras that resist salt.|a coastal city; coastal areas|seaside|inland|a coast city > a coastal city|Salt air causes corrosion. A useful technical point!
+humid|B B1|when the air is wet and warm|Humid weather can damage electronic parts.|hot and humid; a humid climate|damp|dry|The weather is humidity > The weather is humid|The noun is humidity: "80% humidity".
+R|Cameras by the Sea|Technical case study
+~A resort on the Red Sea had a recurring problem. Its outdoor cameras failed every five or six months. The technician replaced them each time, and the resort paid each time.
+~When our engineer visited, he enjoyed the peaceful scenery for one minute and then opened a camera. The inside was green. The air in coastal areas is humid and full of salt, and it was destroying the metal parts. The cameras were good, but they were the wrong type.
+~He suggested two steps. As a workaround, the hotel could cover the connectors with a special gel and clean the cases monthly. This was cheap, but only temporary. The permanent solution was to install stainless steel cameras, which cost 60% more.
+~The manager hesitated, so the engineer drew a simple table. In three years, the "expensive" cameras would save the resort 48,000 riyals. They were installed in March 2024. So far, none has failed.
+?Why did the old cameras keep failing?|Salt and wet air damaged them|They were badly installed|The guests broke them
+?What was the disadvantage of the first option?|It would not last|It was too expensive|It needed new cables
+?How did the engineer convince the manager?|He compared the costs over three years|He offered a discount|He showed him the green camera
+L|A Problem That Keeps Coming Back
+?Why did the problem return?|The system updated itself|A cable was cut|Sami made a mistake
+?What will happen tomorrow?|They will replace the part|They will visit another site|They will update the system
+E|This is a recurring problem = المشكلة دي بتتكرر; only a temporary fix = حل مؤقت بس; I need a permanent solution = محتاج حل نهائي
+W|Describe a problem that came back several times. Explain the temporary fix and the permanent solution.|Our client had a recurring problem with one camera near a metal door. The picture disappeared every afternoon. The temporary workaround was to restart it, and it worked for a few hours. Then we found the root cause: the sun heated the switch in a small cabinet. The permanent solution was simple. We moved the switch inside and added a fan.
+# 28 | Learning from Feedback · Event Venues
+survey|A B1|a set of questions to find out opinions; an inspection of a site|We'll do a site survey before we send the quote.|conduct a survey; a customer survey; a site survey|questionnaire|-|make a survey for customers > do a survey of customers|In your field, a site survey is an inspection visit.
+take into account|A B2|to consider something when you decide|The price takes into account the height of the ceiling.|take into account; take everything into account|consider|ignore|take in account > take into account|You can also say "take account of".
+acknowledge|C B2|to accept that something is true; to say you received something|Please acknowledge receipt of this email.|acknowledge a problem; acknowledge receipt|recognize|deny|acknowledge about the mistake > acknowledge the mistake|"Acknowledge receipt" is formal for "tell me you got it".
+follow through|A B2|to finish something you promised or started|Clients remember who followed through on their promises.|follow through on a promise|complete|give up|follow through your promise > follow through on your promise|Follow up = contact again. Follow through = finish it.
+constructive|C B2|useful and helping to improve something|Thank you for the constructive feedback.|constructive criticism; constructive feedback|helpful|destructive|construction criticism > constructive criticism|It says what is wrong AND how to improve it.
+atmosphere|B B1|the feeling in a place or situation|The meeting had a relaxed atmosphere.|a friendly atmosphere; a tense atmosphere|mood|-|the weather of the meeting > the atmosphere of the meeting|For the air around the Earth too.
+venue|B B2|the place where an event happens|The venue for the exhibition is near the airport.|an event venue; book a venue|location|-|avenue for the party > venue for the party|An avenue is a street.
+packed|B B1|very full of people|Our stand at the exhibition was packed all day.|a packed room; packed with people|crowded|empty|packed by people > packed with people|"A packed schedule" is a very busy one.
+run-down|B B2|in bad condition because nobody took care of it|They bought a run-down office and renovated it.|a run-down area; look run-down|neglected|well-maintained|a down building > a run-down building|People can feel run-down too: tired and a little ill.
+well-maintained|B B2|kept in good condition|A well-maintained system lasts ten years or more.|well-maintained equipment; well-maintained roads|in good condition|neglected|good maintained > well-maintained|Use the adverb well, not good.
+R|What Forty Customers Told Us|Assessment report
+~In May, we conducted a survey of customers who bought a system from us in the last two years. We sent it to 120 people, and forty replied.
+~The good news: 85% said that our technicians were polite and professional, and most described their systems as reliable and well-maintained.
+~The less good news: only 45% were satisfied with what happened after the installation. The comments were constructive. "Nobody showed me how to find old video." "You promised to call after a month. Nobody did." We should acknowledge that this is true. We are good at starting, but we don't always follow through.
+~We took these comments into account and prepared three actions. First, every client will receive a thirty-minute training session. Second, the system will remind the account manager to call after 30 days. Third, we will repeat the survey in November to see if the numbers have improved.
+?What percentage of the 120 customers answered?|About a third|About half|Almost all
+?What were customers least satisfied with?|Service after installation|The price|The technicians' behaviour
+?What does the writer admit about the company?|It doesn't always keep its promises after the sale|It installs unreliable systems|It never asks customers questions
+?Why will they repeat the survey?|To check if the changes worked|To find new customers|Because few people replied
+L|After the Survey
+?How were most of the answers?|Useful and helpful|Angry and unfair|Very short
+?What was the main complaint?|No follow-up after the sale|High prices|Slow delivery
+?What did the speaker do with the comments?|Used them in the new plan|Sent them to customers|Ignored them
+E|most were constructive = أغلبها كان بنّاء; we didn't follow through = مكملناش اللي وعدنا بيه; I took their comments into account = أخدت ملاحظاتهم في الاعتبار
+W|Write 80 to 100 words about a customer problem: what went wrong, what you did, and what you learned.|In June, a clinic complained that nobody had trained its staff on the new system. They were right. We finished the installation, but we didn't follow through. I acknowledged the mistake and visited the clinic the next morning. I trained four people and left a one-page guide. The atmosphere changed completely, and the manager thanked me. I learned that the job isn't finished when the cameras work. It's finished when the client can use them. Now I take training time into account in every quote.

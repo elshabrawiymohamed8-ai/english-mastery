@@ -1,0 +1,230 @@
+{
+  "day": 11,
+  "week": 2,
+  "date_ar": "الأحد 3 يناير 2027",
+  "theme": "عرض المنتج لأول مرة · وقت الراحة",
+  "words": [
+    {
+      "w": "pitch",
+      "cat": "work",
+      "pos": "verb",
+      "say": "PICH",
+      "ar": "يعرض فكرة أو منتج بغرض البيع",
+      "ex": "She pitched the idea in two minutes.",
+      "ex_ar": "عرضت الفكرة في دقيقتين.",
+      "past": "pitched"
+    },
+    {
+      "w": "brochure",
+      "cat": "work",
+      "pos": "noun",
+      "say": "broh-SHOOR",
+      "ar": "كتيّب دعائي",
+      "ex": "I printed fifty brochures for the event.",
+      "ex_ar": "طبعت خمسين كتيّب للحدث."
+    },
+    {
+      "w": "demonstrate",
+      "cat": "work",
+      "pos": "verb",
+      "say": "DEM-un-strayt",
+      "ar": "يورّي بالتطبيق إزاي بيشتغل",
+      "ex": "He demonstrated the machine in front of them.",
+      "ex_ar": "ورّاهم الجهاز بيشتغل إزاي قدامهم.",
+      "past": "demonstrated"
+    },
+    {
+      "w": "impress",
+      "cat": "work",
+      "pos": "verb",
+      "say": "im-PRESS",
+      "ar": "يبهر",
+      "ex": "The quality impressed the buyer.",
+      "ex_ar": "الجودة أبهرت المشتري.",
+      "past": "impressed"
+    },
+    {
+      "w": "curious",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "KYOOR-ee-us",
+      "ar": "عنده فضول",
+      "ex": "They were curious about how it worked.",
+      "ex_ar": "كان عندهم فضول يعرفوا بيشتغل إزاي."
+    },
+    {
+      "w": "unwind",
+      "cat": "life",
+      "pos": "verb",
+      "say": "un-WYND",
+      "ar": "يفك ويرتاح بعد تعب",
+      "ex": "I unwound with some music after work.",
+      "ex_ar": "ارتحت مع شوية مزيكا بعد الشغل.",
+      "past": "unwound"
+    },
+    {
+      "w": "take a nap",
+      "cat": "life",
+      "pos": "expression",
+      "say": "tayk uh NAP",
+      "ar": "ياخد قيلولة",
+      "ex": "I took a nap in the afternoon.",
+      "ex_ar": "أخدت قيلولة بعد الضهر.",
+      "past": "took a nap"
+    },
+    {
+      "w": "binge-watch",
+      "cat": "life",
+      "pos": "verb",
+      "say": "BINJ wahch",
+      "ar": "يتفرج على حلقات ورا بعض",
+      "ex": "We binge-watched the whole season.",
+      "ex_ar": "اتفرجنا على الموسم كله ورا بعض.",
+      "past": "binge-watched"
+    },
+    {
+      "w": "stay up late",
+      "cat": "life",
+      "pos": "expression",
+      "say": "stay up LAYT",
+      "ar": "يسهر",
+      "ex": "I stayed up late to finish the report.",
+      "ex_ar": "سهرت عشان أخلّص التقرير.",
+      "past": "stayed up late"
+    },
+    {
+      "w": "cozy",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "KOH-zee",
+      "ar": "دافي ومريح (مكان)",
+      "ex": "The café was small but cozy.",
+      "ex_ar": "الكافيه كان صغير بس مريح ودافي."
+    }
+  ],
+  "quiz": [
+    [
+      "The room was warm and ______, with soft chairs.",
+      "cozy"
+    ],
+    [
+      "He ______ last night, and today he can't open his eyes.",
+      "stayed up late"
+    ],
+    [
+      "She gave me a ______ with pictures of all the products.",
+      "brochure"
+    ],
+    [
+      "I was tired after lunch, so I ______ for twenty minutes.",
+      "took a nap"
+    ],
+    [
+      "My son asks questions all day. He is very ______.",
+      "curious"
+    ]
+  ],
+  "sound": {
+    "title": "صوت CH وصوت SH",
+    "text": "في CH لسانك بيلمس وبعدين يسيب، وفي SH هوا مستمر. brochure فيها SH مع إنها مكتوبة ch.",
+    "practice": "pitch · watch · chair / brochure · finish · share"
+  },
+  "grammar": {
+    "title": "كلمات بتقول إن الجملة ماضي",
+    "text": "حط الكلمة دي في أول الجملة أو آخرها: yesterday, last, ago.",
+    "examples": [
+      [
+        "two days ago",
+        "I called two days ago."
+      ],
+      [
+        "last night",
+        "We watched it last night."
+      ],
+      [
+        "yesterday",
+        "She started yesterday."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "بعد العرض",
+    "lines": [
+      [
+        "Manager",
+        "How was the meeting? Did they like it?"
+      ],
+      [
+        "You",
+        "I think so. I pitched the new model and demonstrated two features."
+      ],
+      [
+        "Manager",
+        "Did anything impress them?"
+      ],
+      [
+        "You",
+        "The speed. They were curious about the price too."
+      ],
+      [
+        "Manager",
+        "Did you leave a brochure?"
+      ],
+      [
+        "You",
+        "Yes, and they promised to call this week."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "Pitch one of your products to me in one minute. Why did your last customer like it?",
+    "ar": "سجّل نفسك، واسمع: هل بدأت بفايدة للعميل ولا بمواصفات؟"
+  },
+  "review": [
+    {
+      "day": 10,
+      "words": [
+        "respond",
+        "inform",
+        "concern",
+        "urgent",
+        "transfer",
+        "plug in",
+        "switch off",
+        "power outage",
+        "out of order",
+        "repair"
+      ]
+    },
+    {
+      "day": 8,
+      "words": [
+        "get back to",
+        "hang up",
+        "put on hold",
+        "voicemail",
+        "clarify",
+        "tidy up",
+        "household chores",
+        "spill",
+        "mess",
+        "wipe"
+      ]
+    },
+    {
+      "day": 4,
+      "words": [
+        "durable",
+        "feature",
+        "benefit",
+        "reliable",
+        "guarantee",
+        "break down",
+        "leak",
+        "get rid of",
+        "replace",
+        "worn out"
+      ]
+    }
+  ]
+}

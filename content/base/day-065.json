@@ -1,0 +1,233 @@
+{
+  "day": 65,
+  "week": 10,
+  "date_ar": "الجمعة 26 فبراير 2027",
+  "theme": "لما التفاوض يقف · القروض والديون",
+  "words": [
+    {
+      "w": "deadlock",
+      "cat": "work",
+      "pos": "noun",
+      "say": "DED-lahk",
+      "ar": "طريق مسدود في التفاوض",
+      "ex": "The talks have reached a deadlock.",
+      "ex_ar": "المفاوضات وصلت لطريق مسدود."
+    },
+    {
+      "w": "mediator",
+      "cat": "work",
+      "pos": "noun",
+      "say": "MEE-dee-ay-ter",
+      "ar": "وسيط",
+      "ex": "A mediator was brought in to help.",
+      "ex_ar": "جابوا وسيط يساعد."
+    },
+    {
+      "w": "win-win",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "win WIN",
+      "ar": "مكسب للطرفين",
+      "ex": "We're looking for a win-win solution.",
+      "ex_ar": "بندوّر على حل يكسّب الطرفين."
+    },
+    {
+      "w": "meet halfway",
+      "cat": "work",
+      "pos": "expression",
+      "say": "meet haf-WAY",
+      "ar": "يقابل حد في نص الطريق",
+      "ex": "If you meet us halfway, we can sign today.",
+      "ex_ar": "لو قابلتونا في نص الطريق نمضي النهارده.",
+      "past": "met halfway"
+    },
+    {
+      "w": "give and take",
+      "cat": "work",
+      "pos": "noun",
+      "say": "giv und TAYK",
+      "ar": "أخد وعطا",
+      "ex": "Every partnership needs some give and take.",
+      "ex_ar": "كل شراكة محتاجة أخد وعطا."
+    },
+    {
+      "w": "loan",
+      "cat": "life",
+      "pos": "noun",
+      "say": "LOHN",
+      "ar": "قرض",
+      "ex": "The loan was approved in two days.",
+      "ex_ar": "القرض اتوافق عليه في يومين."
+    },
+    {
+      "w": "interest rate",
+      "cat": "life",
+      "pos": "noun",
+      "say": "IN-trist rayt",
+      "ar": "سعر الفايدة",
+      "ex": "The interest rate has been raised twice.",
+      "ex_ar": "سعر الفايدة اترفع مرتين."
+    },
+    {
+      "w": "mortgage",
+      "cat": "life",
+      "pos": "noun",
+      "say": "MOR-gij",
+      "ar": "قرض عقاري",
+      "ex": "Their mortgage will be paid in full by 2040.",
+      "ex_ar": "قرض البيت هيتسدد كله على 2040."
+    },
+    {
+      "w": "debt",
+      "cat": "life",
+      "pos": "noun",
+      "say": "DET",
+      "ar": "دين",
+      "ex": "He was buried in debt for years.",
+      "ex_ar": "كان غرقان في الديون سنين."
+    },
+    {
+      "w": "pay off",
+      "cat": "life",
+      "pos": "phrasal verb",
+      "say": "pay AWF",
+      "ar": "يسدد بالكامل",
+      "ex": "We paid off the car in three years.",
+      "ex_ar": "سددنا تمن العربية في تلات سنين.",
+      "past": "paid off"
+    }
+  ],
+  "quiz": [
+    [
+      "He finally ______ his student loan at the age of 40.",
+      "paid off"
+    ],
+    [
+      "Neither side will move. The talks are in ______.",
+      "deadlock"
+    ],
+    [
+      "The ______ is 5 percent, so you'll pay 500 on every 10,000.",
+      "interest rate"
+    ],
+    [
+      "They bought a house with a 25-year ______.",
+      "mortgage"
+    ],
+    [
+      "I wanted 100, she offered 60, and we ______ at 80.",
+      "met halfway"
+    ]
+  ],
+  "sound": {
+    "title": "O في loan و mortgage",
+    "text": "loan بصوت oh طويل. و mortgage الـ t فيها ساكتة.",
+    "practice": "loan · owe · own / mortgage · corner · order"
+  },
+  "grammar": {
+    "title": "المجهول مع will و have",
+    "text": "will be + التصريف التالت، و has / have been + التصريف التالت.",
+    "examples": [
+      [
+        "They'll pay it.",
+        "It will be paid on Sunday."
+      ],
+      [
+        "They've raised it.",
+        "It has been raised twice."
+      ],
+      [
+        "They must sign it.",
+        "It must be signed."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "كسر الجمود",
+    "lines": [
+      [
+        "Client",
+        "We've been talking for three weeks. This is a deadlock."
+      ],
+      [
+        "You",
+        "I don't think so. Only one point hasn't been agreed."
+      ],
+      [
+        "Client",
+        "The payment terms, yes. We need ninety days."
+      ],
+      [
+        "You",
+        "And we need thirty. Could you meet us halfway?"
+      ],
+      [
+        "Client",
+        "Sixty days?"
+      ],
+      [
+        "You",
+        "Sixty days, and the first ten percent is paid upfront."
+      ],
+      [
+        "Client",
+        "That's a fair bit of give and take."
+      ],
+      [
+        "You",
+        "It's a win-win. Your cash is protected, and so is ours."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "Describe a negotiation that got stuck, at work or at home. How was it solved?",
+    "ar": "استخدم المبني للمجهول 5 مرات: was agreed, has been signed..."
+  },
+  "review": [
+    {
+      "day": 64,
+      "words": [
+        "leverage",
+        "counteroffer",
+        "concession",
+        "bottom line",
+        "hold firm",
+        "withdraw",
+        "deposit",
+        "transaction",
+        "account balance",
+        "overdraft"
+      ]
+    },
+    {
+      "day": 62,
+      "words": [
+        "tackle",
+        "turn around",
+        "common ground",
+        "on the fence",
+        "tip the scales",
+        "insomnia",
+        "sleep-deprived",
+        "snore",
+        "restless",
+        "refreshed"
+      ]
+    },
+    {
+      "day": 58,
+      "words": [
+        "incentive",
+        "limited-time offer",
+        "sense of urgency",
+        "risk-free",
+        "no strings attached",
+        "symptom",
+        "prescription",
+        "side effect",
+        "recover",
+        "contagious"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "day": 46,
+  "week": 7,
+  "date_ar": "الأحد 7 فبراير 2027",
+  "theme": "فئات المنتجات · القماش واللبس",
+  "words": [
+    {
+      "w": "value for money",
+      "cat": "work",
+      "pos": "expression",
+      "say": "VAL-yoo for MUN-ee",
+      "ar": "قيمة مقابل السعر",
+      "ex": "It's not the cheapest, but it's great value for money.",
+      "ex_ar": "مش الأرخص، بس قيمته كبيرة مقابل سعره."
+    },
+    {
+      "w": "premium",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "PREE-mee-um",
+      "ar": "فئة ممتازة / أعلى",
+      "ex": "Premium customers expect faster replies.",
+      "ex_ar": "عملاء الفئة الممتازة متوقعين رد أسرع."
+    },
+    {
+      "w": "entry-level",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "EN-tree LEV-ul",
+      "ar": "فئة المبتدئين / الأرخص",
+      "ex": "The entry-level model covers the basics.",
+      "ex_ar": "الموديل الأساسي بيغطي الاحتياجات الأساسية."
+    },
+    {
+      "w": "high-end",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "hy END",
+      "ar": "فئة عليا وغالية",
+      "ex": "They only sell to high-end hotels.",
+      "ex_ar": "بيبيعوا للفنادق الراقية بس."
+    },
+    {
+      "w": "mid-range",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "mid RAYNJ",
+      "ar": "فئة متوسطة",
+      "ex": "Mid-range cars sell better than luxury ones.",
+      "ex_ar": "عربيات الفئة المتوسطة بتتباع أكتر من الفخمة."
+    },
+    {
+      "w": "fabric",
+      "cat": "life",
+      "pos": "noun",
+      "say": "FAB-rik",
+      "ar": "قماش",
+      "ex": "This fabric gets softer the more you wash it.",
+      "ex_ar": "القماش ده بينعم كل ما تغسله أكتر."
+    },
+    {
+      "w": "loose-fitting",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "LOOSS FIT-ing",
+      "ar": "واسع (لبس)",
+      "ex": "In summer, loose-fitting clothes feel much cooler.",
+      "ex_ar": "في الصيف اللبس الواسع بيبرّد أكتر."
+    },
+    {
+      "w": "shrink",
+      "cat": "life",
+      "pos": "verb",
+      "say": "SHRINK",
+      "ar": "يكش (في الغسيل)",
+      "ex": "My favorite sweater shrank in the hot water.",
+      "ex_ar": "السويتر المفضل عندي كش في المياه السخنة.",
+      "past": "shrank"
+    },
+    {
+      "w": "fade",
+      "cat": "life",
+      "pos": "verb",
+      "say": "FAYD",
+      "ar": "لونه يبهت",
+      "ex": "Dark colors fade faster in the sun.",
+      "ex_ar": "الألوان الغامقة بتبهت أسرع في الشمس.",
+      "past": "faded"
+    },
+    {
+      "w": "stain",
+      "cat": "life",
+      "pos": "noun",
+      "say": "STAYN",
+      "ar": "بقعة",
+      "ex": "The older the stain, the harder it is to remove.",
+      "ex_ar": "كل ما البقعة تقدم، كل ما شيلها يصعب."
+    }
+  ],
+  "quiz": [
+    [
+      "It cost a little more, but it lasted ten years. That's real ______.",
+      "value for money"
+    ],
+    [
+      "I spilled coffee, and now there's a brown ______ on my shirt.",
+      "stain"
+    ],
+    [
+      "My jeans ______ in the wash, and now I can't close them.",
+      "shrank"
+    ],
+    [
+      "The curtains were bright red, but they ______ in the sun and now they're pink.",
+      "faded"
+    ],
+    [
+      "Is this cotton? What ______ is it?",
+      "fabric"
+    ]
+  ],
+  "sound": {
+    "title": "loose و lose",
+    "text": "loose آخرها S ومعناها واسع. lose آخرها Z ومعناها يخسر.",
+    "practice": "loose fit · lose money · loose-fitting · lose weight"
+  },
+  "grammar": {
+    "title": "The more..., the more...",
+    "text": "كل ما... كل ما...: the + مقارنة، the + مقارنة.",
+    "examples": [
+      [
+        "buy more, pay less",
+        "The more you buy, the less you pay."
+      ],
+      [
+        "start soon",
+        "The sooner we start, the better."
+      ],
+      [
+        "wait longer",
+        "The longer you wait, the higher the price."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "اختيار الفئة",
+    "lines": [
+      [
+        "Customer",
+        "What's the real difference between entry-level and mid-range?"
+      ],
+      [
+        "You",
+        "The entry-level one does the job, but the mid-range lasts longer."
+      ],
+      [
+        "Customer",
+        "And the premium line?"
+      ],
+      [
+        "You",
+        "That's for high-end hotels. The more guests you have, the more sense it makes."
+      ],
+      [
+        "Customer",
+        "We have only twelve rooms."
+      ],
+      [
+        "You",
+        "Then I'd be honest with you: mid-range is the best value for money."
+      ],
+      [
+        "Customer",
+        "I appreciate that. Most sellers push the expensive one."
+      ],
+      [
+        "You",
+        "The happier you are now, the sooner you'll come back."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "Describe three levels of a product you know: entry-level, mid-range and premium. Who is each one for?",
+    "ar": "استخدم The more..., the more... مرتين."
+  },
+  "review": [
+    {
+      "day": 45,
+      "words": [
+        "trade-off",
+        "pros and cons",
+        "weigh up",
+        "narrow down",
+        "opt for",
+        "rip-off",
+        "knockoff",
+        "genuine",
+        "flawless",
+        "clearance sale"
+      ]
+    },
+    {
+      "day": 43,
+      "words": [
+        "outperform",
+        "superior",
+        "inferior",
+        "comparable",
+        "specification",
+        "browse",
+        "window shopping",
+        "a steal",
+        "try on",
+        "fitting room"
+      ]
+    },
+    {
+      "day": 39,
+      "words": [
+        "boost",
+        "maintain",
+        "decline",
+        "fluctuate",
+        "steady",
+        "sightseeing",
+        "souvenir",
+        "guided tour",
+        "breathtaking",
+        "off the beaten path"
+      ]
+    }
+  ]
+}

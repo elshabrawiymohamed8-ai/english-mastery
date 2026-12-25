@@ -1,0 +1,595 @@
+# 155 | Storytelling at Work
+anecdote|n|C C1|حكاية قصيرة طريفة|a short, true and interesting story|Open with an anecdote, not with your history.|-|tell an anecdote; an amusing anecdote|story|-|an antidote about my boss > an anecdote about my boss|An antidote cures poison.
+protagonist|n|C C1|بطل القصة|the main character in a story|Make the client the protagonist, not yourself.|-|the main protagonist|hero|antagonist|the protocol of the story > the protagonist of the story|In a business story, it should rarely be you.
+suspense|n|C C1|تشويق|excitement about what will happen|Keep a little suspense before the result.|-|build suspense; keep in suspense|tension|-|a suspension in the story > suspense in the story|Suspension holds up a car or a bridge.
+punchline|n|C C1|جملة النهاية اللي فيها المفاجأة|the last line of a joke or story|He forgot the punchline.|-|deliver the punchline|-|-|the line of punch > the punchline|Pause just before it.
+vivid|a|C C1|حيّ وواضح في الخيال|producing clear pictures in the mind|A vivid detail beats three adjectives.|-|a vivid memory; a vivid description|striking|vague|a video memory > a vivid memory|"A wet green notebook" is vivid. "A nice book" isn't.
+relatable|a|C C1|تحس إنه بيحصل لك|easy to understand because it feels like your own life|Choose a relatable situation.|-|a relatable example|familiar|-|a relative story > a relatable story|A relative is a member of your family.
+narrate|v|C C1|يحكي|to tell a story|She narrated the short film herself.|-|narrate a story|tell|-|narrow the story > narrate the story|A narrator is the voice of a film or book.
+use case|n|D C1|حالة استخدام|a real situation in which a product is used|Show one use case, not all fifty functions.|-|a typical use case|scenario|-|a case of using > a use case|A use case is a small story in disguise.
+case study|n|A B2|دراسة حالة|a detailed description of a real example|The hospital case study opened many doors.|-|write a case study; present a case study|-|-|a studying case > a case study|Problem, solution, result, quote.
+cut a long story short|x|B B2|باختصار|to give only the main point of a long story|To cut a long story short, we missed the plane.|To cut a long story short, they signed.|to cut a long story short|in short|-|to cut the story long > to cut a long story short|American: "make a long story short".
+R|The Slide With No Words|Storytelling at work
+~Hisham had twenty minutes and 31 slides, and he was the fourth speaker after lunch. He'd counted three closed eyes in the second row. On his way to the stage, he did something reckless. He left the laptop where it was.
+~"At ten past three in the morning," he began, "a man called Saeed was sitting in a cabin eating cold rice."
+~The eyes opened.
+~I've often tried to work out why it's so hard to ignore a sentence like that. It contains no information that anyone in the room needed. But a person, a place, an hour and one vivid detail are enough for the mind to start building, and once it's started, it can't leave the house half finished. Who is Saeed? What happens to the rice?
+~Business presentations usually begin at the other end. "We're a leading provider of integrated solutions." There's no Saeed in there. There's nobody to worry about.
+~Hisham's story lasted for ninety seconds. A light had come on beside screen 14. Saeed put down his spoon, looked, and saw smoke in a warehouse full of paint, eleven kilometres away. He made a call. By twenty past three, it was over. "He finished his rice," said Hisham. "It was still cold." Then he let a second go by. "That light costs 340 riyals a month."
+~Notice what he didn't do. He wasn't the protagonist. He didn't explain the moral. He kept the punchline short, and it was a price.
+~To cut a long story short, he sold four systems that afternoon. I asked him later whether Saeed was real. He looked rather hurt. "Of course," he said. "He's my cousin. He's furious that I mentioned the rice."
+?Why did the first sentence work?|It gave a person, a place, a time and a vivid detail|It contained important data|It was very loud
+?What's wrong with "a leading provider of integrated solutions"?|There's no human being to care about|It's grammatically incorrect|It's too long
+?How did Hisham end his story?|With the price of the system|With a moral|With a joke about himself
+L|Finding the Story|Coaching session
+>Mona: Tell me about the school project.
+>Yousef: We installed 64 cameras and a new access control system within budget.
+>Mona: That's a report. Who was the first person you met there?
+>Yousef: Um... the caretaker. Uncle Radwan.
+>Mona: And what did he show you?
+>Yousef: A ring with forty keys on it. He'd worn it for so long that his belt was broken on one side.
+>Mona: There it is.
+>Yousef: There what is?
+>Mona: Your story. Where are the keys now?
+>Yousef: On his wall at home. He has a card in his pocket. He told me that he walks differently.
+>Mona: Say that, and stop. Don't explain it.
+>Yousef: Not even the 64 cameras?
+>Mona: They'll ask you. That's the point.
+?What detail does Mona consider the heart of the story?|The heavy ring of keys|The number of cameras|The budget
+?What advice does she give about the ending?|Stop without explaining|Repeat the main figures|Thank the audience
+E|There it is = أهي هي دي; in disguise = متخفي; That's the point = هو ده المقصود
+S|3|Tell a ninety-second story from your work: a person, a place, a problem, a turning point. Don't explain the moral.
+W|Write a customer story (150 words) that sells without advertising. The client must be the protagonist.|For 26 years, Radwan carried forty keys. // He's the caretaker of a school in Jubail, and he could find any key in the dark. His belt had worn away on the left side, where the ring hung. If a teacher forgot a book on Friday, he'd leave his lunch and come. // One night in January, a child was locked in a music room. It took Radwan four minutes to reach the door and another two to find the key, because his hands were shaking. Nobody was hurt. But he stopped sleeping well. // The school has cards now. When something happens, every door opens from one button, and Radwan has the button. // He keeps the keys on a nail at home. His wife wanted to throw them out, and he won't hear of it. He says that he walks more upright these days, and that he sometimes misses the sound.
+P|الوقفة قبل النهاية|سيب ثانية كاملة قبل الـ punchline. الثانية دي هي اللي بتضحّك أو بتأثر.|He finished his rice. | It was still cold. · To cut a long story short, | they signed.
+# 156 | The Keynote
+captivate|v|C C1|يأسر الانتباه|to hold someone's complete attention|She captivated 400 people without a slide.|-|captivate an audience|fascinate|bore|captive the audience > captivate the audience|Captive = prisoner. Same family, nicer meaning.
+stage fright|n|C C1|رهبة المسرح|fear of performing in front of people|Even professionals get stage fright.|-|suffer from stage fright; overcome stage fright|nerves|-|a stage fear from > stage fright|It fades about two minutes after you start.
+teleprompter|n|D C1|شاشة بتعرض نص الكلمة للمتحدث|a screen that shows a speaker's words|The teleprompter stopped in the middle.|-|read from a teleprompter|autocue|-|a telephone prompter > a teleprompter|British English: autocue.
+podium|n|C B2|منصة|a small raised area or stand for a speaker|He gripped the podium with both hands.|-|step up to the podium|stand|-|a podiatry > a podium|Leave it, and you'll look more confident.
+standing ovation|n|C C1|تصفيق وقوف|when an audience stands to clap|She got a standing ovation.|-|receive a standing ovation|-|-|a stand applause > a standing ovation|Rare in business. Lovely when it happens.
+steal the show|x|C C1|يخطف الأضواء|to get more attention than anyone else|The youngest speaker stole the show.|-|steal the show|-|go unnoticed|rob the show > steal the show|Positive, unlike most stealing.
+lapel microphone|n|D C1|ميكروفون بيتعلق في الياقة|a small microphone fixed to clothes|Turn off your lapel microphone before you go to the bathroom.|-|wear a lapel microphone|clip-on mic|-|a label microphone > a lapel microphone|Lapel: the folded front of a jacket.
+resonate|v|C C1|يلمس الناس ويوصلهم|to have a special meaning for people|The story resonated with the engineers.|-|resonate with|strike a chord|-|resonate to the audience > resonate with the audience|Resonate WITH.
+butterflies in your stomach|x|B B2|توتر ورفرفة في المعدة|a nervous feeling before something important|I had butterflies in my stomach before the wedding.|He gets butterflies in his stomach before every pitch.|have butterflies in my stomach|be nervous|-|birds in my stomach > butterflies in my stomach|It isn't a bad sign. It means that you care.
+opening line|n|C B2|الجملة الافتتاحية|the first sentence of a speech or story|Learn your opening line by heart.|-|a strong opening line|-|closing line|the line for open > the opening line|Learn the last line, too. The middle takes care of itself.
+R|Two Minutes of Silence|Public speaking
+~I was asked to give the keynote at an industry conference on the strength, I believe, of being available. There would be 700 people. I accepted at once and regretted it by the time I'd reached the car.
+~For a month, I had butterflies in my stomach large enough to need a licence. I wrote the speech out, all 2,600 words. I hired a teleprompter. I practised in front of my wife, who loves me, and she asked if there'd be a break.
+~On the day, they fixed a lapel microphone to my jacket, and I stepped up to the podium. I said my opening line. The teleprompter said nothing at all. The screen was blue.
+~I'm told that the pause lasted for nine seconds. It resembled a career. I looked at the blue screen, and then, as there was no alternative, at the people. A woman in the front row smiled, in the way one smiles at a child who's lost his shoe.
+~"Well," I said to her, "that was the speech. Shall I tell you what I actually think?"
+~There was laughter, and something in the room came loose. I walked out from behind the podium. I told them about the worst project of my life and the best question a client had ever asked me, and I finished eleven minutes early. I hadn't said anything brilliant. It simply seemed to have resonated.
+~I don't recommend blue screens. But I've since given up writing speeches. I know my first sentence and my last one, and I have three stories to walk between. The rest I find when I'm there, in the faces.
+~The woman, I learned, was the technician's mother. She'd been smiling at him.
+?What was wrong with the preparation?|The speech was long and lifeless|He hadn't practised|He had no opening line
+?What changed after the teleprompter failed?|He spoke directly and naturally to the audience|He cancelled the speech|He read from paper
+?What's the final surprise?|The woman's smile wasn't meant for him|The technician had planned the failure|The audience had left
+L|Backstage|Before a speech
+>Nada: Ten minutes. How do you feel?
+>Karim: Sick. My hands are shaking.
+>Nada: Good. That's energy. What's your opening line?
+>Karim: "In 2019, I locked 300 people inside a shopping centre."
+>Nada: And your last one?
+>Karim: "I still have the key."
+>Nada: Then you've got everything you need. Who are you going to talk to?
+>Karim: All 400 of them.
+>Nada: No. Pick three. One on the left, one on the right and one at the back. Talk to them.
+>Karim: What if I forget something?
+>Nada: Then you'll be the only person who knows. Drink some water. Not too much.
+>Karim: They're calling my name.
+>Nada: Walk slowly. And Karim, breathe out first.
+?What does Nada say about nerves?|They can be useful energy|They're a bad sign|They'll disappear if he drinks water
+?How should he deal with a large audience?|Speak to three people in it|Look at the ceiling|Read from the screen
+E|on the strength of = بناءً على; There was no alternative = مكانش فيه حل تاني; Shall I tell you what I actually think? = أقولكم رأيي بجد؟
+S|3|Give the opening two minutes of a keynote about your industry. Learn only the first and last sentence.
+W|Write the opening and closing of a keynote speech (150 words). Leave the middle as three short notes.|Opening: In 2019, I locked 300 people inside a shopping centre. It lasted for four minutes. I'd like to tell you what I learned in each of them. // Middle: 1. The first minute: nobody reads instructions when they're frightened. The mother with the pushchair. 2. The second and third: the system had done exactly what I'd asked. The meeting where no one said "What if?" 3. The fourth: the cleaner who knew a door that wasn't on my drawing. // Closing: We say that we design systems. We don't. We design what a stranger will be able to do on the worst day of her life. So before you go home tonight, walk to a door in your own building and ask yourself what she'd see. // I apologized to all 300 of them. One of them, the cleaner, now checks my drawings. And I still have the key.
+P|أول جملة وآخر جملة|احفظهم صم، وقولهم أبطأ ٣٠٪ من سرعتك العادية.|In 2019, | I locked three hundred people | inside a shopping centre. · And I still have the key.
+# 157 | Answering Difficult Questions
+hypothetical|a|C C1|افتراضي|imagined, not real|That's a hypothetical question.|-|a hypothetical question; purely hypothetical|imaginary|actual|a hypnotic question > a hypothetical question|Hypnotic makes you sleepy.
+loaded question|n|C C1|سؤال ملغوم|a question with a hidden accusation inside|"Why do you ignore safety?" is a loaded question.|-|ask a loaded question|-|-|a heavy question > a loaded question|Correct the hidden claim before you answer.
+deflect|v|C C1|يتفادى السؤال أو يحوّله|to turn something away from you|He deflected the question with a joke.|-|deflect criticism; deflect a question|avoid|face|reflect the question away > deflect the question|People notice. Do it once at most.
+elaborate|v|C C1|يوضح بتفصيل أكتر|to give more details|Could you elaborate on that?|-|elaborate on|expand|summarize|elaborate about it > elaborate on it|Elaborate ON. As an adjective: complicated.
+caveat|n|C C1|تحفظ أو استثناء|a warning that something has limits|Yes, with one caveat.|-|with one caveat; add a caveat|condition|-|a cave at > a caveat|Latin: KAV-ee-at. It means "let him beware".
+hold your ground|x|C C1|يثبت على موقفه|to refuse to change your position|She held her ground politely.|-|hold your ground|stand firm|give way|hold my floor > hold my ground|You can hold your ground quietly.
+put on the spot|x|C C1|يحرجه بسؤال مفاجئ|to ask someone a difficult question suddenly|Sorry to put you on the spot, Ali.|-|put someone on the spot|embarrass|-|put me in the spot > put me on the spot|Put the person in the middle: put HIM on the spot.
+off the top of my head|x|B C1|من الذاكرة كده من غير تأكد|without checking or thinking carefully|Off the top of my head, there were thirty guests.|Off the top of my head, about 40,000, but I'll confirm.|off the top of my head|roughly|-|from the top of my head > off the top of my head|Protects you when the number is only a guess.
+knowledge base|n|D C1|قاعدة معرفة|a collection of answers and information|Add each new question to the knowledge base.|-|search the knowledge base|-|-|the base of knowing > the knowledge base|Every hard question asked once should be there.
+edge case|n|D C1|حالة نادرة على حدود النظام|an unusual situation that a system may not handle|Twins are an edge case for face recognition.|-|handle an edge case|exception|typical case|a corner of case > an edge case|Good engineers enjoy them. Good salespeople know them.
+R|The Question at the Back|Professional communication
+~There's one at every presentation. He sits near the door, his arms are folded, and he waits until you've said "Are there any questions?" in the hopeful tone of someone who'd like there not to be.
+~"Isn't it true," he asks, "that your system failed at the port?"
+~What follows usually takes one of three forms. Some speakers deflect. "That's a great question," they say, and answer a different one. Some defend, listing reasons in a voice that climbs steadily. And a few do something that looks, from the outside, like weakness.
+~"Yes," said the woman I was watching. "It failed on 9 August, for two hours and ten minutes."
+~You could hear the air conditioning. She went on without hurry. A cooling unit had stopped, a second one should have started, and it hadn't, because someone had switched it off to clean it. She didn't say who. Since then, the system had refused to let both be off at the same time. "If you'd like the report," she added, "I have it here. It isn't pleasant reading, but it's short."
+~He unfolded his arms.
+~A loaded question contains two things, a fact and an accusation, wrapped up together. If you respond to the accusation, you'll fight. If you deny the fact, you'll lose. She'd unwrapped them. She conceded the fact so completely that the accusation had nothing left to stand on.
+~Afterwards, I congratulated her on her courage. She shook her head. She keeps a list, she explained, of the ten questions she'd least like to be asked, and before each presentation she answers them aloud in the car. "He was number three," she said. "I'd been hoping for number three. Number one is awful."
+?How did the speaker respond to the attack?|She confirmed the fact and explained the improvement|She changed the subject|She blamed a colleague
+?What does the writer mean by "unwrapped them"?|She separated the fact from the accusation|She opened a gift|She read the report aloud
+?What was the secret of her calm?|She'd practised the hardest questions beforehand|She knew the man|She didn't care
+L|Under Fire|Question and answer session
+>Chair: We have time for a few questions. Yes, the gentleman at the back.
+>Man: Why does your company refuse to publish its failure rates?
+>Dina: Thank you. Let me correct one part of that. We do publish them, every January. But I admit that they're hard to find.
+>Man: And why's that?
+>Dina: Because nobody thought about it hard enough, including me. I'll put the link on the screen now.
+>Woman: What would happen if someone cut both cables at once?
+>Dina: That's hypothetical, but it's a fair one. You'd lose the picture. You wouldn't lose the recording, with one caveat: the camera stores 72 hours, not more.
+>Woman: How much does that storage cost?
+>Dina: Off the top of my head, around 90 riyals per camera. Don't quote me on that. I'll confirm it this evening.
+>Chair: One last question.
+>Boy: Do you like your job?
+>Dina: Ha! That one wasn't on my list. Yes. Particularly today.
+?How does Dina handle the first question?|She corrects the false claim and admits a weakness|She refuses to answer|She says it's hypothetical
+?What does she do when she isn't sure of the price?|She gives an estimate and promises to confirm|She invents a figure|She asks the chair
+E|Don't quote me on that = متاخدش الكلام ده عليّا; it's a fair one = سؤال في محله; Let me correct one part of that = خليني أصحح جزء
+S|3|Answer three hostile questions about your company. Concede the fact, remove the accusation and add one caveat.
+W|Write the three questions you'd least like to be asked by a client, with honest answers (150 words).|1. "Why should I trust a company that failed at the port?" // We did fail there, on 9 August, for two hours and ten minutes. A backup had been switched off for cleaning, and the system allowed it. It no longer does. If you'd like to judge us by one thing, I'd suggest that you read our report on that day. // 2. "Aren't you simply more expensive?" // On the first invoice, yes, by about 12%. Over five years, according to our last eleven projects, no. I'd add one caveat: if you intend to sell the building soon, the cheaper system may be the better choice. // 3. "What happens if you leave the company?" // You'd be right to worry, since many projects depend on one person. Yours has two, and the second is sitting beside me. Please ask him something difficult.
+P|كسب الوقت بذوق|بدل "اممم": That's a fair question. Let me think. وبعدها سكتة قصيرة.|That's a fair question. · Let me correct one part of that. · With one caveat.
+# 158 | Showing Data Clearly
+axis|n|D C1|محور الرسم البياني|one of the two lines on a graph|Start the vertical axis at zero.|-|the vertical axis; the horizontal axis|-|-|the access of graph > the axis of the graph|Plural: axes (AK-seez).
+legend|n|D B2|مفتاح الرسم؛ أسطورة|the explanation of colours or symbols on a chart or map|If your chart needs a legend, it may be too busy.|-|read the legend|key|-|the ledger of chart > the legend of the chart|Also an old story, or a famous person.
+heatmap|n|D C1|خريطة حرارية|a picture that shows amounts through colours|The heatmap shows where visitors stand.|-|create a heatmap|-|-|a hot map > a heatmap|Red usually means "a lot", not "bad".
+trend line|n|D C1|خط الاتجاه|a line that shows the general direction|The trend line is falling slowly.|-|add a trend line|-|-|a trendy line > a trend line|Trendy = fashionable.
+at a glance|x|C C1|من نظرة واحدة|immediately, with one quick look|You should see the message at a glance.|-|at a glance|immediately|-|with one glance eye > at a glance|"At first glance" means before looking closely.
+annotate|v|D C1|يضيف ملاحظات على رسم أو نص|to add short notes|Annotate the peak: "Airport project".|-|annotate a chart|label|-|notate on > annotate|One note on a chart beats a paragraph below it.
+data point|n|D C1|قيمة واحدة في البيانات|one piece of information|Two data points aren't a trend.|-|a single data point|figure|-|a point from datas > a data point|Good sentence for sceptics.
+disproportionate|a|C C1|غير متناسب|too large or small compared with something else|Night faults take a disproportionate amount of time.|-|a disproportionate amount of|excessive|proportionate|unproportional > disproportionate|The opposite is on day 130.
+visualize|v|D C1|يعرض بصريًا؛ يتخيل|to show as a picture; to imagine|Visualize the savings as empty lorries.|-|visualize the data|picture|-|make visual of the data > visualize the data|Also: "Visualize yourself on stage."
+a picture is worth a thousand words|x|B B2|الصورة بألف كلمة|an image explains better than a long text|She sent a photo of the kitchen. A picture is worth a thousand words.|We showed the burnt cable. A picture is worth a thousand words.|a picture is worth a thousand words|-|-|a picture equals thousand word > a picture is worth a thousand words|Often shortened: "Well, a picture..."
+R|The Chart That Lied Politely|Data literacy
+~The chart was beautiful. It showed our customer satisfaction climbing like a mountain, from a green valley to a snowy top, and the director asked for it to be framed.
+~It was a new intern, Salma, who put up her hand. "Where does the vertical axis start?"
+~It started at 91. The valley was 91.4% and the top was 92.1. If the axis had started at zero, as Salma went on to show us on the whiteboard, the mountain would've been a table.
+~Nobody had lied. The designer had simply let the software choose, and the software, like most of us, prefers drama. It's worth knowing the other polite lies, since you'll meet them all within a week. There's the chart that begins in the one month which suits the story. There's the pie cut into fourteen slices, whose legend is longer than the chart. There's the trend line drawn bravely through three data points. And there's the comparison without a baseline: "Faults are down by half!" From what? From two.
+~I don't conclude that charts shouldn't be trusted. A good one does what no paragraph can. In 1854, a doctor in London named John Snow marked the deaths from an epidemic on a map of the streets, and there, at a glance, was the water pump around which they'd gathered. The marks hadn't proved it on their own. But they'd told him where to knock.
+~That, to my mind, is the test. A chart is worth making if it tells somebody where to knock. If it merely shows that we've been busy, it belongs in a frame.
+~Salma's table was sent to the board. It had a single annotation, in her handwriting: "Nothing much happened here. That's worth asking about."
+?Why was the first chart misleading?|Its axis didn't begin at zero|Its numbers were false|It had no colours
+?What does the example "From two" show?|Percentages are meaningless without a starting figure|Two faults is a lot|The chart needs more colours
+?According to the writer, when is a chart valuable?|When it shows where to act|When it's beautiful|When it proves hard work
+L|Improving a Chart|Report review
+>Ziad: What do you think of this one?
+>Salma: What's it supposed to tell me?
+>Ziad: Everything. Faults per site, per month, per type of equipment.
+>Salma: I see nine colours. Which one should worry me?
+>Ziad: The orange. Site 14.
+>Salma: Then make that orange and the rest grey.
+>Ziad: Just grey?
+>Salma: They're the background. Now, what happened to site 14 in August?
+>Ziad: The cooling broke down.
+>Salma: Write that on the peak. Two words. And the title?
+>Ziad: "Faults by site, 2026."
+>Salma: That's a label. What's the message?
+>Ziad: "One broken fan caused a third of our faults."
+>Salma: That's disproportionate. And I got it at a glance.
+?What's the problem with Ziad's chart?|It shows too much at once|It's missing data|It's in black and white
+?How does the new title differ from the old one?|It states the conclusion|It's shorter|It names the year
+E|What's it supposed to tell me? = المفروض يقولي إيه؟; to my mind = في رأيي; put up her hand = رفعت إيدها
+S|3|Describe a chart aloud to someone who can't see it: the axes, the trend, the exception and what it means.
+W|Describe this data in 120 words: faults per month: Jan 20, Mar 22, Jun 25, Aug 61, Sep 24, Dec 21.|Throughout most of 2026, the number of faults was remarkably stable, varying between 20 and 25 a month. The one exception was August, when the figure rose to 61, nearly three times the usual level. By September, it had returned to 24. // The peak shouldn't be read as a trend. It's a single data point with a single cause: the failure of the cooling system at site 14, which accounted for 37 of the 61 faults. Leaving that site aside, August was an ordinary month. // Two conclusions follow. First, there's no evidence that the network as a whole is getting worse. Second, one fan, worth 900 riyals, produced a disproportionate amount of work. We recommend checking the fans at all sites before next June, when the temperature begins to rise.
+P|axis / axes|المفرد axis = AK-sis. الجمع axes = AK-seez. زيها: basis/bases، crisis/crises، analysis/analyses.|one axis, two axes · one crisis, two crises · an analysis, two analyses
+# 159 | Protecting What Matters
+critical infrastructure|n|D C1|بنية تحتية حيوية|systems a country can't live without, like water and power|Water stations are critical infrastructure.|-|protect critical infrastructure|-|-|criticized infrastructure > critical infrastructure|Critical here means vital, not negative.
+substation|n|D C1|محطة تحويل كهرباء|a place that changes the level of electric power|The substation has a double fence.|-|an electrical substation|-|-|a sub-situation > a substation|Usually unmanned, so detection matters.
+grid|n|D B2|شبكة الكهرباء|the system that carries electricity across a country|The site runs off the grid.|-|the power grid; off the grid|network|-|the greed of electricity > the electricity grid|Greed = wanting too much. Short I: grid.
+blackout|n|D B2|انقطاع كهرباء كامل|a complete loss of electricity|The blackout lasted for six hours.|-|a city-wide blackout|power cut|-|a black off > a blackout|A "brownout" is a partial one.
+sabotage|n|D C1|تخريب متعمد|damage done on purpose|The report ruled out sabotage.|-|an act of sabotage; suspect sabotage|-|-|a sabotaging act of > an act of sabotage|Verb too: "Don't sabotage your own offer."
+intrusion detection|n|D C1|كشف التسلل|noticing that someone has entered without permission|The intrusion detection covers the whole fence.|-|an intrusion detection system|-|-|the detecting for intruder > intrusion detection|For fences and for networks alike.
+standby|n|D B2|وضع الاستعداد|ready to be used when needed|The generator is on standby.|-|on standby; a standby team|reserve|-|in stand by > on standby|ON standby.
+round the clock|x|A B2|٢٤ ساعة|all day and all night|The site is guarded round the clock.|-|work round the clock|24/7|-|around of clock > round the clock|American: "around the clock".
+geopolitical|a|C C1|جيوسياسي|connected with politics between countries|Geopolitical tension raised insurance costs.|-|geopolitical risk; geopolitical tension|-|-|a geographic politics risk > a geopolitical risk|Useful for the news.
+belt and braces|x|B C1|احتياط فوق الاحتياط|using two protections in case one fails|He carries cash and three cards. Belt and braces.|Two generators may look like belt and braces, but it's a hospital.|a belt-and-braces approach|-|-|belt and brakes > belt and braces|Both hold up your trousers. American: "belt and suspenders".
+R|Guarding Something Nobody Notices|Infrastructure feature
+~Forty kilometres from the nearest coffee, there's a fence with nothing much behind it: some grey boxes, a hum and a lizard. If the hum stopped, about 300,000 people would find themselves in the dark, and within a day, without water, too, since the pumps run on the same grid.
+~We seldom think about critical infrastructure, and this is a compliment to those who look after it. Bandar has been doing so for sixteen years. "My job," he says, "is to be the reason that nothing happened."
+~When he began, there was one guard, one torch and a dog. The dog, he maintains, was the best intrusion detection system the substation has ever had, except that it also reported foxes. Now there's a cable in the ground that senses footsteps, there are thermal cameras and two generators on standby, and there's a second line to the control room that takes a completely different route. People from the finance department call it belt and braces. He invites them to spend a night there in August.
+~What does he fear? Sabotage, naturally, though in sixteen years he's never seen any. He's had a blackout caused by a balloon. He's had one caused by a stork, which had built its nest with great care on precisely the wrong thing. On the whole, he's more afraid of habit: of the four-hundredth quiet night, when the eye passes over the screen and doesn't see it.
+~So he invented something. At a random moment each week, a colleague walks up to the fence in the dark. If the guard on duty doesn't call within ninety seconds, there's no punishment. He becomes the next one to walk.
+~"It's cold out there," says Bandar. "You learn to notice."
+?What does Bandar mean by describing his job as "the reason that nothing happened"?|Success in his work is invisible|He does nothing|He dislikes attention
+?What does he consider the greatest danger?|Guards getting used to quiet nights|Storks|Expensive equipment
+?How does his weekly test work?|A colleague approaches the fence unexpectedly|The power is turned off|The dog is released
+L|The Lights Go Out|Control room
+>Bandar: We've lost line two. Is the generator running?
+>Operator: It's starting. Eight seconds... nine. Yes, it's up.
+>Bandar: Good. Is it us or the grid?
+>Operator: It's just us. The city still has light.
+>Bandar: Anything on the fence?
+>Operator: Movement on the east side at 02:14. One heat source. Small.
+>Bandar: How small?
+>Operator: Smaller than a person. It's... flying.
+>Bandar: Not again.
+>Operator: Shall I send the patrol?
+>Bandar: Yes, both of them, together. It's probably a bird, but we don't assume.
+>Operator: And the report?
+>Bandar: Time, line, cause unknown. Never write "bird" until you've seen the feathers.
+?What do they discover about the power cut?|It affects only their site|The whole city is dark|The generator has failed
+?What principle does Bandar follow?|Check the facts before naming a cause|Always blame the birds|Send one person alone
+E|on the whole = بشكل عام; Not again = تاني؟!; we don't assume = إحنا مبنفترضش
+S|3|Explain why protecting a water station needs several layers. Answer someone who thinks it's too expensive.
+W|Write a short justification (130 words) for spending money on protection that may never be used.|The committee has asked why a site with no serious incident in sixteen years needs a second generator. // The absence of incidents isn't evidence that protection is unnecessary. It may equally be the result of it. In that period, the first generator started 41 times. On two of these occasions, it failed at the first attempt, and the site was without power for up to six minutes. On neither night did anyone in the city notice, because demand happened to be low. // The substation supplies 300,000 people and the pumps that bring them water. An hour's blackout in August would cost, by a conservative estimate, eleven times the price of the generator, and that figure doesn't include the hospital. // It may well stand there for ten years and do nothing. We'd regard that as money well spent.
+P|round the clock بنطق متصل|round-the-CLOCK بتتقال كأنها كلمة واحدة. وزيها: belt-and-BRACes.|round the clock · belt and braces · on standby · off the grid
+# 160 | How We Learn
+curriculum|n|B C1|منهج|the subjects taught in a school or course|The new curriculum includes coding.|We designed a curriculum for our technicians.|the school curriculum; design a curriculum|syllabus|-|a circulum > a curriculum|Plural: curricula. A CV is a "curriculum vitae".
+rote learning|n|B C1|الحفظ الصم|learning by repeating, without understanding|Rote learning helped me with verbs, not with speaking.|Rote learning of a script makes salespeople sound false.|rely on rote learning|memorization|-|route learning > rote learning|Rote rhymes with note.
+literacy|n|B C1|القدرة على القراءة والكتابة؛ إلمام|the ability to read and write; basic knowledge of an area|Literacy rates have risen.|Financial literacy should be taught to managers.|computer literacy; financial literacy|-|illiteracy|the literature of adults > the literacy of adults|Literature = books and poems.
+vocational|a|B C1|مهني|teaching the skills for a job|He chose a vocational school and became an electrician.|We hire from the vocational college.|vocational training; a vocational college|practical|academic|a vacation training > vocational training|Vacation = holiday. One letter!
+simulation|n|D C1|محاكاة|copying a real situation for practice|New guards train in a simulation.|-|run a simulation; a computer simulation|-|-|a stimulation of fire > a simulation of a fire|Stimulation = making something more active.
+e-learning|n|D B2|تعلّم إلكتروني|studying through a computer or phone|The e-learning module takes twenty minutes.|-|an e-learning platform|online learning|classroom training|the e-learn > e-learning|Uncountable: "some e-learning", "an e-learning course".
+brush up on|pv|B B2|ينعش معلوماته|to improve knowledge you've partly forgotten|I need to brush up on my French.|Brush up on the product before the demo.|brush up on|revise|-|brush my French up from > brush up on my French|Don't forget ON.
+steep learning curve|n|C C1|تعلّم صعب وسريع في البداية|when you have to learn a lot quickly|It was a steep learning curve for all of us.|-|face a steep learning curve|-|-|a strong learning curve > a steep learning curve|Steep, like a mountain road.
+pick someone's brain|x|C C1|ياخد من خبرته|to ask an expert for information|Can I pick your brain about fire panels?|-|pick someone's brain about|consult|-|pick from his mind > pick his brain|Informal and friendly. Offer coffee.
+retain|v|C C1|يحتفظ|to keep, especially information or people|We retain more when we teach others.|-|retain information; retain staff|keep|lose|retrain the information > retain the information|Retrain = teach new skills.
+R|The Man Who Forgot on Purpose|Learning and memory
+~In the 1880s, a German scholar named Hermann Ebbinghaus decided to find out how we forget. As there was nobody else available, he used himself. He invented thousands of meaningless syllables, learned them by heart, and tested himself after twenty minutes, an hour, a day and a month. It must have been among the most tedious projects in history, and we're still living off it.
+~He found that forgetting is quick at first and then slows down. Much of what you've learned this morning will be gone by tomorrow. This is depressing until you hear the second part. Each time that you review something just as it's slipping away, you lose it more slowly than before. A few minutes on the right day are worth an hour on the wrong one.
+~It follows that most of us study in the least efficient manner possible. We read a page four times in one evening because it feels like learning. It feels like learning because the page is becoming familiar, and familiarity is easily mistaken for knowledge. Close the book, and see what's left. That unpleasant moment of searching, when the word won't come, isn't a sign that you've failed to learn. That's where the learning is taking place.
+~Rote learning has a bad name, and as a complete education, it deserves it. But I wouldn't dismiss it altogether. You can't have a conversation with words that you've got to look up. What memory needs, besides repetition, is a hook: a face, a joke, a mistake that you made in front of a client.
+~You've been reading this for about two minutes. Tomorrow, before you open this page again, try to tell someone what Ebbinghaus discovered. If you find it difficult, he'd be delighted.
+?What did Ebbinghaus discover about reviewing?|Each review at the right time makes forgetting slower|Reviewing is useless|You must review every hour
+?Why is reading a page several times misleading?|Familiarity feels like knowledge|The page is too long|It takes too much energy
+?What does the writer say about the difficulty of remembering?|It is part of learning|It is a sign of failure|It should be avoided
+?What role does the writer give to memorizing?|Useful, but not enough alone|The best method of all|A waste of time
+L|Learning on the Job|Conversation between colleagues
+>Yousef: Rana, can I pick your brain for a minute? I've been moved to fire systems.
+>Rana: Congratulations. That's a steep learning curve.
+>Yousef: I've done the e-learning course twice. I still can't remember which detector goes where.
+>Rana: Because you've only watched. Come here. What's this?
+>Yousef: A smoke detector?
+>Rana: Would you put it in a kitchen?
+>Yousef: Yes? No. No! The cooking would set it off.
+>Rana: You'll never forget that now, because you were wrong in front of me.
+>Yousef: That's a cruel method.
+>Rana: It's the only one that worked on me. On Sunday, you teach it to the two new people.
+>Yousef: On Sunday? I've only just learned it myself!
+>Rana: Precisely. That's when you find out what you've retained.
+?Why didn't the online course work for Yousef?|He was passive|It was too expensive|It was in French
+?What does Rana ask him to do on Sunday?|Teach new colleagues|Repeat the course|Install a detector in a kitchen
+E|living off it = عايشين على خيره; It follows that = ومن هنا نستنتج إن; Precisely = بالظبط كده
+S|3|How have you learned English so far? What worked, what wasted your time, and what would you tell a beginner?
+W|Write a learning plan (140 words) for a new colleague's first month. Use what you know about memory.|Yousef's first month in fire systems // Week 1: Yousef will visit three sites with Rana and ask questions. Each evening, he'll write down five things from memory, without looking at his notes. The gaps are what he'll ask about the next day. // Week 2: he'll complete the simulation twice, two days apart. On Thursday, he'll explain the four types of detector to somebody in accounts. If she understands, so does he. // Week 3: he'll check a small site alone, while Rana waits in the car. She'll look at it afterwards and won't correct anything until he's found it himself. // Week 4: he'll teach two new technicians. // There'll be no exam at the end. Instead, Rana will ask him the same ten questions on days 3, 10 and 30. He's allowed to forget. He isn't allowed to guess.
+P|simulation / stimulation|حرف t واحد بيغيّر المعنى: sim-yoo-LAY-shun (محاكاة)، stim-yoo-LAY-shun (تحفيز).|a computer simulation · mental stimulation · retain, retrain · vocational, vacation
+# 161 | Making the Complex Clear (Assessment)
+layman's terms|n|C C1|بلغة غير المتخصصين|simple words that a non-expert understands|Explain it in layman's terms.|-|in layman's terms|plain language|jargon|in lame man terms > in layman's terms|Lame = weak or boring. Not the same!
+concept|n|C B2|مفهوم|an idea or principle|The concept is simple. The details aren't.|-|a basic concept; grasp a concept|idea|-|a consent of design > a concept of design|Consent (day 130) = permission.
+oversimplify|v|C C1|يبسّط زيادة لدرجة الخطأ|to make something so simple that it's no longer true|I'm oversimplifying, but think of it as a queue.|-|at the risk of oversimplifying|-|overcomplicate|over-simple it > oversimplify it|"At the risk of oversimplifying..." is a graceful start.
+grasp|v|C C1|يستوعب|to understand completely|The board grasped the idea at once.|-|grasp the idea; hard to grasp|understand|miss|gasp the idea > grasp the idea|Gasp = breathe in suddenly from shock.
+abstract|a|C C1|نظري ومجرد|based on ideas, not on real things|"Redundancy" is abstract. Two bridges aren't.|-|an abstract idea; too abstract|theoretical|concrete|an extract idea > an abstract idea|Its opposite, concrete, is what buildings are made of.
+schematic|n|D C1|رسم تخطيطي|a simple technical drawing of a system|The schematic fits on one page.|-|a wiring schematic|diagram|-|a scheme-tick > a schematic|Also an adjective: "a schematic drawing".
+black box|n|D C1|نظام شغال ومحدش عارف جواه إيه|a system whose inner workings can't be seen|For most clients, AI is a black box.|-|treat it as a black box|-|-|a dark box > a black box|Also the recorder on an aeroplane, which is orange!
+under the hood|x|D C1|من جوه، تحت الغطا|inside, in the technical part|Under the hood, it's two simple switches.|-|under the hood|behind the scenes|on the surface|below the hat > under the hood|The hood covers a car's engine. British: bonnet.
+dumb down|pv|C C1|يسطّح المحتوى|to make something too simple in an insulting way|Make it clear, but don't dumb it down.|-|dumb down the content|-|-|make it dumber > dumb it down|Simplify = respect. Dumb down = disrespect.
+penny drops|x|B C1|الفكرة وصلت أخيرًا|someone finally understands|I explained the joke twice before the penny dropped.|When he saw the drawing, the penny dropped.|the penny dropped|it clicked|-|the coin fell > the penny dropped|British. From old coin machines.
+R|Explain It to the Chairman's Wife|Assessment article
+~The best technical explanation I ever heard was given by accident, at a dinner, to a woman who taught the piano.
+~An engineer named Fuad had been trying for a month to convince a chairman that his bank needed a second data line. He'd used diagrams. He'd used the words "resilience" and "topology". The chairman, a patient man, had grasped that it would cost 90,000 riyals and very little else. That evening, his wife asked Fuad, out of politeness, what it was all about.
+~"How do your students get to your house?" said Fuad.
+~Over the bridge, she told him.
+~"And if the bridge is closed?"
+~"Then there's no lesson," she said. "Unless they come by the old road. It's slower, but... oh." The penny dropped so loudly that her husband put down his fork. "Hassan," she said, "you've only got a bridge?"
+~The order was signed the following week.
+~It's easy to misread this story as advice to dumb things down, and I'd like to prevent that. The teacher wasn't given a smaller idea than the chairman. She was given the same one, in concrete rather than abstract form, and she did the last part of the thinking herself. That's what an explanation is. You bring people to the edge of the idea, and you let them jump.
+~Nor should you wait for the perfect comparison. Every image is wrong somewhere. A data line isn't a bridge; nobody has ever paid a toll in order to send an email. Said openly, "At the risk of oversimplifying..." turns the weakness into a courtesy. It tells the expert at the table that you know, and it tells everyone else that they're allowed to ask.
+~What you mustn't do is hide. Most jargon isn't used to explain anything. It's a coat that we put on when we're not sure that we've understood what's under the hood ourselves. Try your subject on a piano teacher. If you can't do it in layman's terms, the difficulty may not lie in the subject.
+?Why had the chairman failed to understand for a month?|The explanations were abstract and full of jargon|He wasn't interested in the bank|The price was hidden
+?What made Fuad's explanation effective?|His listener reached the conclusion herself|It contained exact figures|It was longer
+?How does the writer distinguish simplifying from "dumbing down"?|The idea stays the same, but its form becomes concrete|Dumbing down is quicker|There is no difference
+?What does the "coat" represent?|Jargon that hides a lack of understanding|Professional clothing|A polite manner
+L|Say It Simply|Rehearsal
+>Omar: "The solution utilizes edge computing in order to minimize latency."
+>Nada: In layman's terms?
+>Omar: The camera thinks for itself, so it doesn't have to ask the server.
+>Nada: Better. Why should I care?
+>Omar: Because asking takes two seconds.
+>Nada: Two seconds isn't much.
+>Omar: It is, if someone's running towards a door.
+>Nada: Now I'm listening. Give me a picture.
+>Omar: Imagine a guard who has to phone his boss every time he wants to shout "Stop!"
+>Nada: Ha! And the camera?
+>Omar: The camera's allowed to shout.
+>Nada: Use that. Exactly that.
+>Omar: Isn't it a bit too simple? There'll be engineers in the room.
+>Nada: They'll be the first to steal it from you.
+?What benefit does the technology bring?|A faster reaction|A lower price|A better picture
+?What does the comparison with the guard explain?|Why it's useful for the camera to decide on its own|Why guards need phones|Why servers are expensive
+?How does Nada answer Omar's worry about the engineers?|They'll appreciate the simple image|They won't understand it|They won't be there
+E|out of politeness = من باب الذوق; Now I'm listening = كده أنا مركز معاك; Give me a picture = اديني صورة
+S|3|Explain a complex system from your work to a ten-year-old, then to an engineer. Use one image in both.
+W|Explain a technical concept (150 words) in layman's terms: network, encryption, redundancy or AI. Use one image and mention where it fails.|What is encryption? // Imagine that you want to send your sister a letter, and that the postman is curious. You could trust him, or you could put the letter in a metal box to which only you and she have a key. The postman can still see the box. He knows when it was sent, and to whom. But he can't read a word. // Encryption is the box. When your camera sends a picture to your phone, the picture is locked before it leaves the wall and opened when it reaches your hand. Anyone in between sees only a box. // At the risk of oversimplifying, that's all there is to it. The image does fail in one place. A metal box can be broken with enough force, whereas a good digital one would take longer than the age of the universe. That's why thieves don't attack the box. They ask you, politely and by email, for the key.
+P|concrete / abstract|كصفة: KON-kreet، AB-strakt. النبرة على الأول في الاتنين.|abstract · concrete · in layman's terms · under the hood
+# 162 | Mentoring
+protégé|n|C C1|تلميذ بيتبناه خبير|a person helped by someone with experience|Her protégé now runs the branch.|-|a former protégé|-|mentor|a prodigy of the manager > a protégé of the manager|A prodigy is a very talented child.
+nurture|v|C C1|يرعى وينمّي|to help someone or something to grow|She nurtures young talent.|-|nurture talent; nurture a relationship|develop|neglect|nature the talent > nurture the talent|"Nature or nurture?" is an old question.
+sounding board|n|C C1|شخص بتجرب عليه أفكارك|a person you test your ideas on|I need a sounding board, not a solution.|-|use as a sounding board|-|-|a sound board of ideas > a sounding board|He listens. He doesn't decide.
+job shadowing|n|A C1|مرافقة موظف لتعلم شغله|learning by following someone at work|Job shadowing lasts for two weeks.|-|a week of job shadowing|-|-|shading a job > job shadowing|Verb: "Yousef is shadowing Rana."
+knowledge transfer|n|D C1|نقل المعرفة|passing skills and information to others|Plan the knowledge transfer before he retires.|-|ensure knowledge transfer|handover|-|the transferring knowledges > knowledge transfer|"Knowledge" has no plural.
+tacit knowledge|n|D C1|خبرة ضمنية مش مكتوبة|things you know but can't easily explain|His tacit knowledge isn't in any manual.|-|share tacit knowledge|know-how|explicit knowledge|a tasty knowledge > tacit knowledge|Riding a bicycle is the classic example.
+wisdom|n|B B2|حكمة|good judgment gained from experience|My grandmother's wisdom fits in five sentences.|"The wisdom of the crowd" isn't always wise.|words of wisdom; a wisdom tooth|-|foolishness|a wise of > the wisdom of|A wisdom tooth is the one at the back.
+take someone under your wing|x|C C1|يحتضن حد ويعلمه|to protect and help someone with less experience|Rana took Yousef under her wing.|-|take under your wing|mentor|-|take him below the wing > take him under my wing|Like a bird with its young.
+outgrow|v|C C1|يكبر على شيء|to become too big or too good for something|A good student outgrows the teacher.|-|outgrow a role; outgrow the office|-|-|grow out from him > outgrow him|Children outgrow shoes. Firms outgrow offices.
+mentorship|n|A C1|علاقة إرشاد|guidance given by a mentor|The mentorship programme has twelve pairs.|-|a mentorship programme|guidance|-|a mentoring ship > mentorship|Like friendship, leadership and partnership.
+R|What Abu Salim Couldn't Explain|Mentoring
+~Before a cable is pulled through a long pipe, Abu Salim puts his palm flat on the pipe and waits. Then he says "Now" or "Not yet". In thirty-four years, he's hardly ever broken one.
+~When he announced his retirement, the company organized a knowledge transfer. An engineer interviewed him for three days and produced a manual of 140 pages. It had a chapter on temperature and another on friction. On the matter of the palm, it said: "Check whether the pipe is ready."
+~"How do you know when it's ready?" the engineer had asked.
+~"You feel it," Abu Salim had answered, quite helpfully, as he thought.
+~There's a kind of knowledge that lives in the hands and refuses to move into sentences. We all possess some of it. Try to explain to somebody how you recognize your brother from behind. This tacit knowledge can be passed on, but not by asking. It's caught, like an accent, by standing near someone for long enough.
+~So they tried something older than manuals. A young technician called Majd was told to spend three months at Abu Salim's side, with no other duties. For a week, he carried the tools. Then he was asked, before each pull, to put his own palm on the pipe and to guess. He was wrong for a month. "Not yet," said the old man. "Not yet. Now, you see?" Majd didn't see.
+~On the thirty-third day, he said "Now" at the same moment as Abu Salim, and they looked at each other.
+~I asked Majd to tell me what he'd felt. He thought about it honestly. "You feel it," he said. He has a protégé himself these days. The manual, I should add, is excellent, and both of them stand on it to reach the higher pipes.
+?Why was the manual not enough?|Part of the skill can't be put into words|It was full of mistakes|Majd couldn't read it
+?How did Majd learn?|By being close to the expert and guessing again and again|By studying friction|By interviewing engineers
+?What is humorous about the ending?|The manual is used as a step, not as a book|Majd breaks the pipe|Abu Salim returns to work
+L|A Mentor's Question|Mentoring conversation
+>Yousef: I've been offered a job at Alpha. More money, bigger title.
+>Rana: Congratulations. How do you feel about it?
+>Yousef: I was hoping you'd tell me what to do.
+>Rana: I could, but then it'd be my decision. What would you do there that you can't do here?
+>Yousef: Lead a team.
+>Rana: And what would you stop learning?
+>Yousef: Hmm. Everything you haven't shown me yet.
+>Rana: That's flattering, and it isn't true. You outgrew me in networks last spring.
+>Yousef: So you think I should go?
+>Rana: I think you came here with the answer. You've said "there" eleven times and "here" twice.
+>Yousef: You counted?
+>Rana: It's an old habit. Call me on your first bad day. There'll be one.
+?What role does Rana play in this conversation?|She helps him to hear his own decision|She orders him to stay|She offers him more money
+?How did she guess what he really wanted?|From the words he kept repeating|From his manager|From his salary
+E|I was hoping you'd tell me = كنت متمني تقوليلي; That's flattering = ده كلام يفرّح; Call me on your first bad day = كلمني في أول يوم وحش
+S|3|Someone younger asks: "Should I change jobs?" Be a sounding board. Ask five questions without giving your opinion.
+W|Write a letter to someone you've mentored (or who has mentored you) on their last day (140 words).|Dear Yousef, // On your first day, you connected the power supply backwards, and we both pretended that I hadn't seen the smoke. I'd like you to know that I have the burnt board in my drawer. I look at it whenever I'm impatient with somebody new. // You used to ask me what to do. Then you began to tell me what you'd done. Since the spring, you've been asking me what I think, which is a different thing altogether, and I noticed it with some pride. // I have only one piece of advice, and you'll ignore it, as I did. Don't become the person who knows everything. Leave some of the problems on the table for others, even when you can see the answer. // Someone will connect something backwards in your first month there. Please open the window and say nothing. // Rana
+P|protégé|PROH-tuh-zhay. الحرفين é بيتنطقوا "ay". زي: café, résumé, cliché.|protégé · café · résumé · cliché
+# 163 | Working Across Cultures
+norm|n|B C1|عُرف|normal or expected behaviour|Eating with your hands is the norm here.|It's the norm to answer within a day.|a social norm; the norm in|standard|exception|the normal in here > the norm here|Plural: "social norms".
+taboo|n|B C1|من المحرمات الاجتماعية|something that people avoid doing or discussing|Asking about age is a taboo in some places.|Salary is a taboo subject in many offices.|a taboo subject; break a taboo|-|-|a tattoo topic > a taboo topic|A tattoo is a picture on the skin.
+hospitality|n|B B2|كرم الضيافة|friendly behaviour towards guests|Their hospitality was overwhelming.|He works in the hospitality industry.|warm hospitality; the hospitality industry|-|-|the hospital of them > their hospitality|The "hospitality industry" = hotels and restaurants.
+cross-cultural|a|C C1|بين الثقافات|between two or more cultures|Cross-cultural teams need clearer emails.|-|cross-cultural communication|intercultural|-|a crossing culture team > a cross-cultural team|Same pattern: cross-border, cross-functional.
+faux pas|n|B C1|زلة اجتماعية|an embarrassing social mistake|I made a faux pas and called her by his ex-wife's name.|Refusing the coffee was a faux pas.|commit a faux pas; make a faux pas|blunder|-|a fox pass > a faux pas|French, and nothing is as it looks: foh PAH.
+unspoken|a|C C1|مفهوم من غير ما يتقال|understood without being said|There's an unspoken rule: the guest is served first.|-|an unspoken rule; an unspoken agreement|implicit|explicit|a non-talked rule > an unspoken rule|Offices are full of them.
+assimilate|v|B C1|يندمج في مجتمع جديد|to become part of a new group|They assimilated without losing their language.|New hires assimilate faster with a buddy.|assimilate into|integrate|-|assimilate to in the group > assimilate into the group|Also for ideas: to understand and use.
+go both ways|x|C C1|ينطبق على الطرفين|to be true or fair for both sides|Respect goes both ways.|-|it goes both ways|be mutual|-|go in two ways > go both ways|Close to "a two-way street" (day 141).
+offset|n|D C1|فرق الوقت أو القيمة عن المرجع|the difference from a standard value or time|The recorder has a two-hour offset from the server.|-|a time offset; set the offset|difference|-|an off set of hours > an offset of two hours|Riyadh's offset is UTC+3.
+lose face|x|C C1|يفقد هيبته قدام الناس|to be embarrassed and lose respect|Correct him in private, so that he doesn't lose face.|-|lose face; save face|be humiliated|save face|lose his face skin > lose face|No "his": lose face, save face.
+R|The Third Cup|Cross-cultural notes
+~A German engineer named Katrin visited a client in Hail. She'd been given an hour, and she'd prepared an agenda with six items. For the first forty minutes, they discussed her flight, his falcons and whether it had rained. She drank two cups of coffee, declined the third by holding out her cup and saying "No, thank you", and was given it all the same.
+~"I'd missed two things," she says. "The coffee stops when you shake the cup. And the meeting had started forty minutes earlier."
+~The client, for his part, had been to Hamburg the previous year. He'd arrived at a supplier's office, was offered no more than water, and by five past nine was looking at a price list. He thought that he'd offended somebody. "They're clever people," he told his brother, "but they have some family problem that they weren't able to mention."
+~There are books that turn this kind of thing into rules: Germans do this, Arabs do that. I'm wary of them. I've met Germans who talked for an hour about their gardens, and I've met men from Hail who wanted the price before they'd sat down. What the books do give you is a better question. Instead of "Why is he being rude?" you learn to ask "What would have to be true for this to be polite?"
+~In Hamburg, going straight to business says: I respect your time. In Hail, coffee says: I'd like to know who I'm going to trust. Respect goes both ways. Both were being perfectly polite, in a language that the other one took for silence.
+~They signed in the end. Katrin's reports now have a line that puzzles her head office. Under "Progress", between the quantities and the dates, she writes: "Third cup."
+?What did Katrin misunderstand about the first forty minutes?|They were part of the meeting, not a delay|They were about the price|They were an insult
+?Why does the writer distrust books of cultural rules?|Individuals often don't fit them|They're too expensive|They're written by Germans
+?What does "Third cup" mean in her reports?|The relationship is developing well|She drank too much coffee|The client is late
+L|Saving Face|International call
+>Tarek: Mr. Tanaka said, "That may be difficult." So shall I send him a lower price?
+>Lamia: Wait. What exactly did he say?
+>Tarek: "That may be difficult. We will study it."
+>Lamia: Then I think it's a no.
+>Tarek: To the price?
+>Lamia: To something. He won't say what in front of his team. Someone would lose face.
+>Tarek: So how do I find out?
+>Lamia: Don't ask what's wrong. Ask what would make it easier.
+>Tarek: By email?
+>Lamia: By phone, and only him. And give him time to be silent.
+>Tarek: I hate silence.
+>Lamia: I know. You fill it with discounts.
+?How does Lamia interpret Mr. Tanaka's words?|As a polite refusal|As an agreement|As a request for a lower price
+?What's Tarek's weakness?|He offers discounts when there's silence|He speaks too quietly|He never calls
+E|for his part = من ناحيته; I'm wary of them = باخد حذري منهم; took for silence = افتكروه سكوت
+S|3|Explain an unspoken rule of your culture to a foreign colleague. What would surprise them, and why does it make sense?
+W|Write a short guide (140 words) for a foreign partner visiting your country for a business meeting. Avoid stereotypes.|Welcome to Jeddah. These notes describe what often happens. The people you'll meet may do something else. // The meeting probably begins before the agenda does. If you're asked about your journey or your family, this isn't a delay. Your hosts are finding out whom they'll be working with. // You'll be offered coffee. When you've had enough, shake the cup gently from side to side. If you say "No, thank you", you may well be given another. // A visit may be interrupted by a call or a cousin. It doesn't mean that you've lost their attention. // "God willing" can express anything from a firm promise to a kind refusal. If a date matters, you could ask, "What might delay it?" // Finally, if you make a mistake, smile. We've all been to your country and made ours.
+P|كلمات فرنسية تانية|faux pas = foh PAH. الـ x والـ s ساكتين.|a faux pas · an unspoken rule · to save face · cross-cultural
+# 164 | What Drives Us
+intrinsic|a|C C1|نابع من الداخل|coming from inside, part of the nature of something|Intrinsic motivation lasts longer than a bonus.|-|intrinsic motivation; intrinsic value|inner|extrinsic|an entrance motivation > intrinsic motivation|Opposite: extrinsic, like money or fear.
+morale|n|A C1|الروح المعنوية|how confident and happy a group feels|Morale fell after the third cancelled holiday.|-|boost morale; low morale|spirit|-|the moral of the team is low > the team's morale is low|muh-RAL. Moral is MOR-ul.
+complacency|n|C C1|تراخي بسبب الرضا الزايد|being too satisfied to improve|Success breeds complacency.|-|a sense of complacency|-|vigilance|a complaint-cy > complacency|Noun of complacent (day 129).
+carrot and stick|n|A C1|الترغيب والترهيب|using rewards and punishments|The carrot and stick approach works on donkeys.|-|a carrot-and-stick approach|-|-|the carrot with the stock > the carrot and stick|No plural, no "the" inside.
+recognition|n|A C1|تقدير|public thanks for good work|People leave for lack of recognition, not of money.|-|in recognition of; receive recognition|appreciation|-|a recognize from the boss > recognition from the boss|Also: "face recognition".
+aspire|v|C C1|يطمح|to strongly want to achieve something|She aspires to run her own firm.|-|aspire to be; aspire to|aim|-|aspire for being > aspire to be|Noun: aspiration. Aspire TO.
+perk|n|A C1|ميزة إضافية للموظف|an extra benefit of a job|Free parking is a perk here.|-|a perk of the job; staff perks|benefit|-|a park of the job > a perk of the job|You park the car. That's the perk.
+self-paced|a|D C1|على سرعتك الخاصة|done at the speed you choose|The course is self-paced.|-|a self-paced course|-|fixed|a self-spaced course > a self-paced course|E-learning platforms love the word.
+gamification|n|D C1|استخدام عناصر الألعاب للتحفيز|adding game elements to serious things|Gamification raised the numbers and lowered the quality.|-|use gamification|-|-|making it game > gamification|Points and badges are its best-known tools.
+light a fire under|x|B C1|يحمّس أو يستعجل حد|to make someone work harder or faster|The exam date lit a fire under my son.|Losing the bid lit a fire under the team.|light a fire under|motivate|-|burn fire below him > light a fire under him|A little violent, but common.
+R|The Bonus That Broke the Workshop|Motivation
+~The workshop in Yanbu repaired around forty devices a week, and it repaired them well. The new regional manager had read that what gets rewarded gets done. He introduced a bonus of ten riyals for each device.
+~In the first month, the figure rose to seventy. He showed the chart at three meetings.
+~In the second month, somebody noticed a drawer. It held eleven devices with difficult faults, which nobody had touched since the bonus had begun. In the third, devices that had been repaired began to come back. And Abdullah, who for years had stayed behind to help the younger ones, went home at five. "I used to do it for nothing," he told me, choosing his words. "Now I do it for ten riyals, and it isn't worth ten riyals."
+~Complacency had nothing to do with it. Intrinsic motivation had. It would be pleasant to deduce that money doesn't matter. It does, enormously, up to the point at which people feel fairly paid. Below that, talk of "passion" is an insult. Above it, something odd takes place. When you attach a price to something that people have been doing out of pride, you may find that you've bought the pride along with it, and rather cheaply.
+~The carrot and stick are effective tools for simple tasks. For anything that calls for judgment, researchers have pointed to other things: some control over how you work, the feeling that you're getting better at it, and a reason that you could explain to your children.
+~The manager, to his credit, went back to the workshop and asked. They wanted three things: better lamps, some recognition in the form of their names on the devices they'd repaired, and the bonus as part of their salary, whatever the number. It cost him the same.
+~The figure is 46 a week now. The drawer is empty. Morale can't be put on a chart, but Abdullah's been seen leaving at six.
+?What did the drawer reveal?|Difficult repairs were avoided because they paid badly|Devices had been stolen|The workshop needed more staff
+?Why did Abdullah stop helping others?|The payment had replaced his sense of pride|He was too old|He'd been told to
+?What did the workers want instead of the bonus per device?|Good conditions, recognition and fair pay|Shorter hours|A new manager
+L|Losing Interest|One-to-one
+>Suha: Can I say something as a friend? You used to come in singing.
+>Bilal: Did I?
+>Suha: Badly. What's happened?
+>Bilal: Nothing's happened. That's the problem. I've installed the same system nineteen times.
+>Suha: And it's perfect every time.
+>Bilal: I could do it asleep. I think I did, on Tuesday.
+>Suha: Is it about money?
+>Bilal: I wouldn't say no. But no.
+>Suha: If you could choose the next six months, what would be in them?
+>Bilal: Something I might fail at.
+>Suha: The airport wants a design for a system that doesn't exist yet.
+>Bilal: Who's doing it?
+>Suha: Nobody dares.
+>Bilal: Give me until Thursday. And Suha, I don't sing badly.
+?What's the reason for Bilal's low motivation?|His work no longer challenges him|His salary has been cut|He dislikes Suha
+?How does Suha motivate him?|She offers him a difficult and open task|She promises a bonus|She threatens him
+E|to his credit = يُحسب له; Nobody dares = محدش يجرؤ; I could do it asleep = ممكن أعمله وأنا نايم
+S|3|What makes you do your best work? Describe a time when a reward helped, and one when it did harm.
+W|Write a proposal to improve morale in your team without a large budget (140 words). Avoid empty phrases.|Last month, I asked the eleven people in the workshop one question: "What would make you stay here for five more years?" Nobody mentioned a table-tennis table. // Seven spoke of recognition. Their work leaves the building without a name on it. I suggest a small label on each repaired device with the initials of the person who repaired it. // Five wanted to learn something. We could give each of them two hours a week for a self-paced course, or for a fault that interests them. // Four mentioned the lamps. The lamps are terrible. // The total cost would be around 9,000 riyals a year, most of which is the lamps. In addition, I'd recommend replacing the bonus per device with a fixed amount. It has raised the numbers and emptied the building by five. We should measure what comes back, not what goes out.
+P|moral / morale|MOR-ul (أخلاقي/مغزى) وmuh-RAL (معنويات). النبرة بتنقل المعنى.|a moral question · the team's morale · personal, personnel · a perk of the job
+# 165 | Turning Conflict Around
+clash|n|C B2|تصادم أو تعارض|a strong disagreement or two events at the same time|There's a clash between the two meetings.|-|a clash of opinions; a personality clash|conflict|harmony|a crash of opinions > a clash of opinions|Cars crash. People, dates and colours clash.
+de-escalate|v|C C1|يهدّي الموقف|to make a conflict less serious|Lower your voice to de-escalate.|-|de-escalate a situation|calm|escalate|un-escalate > de-escalate|Trained guards do this before anything else.
+provoke|v|C C1|يستفز|to make someone angry on purpose|Don't let him provoke you.|-|provoke a reaction; provoke anger|incite|soothe|provide him to anger > provoke him|Adjective: provocative.
+defensive|a|C C1|بياخد وضع الدفاع|quick to protect yourself from criticism|He became defensive about the drawings.|-|get defensive; a defensive tone|-|open|he's defending type > he gets defensive|Questions with "why" often cause it.
+confrontational|a|C C1|تصادمي|ready to argue in an angry way|His tone was confrontational.|-|a confrontational style|aggressive|cooperative|a front-to-front tone > a confrontational tone|Direct is fine. Confrontational isn't.
+tension|n|C B2|توتر|a feeling of nervousness between people|You could feel the tension in the lift.|-|ease the tension; rising tension|strain|ease|a tense in the room > tension in the room|High-tension cables carry a lot of voltage!
+crosstalk|n|D C1|تداخل إشارات بين الأسلاك|when a signal in one wire disturbs another|Cheap cable causes crosstalk.|-|reduce crosstalk; crosstalk between cables|interference|-|a cross talking wire > crosstalk between wires|In people, too: two conversations at the same table.
+arbitration|n|A C1|تحكيم|settling a dispute through an official judge outside court|The contract calls for arbitration in Riyadh.|-|go to arbitration|-|-|an arbitrary (process) > arbitration|Mediator helps. Arbitrator decides.
+wash your dirty linen in public|x|B C1|ينشر غسيله الوسخ|to discuss private problems in front of others|Don't argue at the wedding. Never wash your dirty linen in public.|Firms that quarrel online wash their dirty linen in public.|wash your dirty linen in public|-|-|clean the bad clothes outside > wash your dirty linen in public|American: "air your dirty laundry".
+bury the hatchet|x|B C1|يدفن الخلاف|to end a quarrel and become friends|The brothers finally buried the hatchet.|The two departments buried the hatchet.|bury the hatchet|make peace|hold a grudge|bury the hammer > bury the hatchet|A hatchet is a small axe.
+R|Reply All|Conflict at work
+~At 16:52 on a Thursday, Karim wrote an email to a colleague that contained the words "as I've already explained THREE times", and he pressed "Reply all". There were 46 people in "all". One of them was a client.
+~In Karim's defence, he had explained it three times. It's also true that everyone who's ever sent such an email could say the same.
+~By 17:10, four people had answered. By six, the conflict had reached Dubai. It'd begun with a drawing number, and it was now about respect, a promotion in 2023 and whose turn it was to order the coffee. Conflicts travel light. They pick up their luggage on the way.
+~The person who de-escalated it was the target, a quiet planner named Lubna. She'd composed a reply. "It was superb," she told me. "It would've finished him." She read it aloud to her cat and noticed how much she was enjoying it, and that made her suspicious. She deleted it and picked up the phone.
+~"Karim," she said, "I think that I've misunderstood something three times. Would you show me?"
+~There was a long pause. He'd been defensive for four hours and found himself with nothing to defend. He said that he was sorry. He said that his father was in hospital. They looked at the drawing. The number was wrong in both of their versions.
+~On Sunday, Karim wrote to all 46 again. It was a short message, and I've kept it. "On Thursday, I washed my dirty linen in public, and it turned out to be my own. Lubna refused to be provoked, and she was right to ask. The correct number is 4417-B."
+~Several people replied to say how much they'd appreciated it. They pressed "Reply all".
+?What does "They pick up their luggage on the way" mean?|Old and unrelated issues get added to a conflict|People travel to solve conflicts|Conflicts end quickly
+?Why did Lubna delete her reply?|She realized that she was enjoying the attack|It was too short|Her cat disliked it
+?What effect did her phone call have?|It gave Karim nothing to fight against|It made him angrier|It ended his career
+L|Cooling Things Down|At the reception desk
+>Visitor: This is ridiculous! I've been standing here for half an hour!
+>Guard: Half an hour. That's far too long. I'm sorry.
+>Visitor: Your colleague told me "five minutes". Five!
+>Guard: Then you've every right to be annoyed. Would you like to sit down while I find out what's going on?
+>Visitor: I don't want to sit down. I want to see Mr. Adel.
+>Guard: Of course. May I have your name?
+>Visitor: Nasser Al-Harbi. We had an appointment at ten.
+>Guard: Thank you, Mr. Nasser. I can see it here. He's in the other building. Nobody told him that you'd arrived, and nobody told you. That's our mistake.
+>Visitor: Well... it isn't your fault.
+>Guard: He'll be here in four minutes. I've got him on the phone, so this time it's really four.
+>Visitor: Fine. Is that coffee?
+>Guard: It is. How do you take it?
+?How does the guard respond to the visitor's anger?|He accepts it and gives accurate information|He asks him to leave|He defends his colleague
+?Which moment shows that the tension has eased?|The visitor asks about the coffee|The visitor gives his name|Mr. Adel arrives
+E|In Karim's defence = دفاعًا عن كريم; you've every right to be annoyed = معاك كل الحق تتضايق; How do you take it? = تشربها إزاي؟
+S|3|An angry visitor shouts at you. De-escalate: accept, apologize, inform and offer. Keep your voice low.
+W|A colleague criticized you unfairly in front of others by email. Write the reply you'd really send (120 words).|Karim, // I'm replying only to you. // I've read your message twice, and I can tell that you were frustrated. You're right that we've been through this three times. I must be misunderstanding something, and I'd rather find out what than defend myself. // I'd ask one thing. If I get something wrong, please ring me before writing to 46 people. I had to explain it to my manager yesterday evening, and I'd have preferred to spend that hour on the drawing. // Could we look at it together on Sunday at nine? I'll bring version C, since I suspect that the number is where we part ways. // I heard that your father isn't well. I hope that he's better by the time you read this. The drawing can wait if you need it to. // Lubna
+P|صوت هادي = جمل نازلة|لما حد يزعق، انزل درجة في الصوت وفي السرعة. جسمه هيقلدك.|That's far too long. I'm sorry. · You've every right to be annoyed. · Let me find out.
+# 166 | Digital Transformation
+digitize|v|D C1|يحوّل لرقمي|to change into a digital form|We digitized 40,000 paper forms.|-|digitize the records|scan|-|digit the papers > digitize the papers|Digitize = change the format. Digitalize = change the process.
+silo|n|A C1|قسم معزول مبيشاركش معلومات|a department that doesn't share information|Data is trapped in silos.|-|break down silos; work in silos|-|-|a solo department > a silo|From the tall buildings where grain is stored.
+paperless|a|D B2|من غير ورق|using computers and no paper|The paperless office still has two printers.|-|a paperless office; go paperless|digital|-|no-paper office > a paperless office|"Go paperless" is a common request from banks.
+analytics|n|D C1|تحليلات بيانات|the study of data to find patterns|Video analytics counts the visitors.|-|video analytics; an analytics tool|-|-|an analytic of data > data analytics|Ends in -s, but usually takes a singular verb.
+agile|a|D C1|مرن وسريع التكيف|able to change direction quickly|Small teams are more agile.|-|an agile team; agile methods|flexible|rigid|an ageing team > an agile team|Ageing = getting old. Ouch.
+workflow|n|D C1|تسلسل خطوات الشغل|the order of steps in a job|Draw the workflow before you buy software.|-|automate the workflow; a simple workflow|process|-|the flow at work > the workflow|One word.
+change agent|n|A C1|قائد تغيير|a person who helps an organization to change|The best change agent was the receptionist.|-|act as a change agent|-|-|an agent for exchange > a change agent|Often not the person with the title.
+bandwagon|n|C C1|موجة رايجة الكل بيركبها|a fashionable activity that everyone joins|Don't jump on the AI bandwagon without a plan.|-|jump on the bandwagon|trend|-|jump in the bandwagon > jump on the bandwagon|Jump ON it. A wagon is an old kind of cart.
+garbage in, garbage out|x|D C1|مدخلات سيئة = نتايج سيئة|bad data gives bad results|The report is wrong because the data is. Garbage in, garbage out.|-|garbage in, garbage out|-|-|garbage enter, garbage exit > garbage in, garbage out|Engineers say GIGO.
+put the cart before the horse|x|B C1|يعكس الترتيب المنطقي|to do things in the wrong order|Choosing the curtains before buying the house is putting the cart before the horse.|Buying software before drawing the workflow puts the cart before the horse.|put the cart before the horse|-|-|put the car before the horse > put the cart before the horse|Cart, not car!
+R|The Most Expensive Form in the World|Digital transformation
+~Every item leaving the warehouse required Form 12. It was pink, it had 34 fields and four signatures, and it had been designed in 1997 by a man whom nobody now remembered.
+~When the company announced its digital transformation, Form 12 was digitized first. A team worked for eight months and spent 700,000 riyals. The result was an elegant screen, with 34 fields and four electronic signatures. It was slightly slower than the paper.
+~"We'd put the cart before the horse," admits Reem, who took over the project after that. "We'd asked how to make it digital. We hadn't asked what it was for."
+~So she took the form for a walk. She followed it from desk to desk with a notebook and asked everybody who touched it the same thing: what do you do with this? The first signature confirmed that the form had been filled in. The second confirmed the first. The third belonged to a department that had been closed in 2009, and somebody's assistant had been signing in its place, faithfully, for fifteen years. Of the 34 fields, five were ever read by anyone.
+~The new workflow has five fields and one signature. It would've worked just as well on paper, a fact that Reem mentions at conferences and that software companies don't enjoy.
+~She's no enemy of technology. Video analytics have saved her a warehouse, she says, and she wouldn't go back to pink. But she's seen too many firms jump on a bandwagon and buy themselves a faster way of doing something pointless. "Transformation isn't when the paper disappears. It's when somebody asks why there was paper."
+~The assistant, by the way, was offered a new job. She's in charge of asking what things are for.
+?What was wrong with the first digital version?|It copied a bad process|It was too cheap|It had no signatures
+?What did Reem's "walk" with the form reveal?|Most of the form served no purpose|The warehouse was empty|The form had been lost
+?How does Reem define transformation?|Questioning the purpose of a process|Removing all paper|Buying modern software
+L|Before We Buy Anything|Planning meeting
+>Director: I want an app. Everybody's got an app.
+>Reem: What should it do?
+>Director: Everything. Orders, stock, complaints.
+>Reem: How do complaints reach us now?
+>Director: By phone. Then someone writes them down and sends them to... actually, I'm not sure.
+>Reem: Shall we find out? Give me two weeks and a whiteboard.
+>Director: Two weeks? The supplier's coming on Monday with an offer!
+>Reem: Then he'll sell us an app for a process that we don't understand.
+>Director: And after two weeks?
+>Reem: We'll know which three steps we could delete. An app for what's left might cost half.
+>Director: Or we might not need one.
+>Reem: Please don't say that in front of the supplier.
+?What does Reem want to do first?|Understand the present process|Buy the app quickly|Hire a programmer
+?What unexpected result is possible?|No app may be needed|The supplier may resign|The complaints may increase
+E|took the form for a walk = مشيت ورا النموذج خطوة خطوة; Everybody's got an app = كل الناس عندها تطبيق; what it was for = كان لازمته إيه
+S|3|Describe a process at your work that could be simplified. Which steps would you delete before you digitized anything?
+W|Write a proposal (150 words) for improving one process. Start with what to remove, then what to automate.|At present, a complaint passes through six pairs of hands before anybody visits the client. On average, this takes four days, three of which are waiting. // Before discussing software, we'd suggest removing three steps. The first copy, made by hand at the reception, is never read. The approval by the regional office has been refused twice in five years. The weekly summary repeats what's already on the screen. // Without these, a complaint would go straight from the client to the engineer nearest to the site. Only then would it make sense to automate. A simple form on the phone, with four fields and a photograph, would be enough. We could build it with tools that we've already paid for. // We expect the time from complaint to visit to fall from four days to one. If it doesn't, the old workflow can be restored within an afternoon, although we doubt that anyone will ask for it.
+P|كلمات التقنية المركبة|النبرة في الاسم المركب على الجزء الأول: WORKflow، BANDwagon، DATAbase.|workflow · bandwagon · database · dashboard · analytics
+# 167 | Psychology of Decisions
+cognitive|a|B C1|معرفي، متعلق بالتفكير|connected with thinking|Puzzles are good for cognitive health.|A long menu creates a cognitive load.|cognitive load; cognitive skills|mental|-|a recognized skill > a cognitive skill|Cognitive load = how much your mind has to carry.
+heuristic|n|D C1|قاعدة تقريبية لحل سريع|a simple rule that gives a quick, good-enough answer|The software uses a heuristic, not an exact method.|-|a simple heuristic|rule of thumb|-|a historic > a heuristic|Hyoo-RIS-tik. The elegant cousin of "rule of thumb".
+subconscious|a|B C1|لا واعي|happening in your mind without your knowing|It was a subconscious choice.|Colour has a subconscious effect on buyers.|a subconscious decision|unaware|conscious|a sub-conscience choice > a subconscious choice|Unconscious = asleep or knocked out.
+confirmation bias|n|C C1|انحياز تأكيدي|noticing only what supports your opinion|Confirmation bias ruined the market study.|-|suffer from confirmation bias|-|-|a confirming basis > confirmation bias|Everybody has it. We see it best in others.
+impulse|n|B B2|اندفاع لحظي|a sudden strong wish to do something|I bought the shoes on impulse.|Products near the till are bought on impulse.|on impulse; resist the impulse|urge|plan|with impulse > on impulse|ON impulse. Adjective: impulsive.
+perception|n|C C1|انطباع وإدراك|the way you see or understand something|The perception of quality starts with the box.|-|change the perception; a common perception|impression|reality|a perceive of > a perception of|"Perception is reality," say marketers.
+hunch|n|C C1|إحساس داخلي|a feeling that something is true, without proof|I had a hunch that he'd call.|-|follow a hunch; have a hunch|gut feeling|-|a hunched that > a hunch that|Hunched = with a bent back.
+default setting|n|D B2|الإعداد الافتراضي|what a system does if nobody changes it|Most people never leave the default setting.|-|change the default setting|-|-|the fault setting > the default setting|The most powerful choice is the one already made for you.
+exploit|v|C C1|يستغل|to use, often unfairly|Some shops exploit our weaknesses.|-|exploit a weakness; exploit an opportunity|take advantage of|-|explode the weakness > exploit the weakness|Neutral with opportunities, negative with people.
+hand-me-down|n|B C1|هدوم أو حاجة اتورثت من الأكبر|something passed on after another person has used it|As the youngest, I wore only hand-me-downs.|The branch works with hand-me-down laptops.|wear hand-me-downs|used item|-|a hand to me down > a hand-me-down|Opinions can be hand-me-downs as well.
+R|Why the Menu Has Lobster|Behavioural science
+~There's a restaurant near my office whose menu includes a lobster at 390 riyals. I've eaten there for six years, and I've never seen a lobster. I finally asked the owner. "Nobody orders it," he agreed. "It's there to make the fish look reasonable."
+~We like to imagine that we decide by weighing up the facts, as a judge does. Psychologists who've studied the matter tell a humbler story. Much of the work is done quickly, by means of simple heuristics, before we've been consulted. By and large, these serve us well. You couldn't cross a street if you had to calculate it. But they have edges, and the edges can be exploited.
+~The lobster is an anchor. Once we've seen 390, 140 feels sensible. Losses are another edge: it tends to hurt more to lose a hundred than it pleases us to gain it, which is why "Don't miss out" sells better than "Enjoy". And the default setting may be the strongest of all, since what's already ticked usually stays ticked.
+~The one that concerns me most, though, isn't used by restaurants. We use it on ourselves. Once we've formed an opinion, we go shopping for evidence. We ring the reference who'll say yes. We read the survey until the sentence that we like. Confirmation bias doesn't feel like bias. It feels like research.
+~Knowing about these things protects us less than you'd hope. I know about the lobster, and I still order the fish. What helps is a habit rather than knowledge. Before I sign anything large, I write down what would change my mind. If I can't think of anything, then I'm not deciding any more. I'm merely waiting for company.
+~I should add that the fish is very good. At least, that's my perception.
+?What's the function of the lobster on the menu?|To make other prices seem lower|To attract tourists|To show the cook's skill
+?Why does the writer find confirmation bias especially dangerous?|It feels like honest research|It's used by restaurants|It's extremely rare
+?What practical method does he recommend?|Writing down what could change his mind|Avoiding restaurants|Trusting his first impression
+?What does "waiting for company" mean here?|Looking for people who agree|Waiting for friends at a restaurant|Working for a firm
+L|A Good Feeling|Hiring discussion
+>Mona: I'd take the second candidate. I had a good feeling from the first minute.
+>Hisham: What gave you the feeling?
+>Mona: He was confident. Relaxed. And he's from my university.
+>Hisham: Ah.
+>Mona: What do you mean, "Ah"?
+>Hisham: Only that the third one answered every technical question, and you wrote "a little cold".
+>Mona: She didn't smile.
+>Hisham: She'd be repairing alarms at night. How important is the smile?
+>Mona: You think it's confirmation bias.
+>Hisham: I think that after the first minute, you were collecting reasons. I do it as well.
+>Mona: So how do we make it fair?
+>Hisham: Let's give both of them the same broken panel and one hour. And we don't watch. We look at the panels.
+?What influenced Mona's judgement?|Things that aren't relevant to the job|The technical answers|The salary
+?How does Hisham suggest deciding?|By comparing their practical work without watching them|By asking for a smile|By choosing the third candidate at once
+E|By and large = في المجمل; before we've been consulted = قبل ما حد ياخد رأينا; go shopping for evidence = يدوّر على الأدلة اللي تعجبه
+S|3|Describe a decision you made on a feeling. Which bias might have been at work, and how would you test it now?
+W|Write an article (170 words) explaining one thinking error to your colleagues, with an example from work.|We look for what we've already found // In March, our team became convinced that customers were leaving because of price. We called fifteen of them and asked, "Was our price too high?" Eleven said yes. We lowered our prices, and customers kept leaving. // The mistake was in the question. We'd made up our minds, and then we'd gone out to collect agreement. Psychologists call this confirmation bias, and it's hard to notice, because it feels exactly like doing your homework. // In May, a new colleague rang ten customers and asked, "What happened in the week before you left?" Nobody mentioned price. Eight of them described the same thing: they'd called us, and no one had called back. // How can we protect ourselves? Knowing the name of the error doesn't help much. Two small habits do. Ask questions that can't be answered with "yes". And before you begin, write down what would prove you wrong. If nothing could, you aren't investigating. You're decorating.
+P|كلمات أصلها يوناني|heuristic = hyoo-RIS-tik. psychology = sy-KOL-uh-jee (P ساكتة). hypothesis = hy-POTH-uh-sis.|heuristic · psychology · hypothesis · subconscious
+# 168 | Reading Critically (Assessment)
+dubious|a|C C1|مشكوك فيه|probably not true or honest|The source looks dubious.|-|a dubious claim; a dubious source|doubtful|reliable|a dubbed source > a dubious source|Dubbed = with a new voice, like a film.
+allegedly|adv|C C1|يُزعم إنه|according to claims that aren't proved|He allegedly took the files.|-|allegedly involved in|supposedly|definitely|as he allegedly to do > he allegedly did|Newspapers use it to stay out of court.
+omit|v|C C1|يغفل أو يحذف|to leave out|The report omits the third quarter.|-|omit a detail; omit from|leave out|include|emit a detail > omit a detail|Emit = send out light, sound or gas.
+corroborate|v|C C1|يؤكد بدليل إضافي|to support a claim with more evidence|Two witnesses corroborated his story.|-|corroborate a claim; corroborating evidence|confirm|contradict|collaborate his story > corroborate his story|Collaborate = work together. Look twice!
+one-sided|a|C B2|من وجهة نظر واحدة|showing only one side of a question|The article is rather one-sided.|-|a one-sided report; a one-sided argument|biased|balanced|one side article > a one-sided article|The -ed matters: one-sided, two-sided.
+propaganda|n|B C1|دعاية موجّهة|information that is one-sided and used to influence people|The film was wartime propaganda.|Clients can smell propaganda in a brochure.|political propaganda|-|-|a proper agenda > propaganda|Uncountable, always negative in English.
+deepfake|n|D C1|فيديو أو صوت مزيف بالذكاء الاصطناعي|a false video or voice made by AI|The "director's voice" was a deepfake.|-|detect a deepfake|-|-|a deeply fake video > a deepfake video|Call the person back on a number you know.
+cross-check|v|D C1|يراجع من مصدر تاني|to check information against another source|Cross-check the log with the door records.|-|cross-check the figures; cross-check with|verify|-|check cross it > cross-check it|Two sources that copied each other count as one.
+sponsored content|n|A C1|محتوى مدفوع|an advertisement that looks like an article|Look for the words "sponsored content" at the top.|-|label sponsored content|advertorial|-|a sponsor contain > sponsored content|Usually in very small, very grey letters.
+take with a pinch of salt|x|B C1|ياخد الكلام بحذر|not to believe something completely|Take his stories with a pinch of salt.|Take the supplier's test results with a pinch of salt.|take it with a pinch of salt|doubt|take as gospel|take with some sugar > take with a pinch of salt|American: "a grain of salt".
+R|Four Questions for Any Text|Assessment article
+~A friend sent me an article last month. "Study proves that coffee makes managers better," it said, and there was a photograph of a man who'd evidently been improved.
+~I'm fond of coffee, and I was on the point of forwarding it when I remembered an old teacher of mine. She taught history, wore the same green jacket for eleven years, and used to stop us in the middle of a page to ask four questions. I've found no better instrument since.
+~Who's speaking? The source was dubious. The study had been carried out by an "independent institute", whose address, it emerged, was that of a coffee importer. This didn't make it false. Even an importer may be right. But it meant that I'd want somebody else to corroborate it.
+~How do they know? They'd asked 62 managers whether they drank coffee and whether they were good at their jobs. Read that sentence again slowly, as I had to.
+~What's been left out? This is the question that separates the careful reader from the merely suspicious one. A text can be accurate in every line and still mislead by what it omits. The article didn't state how many of the managers who drank no coffee also considered themselves excellent. I suspect that it was all of them.
+~And why am I being told this now? There was a button beneath the photograph. It said "Order".
+~My teacher wouldn't have wanted us to believe nothing. She was as impatient with cynics as with fools, since both, in her view, had found a way to avoid thinking. A person who doubts everything is as easily led as one who doubts nothing; you've only got to tell him that the others are lying. The aim is to give each claim the weight that it's earned, and no more.
+~That's become harder. Voices can be copied, faces can be borrowed, and a deepfake doesn't wear a green jacket. But the four questions still work, because they were never about technology.
+~I did forward the article in the end, with a note: "Take this with a pinch of salt." My friend answered within a minute. He doesn't take salt in his coffee, he wrote, and he'd already ordered two kilos.
+?What was the weakness of the study's method?|It relied on managers' opinions of themselves|It included too many people|It was carried out by scientists
+?Why is "What's been left out?" the most important question to the writer?|Accurate information can still mislead if something is missing|Texts are usually too long|Authors forget to sign their names
+?What was the teacher's opinion of cynics?|They avoid thinking just as fools do|They are the best readers|They should become historians
+?What is the writer's attitude to the information he receives?|Each claim should be trusted according to its evidence|Everything modern is false|Coffee studies are always right
+L|Is It Really Him?|Office incident
+>Accountant: The director's just left me a voice message. He wants 180,000 sent to a new account before five.
+>Dina: Did he say why?
+>Accountant: A confidential deal. He said that I shouldn't discuss it with anyone.
+>Dina: And yet here we are. What does your stomach say?
+>Accountant: It was his voice. His cough, even.
+>Dina: Voices can be copied. What would convince you that it isn't him?
+>Accountant: I could ring him.
+>Dina: On which number?
+>Accountant: The one that... oh. Not the one that sent the message.
+>Dina: Exactly.
+>Accountant: It's ringing. Hello? Sir, it's Adel. Did you send me a message about a transfer? You're at the dentist. I see. No, no, everything's fine. Thank you, sir.
+>Dina: Well?
+>Accountant: He can barely speak. And he certainly wasn't coughing.
+?Which features of the message are typical of fraud?|Urgency, secrecy and a new account|A long explanation|A small amount
+?Why does Dina ask "On which number?"|The number that sent the message can't be trusted|She has forgotten his number|She wants to save money
+?What proves that the message was false?|The director is at the dentist and knows nothing of it|The voice was female|The bank was closed
+E|And yet here we are = ومع ذلك أدينا بنتكلم; as easily led as = سهل ينقاد زي; He can barely speak = بالعافية بيتكلم
+S|3|Analyse a claim from an advertisement or a news story aloud using the four questions.
+W|Write a critical response (180 words) to this claim: "Our system reduces crime by 80%, an independent study shows."|The claim is attractive, and it may even be true, but as it stands, it tells us very little. // First, I'd want to know who carried out the study and who paid for it. "Independent" is a word that anyone can print. Second, 80% of what? If a car park had five thefts one year and one the next, the reduction is 80%, and it might well be chance. Without the original figures, the percentage is decoration. // More important is what's been omitted. Was the system the only change? New lighting, a second guard or a closed factory next door could have had the same effect. Nor are we told what happened in the neighbouring streets. Crime that's moved round the corner hasn't been reduced. // I wouldn't conclude that the system is useless. I'd ask the supplier for three things: the full report, a comparison with similar sites that didn't install it, and the telephone number of a client who was disappointed. A credible company will provide the first two. A remarkable one will provide the third.
+P|biased وأخواتها|الـ ed- في biased صوتها /t/ خفيف: BY-ust. وفي one-sided صوتها /id/: SY-did.|a biased report · an unbiased source · credible, incredible · allegedly

@@ -1,0 +1,233 @@
+{
+  "day": 9,
+  "week": 2,
+  "date_ar": "الجمعة 1 يناير 2027",
+  "theme": "لما الكلام مش واضح · صباح مستعجل",
+  "words": [
+    {
+      "w": "interrupt",
+      "cat": "work",
+      "pos": "verb",
+      "say": "in-tuh-RUPT",
+      "ar": "يقاطع",
+      "ex": "Sorry, I interrupted you. Please continue.",
+      "ex_ar": "آسف، قاطعتك. كمّل لو سمحت.",
+      "past": "interrupted"
+    },
+    {
+      "w": "misunderstand",
+      "cat": "work",
+      "pos": "verb",
+      "say": "mis-un-der-STAND",
+      "ar": "يفهم غلط",
+      "ex": "I misunderstood the date and called too late.",
+      "ex_ar": "فهمت التاريخ غلط واتصلت متأخر.",
+      "past": "misunderstood"
+    },
+    {
+      "w": "rephrase",
+      "cat": "work",
+      "pos": "verb",
+      "say": "ree-FRAYZ",
+      "ar": "يعيد الصياغة",
+      "ex": "She didn't understand, so I rephrased the question.",
+      "ex_ar": "مفهمتش، فقلت السؤال بطريقة تانية.",
+      "past": "rephrased"
+    },
+    {
+      "w": "spell out",
+      "cat": "work",
+      "pos": "phrasal verb",
+      "say": "spel OUT",
+      "ar": "يشرح بالتفصيل الواضح",
+      "ex": "The email spelled out every step.",
+      "ex_ar": "الإيميل شرح كل خطوة بالتفصيل.",
+      "past": "spelled out"
+    },
+    {
+      "w": "double-check",
+      "cat": "work",
+      "pos": "verb",
+      "say": "DUB-ul CHEK",
+      "ar": "يراجع مرة تانية للتأكد",
+      "ex": "I double-checked the address before delivery.",
+      "ex_ar": "راجعت العنوان تاني قبل التوصيل.",
+      "past": "double-checked"
+    },
+    {
+      "w": "oversleep",
+      "cat": "life",
+      "pos": "verb",
+      "say": "oh-ver-SLEEP",
+      "ar": "ينام أكتر من اللازم ويتأخر",
+      "ex": "I overslept and missed the first meeting.",
+      "ex_ar": "راحت عليا نومة وفاتني أول اجتماع.",
+      "past": "overslept"
+    },
+    {
+      "w": "set an alarm",
+      "cat": "life",
+      "pos": "expression",
+      "say": "SET un uh-LARM",
+      "ar": "يظبط منبّه",
+      "ex": "I set an alarm for 5:30.",
+      "ex_ar": "ظبطت المنبّه على 5:30.",
+      "past": "set an alarm"
+    },
+    {
+      "w": "skip",
+      "cat": "life",
+      "pos": "verb",
+      "say": "SKIP",
+      "ar": "يفوّت / يطنّش",
+      "ex": "He skipped breakfast because he was late.",
+      "ex_ar": "فوّت الفطار عشان كان متأخر.",
+      "past": "skipped"
+    },
+    {
+      "w": "rush",
+      "cat": "life",
+      "pos": "verb",
+      "say": "RUSH",
+      "ar": "يستعجل / يجري",
+      "ex": "We rushed to the airport.",
+      "ex_ar": "جرينا على المطار.",
+      "past": "rushed"
+    },
+    {
+      "w": "grab a bite",
+      "cat": "life",
+      "pos": "expression",
+      "say": "GRAB uh BYT",
+      "ar": "ياكل حاجة ع السريع",
+      "ex": "We grabbed a bite before the movie.",
+      "ex_ar": "أكلنا حاجة ع السريع قبل الفيلم.",
+      "past": "grabbed a bite"
+    }
+  ],
+  "quiz": [
+    [
+      "I forgot to set my alarm, so I ______.",
+      "overslept"
+    ],
+    [
+      "He was hungry but had no time, so he ______ on the way.",
+      "grabbed a bite"
+    ],
+    [
+      "She never lets me finish. Yesterday she ______ me five times.",
+      "interrupted"
+    ],
+    [
+      "He ______ dinner because he had a big lunch.",
+      "skipped"
+    ],
+    [
+      "I thought she said Sunday, but she said Monday. I ______ her.",
+      "misunderstood"
+    ]
+  ],
+  "sound": {
+    "title": "ed بتتنطق D",
+    "text": "بعد الحروف المتحركة والأصوات اللي فيها اهتزاز زي n و l و z، حرفين ed بيتنطقوا D بس.",
+    "practice": "called · rephrased · cleaned · clarified · stayed"
+  },
+  "grammar": {
+    "title": "مضاعفة الحرف: skipped",
+    "text": "لو الفعل مقطع واحد وآخره حرف متحرك وبعده ساكن، ضاعف الساكن قبل ed.",
+    "examples": [
+      [
+        "I skip lunch.",
+        "I skipped lunch."
+      ],
+      [
+        "We plan it.",
+        "We planned it."
+      ],
+      [
+        "They rush out.",
+        "They rushed out."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "سوء تفاهم في الطلب",
+    "lines": [
+      [
+        "Customer",
+        "I ordered twenty boxes, but I received twelve."
+      ],
+      [
+        "You",
+        "I'm sorry. Maybe I misunderstood the number."
+      ],
+      [
+        "Customer",
+        "The line was bad, and somebody interrupted us."
+      ],
+      [
+        "You",
+        "You're right. I needed to double-check it. Let me rephrase: twenty boxes, black?"
+      ],
+      [
+        "Customer",
+        "Exactly. Twenty black boxes."
+      ],
+      [
+        "You",
+        "Great. I'll spell out everything in an email."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "Describe a morning when everything went wrong. What happened first? What happened after that?",
+    "ar": "احكي بالترتيب: First, Then, After that, Finally."
+  },
+  "review": [
+    {
+      "day": 8,
+      "words": [
+        "get back to",
+        "hang up",
+        "put on hold",
+        "voicemail",
+        "clarify",
+        "tidy up",
+        "household chores",
+        "spill",
+        "mess",
+        "wipe"
+      ]
+    },
+    {
+      "day": 6,
+      "words": [
+        "shipment",
+        "invoice",
+        "on track",
+        "dispatch",
+        "keep in touch",
+        "figure out",
+        "regret",
+        "look forward to",
+        "turn down",
+        "worth it"
+      ]
+    },
+    {
+      "day": 2,
+      "words": [
+        "reach out",
+        "inquire",
+        "requirement",
+        "prospect",
+        "schedule",
+        "show up",
+        "on short notice",
+        "punctual",
+        "stuck in traffic",
+        "make it"
+      ]
+    }
+  ]
+}

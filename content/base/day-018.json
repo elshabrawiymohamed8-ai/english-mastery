@@ -1,0 +1,226 @@
+{
+  "day": 18,
+  "week": 3,
+  "date_ar": "الأحد 10 يناير 2027",
+  "theme": "المنافسين · طعم الأكل",
+  "words": [
+    {
+      "w": "competitor",
+      "cat": "work",
+      "pos": "noun",
+      "say": "kum-PET-uh-ter",
+      "ar": "منافس",
+      "ex": "Our competitor opened a store next door.",
+      "ex_ar": "المنافس بتاعنا فتح فرع جنبنا."
+    },
+    {
+      "w": "match a price",
+      "cat": "work",
+      "pos": "expression",
+      "say": "mach uh PRYSS",
+      "ar": "يدي نفس سعر المنافس",
+      "ex": "We matched the price they saw online.",
+      "ex_ar": "ادّيناهم نفس السعر اللي شافوه أونلاين.",
+      "past": "matched a price"
+    },
+    {
+      "w": "undercut",
+      "cat": "work",
+      "pos": "verb",
+      "say": "un-der-KUT",
+      "ar": "يبيع أرخص من المنافس",
+      "ex": "They undercut us by five percent.",
+      "ex_ar": "باعوا أرخص مننا بخمسة في المية.",
+      "past": "undercut"
+    },
+    {
+      "w": "stand out",
+      "cat": "work",
+      "pos": "phrasal verb",
+      "say": "stand OWT",
+      "ar": "يتميّز / يبان وسط غيره",
+      "ex": "Our service stood out from the others.",
+      "ex_ar": "خدمتنا اتميّزت عن الباقيين.",
+      "past": "stood out"
+    },
+    {
+      "w": "market share",
+      "cat": "work",
+      "pos": "noun",
+      "say": "MAR-kit shair",
+      "ar": "الحصة من السوق",
+      "ex": "They lost market share last year.",
+      "ex_ar": "خسروا جزء من حصتهم في السوق السنة اللي فاتت."
+    },
+    {
+      "w": "bland",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "BLAND",
+      "ar": "ماسخ / من غير طعم",
+      "ex": "The soup was bland, so I added salt.",
+      "ex_ar": "الشوربة كانت ماسخة، فزوّدت ملح."
+    },
+    {
+      "w": "savory",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "SAY-vuh-ree",
+      "ar": "حادق (مش حلو)",
+      "ex": "I chose a savory breakfast.",
+      "ex_ar": "اخترت فطار حادق."
+    },
+    {
+      "w": "crispy",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "KRIS-pee",
+      "ar": "مقرمش",
+      "ex": "The fries were hot and crispy.",
+      "ex_ar": "البطاطس كانت سخنة ومقرمشة."
+    },
+    {
+      "w": "tender",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "TEN-der",
+      "ar": "طري (لحمة)",
+      "ex": "The meat was tender and juicy.",
+      "ex_ar": "اللحمة كانت طرية وفيها عصارة."
+    },
+    {
+      "w": "rotten",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "RAH-tun",
+      "ar": "معفّن / فاسد",
+      "ex": "I found a rotten apple in the bag.",
+      "ex_ar": "لقيت تفاحة معفّنة في الكيس."
+    }
+  ],
+  "quiz": [
+    [
+      "The chicken skin was golden and ______.",
+      "crispy"
+    ],
+    [
+      "The food was ______. It had no salt and no spices.",
+      "bland"
+    ],
+    [
+      "Her red dress ______ in a room full of black suits.",
+      "stood out"
+    ],
+    [
+      "Throw this fish away. It smells ______.",
+      "rotten"
+    ],
+    [
+      "Our biggest ______ sells the same product for less.",
+      "competitor"
+    ]
+  ],
+  "sound": {
+    "title": "حرف O الأمريكي",
+    "text": "في rotten و stock الصوت قريب من (آ) مش (أو).",
+    "practice": "rotten · stock · chop · profit · not"
+  },
+  "grammar": {
+    "title": "أفعال شاذة: lose, find, stand",
+    "text": "lost, found, stood. وفي أفعال مبتتغيرش: cut, put, split.",
+    "examples": [
+      [
+        "We lose clients.",
+        "We lost clients."
+      ],
+      [
+        "I find it easy.",
+        "I found it easy."
+      ],
+      [
+        "They cut prices.",
+        "They cut prices last week."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "المنافس نزّل السعر",
+    "lines": [
+      [
+        "Manager",
+        "We lost two customers last week. What happened?"
+      ],
+      [
+        "You",
+        "Our competitor undercut us by ten percent."
+      ],
+      [
+        "Manager",
+        "Did you match the price?"
+      ],
+      [
+        "You",
+        "No. I found another way to stand out: free support for a year."
+      ],
+      [
+        "Manager",
+        "And did it work?"
+      ],
+      [
+        "You",
+        "One customer came back yesterday."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "Who is your biggest competitor? What did they do last year? How did you stand out?",
+    "ar": "اتكلم دقيقة، واستخدم lost و found و stood out."
+  },
+  "review": [
+    {
+      "day": 17,
+      "words": [
+        "sell out",
+        "best-seller",
+        "stock up on",
+        "launch",
+        "demand",
+        "portion",
+        "refill",
+        "split the bill",
+        "tip",
+        "make a reservation"
+      ]
+    },
+    {
+      "day": 15,
+      "words": [
+        "bargain",
+        "charge",
+        "overpriced",
+        "in bulk",
+        "cost-effective",
+        "crave",
+        "leftovers",
+        "takeout",
+        "starving",
+        "eat out"
+      ]
+    },
+    {
+      "day": 11,
+      "words": [
+        "pitch",
+        "brochure",
+        "demonstrate",
+        "impress",
+        "curious",
+        "unwind",
+        "take a nap",
+        "binge-watch",
+        "stay up late",
+        "cozy"
+      ]
+    }
+  ]
+}

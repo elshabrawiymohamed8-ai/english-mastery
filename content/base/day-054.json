@@ -1,0 +1,232 @@
+{
+  "day": 54,
+  "week": 8,
+  "date_ar": "الاثنين 15 فبراير 2027",
+  "theme": "العرض المقنع · التنقل في المدينة",
+  "words": [
+    {
+      "w": "eye-catching",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "Y kach-ing",
+      "ar": "ملفت للنظر",
+      "ex": "I've never seen a more eye-catching design.",
+      "ex_ar": "عمري ما شفت تصميم ملفت أكتر من كده."
+    },
+    {
+      "w": "compelling",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "kum-PEL-ing",
+      "ar": "مقنع وقوي",
+      "ex": "She has made a compelling case for change.",
+      "ex_ar": "قدّمت حجة قوية للتغيير."
+    },
+    {
+      "w": "jargon",
+      "cat": "work",
+      "pos": "noun",
+      "say": "JAR-gun",
+      "ar": "مصطلحات متخصصة معقّدة",
+      "ex": "Too much jargon has killed many good pitches.",
+      "ex_ar": "كترة المصطلحات ضيّعت عروض حلوة كتير."
+    },
+    {
+      "w": "concise",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "kun-SYSS",
+      "ar": "مختصر ومفيد",
+      "ex": "Keep your answer concise and specific.",
+      "ex_ar": "خلي إجابتك مختصرة ومحددة."
+    },
+    {
+      "w": "body language",
+      "cat": "work",
+      "pos": "noun",
+      "say": "BAH-dee LANG-gwij",
+      "ar": "لغة الجسد",
+      "ex": "His body language has improved with practice.",
+      "ex_ar": "لغة جسده اتحسنت مع التمرين."
+    },
+    {
+      "w": "get around",
+      "cat": "life",
+      "pos": "phrasal verb",
+      "say": "get uh-ROWND",
+      "ar": "يتنقل في المكان",
+      "ex": "It has become easier to get around the city.",
+      "ex_ar": "التنقل في المدينة بقى أسهل.",
+      "past": "got around"
+    },
+    {
+      "w": "within walking distance",
+      "cat": "life",
+      "pos": "expression",
+      "say": "with-IN WAW-king DIS-tunss",
+      "ar": "على بُعد مشي",
+      "ex": "Everything is within walking distance.",
+      "ex_ar": "كل حاجة على بُعد مشي."
+    },
+    {
+      "w": "ride-hailing",
+      "cat": "life",
+      "pos": "noun",
+      "say": "RYD hay-ling",
+      "ar": "طلب عربية بالتطبيق",
+      "ex": "Ride-hailing has changed how we travel.",
+      "ex_ar": "تطبيقات العربيات غيّرت طريقة تنقلنا."
+    },
+    {
+      "w": "shuttle",
+      "cat": "life",
+      "pos": "noun",
+      "say": "SHUT-ul",
+      "ar": "أتوبيس رايح جاي بين مكانين",
+      "ex": "The hotel shuttle hasn't arrived yet.",
+      "ex_ar": "أتوبيس الفندق لسه موصلش."
+    },
+    {
+      "w": "drop-off point",
+      "cat": "life",
+      "pos": "noun",
+      "say": "DRAHP awf poynt",
+      "ar": "نقطة التنزيل",
+      "ex": "They've moved the drop-off point to gate 3.",
+      "ex_ar": "نقلوا نقطة التنزيل لبوابة 3."
+    }
+  ],
+  "quiz": [
+    [
+      "Doctors sometimes use ______ that patients can't understand.",
+      "jargon"
+    ],
+    [
+      "The school is ______, so the kids don't need a bus.",
+      "within walking distance"
+    ],
+    [
+      "The yellow poster was so ______ that everyone stopped to look.",
+      "eye-catching"
+    ],
+    [
+      "A free ______ takes guests from the hotel to the airport every hour.",
+      "shuttle"
+    ],
+    [
+      "Your email was three pages long. Please be more ______.",
+      "concise"
+    ]
+  ],
+  "sound": {
+    "title": "الفرق بين ماضي ومضارع تام",
+    "text": "اسمع حرف الـ v أو s الصغير: he left / he's left.",
+    "practice": "they moved / they've moved · she made / she's made"
+  },
+  "grammar": {
+    "title": "ماضي بسيط ولا have؟",
+    "text": "فيه وقت محدد خلص (yesterday, in 2020): ماضي بسيط. مفيش وقت أو لسه مستمر: have.",
+    "examples": [
+      [
+        "yesterday",
+        "I met him yesterday."
+      ],
+      [
+        "no time",
+        "I've met him before."
+      ],
+      [
+        "this week",
+        "I've met him twice this week."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "نقد عرض زميل",
+    "lines": [
+      [
+        "Colleague",
+        "Be honest. How was my pitch?"
+      ],
+      [
+        "You",
+        "Your body language was great. I've never seen you so relaxed."
+      ],
+      [
+        "Colleague",
+        "And the content?"
+      ],
+      [
+        "You",
+        "The first half was compelling. Then you used a lot of jargon."
+      ],
+      [
+        "Colleague",
+        "Really? Which part?"
+      ],
+      [
+        "You",
+        "Slide six. I've worked here for years, and I got lost."
+      ],
+      [
+        "Colleague",
+        "So, shorter and simpler?"
+      ],
+      [
+        "You",
+        "Yes. Be concise. You've already got the best story."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "Give your honest opinion of a presentation or advert you've seen. What was compelling? What didn't work?",
+    "ar": "قول نقطتين قوة قبل نقطة الضعف."
+  },
+  "review": [
+    {
+      "day": 53,
+      "words": [
+        "tailor",
+        "pain point",
+        "streamline",
+        "hassle-free",
+        "customize",
+        "infrastructure",
+        "sustainable",
+        "pollution",
+        "overcrowded",
+        "green space"
+      ]
+    },
+    {
+      "day": 51,
+      "words": [
+        "highlight",
+        "emphasize",
+        "in a nutshell",
+        "to sum up",
+        "key takeaway",
+        "pothole",
+        "speed limit",
+        "fine",
+        "tow",
+        "license plate"
+      ]
+    },
+    {
+      "day": 47,
+      "words": [
+        "distinguish",
+        "resemble",
+        "equivalent",
+        "unique selling point",
+        "compatible",
+        "trendy",
+        "timeless",
+        "suit",
+        "go with",
+        "old-fashioned"
+      ]
+    }
+  ]
+}

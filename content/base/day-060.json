@@ -1,0 +1,235 @@
+{
+  "day": 60,
+  "week": 9,
+  "date_ar": "الأحد 21 فبراير 2027",
+  "theme": "الإقناع بالقصة · الضغط النفسي",
+  "words": [
+    {
+      "w": "appeal to",
+      "cat": "work",
+      "pos": "phrasal verb",
+      "say": "uh-PEEL too",
+      "ar": "يعجب / يخاطب اهتمام",
+      "ex": "This design would appeal to younger buyers.",
+      "ex_ar": "التصميم ده هيعجب المشترين الأصغر.",
+      "past": "appealed to"
+    },
+    {
+      "w": "relate to",
+      "cat": "work",
+      "pos": "phrasal verb",
+      "say": "ri-LAYT too",
+      "ar": "يحس إن الكلام عنه",
+      "ex": "If they can relate to the story, they'll listen.",
+      "ex_ar": "لو حسوا إن القصة عنهم هيسمعوا.",
+      "past": "related to"
+    },
+    {
+      "w": "storytelling",
+      "cat": "work",
+      "pos": "noun",
+      "say": "STOR-ee-tel-ing",
+      "ar": "فن الحكي",
+      "ex": "Good storytelling makes numbers easy to remember.",
+      "ex_ar": "الحكي الكويس بيخلي الأرقام سهلة في الذاكرة."
+    },
+    {
+      "w": "social proof",
+      "cat": "work",
+      "pos": "noun",
+      "say": "SOH-shul proof",
+      "ar": "دليل إن ناس تانية جرّبت ورضيت",
+      "ex": "Without social proof, few people would buy online.",
+      "ex_ar": "من غير تجارب ناس تانية، قليل اللي هيشتري أونلاين."
+    },
+    {
+      "w": "authentic",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "aw-THEN-tik",
+      "ar": "صادق وحقيقي",
+      "ex": "Be authentic. People notice when you pretend.",
+      "ex_ar": "خليك على طبيعتك. الناس بتلاحظ التمثيل."
+    },
+    {
+      "w": "burnout",
+      "cat": "life",
+      "pos": "noun",
+      "say": "BERN-owt",
+      "ar": "احتراق نفسي من الشغل",
+      "ex": "If you never rest, you risk burnout.",
+      "ex_ar": "لو عمرك ما بترتاح، ممكن توصل للاحتراق النفسي."
+    },
+    {
+      "w": "cope with",
+      "cat": "life",
+      "pos": "phrasal verb",
+      "say": "KOHP with",
+      "ar": "يقدر يتعامل مع ضغط",
+      "ex": "How do you cope with stress at work?",
+      "ex_ar": "بتتعامل مع ضغط الشغل إزاي؟",
+      "past": "coped with"
+    },
+    {
+      "w": "anxious",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "ANGK-shus",
+      "ar": "قلقان",
+      "ex": "I'd feel less anxious if I knew the result.",
+      "ex_ar": "كنت هبقى أقل قلق لو عارف النتيجة."
+    },
+    {
+      "w": "mindful",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "MYND-ful",
+      "ar": "واعي ومنتبه",
+      "ex": "Be mindful of how much time you spend online.",
+      "ex_ar": "خد بالك من الوقت اللي بتقضيه أونلاين."
+    },
+    {
+      "w": "unplug",
+      "cat": "life",
+      "pos": "verb",
+      "say": "un-PLUG",
+      "ar": "يفصل عن الموبايل والشغل",
+      "ex": "If I could, I'd unplug for a whole week.",
+      "ex_ar": "لو أقدر كنت فصلت أسبوع كامل.",
+      "past": "unplugged"
+    }
+  ],
+  "quiz": [
+    [
+      "He worked eighty hours a week for a year and suffered from ______.",
+      "burnout"
+    ],
+    [
+      "I always feel ______ before exams. My hands shake.",
+      "anxious"
+    ],
+    [
+      "Last summer we ______ completely: no phones for ten days.",
+      "unplugged"
+    ],
+    [
+      "She ______ the loss of her job by helping others.",
+      "coped with"
+    ],
+    [
+      "He never pretends to be someone else. He's ______.",
+      "authentic"
+    ]
+  ],
+  "sound": {
+    "title": "حرف X",
+    "text": "x بتتنطق KS، وفي anxious بتبقى NGK-SH، وفي exhausted بتبقى GZ.",
+    "practice": "anxious · exhausted · exact · tax · expect"
+  },
+  "grammar": {
+    "title": "I wish + ماضي",
+    "text": "لتمنّي حاجة مش موجودة دلوقتي. الفعل ماضي والمعنى حاضر.",
+    "examples": [
+      [
+        "I don't have time.",
+        "I wish I had more time."
+      ],
+      [
+        "I can't drive.",
+        "I wish I could drive."
+      ],
+      [
+        "It isn't Friday.",
+        "I wish it were Friday."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "قصة بدل الأرقام",
+    "lines": [
+      [
+        "Colleague",
+        "My slides are full of facts, but nobody reacts."
+      ],
+      [
+        "You",
+        "Try storytelling. Do you have a client people could relate to?"
+      ],
+      [
+        "Colleague",
+        "There's Mona. She ran a bakery alone and was close to burnout."
+      ],
+      [
+        "You",
+        "That would appeal to every small business owner. How did she cope?"
+      ],
+      [
+        "Colleague",
+        "She started using our app and got her evenings back."
+      ],
+      [
+        "You",
+        "That's authentic, and it's social proof too. Open with her."
+      ],
+      [
+        "Colleague",
+        "I wish I'd known this a month ago!"
+      ],
+      [
+        "You",
+        "Tell it in thirty seconds, then show one number."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "What do you wish were different in your life right now? What would you do if you could change it?",
+    "ar": "ابدأ 3 جمل بـ I wish."
+  },
+  "review": [
+    {
+      "day": 59,
+      "words": [
+        "misconception",
+        "downside",
+        "justify",
+        "in the long run",
+        "return on investment",
+        "sedentary",
+        "get in shape",
+        "moderation",
+        "metabolism",
+        "balanced diet"
+      ]
+    },
+    {
+      "day": 57,
+      "words": [
+        "skeptical",
+        "reassure",
+        "empathize with",
+        "valid point",
+        "see eye to eye",
+        "workout",
+        "stamina",
+        "warm up",
+        "pull a muscle",
+        "sore"
+      ]
+    },
+    {
+      "day": 53,
+      "words": [
+        "tailor",
+        "pain point",
+        "streamline",
+        "hassle-free",
+        "customize",
+        "infrastructure",
+        "sustainable",
+        "pollution",
+        "overcrowded",
+        "green space"
+      ]
+    }
+  ]
+}

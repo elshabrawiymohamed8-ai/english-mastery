@@ -1,0 +1,229 @@
+{
+  "day": 17,
+  "week": 3,
+  "date_ar": "السبت 9 يناير 2027",
+  "theme": "منتج مطلوب جدًا · في المطعم",
+  "words": [
+    {
+      "w": "sell out",
+      "cat": "work",
+      "pos": "phrasal verb",
+      "say": "sel OWT",
+      "ar": "يتباع كله ويخلص",
+      "ex": "The new phones sold out in two days.",
+      "ex_ar": "الموبايلات الجديدة اتباعت كلها في يومين.",
+      "past": "sold out"
+    },
+    {
+      "w": "best-seller",
+      "cat": "work",
+      "pos": "noun",
+      "say": "best SEL-er",
+      "ar": "المنتج الأكتر مبيعًا",
+      "ex": "This watch became our best-seller.",
+      "ex_ar": "الساعة دي بقت أكتر منتج بنبيعه."
+    },
+    {
+      "w": "stock up on",
+      "cat": "work",
+      "pos": "phrasal verb",
+      "say": "stahk UP on",
+      "ar": "يخزّن كمية من",
+      "ex": "We stocked up on water before summer.",
+      "ex_ar": "خزّنّا مياه قبل الصيف.",
+      "past": "stocked up on"
+    },
+    {
+      "w": "launch",
+      "cat": "work",
+      "pos": "verb",
+      "say": "LAWNCH",
+      "ar": "يطلق منتج جديد",
+      "ex": "They launched the product in October.",
+      "ex_ar": "أطلقوا المنتج في أكتوبر.",
+      "past": "launched"
+    },
+    {
+      "w": "demand",
+      "cat": "work",
+      "pos": "noun",
+      "say": "duh-MAND",
+      "ar": "الطلب (في السوق)",
+      "ex": "Demand rose before the holidays.",
+      "ex_ar": "الطلب زاد قبل الأجازات."
+    },
+    {
+      "w": "portion",
+      "cat": "life",
+      "pos": "noun",
+      "say": "POR-shun",
+      "ar": "كمية الأكل للفرد",
+      "ex": "The portions were huge.",
+      "ex_ar": "الكميات كانت كبيرة جدًا."
+    },
+    {
+      "w": "refill",
+      "cat": "life",
+      "pos": "noun",
+      "say": "REE-fil",
+      "ar": "ملو الكوباية تاني",
+      "ex": "I asked for a coffee refill.",
+      "ex_ar": "طلبت يملوا لي القهوة تاني."
+    },
+    {
+      "w": "split the bill",
+      "cat": "life",
+      "pos": "expression",
+      "say": "split thuh BIL",
+      "ar": "يقسم الحساب",
+      "ex": "We split the bill between four people.",
+      "ex_ar": "قسمنا الحساب على أربعة.",
+      "past": "split the bill"
+    },
+    {
+      "w": "tip",
+      "cat": "life",
+      "pos": "verb",
+      "say": "TIP",
+      "ar": "يدي بقشيش",
+      "ex": "I tipped the waiter 20 riyals.",
+      "ex_ar": "ادّيت الجرسون 20 ريال بقشيش.",
+      "past": "tipped"
+    },
+    {
+      "w": "make a reservation",
+      "cat": "life",
+      "pos": "expression",
+      "say": "mayk uh rez-er-VAY-shun",
+      "ar": "يحجز (مطعم أو فندق)",
+      "ex": "I made a reservation for eight o'clock.",
+      "ex_ar": "حجزت الساعة تمانية.",
+      "past": "made a reservation"
+    }
+  ],
+  "quiz": [
+    [
+      "The tickets ______ in one hour. I didn't get one.",
+      "sold out"
+    ],
+    [
+      "The service was excellent, so we ______ the waiter well.",
+      "tipped"
+    ],
+    [
+      "I'd like to ______ for two people at nine, please.",
+      "make a reservation"
+    ],
+    [
+      "Everyone buys this book. It's a ______.",
+      "best-seller"
+    ],
+    [
+      "The ______ was small, and I was still hungry.",
+      "portion"
+    ]
+  ],
+  "sound": {
+    "title": "صوت tion",
+    "text": "آخر الكلمة tion بيتنطق shun، والضغط على المقطع اللي قبله.",
+    "practice": "portion · reservation · position · promotion"
+  },
+  "grammar": {
+    "title": "أفعال شاذة: sell, tell, rise",
+    "text": "sell و tell بيبقوا sold و told. و rise بتبقى rose.",
+    "examples": [
+      [
+        "We sell it here.",
+        "We sold it here."
+      ],
+      [
+        "He tells me.",
+        "He told me."
+      ],
+      [
+        "Prices rise.",
+        "Prices rose."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "الجرسون والحساب",
+    "lines": [
+      [
+        "Friend",
+        "This place is great. How did you find it?"
+      ],
+      [
+        "You",
+        "A customer told me about it. I made a reservation on Sunday."
+      ],
+      [
+        "Friend",
+        "The portions are huge! I can't finish this."
+      ],
+      [
+        "You",
+        "Me neither. Did you want a refill?"
+      ],
+      [
+        "Friend",
+        "No, thanks. Let's split the bill."
+      ],
+      [
+        "You",
+        "No way. We launched our product today, and it sold out. I'm paying!"
+      ]
+    ]
+  },
+  "speak": {
+    "q": "Tell me about your best-selling product. When did you launch it? Why did people buy it?",
+    "ar": "اتكلم دقيقة، واستخدم sold و told و rose."
+  },
+  "review": [
+    {
+      "day": 16,
+      "words": [
+        "profit margin",
+        "revenue",
+        "expense",
+        "break even",
+        "invest",
+        "ingredient",
+        "recipe",
+        "chop",
+        "stir",
+        "seasoning"
+      ]
+    },
+    {
+      "day": 14,
+      "words": [
+        "productive",
+        "workload",
+        "prioritize",
+        "accomplish",
+        "take a break",
+        "get used to",
+        "commute",
+        "on a daily basis",
+        "procrastinate",
+        "work-life balance"
+      ]
+    },
+    {
+      "day": 10,
+      "words": [
+        "respond",
+        "inform",
+        "concern",
+        "urgent",
+        "transfer",
+        "plug in",
+        "switch off",
+        "power outage",
+        "out of order",
+        "repair"
+      ]
+    }
+  ]
+}

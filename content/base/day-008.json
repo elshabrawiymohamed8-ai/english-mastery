@@ -1,0 +1,230 @@
+{
+  "day": 8,
+  "week": 2,
+  "date_ar": "الخميس 31 ديسمبر 2026",
+  "theme": "إدارة المكالمة · ترتيب البيت",
+  "words": [
+    {
+      "w": "get back to",
+      "cat": "work",
+      "pos": "phrasal verb",
+      "say": "get BAK too",
+      "ar": "يرد على حد بعدين",
+      "ex": "I got back to the customer after an hour.",
+      "ex_ar": "رديت على العميل بعد ساعة.",
+      "past": "got back to"
+    },
+    {
+      "w": "hang up",
+      "cat": "work",
+      "pos": "phrasal verb",
+      "say": "hang UP",
+      "ar": "يقفل السكة",
+      "ex": "He hung up before I answered his question.",
+      "ex_ar": "قفل السكة قبل ما أرد على سؤاله.",
+      "past": "hung up"
+    },
+    {
+      "w": "put on hold",
+      "cat": "work",
+      "pos": "expression",
+      "say": "put on HOHLD",
+      "ar": "يحط العميل على الانتظار",
+      "ex": "She put me on hold for ten minutes.",
+      "ex_ar": "سابتني على الانتظار عشر دقايق.",
+      "past": "put on hold"
+    },
+    {
+      "w": "voicemail",
+      "cat": "work",
+      "pos": "noun",
+      "say": "VOYSS-mayl",
+      "ar": "رسالة صوتية (بريد صوتي)",
+      "ex": "I left a voicemail and waited for a call.",
+      "ex_ar": "سبت رسالة صوتية واستنيت مكالمة."
+    },
+    {
+      "w": "clarify",
+      "cat": "work",
+      "pos": "verb",
+      "say": "KLAIR-uh-fy",
+      "ar": "يوضّح",
+      "ex": "He clarified the delivery terms on the phone.",
+      "ex_ar": "وضّح شروط التوصيل في التليفون.",
+      "past": "clarified"
+    },
+    {
+      "w": "tidy up",
+      "cat": "life",
+      "pos": "phrasal verb",
+      "say": "TY-dee UP",
+      "ar": "يرتّب المكان",
+      "ex": "We tidied up the living room before dinner.",
+      "ex_ar": "رتّبنا الصالة قبل العشا.",
+      "past": "tidied up"
+    },
+    {
+      "w": "household chores",
+      "cat": "life",
+      "pos": "noun",
+      "say": "HOWSS-hohld CHORZ",
+      "ar": "شغل البيت",
+      "ex": "We shared the household chores last week.",
+      "ex_ar": "قسمنا شغل البيت بينا الأسبوع اللي فات."
+    },
+    {
+      "w": "spill",
+      "cat": "life",
+      "pos": "verb",
+      "say": "SPIL",
+      "ar": "يدلق",
+      "ex": "I spilled coffee on my shirt.",
+      "ex_ar": "دلقت قهوة على قميصي.",
+      "past": "spilled"
+    },
+    {
+      "w": "mess",
+      "cat": "life",
+      "pos": "noun",
+      "say": "MESS",
+      "ar": "كركبة / بهدلة",
+      "ex": "The kids left a mess in the kitchen.",
+      "ex_ar": "العيال سابوا كركبة في المطبخ."
+    },
+    {
+      "w": "wipe",
+      "cat": "life",
+      "pos": "verb",
+      "say": "WYP",
+      "ar": "يمسح (سطح)",
+      "ex": "She wiped the table with a wet cloth.",
+      "ex_ar": "مسحت الترابيزة بفوطة مبلولة.",
+      "past": "wiped"
+    }
+  ],
+  "quiz": [
+    [
+      "The baby ______ milk all over the carpet.",
+      "spilled"
+    ],
+    [
+      "I called him, but he was angry and ______ on me.",
+      "hung up"
+    ],
+    [
+      "I didn't understand the rule, so the teacher ______ it.",
+      "clarified"
+    ],
+    [
+      "Nobody cleaned after the party. The house was a real ______.",
+      "mess"
+    ],
+    [
+      "He didn't answer, so I left a ______.",
+      "voicemail"
+    ]
+  ],
+  "sound": {
+    "title": "ed بتتنطق T",
+    "text": "بعد الأصوات الهوائية زي p و k و sh، حرفين ed بيتنطقوا T بس. wiped مقطع واحد، مش wip-ed.",
+    "practice": "wiped · asked · helped · finished · worked"
+  },
+  "grammar": {
+    "title": "الماضي المنتظم: ed",
+    "text": "زوّد ed على الفعل. لو آخره e زوّد d بس. ولو آخره y قبلها حرف ساكن بتبقى ied.",
+    "examples": [
+      [
+        "I clarify it.",
+        "I clarified it."
+      ],
+      [
+        "We wipe the desk.",
+        "We wiped the desk."
+      ],
+      [
+        "They call us.",
+        "They called us."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "مكالمة اتقطعت",
+    "lines": [
+      [
+        "Customer",
+        "Hi. I called this morning and somebody put me on hold."
+      ],
+      [
+        "You",
+        "I'm sorry about that. What happened next?"
+      ],
+      [
+        "Customer",
+        "I waited, then I hung up and left a voicemail."
+      ],
+      [
+        "You",
+        "I listened to it, and I wanted to get back to you today."
+      ],
+      [
+        "Customer",
+        "Good. Can you clarify the price for me?"
+      ],
+      [
+        "You",
+        "Of course. The price included delivery and setup."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "Tell me about a phone call you had this week. Who called? What did they want?",
+    "ar": "اتكلم دقيقة، واستخدم 5 أفعال آخرها ed."
+  },
+  "review": [
+    {
+      "day": 7,
+      "words": [
+        "loyal",
+        "trustworthy",
+        "reputation",
+        "exceed expectations",
+        "repeat customer",
+        "get along with",
+        "catch up with",
+        "acquaintance",
+        "hospitable",
+        "hang out"
+      ]
+    },
+    {
+      "day": 5,
+      "words": [
+        "complaint",
+        "refund",
+        "compensate",
+        "defective",
+        "apologize",
+        "frustrated",
+        "relieved",
+        "overwhelmed",
+        "embarrassed",
+        "calm down"
+      ]
+    },
+    {
+      "day": 1,
+      "words": [
+        "negotiate",
+        "convince",
+        "objection",
+        "reluctant",
+        "close a deal",
+        "run out of",
+        "put off",
+        "end up",
+        "exhausted",
+        "inconvenient"
+      ]
+    }
+  ]
+}

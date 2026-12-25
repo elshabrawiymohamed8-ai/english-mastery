@@ -1,0 +1,234 @@
+{
+  "day": 43,
+  "week": 7,
+  "date_ar": "الخميس 4 فبراير 2027",
+  "theme": "مقارنة المنتجات · جولة تسوّق",
+  "words": [
+    {
+      "w": "outperform",
+      "cat": "work",
+      "pos": "verb",
+      "say": "owt-per-FORM",
+      "ar": "يتفوق في الأداء على",
+      "ex": "Our battery outperforms theirs in every test.",
+      "ex_ar": "بطاريتنا بتتفوق على بطاريتهم في كل اختبار.",
+      "past": "outperformed"
+    },
+    {
+      "w": "superior",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "suh-PEER-ee-er",
+      "ar": "أعلى جودة / متفوق",
+      "ex": "The new version is far superior to the old one.",
+      "ex_ar": "النسخة الجديدة أحسن بكتير من القديمة."
+    },
+    {
+      "w": "inferior",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "in-FEER-ee-er",
+      "ar": "أقل جودة",
+      "ex": "Cheaper doesn't always mean inferior.",
+      "ex_ar": "الأرخص مش دايمًا معناه أقل جودة."
+    },
+    {
+      "w": "comparable",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "KAHM-per-uh-bul",
+      "ar": "قريب منه ويتقارن بيه",
+      "ex": "The two phones are comparable in price.",
+      "ex_ar": "الموبايلين قريبين من بعض في السعر."
+    },
+    {
+      "w": "specification",
+      "cat": "work",
+      "pos": "noun",
+      "say": "spess-uh-fuh-KAY-shun",
+      "ar": "مواصفة فنية",
+      "ex": "Customers rarely read every specification.",
+      "ex_ar": "العملاء نادرًا ما بيقروا كل المواصفات."
+    },
+    {
+      "w": "browse",
+      "cat": "life",
+      "pos": "verb",
+      "say": "BROWZ",
+      "ar": "يتفرّج من غير نية شراء محددة",
+      "ex": "I'm just browsing, thanks.",
+      "ex_ar": "أنا بتفرّج بس، شكرًا.",
+      "past": "browsed"
+    },
+    {
+      "w": "window shopping",
+      "cat": "life",
+      "pos": "noun",
+      "say": "WIN-doh SHAH-ping",
+      "ar": "فرجة على المحلات من غير شراء",
+      "ex": "Window shopping is cheaper than real shopping.",
+      "ex_ar": "الفرجة على المحلات أرخص من الشراء."
+    },
+    {
+      "w": "a steal",
+      "cat": "life",
+      "pos": "expression",
+      "say": "uh STEEL",
+      "ar": "لُقطة (سعره ممتاز)",
+      "ex": "At 90 riyals, this coat is a steal.",
+      "ex_ar": "بـ 90 ريال، الجاكيت ده لُقطة."
+    },
+    {
+      "w": "try on",
+      "cat": "life",
+      "pos": "phrasal verb",
+      "say": "try AHN",
+      "ar": "يقيس (لبس)",
+      "ex": "I tried on six pairs before I found my size.",
+      "ex_ar": "قست ست أزواج قبل ما ألاقي مقاسي.",
+      "past": "tried on"
+    },
+    {
+      "w": "fitting room",
+      "cat": "life",
+      "pos": "noun",
+      "say": "FIT-ing room",
+      "ar": "أوضة القياس",
+      "ex": "The fitting room is next to the escalator.",
+      "ex_ar": "أوضة القياس جنب السلم المتحرك."
+    }
+  ],
+  "quiz": [
+    [
+      "I didn't buy anything. I just ______ for an hour.",
+      "browsed"
+    ],
+    [
+      "Don't buy shoes before you ______ both of them.",
+      "try on"
+    ],
+    [
+      "The two cars are ______ in size, but not in price.",
+      "comparable"
+    ],
+    [
+      "A leather bag for 50 riyals? That's ______!",
+      "a steal"
+    ],
+    [
+      "In every race last year, she ______ runners twice her age.",
+      "outperformed"
+    ]
+  ],
+  "sound": {
+    "title": "than الضعيفة",
+    "text": "than في وسط الجملة بتتقال thun بسرعة، والضغط على الصفة.",
+    "practice": "BETter than · CHEAPer than · MORE durable than"
+  },
+  "grammar": {
+    "title": "المقارنة: er / more",
+    "text": "صفة قصيرة: er. صفة طويلة: more. وبعدهم than.",
+    "examples": [
+      [
+        "It is cheap.",
+        "It's cheaper than theirs."
+      ],
+      [
+        "It is reliable.",
+        "It's more reliable than theirs."
+      ],
+      [
+        "It is good.",
+        "It's better than theirs."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "مقارنة قدام العميل",
+    "lines": [
+      [
+        "Customer",
+        "I've seen a similar model for less. Why should I pay more?"
+      ],
+      [
+        "You",
+        "Fair question. On paper, the two are comparable."
+      ],
+      [
+        "Customer",
+        "So what's the difference?"
+      ],
+      [
+        "You",
+        "Ours outperforms it in the one specification you care about: speed."
+      ],
+      [
+        "Customer",
+        "Is the other one inferior, then?"
+      ],
+      [
+        "You",
+        "I wouldn't say that. It's fine for light use, but you print all day."
+      ],
+      [
+        "Customer",
+        "True. We print around two thousand pages."
+      ],
+      [
+        "You",
+        "Then this one is cheaper than two repairs a year."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "Compare your product with a competitor's. Which one is faster, cheaper, more reliable? Be fair to both.",
+    "ar": "اتكلم دقيقتين، واستخدم 6 مقارنات بـ than."
+  },
+  "review": [
+    {
+      "day": 42,
+      "words": [
+        "stick to",
+        "adjust",
+        "ahead of schedule",
+        "behind schedule",
+        "deliver results",
+        "homesick",
+        "culture shock",
+        "adapt to",
+        "open-minded",
+        "unforgettable"
+      ]
+    },
+    {
+      "day": 40,
+      "words": [
+        "motivated",
+        "ambitious",
+        "determined",
+        "setback",
+        "overcome",
+        "pack light",
+        "luggage allowance",
+        "lost and found",
+        "travel insurance",
+        "unpack"
+      ]
+    },
+    {
+      "day": 36,
+      "words": [
+        "objective",
+        "milestone",
+        "set a goal",
+        "achievable",
+        "forecast",
+        "itinerary",
+        "book in advance",
+        "accommodation",
+        "destination",
+        "budget"
+      ]
+    }
+  ]
+}

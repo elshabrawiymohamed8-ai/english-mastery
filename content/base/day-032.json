@@ -1,0 +1,228 @@
+{
+  "day": 32,
+  "week": 5,
+  "date_ar": "الأحد 24 يناير 2027",
+  "theme": "أفكار جديدة · خطوبة وفرح",
+  "words": [
+    {
+      "w": "brainstorm",
+      "cat": "work",
+      "pos": "verb",
+      "say": "BRAYN-storm",
+      "ar": "يعصف ذهنه لأفكار",
+      "ex": "We brainstormed for an hour.",
+      "ex_ar": "قعدنا نطلّع أفكار ساعة.",
+      "past": "brainstormed"
+    },
+    {
+      "w": "come up with",
+      "cat": "work",
+      "pos": "phrasal verb",
+      "say": "kum UP with",
+      "ar": "يطلّع (فكرة أو حل)",
+      "ex": "She came up with a brilliant name.",
+      "ex_ar": "طلّعت اسم عبقري.",
+      "past": "came up with"
+    },
+    {
+      "w": "feasible",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "FEE-zuh-bul",
+      "ar": "ممكن تنفيذه",
+      "ex": "The plan was clever but not feasible.",
+      "ex_ar": "الخطة كانت ذكية بس مش ممكن تتنفذ."
+    },
+    {
+      "w": "drawback",
+      "cat": "work",
+      "pos": "noun",
+      "say": "DRAW-bak",
+      "ar": "عيب / نقطة سلبية",
+      "ex": "The only drawback was the high cost.",
+      "ex_ar": "العيب الوحيد كان التكلفة العالية."
+    },
+    {
+      "w": "alternative",
+      "cat": "work",
+      "pos": "noun",
+      "say": "awl-TER-nuh-tiv",
+      "ar": "بديل",
+      "ex": "We were looking for a cheaper alternative.",
+      "ex_ar": "كنا بندوّر على بديل أرخص."
+    },
+    {
+      "w": "get engaged",
+      "cat": "life",
+      "pos": "expression",
+      "say": "get in-GAYJD",
+      "ar": "يتخطب",
+      "ex": "They got engaged while they were studying.",
+      "ex_ar": "اتخطبوا وهما بيدرسوا.",
+      "past": "got engaged"
+    },
+    {
+      "w": "guest list",
+      "cat": "life",
+      "pos": "noun",
+      "say": "GEST list",
+      "ar": "قائمة المعازيم",
+      "ex": "The guest list was getting longer every day.",
+      "ex_ar": "قائمة المعازيم كانت بتطول كل يوم."
+    },
+    {
+      "w": "invitation",
+      "cat": "life",
+      "pos": "noun",
+      "say": "in-vuh-TAY-shun",
+      "ar": "دعوة",
+      "ex": "We sent 200 invitations in one day.",
+      "ex_ar": "بعتنا 200 دعوة في يوم واحد."
+    },
+    {
+      "w": "celebrate",
+      "cat": "life",
+      "pos": "verb",
+      "say": "SEL-uh-brayt",
+      "ar": "يحتفل",
+      "ex": "We celebrated until two in the morning.",
+      "ex_ar": "احتفلنا لحد الساعة اتنين الصبح.",
+      "past": "celebrated"
+    },
+    {
+      "w": "congratulate",
+      "cat": "life",
+      "pos": "verb",
+      "say": "kun-GRACH-uh-layt",
+      "ar": "يهنّي",
+      "ex": "Everyone congratulated the bride's father.",
+      "ex_ar": "الكل هنّى أبو العروسة.",
+      "past": "congratulated"
+    }
+  ],
+  "quiz": [
+    [
+      "They ______ in March, and the wedding is in June.",
+      "got engaged"
+    ],
+    [
+      "The apartment is lovely. The only ______ is the noise.",
+      "drawback"
+    ],
+    [
+      "Three hundred people are on the ______. We need a bigger hall.",
+      "guest list"
+    ],
+    [
+      "She passed the exam, so we all ______ her.",
+      "congratulated"
+    ],
+    [
+      "It's a nice idea, but it isn't ______. We don't have the money.",
+      "feasible"
+    ]
+  ],
+  "sound": {
+    "title": "الضغط في أفعال ate",
+    "text": "الضغط على المقطع التالت من الآخر: CEL-e-brate, con-GRAT-u-late.",
+    "practice": "celebrate · congratulate · negotiate · delegate"
+  },
+  "grammar": {
+    "title": "while + ing",
+    "text": "while مع الحدث الطويل: وأنا بعمل كذا.",
+    "examples": [
+      [
+        "during my work",
+        "While I was working, he called."
+      ],
+      [
+        "during dinner",
+        "While we were eating, she sang."
+      ],
+      [
+        "during the trip",
+        "While they were driving, they argued."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "عصف ذهني",
+    "lines": [
+      [
+        "Manager",
+        "While you were away, we came up with three ideas."
+      ],
+      [
+        "You",
+        "Great. Which one is the most feasible?"
+      ],
+      [
+        "Manager",
+        "Home visits. The drawback is the cost of travel."
+      ],
+      [
+        "You",
+        "Is there an alternative?"
+      ],
+      [
+        "Manager",
+        "We were thinking about video calls."
+      ],
+      [
+        "You",
+        "I like that. Let's brainstorm the details tomorrow."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "Describe a wedding or celebration. What were people doing when you arrived?",
+    "ar": "ابدأ بوصف المشهد: Music was playing, people were..."
+  },
+  "review": [
+    {
+      "day": 31,
+      "words": [
+        "deadline",
+        "assign",
+        "delegate",
+        "responsible for",
+        "progress report",
+        "considerate",
+        "selfish",
+        "generous",
+        "jealous",
+        "easygoing"
+      ]
+    },
+    {
+      "day": 29,
+      "words": [
+        "agenda",
+        "attend",
+        "take minutes",
+        "brief",
+        "participant",
+        "sibling",
+        "in-laws",
+        "raise",
+        "relative",
+        "close-knit"
+      ]
+    },
+    {
+      "day": 25,
+      "words": [
+        "make up for",
+        "goodwill",
+        "waive",
+        "store credit",
+        "exchange",
+        "construction site",
+        "demolish",
+        "abandoned",
+        "collapse",
+        "vacant"
+      ]
+    }
+  ]
+}

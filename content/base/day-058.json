@@ -1,0 +1,232 @@
+{
+  "day": 58,
+  "week": 9,
+  "date_ar": "الجمعة 19 فبراير 2027",
+  "theme": "عروض تشجّع على القرار · عند الدكتور",
+  "words": [
+    {
+      "w": "incentive",
+      "cat": "work",
+      "pos": "noun",
+      "say": "in-SEN-tiv",
+      "ar": "حافز",
+      "ex": "If we offer an incentive, they'll sign this month.",
+      "ex_ar": "لو قدّمنا حافز هيمضوا الشهر ده."
+    },
+    {
+      "w": "limited-time offer",
+      "cat": "work",
+      "pos": "noun",
+      "say": "LIM-it-id tym AW-fer",
+      "ar": "عرض لفترة محدودة",
+      "ex": "It's a limited-time offer, so it won't be repeated.",
+      "ex_ar": "عرض لفترة محدودة، ومش هيتكرر."
+    },
+    {
+      "w": "sense of urgency",
+      "cat": "work",
+      "pos": "noun",
+      "say": "senss uv ER-jun-see",
+      "ar": "إحساس بالاستعجال",
+      "ex": "False urgency destroys trust, but a real sense of urgency helps.",
+      "ex_ar": "الاستعجال الكداب بيضيّع الثقة، بس الحقيقي بيفيد."
+    },
+    {
+      "w": "risk-free",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "risk FREE",
+      "ar": "من غير أي مخاطرة",
+      "ex": "You can try it risk-free for thirty days.",
+      "ex_ar": "تقدر تجرّبه تلاتين يوم من غير مخاطرة."
+    },
+    {
+      "w": "no strings attached",
+      "cat": "work",
+      "pos": "expression",
+      "say": "noh STRINGZ uh-TACHT",
+      "ar": "من غير شروط مستخبية",
+      "ex": "You'll get a free sample, no strings attached.",
+      "ex_ar": "هتاخد عينة مجانية من غير أي شروط."
+    },
+    {
+      "w": "symptom",
+      "cat": "life",
+      "pos": "noun",
+      "say": "SIMP-tum",
+      "ar": "عَرَض (مرضي)",
+      "ex": "If the symptoms continue, you'll need a test.",
+      "ex_ar": "لو الأعراض استمرت هتحتاج تحليل."
+    },
+    {
+      "w": "prescription",
+      "cat": "life",
+      "pos": "noun",
+      "say": "pri-SKRIP-shun",
+      "ar": "روشتة",
+      "ex": "You can't buy this without a prescription.",
+      "ex_ar": "مينفعش تشتري ده من غير روشتة."
+    },
+    {
+      "w": "side effect",
+      "cat": "life",
+      "pos": "noun",
+      "say": "SYD i-fekt",
+      "ar": "عرض جانبي",
+      "ex": "If you notice any side effects, stop taking it.",
+      "ex_ar": "لو لاحظت أي أعراض جانبية، وقّفه."
+    },
+    {
+      "w": "recover",
+      "cat": "life",
+      "pos": "verb",
+      "say": "ri-KUV-er",
+      "ar": "يتعافى",
+      "ex": "If you rest, you'll recover within a week.",
+      "ex_ar": "لو ارتحت هتتعافى في خلال أسبوع.",
+      "past": "recovered"
+    },
+    {
+      "w": "contagious",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "kun-TAY-jus",
+      "ar": "معدي",
+      "ex": "Stay home if you're still contagious.",
+      "ex_ar": "خليك في البيت لو لسه معدي."
+    }
+  ],
+  "quiz": [
+    [
+      "You need a ______ from your doctor to buy this medicine.",
+      "prescription"
+    ],
+    [
+      "Don't share his cup. The flu is very ______.",
+      "contagious"
+    ],
+    [
+      "Here's a free ticket, ______. You don't have to buy anything.",
+      "no strings attached"
+    ],
+    [
+      "Fever is a common ______ of the flu.",
+      "symptom"
+    ],
+    [
+      "The extra day off was a great ______ to finish early.",
+      "incentive"
+    ]
+  ],
+  "sound": {
+    "title": "حروف ساكنة متجمعة في الآخر",
+    "text": "symptoms, prescriptions, risks: انطق كل الحروف من غير حركات زيادة.",
+    "practice": "symptoms · risks · effects · prompts · texts"
+  },
+  "grammar": {
+    "title": "الشرط الأول: unless و as long as",
+    "text": "unless يعني (إلا لو). as long as يعني (طالما). وبعدهم مضارع.",
+    "examples": [
+      [
+        "if you don't sign",
+        "unless you sign today, it ends"
+      ],
+      [
+        "only if you pay",
+        "as long as you pay on time"
+      ],
+      [
+        "wrong: if you will call",
+        "right: if you call"
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "عرض حقيقي من غير ضغط",
+    "lines": [
+      [
+        "Customer",
+        "Is this really a limited-time offer, or do you say that to everyone?"
+      ],
+      [
+        "You",
+        "Fair question. It ends on the 30th because our supplier's price goes up."
+      ],
+      [
+        "Customer",
+        "And if I wait until next month?"
+      ],
+      [
+        "You",
+        "You'll still get great service, but you'll pay nine percent more."
+      ],
+      [
+        "Customer",
+        "What if my team doesn't like it?"
+      ],
+      [
+        "You",
+        "It's risk-free. Unless you're happy, we take it back."
+      ],
+      [
+        "Customer",
+        "No strings attached?"
+      ],
+      [
+        "You",
+        "None. As long as it's within thirty days, there's no charge."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "Offer a client a real reason to decide this week, without pressure. Use unless and as long as.",
+    "ar": "اتكلم دقيقة. لو الاستعجال مش حقيقي متقولوش."
+  },
+  "review": [
+    {
+      "day": 57,
+      "words": [
+        "skeptical",
+        "reassure",
+        "empathize with",
+        "valid point",
+        "see eye to eye",
+        "workout",
+        "stamina",
+        "warm up",
+        "pull a muscle",
+        "sore"
+      ]
+    },
+    {
+      "day": 55,
+      "words": [
+        "rapport",
+        "break the ice",
+        "small talk",
+        "first impression",
+        "come across as",
+        "bustling",
+        "vibrant",
+        "cosmopolitan",
+        "hectic",
+        "quaint"
+      ]
+    },
+    {
+      "day": 51,
+      "words": [
+        "highlight",
+        "emphasize",
+        "in a nutshell",
+        "to sum up",
+        "key takeaway",
+        "pothole",
+        "speed limit",
+        "fine",
+        "tow",
+        "license plate"
+      ]
+    }
+  ]
+}

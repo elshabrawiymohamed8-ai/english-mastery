@@ -1,0 +1,227 @@
+{
+  "day": 42,
+  "week": 6,
+  "date_ar": "الأربعاء 3 فبراير 2027",
+  "theme": "تحقيق النتايج · الغربة والتأقلم",
+  "words": [
+    {
+      "w": "stick to",
+      "cat": "work",
+      "pos": "phrasal verb",
+      "say": "STIK too",
+      "ar": "يلتزم بـ (خطة)",
+      "ex": "If we stick to the plan, we'll succeed.",
+      "ex_ar": "لو التزمنا بالخطة هننجح.",
+      "past": "stuck to"
+    },
+    {
+      "w": "adjust",
+      "cat": "work",
+      "pos": "verb",
+      "say": "uh-JUST",
+      "ar": "يعدّل / يظبط",
+      "ex": "We adjusted the target in June.",
+      "ex_ar": "عدّلنا التارجت في يونيو.",
+      "past": "adjusted"
+    },
+    {
+      "w": "ahead of schedule",
+      "cat": "work",
+      "pos": "expression",
+      "say": "uh-HED uv SKEH-jool",
+      "ar": "قبل الميعاد المحدد",
+      "ex": "The project is ahead of schedule.",
+      "ex_ar": "المشروع سابق ميعاده."
+    },
+    {
+      "w": "behind schedule",
+      "cat": "work",
+      "pos": "expression",
+      "say": "bi-HYND SKEH-jool",
+      "ar": "متأخر عن الجدول",
+      "ex": "We are two weeks behind schedule.",
+      "ex_ar": "إحنا متأخرين أسبوعين عن الجدول."
+    },
+    {
+      "w": "deliver results",
+      "cat": "work",
+      "pos": "expression",
+      "say": "di-LIV-er ri-ZULTSS",
+      "ar": "يحقق نتايج ملموسة",
+      "ex": "The new team delivered results fast.",
+      "ex_ar": "الفريق الجديد حقق نتايج بسرعة.",
+      "past": "delivered results"
+    },
+    {
+      "w": "homesick",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "HOHM-sik",
+      "ar": "حاسس بالحنين لبلده",
+      "ex": "I felt homesick in my first month.",
+      "ex_ar": "حسيت بالحنين لبلدي في أول شهر."
+    },
+    {
+      "w": "culture shock",
+      "cat": "life",
+      "pos": "noun",
+      "say": "KUL-cher shahk",
+      "ar": "صدمة ثقافية",
+      "ex": "Culture shock is normal in a new country.",
+      "ex_ar": "الصدمة الثقافية طبيعية في بلد جديد."
+    },
+    {
+      "w": "adapt to",
+      "cat": "life",
+      "pos": "phrasal verb",
+      "say": "uh-DAPT too",
+      "ar": "يتأقلم مع",
+      "ex": "She adapted to the new city quickly.",
+      "ex_ar": "اتأقلمت مع المدينة الجديدة بسرعة.",
+      "past": "adapted to"
+    },
+    {
+      "w": "open-minded",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "OH-pun MYN-did",
+      "ar": "متفتّح ومتقبّل للجديد",
+      "ex": "Travel makes people more open-minded.",
+      "ex_ar": "السفر بيخلي الناس متفتّحة أكتر."
+    },
+    {
+      "w": "unforgettable",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "un-fer-GET-uh-bul",
+      "ar": "لا يُنسى",
+      "ex": "It's going to be an unforgettable trip.",
+      "ex_ar": "هتبقى رحلة لا تُنسى."
+    }
+  ],
+  "quiz": [
+    [
+      "He missed his family and his mother's food. He was very ______.",
+      "homesick"
+    ],
+    [
+      "We finished in May, not June. We were ______.",
+      "ahead of schedule"
+    ],
+    [
+      "The chair was too low, so I ______ it.",
+      "adjusted"
+    ],
+    [
+      "He listens to every opinion. He's very ______.",
+      "open-minded"
+    ],
+    [
+      "I made a study plan, and I ______ it for six months without missing a day.",
+      "stuck to"
+    ]
+  ],
+  "sound": {
+    "title": "مجموعات الكلام",
+    "text": "قسّم الجملة الطويلة لمجموعات، وخد نفَس بينهم.",
+    "practice": "If we stick to the plan, / we'll deliver results / by the end of June."
+  },
+  "grammar": {
+    "title": "مراجعة المستقبل",
+    "text": "خطة: going to. ميعاد: am / is / are + ing. توقع أو وعد: will.",
+    "examples": [
+      [
+        "a plan",
+        "I'm going to learn French."
+      ],
+      [
+        "an arrangement",
+        "I'm flying on Friday."
+      ],
+      [
+        "a promise",
+        "I'll send it tonight."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "مراجعة نص السنة",
+    "lines": [
+      [
+        "Manager",
+        "Are we ahead of schedule or behind?"
+      ],
+      [
+        "You",
+        "Two weeks behind schedule, but we're catching up."
+      ],
+      [
+        "Manager",
+        "What are you going to change?"
+      ],
+      [
+        "You",
+        "We'll stick to the plan and adjust the delivery dates."
+      ],
+      [
+        "Manager",
+        "Will you deliver results by June?"
+      ],
+      [
+        "You",
+        "Yes. If nothing changes, we'll reach 105 percent."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "Weekly mission: present your plan for the next six months: goals, strategy, risks and results.",
+    "ar": "سجّل 3 دقايق كأنك قدام مديرك، واستخدم 10 كلمات من الأسبوع."
+  },
+  "review": [
+    {
+      "day": 41,
+      "words": [
+        "monitor",
+        "track record",
+        "benchmark",
+        "evaluate",
+        "insight",
+        "set off",
+        "get away",
+        "road trip",
+        "rest area",
+        "carpool"
+      ]
+    },
+    {
+      "day": 39,
+      "words": [
+        "boost",
+        "maintain",
+        "decline",
+        "fluctuate",
+        "steady",
+        "sightseeing",
+        "souvenir",
+        "guided tour",
+        "breathtaking",
+        "off the beaten path"
+      ]
+    },
+    {
+      "day": 35,
+      "words": [
+        "summarize",
+        "action item",
+        "take over",
+        "in the loop",
+        "set up",
+        "role model",
+        "look up to",
+        "take after",
+        "upbringing",
+        "bond"
+      ]
+    }
+  ]
+}

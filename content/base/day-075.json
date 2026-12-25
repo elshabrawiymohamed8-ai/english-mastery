@@ -1,0 +1,235 @@
+{
+  "day": 75,
+  "week": 11,
+  "date_ar": "الاثنين 8 مارس 2027",
+  "theme": "كتابة مقترح رسمي · الهزار والمواقف المحرجة",
+  "words": [
+    {
+      "w": "proposal",
+      "cat": "work",
+      "pos": "noun",
+      "say": "pruh-POH-zul",
+      "ar": "مقترح رسمي",
+      "ex": "The proposal I sent on Monday has been accepted.",
+      "ex_ar": "المقترح اللي بعته يوم الاثنين اتقبل."
+    },
+    {
+      "w": "executive summary",
+      "cat": "work",
+      "pos": "noun",
+      "say": "ig-ZEK-yuh-tiv SUM-uh-ree",
+      "ar": "ملخص للإدارة في أول التقرير",
+      "ex": "Most directors read only the executive summary.",
+      "ex_ar": "معظم المديرين بيقروا الملخص بس."
+    },
+    {
+      "w": "outline",
+      "cat": "work",
+      "pos": "verb",
+      "say": "OWT-lyn",
+      "ar": "يعرض النقط الرئيسية",
+      "ex": "Having outlined the problem, I'd like to offer a solution.",
+      "ex_ar": "بعد ما عرضت المشكلة، عايز أقدّم حل.",
+      "past": "outlined"
+    },
+    {
+      "w": "scope",
+      "cat": "work",
+      "pos": "noun",
+      "say": "SKOHP",
+      "ar": "نطاق الشغل",
+      "ex": "Training is outside the scope of this project.",
+      "ex_ar": "التدريب بره نطاق المشروع ده."
+    },
+    {
+      "w": "allocate",
+      "cat": "work",
+      "pos": "verb",
+      "say": "AL-uh-kayt",
+      "ar": "يخصّص (وقت أو ميزانية)",
+      "ex": "They allocated half the budget to marketing.",
+      "ex_ar": "خصّصوا نص الميزانية للتسويق.",
+      "past": "allocated"
+    },
+    {
+      "w": "hilarious",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "hi-LAIR-ee-us",
+      "ar": "مضحك جدًا",
+      "ex": "The story he told us was hilarious.",
+      "ex_ar": "القصة اللي حكاها كانت مضحكة جدًا."
+    },
+    {
+      "w": "awkward",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "AWK-werd",
+      "ar": "محرج / غير مريح",
+      "ex": "There was an awkward silence after his question.",
+      "ex_ar": "حصل سكوت محرج بعد سؤاله."
+    },
+    {
+      "w": "ironic",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "y-RAH-nik",
+      "ar": "فيه مفارقة ساخرة",
+      "ex": "It's ironic that the fire station burned down.",
+      "ex_ar": "من المفارقات إن محطة المطافي هي اللي اتحرقت."
+    },
+    {
+      "w": "crack a joke",
+      "cat": "life",
+      "pos": "expression",
+      "say": "krak uh JOHK",
+      "ar": "يقول نكتة",
+      "ex": "He cracked a joke at exactly the wrong moment.",
+      "ex_ar": "قال نكتة في أسوأ وقت بالظبط.",
+      "past": "cracked a joke"
+    },
+    {
+      "w": "burst out laughing",
+      "cat": "life",
+      "pos": "expression",
+      "say": "berst owt LAF-ing",
+      "ar": "ينفجر من الضحك",
+      "ex": "We looked at each other and burst out laughing.",
+      "ex_ar": "بصينا لبعض وانفجرنا من الضحك.",
+      "past": "burst out laughing"
+    }
+  ],
+  "quiz": [
+    [
+      "I called my teacher \"Mom\" in front of the class. It was so ______!",
+      "awkward"
+    ],
+    [
+      "The film was ______. I laughed until I cried.",
+      "hilarious"
+    ],
+    [
+      "The dog put on the hat, and we all ______.",
+      "burst out laughing"
+    ],
+    [
+      "The manager ______ two hours a day for training.",
+      "allocated"
+    ],
+    [
+      "That task isn't in our contract. It's outside the ______ of our work.",
+      "scope"
+    ]
+  ],
+  "sound": {
+    "title": "صوت AW و O",
+    "text": "في awkward و outline و offer: افتح بُقك أكتر من الواو العربي.",
+    "practice": "awkward · offer · cause / outline · allow · out"
+  },
+  "grammar": {
+    "title": "الماضي التام: had + تصريف تالت",
+    "text": "لحدثين في الماضي، الأقدم فيهم بياخد had.",
+    "examples": [
+      [
+        "First he left. Then I came.",
+        "When I came, he had left."
+      ],
+      [
+        "I forgot it. I noticed later.",
+        "I noticed I had forgotten it."
+      ],
+      [
+        "We ate. Then they called.",
+        "We had eaten before they called."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "مناقشة المقترح",
+    "lines": [
+      [
+        "Client",
+        "I've read your proposal. The executive summary was excellent."
+      ],
+      [
+        "You",
+        "Thank you. I had rewritten it four times before I sent it."
+      ],
+      [
+        "Client",
+        "It shows. One question about the scope: is training included?"
+      ],
+      [
+        "You",
+        "I outlined it as an option on page five."
+      ],
+      [
+        "Client",
+        "Ah, I'd missed that. How much time have you allocated for it?"
+      ],
+      [
+        "You",
+        "Two days per branch."
+      ],
+      [
+        "Client",
+        "The last company had promised two days and gave us two hours!"
+      ],
+      [
+        "You",
+        "Then let's put it in writing, so nobody has an awkward meeting later."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "Tell a funny or awkward story. What had happened before it? How did people react?",
+    "ar": "استخدم had + تصريف تالت 3 مرات، واختم بنهاية مضحكة."
+  },
+  "review": [
+    {
+      "day": 74,
+      "words": [
+        "nevertheless",
+        "therefore",
+        "whereas",
+        "furthermore",
+        "consequently",
+        "rumor",
+        "headline",
+        "go viral",
+        "exaggerate",
+        "misleading"
+      ]
+    },
+    {
+      "day": 72,
+      "words": [
+        "recap",
+        "prompt",
+        "overdue",
+        "outstanding",
+        "flag",
+        "turning point",
+        "looking back",
+        "in hindsight",
+        "take for granted",
+        "eventually"
+      ]
+    },
+    {
+      "day": 68,
+      "words": [
+        "stall",
+        "bluff",
+        "ultimatum",
+        "tactic",
+        "on the table",
+        "fraud",
+        "scam",
+        "identity theft",
+        "suspicious",
+        "verify"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "day": 29,
+  "week": 5,
+  "date_ar": "الخميس 21 يناير 2027",
+  "theme": "قبل الاجتماع وفي أوله · العيلة",
+  "words": [
+    {
+      "w": "agenda",
+      "cat": "work",
+      "pos": "noun",
+      "say": "uh-JEN-duh",
+      "ar": "جدول أعمال",
+      "ex": "She was reading the agenda when I came in.",
+      "ex_ar": "كانت بتقرا جدول الأعمال لما دخلت."
+    },
+    {
+      "w": "attend",
+      "cat": "work",
+      "pos": "verb",
+      "say": "uh-TEND",
+      "ar": "يحضر",
+      "ex": "Twelve managers attended the meeting.",
+      "ex_ar": "حضر الاجتماع اتناشر مدير.",
+      "past": "attended"
+    },
+    {
+      "w": "take minutes",
+      "cat": "work",
+      "pos": "expression",
+      "say": "tayk MIN-its",
+      "ar": "يكتب محضر الاجتماع",
+      "ex": "Sara took minutes while we were talking.",
+      "ex_ar": "سارة كتبت المحضر واحنا بنتكلم.",
+      "past": "took minutes"
+    },
+    {
+      "w": "brief",
+      "cat": "work",
+      "pos": "verb",
+      "say": "BREEF",
+      "ar": "يدي ملخص قبل البدء",
+      "ex": "He briefed the team before the visit.",
+      "ex_ar": "ادّى الفريق ملخص قبل الزيارة.",
+      "past": "briefed"
+    },
+    {
+      "w": "participant",
+      "cat": "work",
+      "pos": "noun",
+      "say": "par-TISS-uh-punt",
+      "ar": "مشارك",
+      "ex": "All the participants were listening carefully.",
+      "ex_ar": "كل المشاركين كانوا بيسمعوا بتركيز."
+    },
+    {
+      "w": "sibling",
+      "cat": "life",
+      "pos": "noun",
+      "say": "SIB-ling",
+      "ar": "أخ أو أخت",
+      "ex": "I shared a room with two siblings.",
+      "ex_ar": "كنت بشارك الأوضة مع اتنين من اخواتي."
+    },
+    {
+      "w": "in-laws",
+      "cat": "life",
+      "pos": "noun",
+      "say": "IN-lawz",
+      "ar": "أهل الزوج أو الزوجة",
+      "ex": "My in-laws were staying with us.",
+      "ex_ar": "أهل مراتي كانوا قاعدين عندنا."
+    },
+    {
+      "w": "raise",
+      "cat": "life",
+      "pos": "verb",
+      "say": "RAYZ",
+      "ar": "يربّي",
+      "ex": "She raised four children alone.",
+      "ex_ar": "ربّت أربع عيال لوحدها.",
+      "past": "raised"
+    },
+    {
+      "w": "relative",
+      "cat": "life",
+      "pos": "noun",
+      "say": "REL-uh-tiv",
+      "ar": "قريب (من العيلة)",
+      "ex": "Many relatives were waiting at the airport.",
+      "ex_ar": "قرايب كتير كانوا مستنيين في المطار."
+    },
+    {
+      "w": "close-knit",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "klohss NIT",
+      "ar": "مترابط (عيلة)",
+      "ex": "We were a small, close-knit family.",
+      "ex_ar": "كنا عيلة صغيرة ومترابطة."
+    }
+  ],
+  "quiz": [
+    [
+      "I have only one ______, my younger sister.",
+      "sibling"
+    ],
+    [
+      "My grandparents ______ me after my parents moved abroad.",
+      "raised"
+    ],
+    [
+      "What is the first point on the ______?",
+      "agenda"
+    ],
+    [
+      "We eat together every Friday. We are a very ______ family.",
+      "close-knit"
+    ],
+    [
+      "My wife's parents and brothers are my ______.",
+      "in-laws"
+    ]
+  ],
+  "sound": {
+    "title": "صوت ng",
+    "text": "في ing متنطقش g قوية في الآخر: talking مش talkin-g.",
+    "practice": "talking · reading · sibling · waiting · going"
+  },
+  "grammar": {
+    "title": "was / were + ing",
+    "text": "لحاجة كانت شغالة في لحظة معينة في الماضي.",
+    "examples": [
+      [
+        "I work.",
+        "I was working at nine."
+      ],
+      [
+        "They talk.",
+        "They were talking."
+      ],
+      [
+        "She sleeps.",
+        "She was sleeping."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "وصلت متأخر على الاجتماع",
+    "lines": [
+      [
+        "You",
+        "Sorry, I was talking to a client. Did I miss anything?"
+      ],
+      [
+        "Colleague",
+        "We were just going over the agenda. Point one is prices."
+      ],
+      [
+        "You",
+        "Is someone taking minutes?"
+      ],
+      [
+        "Colleague",
+        "Yes, Hana is. The manager briefed us at nine."
+      ],
+      [
+        "You",
+        "How many people attended?"
+      ],
+      [
+        "Colleague",
+        "Ten participants, and two more were joining online."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "What were you doing yesterday at 8 a.m., at noon and at 8 p.m.?",
+    "ar": "جاوب بـ I was + ing على كل ساعة، وزوّد تفصيلة."
+  },
+  "review": [
+    {
+      "day": 28,
+      "words": [
+        "survey",
+        "take into account",
+        "acknowledge",
+        "follow through",
+        "constructive",
+        "atmosphere",
+        "venue",
+        "packed",
+        "run-down",
+        "well-maintained"
+      ]
+    },
+    {
+      "day": 26,
+      "words": [
+        "terms and conditions",
+        "eligible",
+        "exception",
+        "proof of purchase",
+        "valid",
+        "roundabout",
+        "intersection",
+        "pedestrian",
+        "dead end",
+        "give directions"
+      ]
+    },
+    {
+      "day": 22,
+      "words": [
+        "malfunction",
+        "troubleshoot",
+        "technician",
+        "spare part",
+        "warranty",
+        "renovate",
+        "spacious",
+        "cramped",
+        "ceiling",
+        "basement"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "day": 6,
+  "week": 1,
+  "date_ar": "الثلاثاء 29 ديسمبر 2026",
+  "theme": "الشحن والتسليم · قرارات شخصية",
+  "words": [
+    {
+      "w": "shipment",
+      "cat": "work",
+      "pos": "noun",
+      "say": "SHIP-ment",
+      "ar": "شحنة",
+      "ex": "The shipment was at the airport for three days.",
+      "ex_ar": "الشحنة كانت في المطار تلات أيام."
+    },
+    {
+      "w": "invoice",
+      "cat": "work",
+      "pos": "noun",
+      "say": "IN-voyss",
+      "ar": "فاتورة (للشركات)",
+      "ex": "The total on the invoice was wrong.",
+      "ex_ar": "الإجمالي في الفاتورة كان غلط."
+    },
+    {
+      "w": "on track",
+      "cat": "work",
+      "pos": "expression",
+      "say": "on TRAK",
+      "ar": "ماشي حسب الخطة",
+      "ex": "The project was on track until last week.",
+      "ex_ar": "المشروع كان ماشي حسب الخطة لحد الأسبوع اللي فات."
+    },
+    {
+      "w": "dispatch",
+      "cat": "work",
+      "pos": "verb",
+      "say": "dis-PACH",
+      "ar": "يرسل / يشحن (طلبية)",
+      "ex": "They dispatched the order on Monday.",
+      "ex_ar": "شحنوا الطلبية يوم الاثنين.",
+      "past": "dispatched"
+    },
+    {
+      "w": "keep in touch",
+      "cat": "work",
+      "pos": "expression",
+      "say": "keep in TUCH",
+      "ar": "يفضل على تواصل",
+      "ex": "We kept in touch after the sale.",
+      "ex_ar": "فضلنا على تواصل بعد البيع.",
+      "past": "kept in touch"
+    },
+    {
+      "w": "figure out",
+      "cat": "life",
+      "pos": "phrasal verb",
+      "say": "FIG-yer OUT",
+      "ar": "يفهم / يوصل للحل",
+      "ex": "I finally figured out the problem.",
+      "ex_ar": "أخيرًا وصلت لحل المشكلة.",
+      "past": "figured out"
+    },
+    {
+      "w": "regret",
+      "cat": "life",
+      "pos": "verb",
+      "say": "ri-GRET",
+      "ar": "يندم على",
+      "ex": "I regretted my decision the next day.",
+      "ex_ar": "ندمت على قراري تاني يوم.",
+      "past": "regretted"
+    },
+    {
+      "w": "look forward to",
+      "cat": "life",
+      "pos": "phrasal verb",
+      "say": "look FOR-werd too",
+      "ar": "يتطلع لـ / مستني بحماس",
+      "ex": "The kids looked forward to the trip.",
+      "ex_ar": "العيال كانوا مستنيين الرحلة بحماس.",
+      "past": "looked forward to"
+    },
+    {
+      "w": "turn down",
+      "cat": "life",
+      "pos": "phrasal verb",
+      "say": "turn DOWN",
+      "ar": "يرفض (عرض أو دعوة)",
+      "ex": "He turned down the job offer.",
+      "ex_ar": "رفض عرض الشغل.",
+      "past": "turned down"
+    },
+    {
+      "w": "worth it",
+      "cat": "life",
+      "pos": "expression",
+      "say": "WERTH it",
+      "ar": "يستاهل",
+      "ex": "The ticket was expensive, but it was worth it.",
+      "ex_ar": "التذكرة كانت غالية، بس كانت تستاهل."
+    }
+  ],
+  "sound": {
+    "title": "حرف R",
+    "text": "لسانك يرجع لورا من غير ما يلمس حاجة ومن غير تكرار. مش زي الراء العربي.",
+    "practice": "right · regret · track · order · turn"
+  },
+  "grammar": {
+    "title": "was + at / on / in",
+    "text": "الساعة مع at، واليوم مع on، والشهر أو السنة مع in.",
+    "examples": [
+      [
+        "at 6 o'clock",
+        "The call was at 6 o'clock."
+      ],
+      [
+        "on Monday",
+        "The delivery was on Monday."
+      ],
+      [
+        "in March",
+        "The invoice was in March."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "فين الشحنة؟",
+    "lines": [
+      [
+        "Customer",
+        "Hi. Where is my shipment? It was due on Sunday."
+      ],
+      [
+        "You",
+        "Let me check. We dispatched it on Saturday."
+      ],
+      [
+        "Customer",
+        "So why is it late?"
+      ],
+      [
+        "You",
+        "There was a mistake on the invoice, but we figured it out."
+      ],
+      [
+        "Customer",
+        "Good. Is everything on track now?"
+      ],
+      [
+        "You",
+        "Yes. It arrives tomorrow at ten. I'll keep in touch."
+      ]
+    ]
+  },
+  "quiz": [
+    [
+      "She ______ my invitation because she was busy.",
+      "turned down"
+    ],
+    [
+      "I didn't buy the house, and later I ______ it.",
+      "regretted"
+    ],
+    [
+      "The instructions were difficult, but we ______ how to use the machine.",
+      "figured out"
+    ],
+    [
+      "The climb was hard, but the view was amazing. It was ______.",
+      "worth it"
+    ],
+    [
+      "We are not late. Everything is ______.",
+      "on track"
+    ]
+  ],
+  "speak": {
+    "q": "Tell me about a difficult decision. When was it? Was it worth it, or did you regret it?",
+    "ar": "اتكلم دقيقة، واذكر يوم أو شهر أو ساعة بـ at / on / in."
+  },
+  "review": [
+    {
+      "day": 5,
+      "words": [
+        "complaint",
+        "refund",
+        "compensate",
+        "defective",
+        "apologize",
+        "frustrated",
+        "relieved",
+        "overwhelmed",
+        "embarrassed",
+        "calm down"
+      ]
+    },
+    {
+      "day": 3,
+      "words": [
+        "quote",
+        "estimate",
+        "affordable",
+        "upfront",
+        "installment",
+        "run errands",
+        "drop off",
+        "pick up",
+        "detour",
+        "shortcut"
+      ]
+    }
+  ]
+}

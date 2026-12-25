@@ -1,0 +1,212 @@
+{
+  "day": 7,
+  "week": 1,
+  "date_ar": "الأربعاء 30 ديسمبر 2026",
+  "theme": "كسب ثقة العميل · علاقات وأصحاب",
+  "words": [
+    {
+      "w": "loyal",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "LOY-ul",
+      "ar": "وفي / مخلص",
+      "ex": "They were loyal to the same brand for years.",
+      "ex_ar": "كانوا أوفياء لنفس الماركة سنين."
+    },
+    {
+      "w": "trustworthy",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "TRUST-wer-thee",
+      "ar": "جدير بالثقة",
+      "ex": "The seller was honest and trustworthy.",
+      "ex_ar": "البائع كان أمين وجدير بالثقة."
+    },
+    {
+      "w": "reputation",
+      "cat": "work",
+      "pos": "noun",
+      "say": "rep-yoo-TAY-shun",
+      "ar": "سمعة",
+      "ex": "The company's reputation was excellent.",
+      "ex_ar": "سمعة الشركة كانت ممتازة."
+    },
+    {
+      "w": "exceed expectations",
+      "cat": "work",
+      "pos": "expression",
+      "say": "ik-SEED ek-spek-TAY-shunz",
+      "ar": "يفوق التوقعات",
+      "ex": "Our sales exceeded expectations last year.",
+      "ex_ar": "مبيعاتنا فاقت التوقعات السنة اللي فاتت.",
+      "past": "exceeded expectations"
+    },
+    {
+      "w": "repeat customer",
+      "cat": "work",
+      "pos": "noun",
+      "say": "ri-PEET KUS-tuh-mer",
+      "ar": "عميل بيرجع يشتري تاني",
+      "ex": "Half of our buyers were repeat customers.",
+      "ex_ar": "نص المشترين عندنا كانوا عملاء بيرجعوا تاني."
+    },
+    {
+      "w": "get along with",
+      "cat": "life",
+      "pos": "phrasal verb",
+      "say": "get uh-LONG with",
+      "ar": "يتفاهم مع / علاقته كويسة بـ",
+      "ex": "I got along with everyone at my old job.",
+      "ex_ar": "كانت علاقتي كويسة بالكل في شغلي القديم.",
+      "past": "got along with"
+    },
+    {
+      "w": "catch up with",
+      "cat": "life",
+      "pos": "phrasal verb",
+      "say": "kach UP with",
+      "ar": "يقابل حد ويعرف أخباره",
+      "ex": "I caught up with an old friend last night.",
+      "ex_ar": "قابلت صاحب قديم امبارح وعرفت أخباره.",
+      "past": "caught up with"
+    },
+    {
+      "w": "acquaintance",
+      "cat": "life",
+      "pos": "noun",
+      "say": "uh-KWAYN-tunss",
+      "ar": "حد معرفة (مش صاحب قريب)",
+      "ex": "He was just an acquaintance, not a close friend.",
+      "ex_ar": "كان مجرد معرفة، مش صاحب قريب."
+    },
+    {
+      "w": "hospitable",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "hah-SPIT-uh-bul",
+      "ar": "كريم مع الضيوف",
+      "ex": "The family was very hospitable.",
+      "ex_ar": "العيلة كانت كريمة جدًا مع الضيوف."
+    },
+    {
+      "w": "hang out",
+      "cat": "life",
+      "pos": "phrasal verb",
+      "say": "hang OUT",
+      "ar": "يقضي وقت مع أصحابه",
+      "ex": "We hung out at a café until midnight.",
+      "ex_ar": "قعدنا مع بعض في كافيه لحد نص الليل.",
+      "past": "hung out"
+    }
+  ],
+  "sound": {
+    "title": "وصل الكلام",
+    "text": "لما كلمة تخلص بحرف ساكن واللي بعدها تبدأ بحركة، وصّلهم: hang out بتتقال han-gout.",
+    "practice": "hang out · catch up · an old friend · was it"
+  },
+  "grammar": {
+    "title": "am / is / are → was / were",
+    "text": "اسأل نفسك: دلوقتي ولا زمان؟ لو فيه yesterday أو last أو ago يبقى ماضي.",
+    "examples": [
+      [
+        "He is loyal now.",
+        "He was a new customer in 2024."
+      ],
+      [
+        "We are friends.",
+        "We weren't friends last year."
+      ],
+      [
+        "Are you at work?",
+        "Were you at work yesterday?"
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "عميل قديم رجع",
+    "lines": [
+      [
+        "You",
+        "Welcome back! It's great to see a repeat customer."
+      ],
+      [
+        "Customer",
+        "Thank you. Your service exceeded my expectations last time."
+      ],
+      [
+        "You",
+        "I'm happy to hear that. Our reputation is important to us."
+      ],
+      [
+        "Customer",
+        "An acquaintance told me you were trustworthy, and it was true."
+      ],
+      [
+        "You",
+        "Please thank him for me. How was the product?"
+      ],
+      [
+        "Customer",
+        "Excellent. I'm a loyal customer now."
+      ]
+    ]
+  },
+  "quiz": [
+    [
+      "I know her a little. She is an ______, not a friend.",
+      "acquaintance"
+    ],
+    [
+      "They gave us food, coffee and a room. They were very ______.",
+      "hospitable"
+    ],
+    [
+      "My brother and I fight a lot. We don't ______ each other.",
+      "get along with"
+    ],
+    [
+      "The restaurant has a bad ______. Nobody wants to eat there.",
+      "reputation"
+    ],
+    [
+      "I ______ my cousin yesterday. We talked about his new job and his kids.",
+      "caught up with"
+    ]
+  ],
+  "speak": {
+    "q": "Weekly mission: introduce yourself and your job in one minute. What was your first job? What are you good at?",
+    "ar": "سجّلها بصوتك، واستخدم 8 كلمات من كلمات الأسبوع، وقارنها بتسجيل اليوم الأول."
+  },
+  "review": [
+    {
+      "day": 6,
+      "words": [
+        "shipment",
+        "invoice",
+        "on track",
+        "dispatch",
+        "keep in touch",
+        "figure out",
+        "regret",
+        "look forward to",
+        "turn down",
+        "worth it"
+      ]
+    },
+    {
+      "day": 4,
+      "words": [
+        "durable",
+        "feature",
+        "benefit",
+        "reliable",
+        "guarantee",
+        "break down",
+        "leak",
+        "get rid of",
+        "replace",
+        "worn out"
+      ]
+    }
+  ]
+}

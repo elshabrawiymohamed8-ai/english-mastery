@@ -1,0 +1,212 @@
+{
+  "day": 4,
+  "week": 1,
+  "date_ar": "الأحد 27 ديسمبر 2026",
+  "theme": "مميزات المنتج · أعطال وتصليح",
+  "words": [
+    {
+      "w": "durable",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "DOOR-uh-bul",
+      "ar": "متين / بيعيش",
+      "ex": "The old model wasn't very durable.",
+      "ex_ar": "الموديل القديم مكانش متين أوي."
+    },
+    {
+      "w": "feature",
+      "cat": "work",
+      "pos": "noun",
+      "say": "FEE-cher",
+      "ar": "خاصية / ميزة في المنتج",
+      "ex": "The best feature was the long battery life.",
+      "ex_ar": "أحسن خاصية كانت البطارية اللي بتعيش."
+    },
+    {
+      "w": "benefit",
+      "cat": "work",
+      "pos": "noun",
+      "say": "BEN-uh-fit",
+      "ar": "فايدة للعميل",
+      "ex": "The main benefit was saving time.",
+      "ex_ar": "الفايدة الأساسية كانت توفير الوقت."
+    },
+    {
+      "w": "reliable",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "ri-LY-uh-bul",
+      "ar": "يُعتمد عليه",
+      "ex": "Our delivery team was fast and reliable.",
+      "ex_ar": "فريق التوصيل عندنا كان سريع ويُعتمد عليه."
+    },
+    {
+      "w": "guarantee",
+      "cat": "work",
+      "pos": "verb",
+      "say": "gair-un-TEE",
+      "ar": "يضمن",
+      "ex": "We guaranteed the product for two years.",
+      "ex_ar": "ضمنّا المنتج سنتين.",
+      "past": "guaranteed"
+    },
+    {
+      "w": "break down",
+      "cat": "life",
+      "pos": "phrasal verb",
+      "say": "brayk DOWN",
+      "ar": "يعطل (عربية أو جهاز)",
+      "ex": "My car broke down on the highway.",
+      "ex_ar": "عربيتي عطلت على الطريق السريع.",
+      "past": "broke down"
+    },
+    {
+      "w": "leak",
+      "cat": "life",
+      "pos": "noun",
+      "say": "LEEK",
+      "ar": "تسريب",
+      "ex": "There was a leak under the kitchen sink.",
+      "ex_ar": "كان فيه تسريب تحت حوض المطبخ."
+    },
+    {
+      "w": "get rid of",
+      "cat": "life",
+      "pos": "phrasal verb",
+      "say": "get RID uv",
+      "ar": "يتخلص من",
+      "ex": "We got rid of the old sofa.",
+      "ex_ar": "اتخلصنا من الكنبة القديمة.",
+      "past": "got rid of"
+    },
+    {
+      "w": "replace",
+      "cat": "life",
+      "pos": "verb",
+      "say": "ri-PLAYSS",
+      "ar": "يستبدل / يغيّر",
+      "ex": "The technician replaced the broken part.",
+      "ex_ar": "الفني غيّر القطعة المكسورة.",
+      "past": "replaced"
+    },
+    {
+      "w": "worn out",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "worn OUT",
+      "ar": "مستهلك / خلصان من الاستعمال",
+      "ex": "The tires were completely worn out.",
+      "ex_ar": "الكاوتش كان مستهلك خالص."
+    }
+  ],
+  "sound": {
+    "title": "i القصيرة و ee الطويلة",
+    "text": "في sit الصوت قصير ومرتاح. في seat الصوت طويل وشفايفك مبتسمة.",
+    "practice": "sit · fill · live   |   seat · feel · leave · leak"
+  },
+  "grammar": {
+    "title": "Where / Why / How + was",
+    "text": "حط كلمة السؤال الأول، وبعدها was أو were، وبعدها الشخص.",
+    "examples": [
+      [
+        "He was at the garage.",
+        "Where was he?"
+      ],
+      [
+        "They were late.",
+        "Why were they late?"
+      ],
+      [
+        "The service was good.",
+        "How was the service?"
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "عميل بيقارن بالمنتج القديم",
+    "lines": [
+      [
+        "You",
+        "How was your old machine?"
+      ],
+      [
+        "Customer",
+        "It wasn't reliable. It broke down every month."
+      ],
+      [
+        "You",
+        "Why was that?"
+      ],
+      [
+        "Customer",
+        "The parts were worn out, and nobody replaced them."
+      ],
+      [
+        "You",
+        "This one is more durable, and we guarantee it for two years."
+      ],
+      [
+        "Customer",
+        "That's a real benefit. What other features does it have?"
+      ]
+    ]
+  },
+  "quiz": [
+    [
+      "The washing machine ______, so I washed my clothes by hand.",
+      "broke down"
+    ],
+    [
+      "There was water on the floor because of a ______ in the pipe.",
+      "leak"
+    ],
+    [
+      "These shoes are ______. I wore them every day for three years.",
+      "worn out"
+    ],
+    [
+      "I ______ all my old papers. I don't need them now.",
+      "got rid of"
+    ],
+    [
+      "He is very ______. When he promises something, he does it.",
+      "reliable"
+    ]
+  ],
+  "speak": {
+    "q": "Describe a product you sell. What is the best feature, and how does it benefit the customer?",
+    "ar": "قول الخاصية وبعدها الفايدة للعميل: It has..., so you can..."
+  },
+  "review": [
+    {
+      "day": 3,
+      "words": [
+        "quote",
+        "estimate",
+        "affordable",
+        "upfront",
+        "installment",
+        "run errands",
+        "drop off",
+        "pick up",
+        "detour",
+        "shortcut"
+      ]
+    },
+    {
+      "day": 1,
+      "words": [
+        "negotiate",
+        "convince",
+        "objection",
+        "reluctant",
+        "close a deal",
+        "run out of",
+        "put off",
+        "end up",
+        "exhausted",
+        "inconvenient"
+      ]
+    }
+  ]
+}

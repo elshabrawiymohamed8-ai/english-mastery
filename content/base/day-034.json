@@ -1,0 +1,230 @@
+{
+  "day": 34,
+  "week": 5,
+  "date_ar": "الثلاثاء 26 يناير 2027",
+  "theme": "الوصول لاتفاق · الثقة والصحوبية",
+  "words": [
+    {
+      "w": "consensus",
+      "cat": "work",
+      "pos": "noun",
+      "say": "kun-SEN-sus",
+      "ar": "إجماع / اتفاق عام",
+      "ex": "We reached a consensus after two hours.",
+      "ex_ar": "وصلنا لاتفاق عام بعد ساعتين."
+    },
+    {
+      "w": "majority",
+      "cat": "work",
+      "pos": "noun",
+      "say": "muh-JOR-uh-tee",
+      "ar": "الأغلبية",
+      "ex": "The majority wanted option B.",
+      "ex_ar": "الأغلبية كانت عايزة الاختيار التاني."
+    },
+    {
+      "w": "approve",
+      "cat": "work",
+      "pos": "verb",
+      "say": "uh-PROOV",
+      "ar": "يوافق رسمي / يعتمد",
+      "ex": "The director approved the budget.",
+      "ex_ar": "المدير اعتمد الميزانية.",
+      "past": "approved"
+    },
+    {
+      "w": "reject",
+      "cat": "work",
+      "pos": "verb",
+      "say": "ri-JEKT",
+      "ar": "يرفض",
+      "ex": "They rejected our first proposal.",
+      "ex_ar": "رفضوا أول مقترح لينا.",
+      "past": "rejected"
+    },
+    {
+      "w": "compromise",
+      "cat": "work",
+      "pos": "verb",
+      "say": "KAHM-pruh-myz",
+      "ar": "يتنازل عشان يوصل لحل وسط",
+      "ex": "Both sides compromised in the end.",
+      "ex_ar": "الطرفين اتنازلوا شوية في الآخر.",
+      "past": "compromised"
+    },
+    {
+      "w": "count on",
+      "cat": "life",
+      "pos": "phrasal verb",
+      "say": "KOWNT on",
+      "ar": "يعتمد على (شخص)",
+      "ex": "I always counted on my older brother.",
+      "ex_ar": "كنت دايمًا بعتمد على أخويا الكبير.",
+      "past": "counted on"
+    },
+    {
+      "w": "let down",
+      "cat": "life",
+      "pos": "phrasal verb",
+      "say": "let DOWN",
+      "ar": "يخذل",
+      "ex": "He promised to come, but he let us down.",
+      "ex_ar": "وعد إنه ييجي، بس خذلنا.",
+      "past": "let down"
+    },
+    {
+      "w": "keep a promise",
+      "cat": "life",
+      "pos": "expression",
+      "say": "keep uh PRAH-miss",
+      "ar": "يوفي بوعده",
+      "ex": "He kept his promise and came to help us.",
+      "ex_ar": "وفى بوعده وجه ساعدنا.",
+      "past": "kept a promise"
+    },
+    {
+      "w": "gossip",
+      "cat": "life",
+      "pos": "noun",
+      "say": "GAH-sip",
+      "ar": "نميمة / كلام على الناس",
+      "ex": "There used to be a lot of gossip here.",
+      "ex_ar": "كان فيه نميمة كتير هنا زمان."
+    },
+    {
+      "w": "open up",
+      "cat": "life",
+      "pos": "phrasal verb",
+      "say": "OH-pun UP",
+      "ar": "يفضفض / يتكلم بصراحة",
+      "ex": "He opened up while we were walking.",
+      "ex_ar": "فضفض واحنا ماشيين.",
+      "past": "opened up"
+    }
+  ],
+  "quiz": [
+    [
+      "You can ______ me. I'll be there at six.",
+      "count on"
+    ],
+    [
+      "She usually hides her feelings, but last night she ______ to me.",
+      "opened up"
+    ],
+    [
+      "Sixty of the 100 members said yes. That is the ______.",
+      "majority"
+    ],
+    [
+      "The bank ______ my request, so I didn't get the money.",
+      "rejected"
+    ],
+    [
+      "I don't listen to office ______. Most of it isn't true.",
+      "gossip"
+    ]
+  ],
+  "sound": {
+    "title": "وصل الفعل بحرف الجر",
+    "text": "count on بتتقال coun-ton، و let us down بتتقال le-tus-down.",
+    "practice": "count on · open up · let us down · go over"
+  },
+  "grammar": {
+    "title": "مكان المفعول في الفعل المركب",
+    "text": "الضمير (me, him, it, us) لازم ييجي في النص.",
+    "examples": [
+      [
+        "let down my team",
+        "let them down"
+      ],
+      [
+        "bring up the topic",
+        "bring it up"
+      ],
+      [
+        "call off the meeting",
+        "call it off"
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "حل وسط",
+    "lines": [
+      [
+        "Colleague",
+        "The majority want to change the supplier."
+      ],
+      [
+        "You",
+        "The director rejected that idea last month."
+      ],
+      [
+        "Colleague",
+        "Then let's compromise. We keep him, but we ask for a better price."
+      ],
+      [
+        "You",
+        "I like it. Can I count on you to call him?"
+      ],
+      [
+        "Colleague",
+        "Sure. I won't let you down."
+      ],
+      [
+        "You",
+        "Great. I think we have a consensus."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "Who is the person you count on most? Tell me about a time they helped you.",
+    "ar": "اتكلم 90 ثانية، واستخدم 3 أفعال مركبة."
+  },
+  "review": [
+    {
+      "day": 33,
+      "words": [
+        "postpone",
+        "run late",
+        "wrap up",
+        "time-consuming",
+        "efficient",
+        "lose touch",
+        "run into",
+        "childhood",
+        "nostalgic",
+        "reunion"
+      ]
+    },
+    {
+      "day": 31,
+      "words": [
+        "deadline",
+        "assign",
+        "delegate",
+        "responsible for",
+        "progress report",
+        "considerate",
+        "selfish",
+        "generous",
+        "jealous",
+        "easygoing"
+      ]
+    },
+    {
+      "day": 27,
+      "words": [
+        "prevent",
+        "recurring",
+        "temporary",
+        "permanent",
+        "workaround",
+        "scenery",
+        "peaceful",
+        "remote",
+        "coastal",
+        "humid"
+      ]
+    }
+  ]
+}

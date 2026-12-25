@@ -1,0 +1,226 @@
+{
+  "day": 39,
+  "week": 6,
+  "date_ar": "الأحد 31 يناير 2027",
+  "theme": "وصف الأرقام · سياحة",
+  "words": [
+    {
+      "w": "boost",
+      "cat": "work",
+      "pos": "verb",
+      "say": "BOOST",
+      "ar": "يرفع / يزوّد بقوة",
+      "ex": "The campaign boosted sales by 15 percent.",
+      "ex_ar": "الحملة رفعت المبيعات 15 في المية.",
+      "past": "boosted"
+    },
+    {
+      "w": "maintain",
+      "cat": "work",
+      "pos": "verb",
+      "say": "mayn-TAYN",
+      "ar": "يحافظ على مستوى",
+      "ex": "We need to maintain this level.",
+      "ex_ar": "محتاجين نحافظ على المستوى ده.",
+      "past": "maintained"
+    },
+    {
+      "w": "decline",
+      "cat": "work",
+      "pos": "noun",
+      "say": "di-KLYN",
+      "ar": "انخفاض",
+      "ex": "There was a small decline in March.",
+      "ex_ar": "كان فيه انخفاض بسيط في مارس."
+    },
+    {
+      "w": "fluctuate",
+      "cat": "work",
+      "pos": "verb",
+      "say": "FLUK-choo-ayt",
+      "ar": "يتذبذب / يطلع وينزل",
+      "ex": "Prices fluctuated all through the year.",
+      "ex_ar": "الأسعار فضلت تطلع وتنزل طول السنة.",
+      "past": "fluctuated"
+    },
+    {
+      "w": "steady",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "STED-ee",
+      "ar": "ثابت ومنتظم",
+      "ex": "We are seeing steady growth.",
+      "ex_ar": "شايفين نمو ثابت."
+    },
+    {
+      "w": "sightseeing",
+      "cat": "life",
+      "pos": "noun",
+      "say": "SYT-see-ing",
+      "ar": "زيارة المعالم",
+      "ex": "We'll go sightseeing on the first day.",
+      "ex_ar": "هنزور المعالم في أول يوم."
+    },
+    {
+      "w": "souvenir",
+      "cat": "life",
+      "pos": "noun",
+      "say": "soo-vuh-NEER",
+      "ar": "هدية تذكارية",
+      "ex": "She bought a souvenir for each friend.",
+      "ex_ar": "اشترت هدية تذكارية لكل صاحبة."
+    },
+    {
+      "w": "guided tour",
+      "cat": "life",
+      "pos": "noun",
+      "say": "GY-did toor",
+      "ar": "جولة مع مرشد",
+      "ex": "The guided tour starts at nine.",
+      "ex_ar": "الجولة مع المرشد بتبدأ الساعة تسعة."
+    },
+    {
+      "w": "breathtaking",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "BRETH-tay-king",
+      "ar": "يخطف الأنفاس",
+      "ex": "The view from the top is breathtaking.",
+      "ex_ar": "المنظر من فوق يخطف الأنفاس."
+    },
+    {
+      "w": "off the beaten path",
+      "cat": "life",
+      "pos": "expression",
+      "say": "awf thuh BEE-tun PATH",
+      "ar": "بعيد عن الأماكن السياحية المعروفة",
+      "ex": "We like places off the beaten path.",
+      "ex_ar": "بنحب الأماكن اللي مش معروفة للسياح."
+    }
+  ],
+  "quiz": [
+    [
+      "The mountains covered with snow were ______.",
+      "breathtaking"
+    ],
+    [
+      "He brought me a small ______ from Turkey.",
+      "souvenir"
+    ],
+    [
+      "The price of gold ______ every hour yesterday. Up, down, up again.",
+      "fluctuated"
+    ],
+    [
+      "We took a ______ of the museum, and the guide was very funny.",
+      "guided tour"
+    ],
+    [
+      "The advert ______ our sales. We sold twice as many.",
+      "boosted"
+    ]
+  ],
+  "sound": {
+    "title": "نطق الأرقام",
+    "text": "thirteen الضغط في الآخر، و thirty الضغط في الأول.",
+    "practice": "13 / 30 · 14 / 40 · 15 / 50 · 18 / 80"
+  },
+  "grammar": {
+    "title": "will ولا going to؟",
+    "text": "دليل قدامك أو خطة: going to. قرار لحظي أو رأي: will.",
+    "examples": [
+      [
+        "a plan",
+        "We're going to launch in May."
+      ],
+      [
+        "a sign",
+        "Look at the sky. It's going to rain."
+      ],
+      [
+        "a quick decision",
+        "OK, I'll do it."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "شرح الأرقام للمدير",
+    "lines": [
+      [
+        "Manager",
+        "Walk me through the numbers."
+      ],
+      [
+        "You",
+        "Sales fluctuated in winter, but now the growth is steady."
+      ],
+      [
+        "Manager",
+        "Why was there a decline in February?"
+      ],
+      [
+        "You",
+        "Two big clients stopped ordering for a month."
+      ],
+      [
+        "Manager",
+        "How are you going to boost March?"
+      ],
+      [
+        "You",
+        "We're going to offer a bundle, and I think it'll work."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "Describe your sales in the last six months. Did they rise, fall or fluctuate? What's going to happen next?",
+    "ar": "اتكلم كأنك بتشرح رسم بياني لمديرك."
+  },
+  "review": [
+    {
+      "day": 38,
+      "words": [
+        "pipeline",
+        "lead",
+        "conversion rate",
+        "outreach",
+        "referral",
+        "customs",
+        "declare",
+        "currency exchange",
+        "connecting flight",
+        "jet lag"
+      ]
+    },
+    {
+      "day": 36,
+      "words": [
+        "objective",
+        "milestone",
+        "set a goal",
+        "achievable",
+        "forecast",
+        "itinerary",
+        "book in advance",
+        "accommodation",
+        "destination",
+        "budget"
+      ]
+    },
+    {
+      "day": 32,
+      "words": [
+        "brainstorm",
+        "come up with",
+        "feasible",
+        "drawback",
+        "alternative",
+        "get engaged",
+        "guest list",
+        "invitation",
+        "celebrate",
+        "congratulate"
+      ]
+    }
+  ]
+}

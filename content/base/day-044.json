@@ -1,0 +1,232 @@
+{
+  "day": 44,
+  "week": 7,
+  "date_ar": "الجمعة 5 فبراير 2027",
+  "theme": "وصف المنتج بدقة · قرارات الشراء",
+  "words": [
+    {
+      "w": "versatile",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "VER-suh-tul",
+      "ar": "متعدد الاستخدامات",
+      "ex": "It's the most versatile tool we sell.",
+      "ex_ar": "دي أكتر أداة متعددة الاستخدامات عندنا."
+    },
+    {
+      "w": "compact",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "kum-PAKT",
+      "ar": "صغير ومش بياخد مكان",
+      "ex": "This is the most compact printer on the market.",
+      "ex_ar": "دي أصغر طابعة في السوق."
+    },
+    {
+      "w": "cutting-edge",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "KUT-ing EJ",
+      "ar": "أحدث ما وصلت له التكنولوجيا",
+      "ex": "They use cutting-edge technology.",
+      "ex_ar": "بيستخدموا أحدث تكنولوجيا."
+    },
+    {
+      "w": "outdated",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "owt-DAY-tid",
+      "ar": "قديم وعفا عليه الزمن",
+      "ex": "Their software is the most outdated I've seen.",
+      "ex_ar": "برنامجهم أقدم برنامج شفته."
+    },
+    {
+      "w": "user-friendly",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "YOO-zer FREND-lee",
+      "ar": "سهل الاستخدام",
+      "ex": "It's the least user-friendly app of the three.",
+      "ex_ar": "ده أصعب تطبيق في الاستخدام من التلاتة."
+    },
+    {
+      "w": "impulse buy",
+      "cat": "life",
+      "pos": "noun",
+      "say": "IM-pulss by",
+      "ar": "شروة اندفاعية من غير تفكير",
+      "ex": "The watch was an impulse buy, and I regret it.",
+      "ex_ar": "الساعة كانت شروة اندفاعية، وندمان عليها."
+    },
+    {
+      "w": "splurge on",
+      "cat": "life",
+      "pos": "phrasal verb",
+      "say": "SPLURJ ahn",
+      "ar": "يصرف ببذخ على",
+      "ex": "Once a year, we splurge on a nice hotel.",
+      "ex_ar": "مرة في السنة بنصرف ببذخ على فندق حلو.",
+      "past": "splurged on"
+    },
+    {
+      "w": "budget-friendly",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "BUJ-it FREND-lee",
+      "ar": "مناسب للميزانية",
+      "ex": "The most budget-friendly choice isn't always the best.",
+      "ex_ar": "أوفر اختيار مش دايمًا الأحسن."
+    },
+    {
+      "w": "second-hand",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "SEK-und HAND",
+      "ar": "مستعمل",
+      "ex": "I bought a second-hand desk in perfect condition.",
+      "ex_ar": "اشتريت مكتب مستعمل بحالة ممتازة."
+    },
+    {
+      "w": "return policy",
+      "cat": "life",
+      "pos": "noun",
+      "say": "ri-TERN PAH-luh-see",
+      "ar": "سياسة الاسترجاع",
+      "ex": "This store has the easiest return policy in town.",
+      "ex_ar": "المحل ده عنده أسهل سياسة استرجاع في البلد."
+    }
+  ],
+  "quiz": [
+    [
+      "This knife opens bottles, cuts wood and turns screws. It's so ______.",
+      "versatile"
+    ],
+    [
+      "I didn't plan to buy the candy. It was an ______ at the checkout.",
+      "impulse buy"
+    ],
+    [
+      "Read the ______ first, in case you want your money back.",
+      "return policy"
+    ],
+    [
+      "His phone is ten years old. It's completely ______.",
+      "outdated"
+    ],
+    [
+      "We usually save money, but we ______ first-class tickets for our anniversary.",
+      "splurged on"
+    ]
+  ],
+  "sound": {
+    "title": "est في آخر الصفة",
+    "text": "بتتنطق ist خفيفة، وتتوصل باللي بعدها: the easiest option.",
+    "practice": "the easiest option · the latest update · the cheapest one"
+  },
+  "grammar": {
+    "title": "التفضيل: the ...est / the most",
+    "text": "لمقارنة حاجة بمجموعة كاملة. والعكس: the least.",
+    "examples": [
+      [
+        "a cheap model",
+        "the cheapest model"
+      ],
+      [
+        "a useful tool",
+        "the most useful tool"
+      ],
+      [
+        "a bad idea",
+        "the worst idea"
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "اختيار الجهاز المناسب",
+    "lines": [
+      [
+        "Customer",
+        "Which of these three is the best?"
+      ],
+      [
+        "You",
+        "That depends. What matters most to you?"
+      ],
+      [
+        "Customer",
+        "Space. My shop is tiny."
+      ],
+      [
+        "You",
+        "Then this is the most compact, and it's also the easiest to clean."
+      ],
+      [
+        "Customer",
+        "It looks a bit outdated, to be honest."
+      ],
+      [
+        "You",
+        "It's the oldest design, but inside it's cutting-edge."
+      ],
+      [
+        "Customer",
+        "And is it user-friendly? My staff change a lot."
+      ],
+      [
+        "You",
+        "It's the simplest one we have. They'll learn it in ten minutes."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "What is the best thing you've ever bought? What was the worst? Explain why.",
+    "ar": "استخدم the best و the worst و the most و the least."
+  },
+  "review": [
+    {
+      "day": 43,
+      "words": [
+        "outperform",
+        "superior",
+        "inferior",
+        "comparable",
+        "specification",
+        "browse",
+        "window shopping",
+        "a steal",
+        "try on",
+        "fitting room"
+      ]
+    },
+    {
+      "day": 41,
+      "words": [
+        "monitor",
+        "track record",
+        "benchmark",
+        "evaluate",
+        "insight",
+        "set off",
+        "get away",
+        "road trip",
+        "rest area",
+        "carpool"
+      ]
+    },
+    {
+      "day": 37,
+      "words": [
+        "expand",
+        "growth",
+        "strategy",
+        "potential",
+        "long-term",
+        "boarding pass",
+        "layover",
+        "carry-on",
+        "check in",
+        "aisle seat"
+      ]
+    }
+  ]
+}

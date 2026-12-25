@@ -1,0 +1,234 @@
+{
+  "day": 45,
+  "week": 7,
+  "date_ar": "السبت 6 فبراير 2027",
+  "theme": "مساعدة العميل يقرر · أصلي ولا تقليد",
+  "words": [
+    {
+      "w": "trade-off",
+      "cat": "work",
+      "pos": "noun",
+      "say": "TRAYD awf",
+      "ar": "مقايضة (تكسب حاجة وتخسر حاجة)",
+      "ex": "There's always a trade-off between price and quality.",
+      "ex_ar": "دايمًا فيه مقايضة بين السعر والجودة."
+    },
+    {
+      "w": "pros and cons",
+      "cat": "work",
+      "pos": "noun",
+      "say": "prohz und KAHNZ",
+      "ar": "المميزات والعيوب",
+      "ex": "Let me take you through the pros and cons.",
+      "ex_ar": "خليني آخدك في المميزات والعيوب."
+    },
+    {
+      "w": "weigh up",
+      "cat": "work",
+      "pos": "phrasal verb",
+      "say": "way UP",
+      "ar": "يوازن بين الاختيارات",
+      "ex": "She weighed up both offers over the weekend.",
+      "ex_ar": "وازنت بين العرضين في الويك إند.",
+      "past": "weighed up"
+    },
+    {
+      "w": "narrow down",
+      "cat": "work",
+      "pos": "phrasal verb",
+      "say": "NAIR-oh DOWN",
+      "ar": "يضيّق الاختيارات",
+      "ex": "We narrowed it down to two suppliers.",
+      "ex_ar": "ضيّقنا الاختيار لاتنين موردين.",
+      "past": "narrowed down"
+    },
+    {
+      "w": "opt for",
+      "cat": "work",
+      "pos": "phrasal verb",
+      "say": "AHPT for",
+      "ar": "يختار (بعد تفكير)",
+      "ex": "Most clients opt for the annual plan.",
+      "ex_ar": "معظم العملاء بيختاروا الباقة السنوية.",
+      "past": "opted for"
+    },
+    {
+      "w": "rip-off",
+      "cat": "life",
+      "pos": "noun",
+      "say": "RIP awf",
+      "ar": "نصب في السعر",
+      "ex": "Forty riyals for water? What a rip-off!",
+      "ex_ar": "أربعين ريال على مياه؟ ده نصب!"
+    },
+    {
+      "w": "knockoff",
+      "cat": "life",
+      "pos": "noun",
+      "say": "NAHK-awf",
+      "ar": "تقليد رخيص لماركة",
+      "ex": "The bag was a knockoff, and a bad one.",
+      "ex_ar": "الشنطة كانت تقليد، وتقليد وحش كمان."
+    },
+    {
+      "w": "genuine",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "JEN-yoo-in",
+      "ar": "أصلي",
+      "ex": "Genuine parts last three times as long.",
+      "ex_ar": "القطع الأصلية بتعيش تلات أضعاف."
+    },
+    {
+      "w": "flawless",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "FLAW-less",
+      "ar": "من غير ولا عيب",
+      "ex": "The stitching on the real one is flawless.",
+      "ex_ar": "الخياطة في الأصلي من غير ولا غلطة."
+    },
+    {
+      "w": "clearance sale",
+      "cat": "life",
+      "pos": "noun",
+      "say": "KLEER-unss sayl",
+      "ar": "تصفية",
+      "ex": "The clearance sale ends as soon as stock runs out.",
+      "ex_ar": "التصفية بتخلص أول ما البضاعة تخلص."
+    }
+  ],
+  "quiz": [
+    [
+      "The watch says \"Rolax\". It's obviously a ______.",
+      "knockoff"
+    ],
+    [
+      "From twenty candidates, we ______ the list to three.",
+      "narrowed down"
+    ],
+    [
+      "You get more space, but a longer commute. That's the ______.",
+      "trade-off"
+    ],
+    [
+      "Her performance was ______. She didn't make one mistake.",
+      "flawless"
+    ],
+    [
+      "They charged me double because I was a tourist. It was a ______!",
+      "rip-off"
+    ]
+  ],
+  "sound": {
+    "title": "التباين بالضغط",
+    "text": "في المقارنة اضغط على الكلمتين المتقابلين.",
+    "practice": "The FIRST is cheaper, but the SECOND is stronger."
+  },
+  "grammar": {
+    "title": "as ... as",
+    "text": "زي بعض: as + صفة + as. ومش زي بعض: not as ... as.",
+    "examples": [
+      [
+        "equal",
+        "It's as fast as the big one."
+      ],
+      [
+        "less",
+        "It isn't as strong as steel."
+      ],
+      [
+        "times",
+        "It costs twice as much as ours."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "عميل محتار بين عرضين",
+    "lines": [
+      [
+        "Customer",
+        "I can't decide. Both options look good."
+      ],
+      [
+        "You",
+        "Let's weigh up the pros and cons together."
+      ],
+      [
+        "Customer",
+        "OK. The first one isn't as expensive."
+      ],
+      [
+        "You",
+        "True, but the trade-off is the warranty. It's only half as long."
+      ],
+      [
+        "Customer",
+        "Hmm. And the parts?"
+      ],
+      [
+        "You",
+        "Ours are genuine. I can't promise that for the other one."
+      ],
+      [
+        "Customer",
+        "You've helped me narrow it down. I'll opt for yours."
+      ],
+      [
+        "You",
+        "Good choice. You can still change your mind within thirty days."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "You have two job offers: one pays more, the other is closer to home. Weigh up the pros and cons.",
+    "ar": "اتكلم دقيقتين، واختار في الآخر وقول ليه."
+  },
+  "review": [
+    {
+      "day": 44,
+      "words": [
+        "versatile",
+        "compact",
+        "cutting-edge",
+        "outdated",
+        "user-friendly",
+        "impulse buy",
+        "splurge on",
+        "budget-friendly",
+        "second-hand",
+        "return policy"
+      ]
+    },
+    {
+      "day": 42,
+      "words": [
+        "stick to",
+        "adjust",
+        "ahead of schedule",
+        "behind schedule",
+        "deliver results",
+        "homesick",
+        "culture shock",
+        "adapt to",
+        "open-minded",
+        "unforgettable"
+      ]
+    },
+    {
+      "day": 38,
+      "words": [
+        "pipeline",
+        "lead",
+        "conversion rate",
+        "outreach",
+        "referral",
+        "customs",
+        "declare",
+        "currency exchange",
+        "connecting flight",
+        "jet lag"
+      ]
+    }
+  ]
+}

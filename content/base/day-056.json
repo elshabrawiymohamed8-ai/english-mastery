@@ -1,0 +1,235 @@
+{
+  "day": 56,
+  "week": 8,
+  "date_ar": "الأربعاء 17 فبراير 2027",
+  "theme": "ختام قوي للعرض · الانتقال لمدينة جديدة",
+  "words": [
+    {
+      "w": "call to action",
+      "cat": "work",
+      "pos": "noun",
+      "say": "kawl too AK-shun",
+      "ar": "دعوة واضحة لخطوة",
+      "ex": "Every good pitch ends with a call to action.",
+      "ex_ar": "كل عرض كويس بيخلص بدعوة لخطوة واضحة."
+    },
+    {
+      "w": "leave an impression",
+      "cat": "work",
+      "pos": "expression",
+      "say": "leev un im-PRESH-un",
+      "ar": "يسيب أثر",
+      "ex": "Her closing story left an impression on us.",
+      "ex_ar": "قصتها في الختام سابت أثر فينا.",
+      "past": "left an impression"
+    },
+    {
+      "w": "field questions",
+      "cat": "work",
+      "pos": "expression",
+      "say": "feeld KWESS-chunz",
+      "ar": "يستقبل أسئلة ويرد عليها",
+      "ex": "He fielded questions for half an hour.",
+      "ex_ar": "استقبل أسئلة ورد عليها نص ساعة.",
+      "past": "fielded questions"
+    },
+    {
+      "w": "poised",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "POYZD",
+      "ar": "هادي وواثق تحت الضغط",
+      "ex": "She has stayed poised in every difficult meeting.",
+      "ex_ar": "فضلت هادية وواثقة في كل اجتماع صعب."
+    },
+    {
+      "w": "memorable",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "MEM-er-uh-bul",
+      "ar": "يفضل في الذاكرة",
+      "ex": "The most memorable talks have one clear idea.",
+      "ex_ar": "أكتر عروض بتتفكر ليها فكرة واحدة واضحة."
+    },
+    {
+      "w": "relocate",
+      "cat": "life",
+      "pos": "verb",
+      "say": "ree-LOH-kayt",
+      "ar": "ينتقل لمكان تاني (شغل أو سكن)",
+      "ex": "Our head office has relocated to Riyadh.",
+      "ex_ar": "مكتبنا الرئيسي انتقل للرياض.",
+      "past": "relocated"
+    },
+    {
+      "w": "settle down",
+      "cat": "life",
+      "pos": "phrasal verb",
+      "say": "SET-ul DOWN",
+      "ar": "يستقر",
+      "ex": "They've settled down in a quiet suburb.",
+      "ex_ar": "استقروا في ضاحية هادية.",
+      "past": "settled down"
+    },
+    {
+      "w": "outskirts",
+      "cat": "life",
+      "pos": "noun",
+      "say": "OWT-skerts",
+      "ar": "أطراف المدينة",
+      "ex": "Rents on the outskirts have stayed low.",
+      "ex_ar": "الإيجارات في أطراف المدينة فضلت رخيصة."
+    },
+    {
+      "w": "amenities",
+      "cat": "life",
+      "pos": "noun",
+      "say": "uh-MEN-uh-teez",
+      "ar": "مرافق وخدمات (جيم، حمام سباحة)",
+      "ex": "The building has great amenities.",
+      "ex_ar": "المبنى فيه مرافق ممتازة."
+    },
+    {
+      "w": "cost of living",
+      "cat": "life",
+      "pos": "noun",
+      "say": "KAWST uv LIV-ing",
+      "ar": "تكلفة المعيشة",
+      "ex": "The cost of living has risen sharply.",
+      "ex_ar": "تكلفة المعيشة زادت جامد."
+    }
+  ],
+  "quiz": [
+    [
+      "A gym, a pool and a garden: the building has excellent ______.",
+      "amenities"
+    ],
+    [
+      "After years of travel, he finally ______ and bought a house.",
+      "settled down"
+    ],
+    [
+      "The company ______ from Jeddah to Riyadh last year.",
+      "relocated"
+    ],
+    [
+      "Everyone was shouting, but she stayed calm and ______.",
+      "poised"
+    ],
+    [
+      "Houses are cheaper on the ______ of the city.",
+      "outskirts"
+    ]
+  ],
+  "sound": {
+    "title": "النزول في آخر الجملة",
+    "text": "في الختام صوتك ينزل بثقة. لو طلع لفوق هتبان كأنك بتسأل.",
+    "practice": "We're ready to start on Monday. ↓ · Let's do it. ↓"
+  },
+  "grammar": {
+    "title": "مراجعة have + التصريف التالت",
+    "text": "خبرة، ونتيجة، ومدة لسه مستمرة.",
+    "examples": [
+      [
+        "experience",
+        "I've sold in three countries."
+      ],
+      [
+        "result",
+        "I've finished the report."
+      ],
+      [
+        "still true",
+        "I've known him for ten years."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "إنهاء العرض بطلب واضح",
+    "lines": [
+      [
+        "You",
+        "So you've seen the numbers, and you've heard from two clients."
+      ],
+      [
+        "Client",
+        "It has been one of the more memorable pitches, I'll admit."
+      ],
+      [
+        "You",
+        "Thank you. Here's my call to action: a thirty-day test, one branch."
+      ],
+      [
+        "Client",
+        "And if we don't like it?"
+      ],
+      [
+        "You",
+        "Then you've lost nothing, and you keep the report."
+      ],
+      [
+        "Client",
+        "My partner has relocated to Dubai. Can he join online?"
+      ],
+      [
+        "You",
+        "Of course. I'm happy to field questions from him too."
+      ],
+      [
+        "Client",
+        "Then let's put it in the calendar."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "Weekly mission: give a three-minute presentation of your company to new clients, with a strong opening and a call to action.",
+    "ar": "سجّل فيديو مش صوت بس، وراقب لغة جسدك."
+  },
+  "review": [
+    {
+      "day": 55,
+      "words": [
+        "rapport",
+        "break the ice",
+        "small talk",
+        "first impression",
+        "come across as",
+        "bustling",
+        "vibrant",
+        "cosmopolitan",
+        "hectic",
+        "quaint"
+      ]
+    },
+    {
+      "day": 53,
+      "words": [
+        "tailor",
+        "pain point",
+        "streamline",
+        "hassle-free",
+        "customize",
+        "infrastructure",
+        "sustainable",
+        "pollution",
+        "overcrowded",
+        "green space"
+      ]
+    },
+    {
+      "day": 49,
+      "words": [
+        "endorse",
+        "testimonial",
+        "credible",
+        "evidence",
+        "back up",
+        "consumer",
+        "spending habits",
+        "afford",
+        "live within your means",
+        "save up"
+      ]
+    }
+  ]
+}

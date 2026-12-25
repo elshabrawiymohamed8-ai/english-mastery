@@ -1,0 +1,283 @@
+# 148 | Advanced Negotiation
+reservation price|n|A C1|أقصى أو أقل سعر تقبله|the worst price you'd still accept|Know your reservation price before you enter.|-|set a reservation price|walk-away price|-|the reserved price > the reservation price|Never say it aloud.
+brinkmanship|n|A C1|سياسة حافة الهاوية|pushing a dangerous situation to its limit|Their brinkmanship nearly killed the deal.|-|political brinkmanship|-|-|the brink man game > brinkmanship|The brink is the edge of a cliff.
+impasse|n|A C1|طريق مسدود في التفاوض|a point where no progress is possible|We've reached an impasse on payment.|-|reach an impasse; break the impasse|deadlock|breakthrough|an impossible > an impasse|Formal twin of "deadlock".
+bargaining chip|n|A C1|ورقة ضغط في التفاوض|something you can offer in return for something else|Early payment is our best bargaining chip.|-|use as a bargaining chip|leverage|-|a bargain cheap > a bargaining chip|From poker chips, not potato chips.
+sweeten the deal|x|A C1|يحلّي العرض|to add something to make an offer more attractive|They sweetened the deal with free training.|-|sweeten the deal with|improve the offer|-|make the deal sugar > sweeten the deal|Sweeteners cost little and feel generous.
+stipulate|v|A C1|ينص ويشترط|to state exactly that something must happen|The client stipulated delivery before Ramadan.|-|stipulate that; as stipulated in|specify|-|stimulate that > stipulate that|Stimulate means make more active.
+in good faith|x|C C1|بحسن نية|honestly and sincerely|We negotiated in good faith.|-|act in good faith; negotiate in good faith|honestly|in bad faith|with a good faith > in good faith|Also a legal idea in many contracts.
+unbundle|v|A C1|يفصل العناصر ويسعّرها لوحدها|to separate things that are sold together|Can we unbundle the training from the price?|-|unbundle the services|separate|bundle|un-bound the offer > unbundle the offer|Often reveals where the margin hides.
+real-time|a|D B2|لحظي|happening immediately, without delay|We watched real-time prices during the call.|-|real-time data; in real time|live|delayed|in the real-time > in real time|Hyphen before a noun only: real-time data, in real time.
+poker face|n|B C1|وش مش باين عليه حاجة|a face that shows no feelings|She kept a poker face when she saw the gift.|He looked at our price with a poker face.|keep a poker face|-|-|a face of poker game > a poker face|Your hands may still give you away.
+R|The Orange|Negotiation classic
+~Two sisters are arguing over an orange. There's only one, and each of them insists on having it. Their mother, who's in a hurry, cuts it in half. One sister squeezes the juice from her half and throws away the peel. The other grates the peel for a cake and throws away the rest.
+~The story has been told in negotiation classes for decades, and you may well have heard it. I'd like to take its side against the people who find it childish.
+~Splitting the difference feels fair, and it often is the laziest thing we do. If you want 100 and I want 80, we meet at 90, shake hands and never discover that you needed the money before June, that I had plenty of cash and no storage, and that 80, paid tomorrow, would've made both of us happier than 90.
+~Last year, I watched two firms reach an impasse over a price. They were four per cent apart and had been for three weeks. There'd been brinkmanship on both sides, a door had been closed loudly, and each believed that the other had come close to its reservation price. Then a junior buyer, who was only there to take notes, asked why the date mattered so much.
+~It turned out that the seller had stipulated delivery in March because his warehouse lease was ending. The buyer had an empty hall. In twenty minutes, they'd unbundled everything: the goods would move in February, storage would be free, and the four per cent had vanished without anyone conceding it.
+~The junior buyer has since been promoted. Whenever I meet her, I'm reminded that the most powerful thing you can bring to a negotiation isn't a poker face. It's curiosity, provided you bring it in good faith.
+?What do the sisters fail to do?|Ask why each of them wants the orange|Share equally|Listen to their mother
+?Why does the writer criticize splitting the difference?|It may hide better solutions|It's always unfair|It takes too long
+?What broke the impasse?|A question about the reason behind a condition|A louder argument|A four per cent discount
+L|Breaking an Impasse|Negotiation
+>Buyer: We've been going round in circles. 212,000 is our limit.
+>Lamia: And we can't go below 220. So here we are.
+>Buyer: Here we are.
+>Lamia: May I ask what's behind the 212? Is it the budget for this year?
+>Buyer: It is, actually. Next year's is separate.
+>Lamia: Then what if we unbundled the maintenance? It's worth 10,000, and it only starts in February.
+>Buyer: So it would come out of next year's money.
+>Lamia: Exactly. You'd pay 210 now, and 10 later.
+>Buyer: The total's the same for you.
+>Lamia: To the riyal. But it fits your budget, and nobody has lost.
+>Buyer: You could have suggested that an hour ago.
+>Lamia: I could have, if I'd asked an hour ago.
+?What was the real obstacle?|The limit belonged to this year's budget|The system was too expensive|The buyer disliked maintenance
+?How much does Lamia's company receive in total?|220,000|212,000|210,000
+E|going round in circles = بنلف في دايرة; So here we are = وأدينا هنا; To the riyal = بالريال
+S|3|You're four per cent apart, and neither side can move. Ask questions, unbundle the offer and find a solution.
+W|Write an email that breaks an impasse without lowering your price (130 words).|Dear Ms. Reem, // We've spent three weeks on four per cent, and I suspect that we're both tired of it. Let me try a different question. // I assumed that your limit was about the value of the system. After our last call, I wonder whether it's about the calendar. If your budget for this year ends at 212,000, we could unbundle the maintenance. You'd pay 210,000 now and 10,000 in February, when the service begins. Nothing would be removed, and nothing would be hidden. // To sweeten the deal, we'd include a second training day for the night shift, which costs us little and which, I believe, matters to you. // If I've misread the situation, please tell me what lies behind the figure. I'm asking in good faith. // Kind regards, Lamia
+P|per cent والأرقام|النبرة على cent: per CENT. ولما تقارن: not TEN per cent, but FOUR.|four per cent · ninety per cent · in good faith · an impasse
+# 149 | Reading a Contract
+amendment|n|A C1|تعديل رسمي|a formal change to a document|Any amendment must be signed by both parties.|-|make an amendment; an amendment to|change|-|an amend for > an amendment to|Amendment TO a contract.
+indemnity|n|A C1|تعويض عن خسارة قانونية|a promise to pay for another's loss|The indemnity covers damage to the building.|-|an indemnity clause|compensation|-|an in-dignity > an indemnity|Always ask a lawyer about this one.
+jurisdiction|n|A C1|الاختصاص القضائي|the area in which a court has power|Which jurisdiction applies if we disagree?|-|fall under the jurisdiction of|-|-|the justice direction > the jurisdiction|Check the city named in the contract.
+loophole|n|A C1|ثغرة|a gap in a rule that lets people avoid it|He found a loophole in the warranty.|-|close a loophole; a legal loophole|gap|-|a hole of loop > a loophole|Good contracts close them.
+null and void|x|A C1|باطل وملغي|having no legal force|If it isn't signed by both, it's null and void.|-|declare null and void|invalid|valid|nil and avoid > null and void|Lawyers love pairs: "terms and conditions".
+force majeure|n|A C1|قوة قاهرة|events nobody can control|Floods count as force majeure.|-|a force majeure clause|-|-|a major force > force majeure|French: fors ma-ZHUR.
+terminate|v|A C1|ينهي رسميًا|to end formally|Either party may terminate with 60 days' notice.|-|terminate a contract|end|renew|determinate the contract > terminate the contract|Cold word. Use "end" in conversation.
+electronic signature|n|D B2|توقيع إلكتروني|a legal way of signing on a screen|An electronic signature is enough here.|-|accept an electronic signature|e-signature|-|a signing electronic > an electronic signature|Check whether the authority accepts it.
+version control|n|D C1|إدارة النسخ|keeping track of changes to files|Without version control, we signed the wrong draft.|-|use version control|-|-|the control on versions > version control|"Final_final_2.docx" is the opposite.
+signed, sealed and delivered|x|B C1|خلص تمامًا ورسمي|completely finished and official|The house is ours: signed, sealed and delivered!|By noon, the deal was signed, sealed and delivered.|signed, sealed and delivered|done|pending|signed, delivered and sealed > signed, sealed and delivered|The order never changes.
+R|What the Lawyer Reads First|Legal English
+~Most people read a contract the way they read a novel. They begin at the beginning, get tired in the middle and trust that it'll end well.
+~Nadine, who's been a commercial lawyer for twenty years, reads the last pages first. "The front is where everybody's happy," she says. "It's the price and the date, and a description of the lovely thing you're going to do together. The back is where you find out what happens when you hate each other."
+~I'm not giving legal advice here, and neither was she; we were waiting for a train. But she took four questions out of her bag, so to speak, and I've carried them in mine ever since.
+~How does it end? Who may terminate it, how long before and at what cost? A door that's easy to enter should be possible to leave. What if nobody is at fault? The force majeure clause tends to be copied from somewhere else, and she's seen a contract for an office in the desert that dealt at length with earthquakes at sea and not at all with sandstorms. Who pays for whose mistakes? That's the indemnity, a paragraph so dull that people don't notice that it's the most expensive one in the document. And where will we argue? If the jurisdiction is a city that you can't afford to fly to, then your excellent rights are decorative.
+~She had one more, which isn't about law. "Read it aloud. If you find a sentence that you can't say in one breath, somebody's hiding in it."
+~My own contribution to the subject is modest. In 2020, we signed the wrong draft. All of the amendments had been agreed on, in detail, in version seven. What was signed, sealed and delivered was version six. Name your files properly.
+?Why does Nadine start with the last pages?|They cover what happens if things go wrong|They're shorter|The price is there
+?What does the desert example show?|Clauses are often copied without thinking|Earthquakes are common in deserts|Sandstorms aren't dangerous
+?What was the writer's own mistake?|Signing an earlier version of the contract|Reading too slowly|Missing a train
+L|Checking the Clauses|Contract review
+>Nadine: Page fourteen. "The supplier shall be liable for all losses, whether direct or indirect."
+>Tarek: That's standard, isn't it?
+>Nadine: It's common. If a camera fails and a diamond's stolen, who pays for the diamond?
+>Tarek: Surely not us.
+>Nadine: "All losses." Read it again.
+>Tarek: Oh.
+>Nadine: I'd suggest limiting it to the value of the contract.
+>Tarek: They'll never accept that.
+>Nadine: They might, if you explain that otherwise your insurance won't cover the project at all. That happens to be true.
+>Tarek: And the date? It says "without delay". Is that a loophole?
+>Nadine: It's an argument waiting to happen. Put "within five working days", and you can both sleep.
+?What danger does Nadine see on page fourteen?|The company could be responsible for unlimited losses|The camera price is wrong|The diamond is missing
+?Why does she dislike "without delay"?|It's not exact|It's too short|It's impolite
+E|so to speak = لو صح التعبير; It's an argument waiting to happen = دي خناقة مستنية تحصل; That happens to be true = وده فعلًا صحيح
+S|3|Explain three clauses of a contract in plain English to someone who's about to sign it.
+W|Rewrite three legal sentences in plain English and explain what each one means for a small supplier.|1. "Either party may terminate this agreement by giving sixty days' written notice." In plain English: you can leave, and so can they, but you must say so in writing two months before. For you, that means never having only this client. // 2. "The supplier shall be liable for all losses, direct or indirect." In plain English: if anything goes wrong because of you, you may pay for everything that follows from it. This is dangerous. Ask for a limit equal to the value of the contract. // 3. "Any amendment shall be null and void unless signed by both parties." In plain English: a promise on the phone doesn't count. After each call, send an email, and ask them to sign the change. // This is an explanation, not legal advice. Before you sign, show it to a lawyer.
+P|كلمات قانونية من الفرنسية|force majeure = fors ma-ZHUR. clause = klawz. indemnity = in-DEM-nuh-tee.|force majeure · indemnity · jurisdiction · null and void
+# 150 | Mediation and Reconciliation
+mediate|v|C C1|يتوسط لحل خلاف|to help two sides reach an agreement|Hala mediated between sales and accounts.|-|mediate between; mediate a dispute|intervene|-|meditate between them > mediate between them|Meditate = sit in silence and breathe.
+impartial|a|C C1|محايد|not supporting any side|A mediator has to be impartial.|-|impartial advice; remain impartial|neutral|biased|not partial person of it > impartial|Close to "neutral" and "fair".
+reconcile|v|A C1|يصالح؛ يطابق الحسابات|to make friends again; to make two records agree|Accounts reconcile the figures each month.|-|reconcile the accounts; reconcile with|settle|-|reconsult the accounts > reconcile the accounts|People and bank statements can both be reconciled.
+grievance|n|C C1|شكوى أو مظلمة|a complaint about unfair treatment|She filed a formal grievance.|-|file a grievance; air a grievance|complaint|-|a grieving from work > a grievance about work|Grief is the sadness after a death.
+middle ground|n|C C1|أرضية وسط|a position between two opinions|Let's look for some middle ground.|-|find some middle ground|compromise|extreme|the medium floor > the middle ground|Related to common ground (day 62).
+olive branch|n|C C1|غصن زيتون، مبادرة صلح|an offer of peace|His coffee was an olive branch.|-|offer an olive branch; hold out an olive branch|peace offering|-|a branch of olives > an olive branch|Known in many languages.
+hear out|pv|C C1|يسمع للآخر من غير مقاطعة|to listen until someone has finished|Please hear me out before you decide.|-|hear someone out|-|interrupt|hear me outside > hear me out|The person goes in the middle: hear HER out.
+third-party|a|D C1|طرف تالت|not belonging to either main side|We use a third-party app for reports.|-|third-party software; a third-party test|external|in-house|three-part software > third-party software|Used in law, insurance and software.
+sync conflict|n|D C1|تعارض مزامنة|two versions changed at the same time|A sync conflict created two copies of the list.|-|resolve a sync conflict|-|-|a sink conflict > a sync conflict|People have them as well.
+let bygones be bygones|x|B C1|اللي فات مات|to forget past quarrels|It was ten years ago. Let bygones be bygones.|The two suppliers let bygones be bygones.|let bygones be bygones|forgive and forget|hold a grudge|let the past gone > let bygones be bygones|Bygone = gone by, past.
+R|The Two Printers|Workplace mediation
+~For seven months, the sales department and the accounts department of a company in Jubail each had their own printer, although the machines stood eleven steps apart. Neither would use the other's. The origin of the war was uncertain. It had something to do with a stapler.
+~Hala was asked to mediate. She's a calm person who grows tomatoes, and she began by doing what no one had tried. She listened to each side separately, for as long as they liked, and at the end she asked, "What have I not understood?"
+~From sales, she heard that accounts treated every expense claim like a crime. From accounts, she heard that sales promised clients payment terms that nobody had approved, and that the clients then shouted at accounts. Each side had a real grievance. More interestingly, each was sure that the other knew about it and didn't care.
+~She put them in one room and gave them an unusual task. The head of sales had to present the complaints of accounts, and the head of accounts those of sales, and neither could stop until the other said, "Yes. That's it." It took forty minutes. "You've no idea how strange it is," the accountant told me afterwards, "to hear your own anger in your enemy's voice, and explained properly."
+~They found some middle ground on payment terms by lunchtime. It was not, Hala insists, her achievement. A mediator who's impartial isn't cold. She simply wants both of them to win and is prepared to be bored until they do.
+~The following Monday, somebody in accounts ran out of paper and walked eleven steps. It was taken as an olive branch. Nobody mentioned the stapler, which, I'm told, had been in Hala's drawer since the first day.
+?What did both departments wrongly believe?|That the other side knew its complaints and didn't care|That the printers were broken|That Hala was on the other side
+?What was the purpose of presenting the other side's complaints?|To make each side truly understand the other|To embarrass the managers|To save time
+?What does the detail about Hala's drawer suggest?|She knew the stapler wasn't the real issue|She had stolen it|She liked staplers
+L|Hearing Both Sides|Mediation session
+>Hala: Thank you both for coming. Omar, you start. Sara, please hear him out.
+>Omar: She changes my drawings without telling me. I find out from the client.
+>Sara: That isn't...
+>Hala: You'll have your turn. Go on, Omar.
+>Omar: It makes me look like an amateur. That's all.
+>Hala: Sara, before you answer, could you tell me what you've just heard?
+>Sara: That I change things. And that he's... embarrassed in front of the client.
+>Hala: Is that right, Omar?
+>Omar: Yes. That's it, exactly.
+>Sara: I honestly didn't know that you found out from them. I change things because the client calls me at ten at night, and you're offline.
+>Omar: Nobody told me that they called at night!
+>Hala: Now we're getting somewhere.
+?What does Omar feel?|Embarrassed before the client|Angry about his salary|Tired of drawing
+?Why does Sara change the drawings alone?|Clients call late, when Omar isn't available|She thinks he's an amateur|Hala asked her to
+E|You'll have your turn = هييجي دورك; That's it, exactly = هو ده بالظبط; Now we're getting somewhere = كده بدأنا نوصل لحاجة
+S|3|Mediate between two colleagues. Open the meeting, set two rules, summarize each side fairly and look for middle ground.
+W|Write a neutral summary of a conflict and the agreement reached (130 words). Both sides must be able to sign it.|Summary of the conversation between Omar and Sara, 6 May // Omar explained that three drawings had been changed without his knowledge and that he'd learned of the changes from the client. This had put him in an awkward position. Sara explained that the client often calls after ten at night and expects an answer, and that she'd made the changes so as not to lose time. Neither had been aware of the other's difficulty. // They have agreed on the following. Sara will tell late callers that changes are confirmed the next morning. If something can't wait, she'll send Omar a photo of the change that same night. Omar will answer by nine. // Hala will ask both of them in one month whether this is working. // Read and approved: Omar, Sara
+P|الاستماع بصوت|أصوات صغيرة بتقول "سامعك" من غير مقاطعة: Mm-hm. Right. I see. Go on. قولها بهدوء.|Mm-hm. · I see. · Go on. · That's it, exactly.
+# 151 | Winning Tenders
+bidder|n|A C1|مقدم عطاء|a company that offers a price in a tender|There were nine bidders.|-|the lowest bidder; a successful bidder|-|-|a better of the tender > a bidder in the tender|Verb: bid. A bid is the offer itself.
+prequalify|v|A C1|يجتاز التأهيل المبدئي|to meet the first conditions for a tender|Only four firms prequalified.|-|prequalify for|-|be excluded|pre-quality for > prequalify for|Noun: prequalification.
+consortium|n|A C1|ائتلاف شركات|a group of companies working on one project|A consortium of three won the airport.|-|form a consortium|-|-|a concert of firms > a consortium of firms|Plural: consortia or consortiums.
+disqualify|v|A C1|يستبعد لمخالفة|to stop someone from taking part because of a rule|One missing stamp disqualified them.|-|be disqualified from|exclude|qualify|unqualify them > disqualify them|"Unqualified" = without the right training.
+evaluation criteria|n|A C1|معايير التقييم|the standards used to judge offers|Price is 40% of the evaluation criteria.|-|meet the evaluation criteria|-|-|an evaluation criteria > evaluation criteria (plural)|One criterion, two criteria.
+submission|n|A C1|تقديم؛ الملف المقدم|the act of handing in a document|The submission deadline is noon.|-|the submission deadline; late submission|-|-|the submit of files > the submission of files|Verb: submit.
+compliance matrix|n|D C1|جدول مطابقة المواصفات|a table showing how an offer meets each requirement|The compliance matrix has 212 lines.|-|complete the compliance matrix|-|-|the complaint matrix > the compliance matrix|A complaint is when they're unhappy.
+file format|n|D B2|صيغة الملف|the way a file is saved|They accept only one file format.|-|a standard file format|-|-|the form of file type > the file format|Check it a day before, not an hour before.
+dark horse|n|C C1|منافس غير متوقع|a competitor nobody expected to win|A small firm from Abha was the dark horse.|-|a dark horse|outsider|favourite|a black horse > a dark horse|From horse racing. Also a person with hidden talents.
+down to the wire|x|B C1|لآخر لحظة|until the last possible moment|The match went down to the wire.|The submission went down to the wire.|go down to the wire|-|with time to spare|down to the wires > down to the wire|The wire was the finishing line in horse races.
+R|Lost by a Stamp|Tender strategy
+~At 11:52 on a Sunday morning, a man in a good suit was running through a ministry with a box in his arms. The submission deadline was noon. He made it with three minutes to spare, and he was disqualified the same afternoon. Page 9 hadn't been stamped.
+~The man was my uncle. The box had cost his company eleven weeks and 60,000 riyals, and he tells the story at weddings now. At the time, he didn't speak for two days.
+~People who are new to tenders suppose that the best offer wins. People who've lost a few know that the best offer wins only among those that have survived. The first reader of your documents isn't an engineer. It's someone with a list and a pen, whose job is to make the pile smaller.
+~So the craft has two halves. The first half is dull and decides everything: the stamps, the file format, the compliance matrix with its 212 lines, each answered with a page number. The second half is reading. Tenders tell you what the client fears, if you listen. When a specification mentions "uninterrupted operation" fourteen times, somebody was once interrupted, and badly. When training is given 15% in the evaluation criteria, the last supplier left without explaining anything.
+~The dark horse in my uncle's tender was a small firm from Abha which nobody had taken seriously. It was the second most expensive. Its offer opened with a single page, headed "What went wrong last time, as far as we can tell from your documents, and how we'd prevent it". They were right on four points out of five.
+~My uncle now finishes a week early. He has a stamp in his car, one in his office and, my aunt claims, one beside the bed.
+?Why did the uncle's company lose?|A page lacked a stamp|He arrived after noon|His price was too high
+?What does the repeated phrase "uninterrupted operation" reveal?|The client had a bad experience in the past|The client likes long documents|The specification was copied
+?What made the small firm's offer stand out?|It showed that it understood the client's earlier problems|It was the cheapest|It had the most pages
+L|Final Check|Tender team, the day before
+>Suha: Right. Submission's at noon tomorrow. What's still open?
+>Bilal: The compliance matrix. Line 88: "The supplier shall provide 24-hour support in English."
+>Suha: And do we?
+>Bilal: Until midnight. After that, it's Arabic only.
+>Suha: Then we can't write "Compliant".
+>Bilal: Everyone else will.
+>Suha: Perhaps. Write "Partially compliant", and explain that we'll have English at night within sixty days of the award.
+>Bilal: Won't it cost us points?
+>Suha: One or two. A false yes could disqualify us.
+>Bilal: OK. The file's ready otherwise. 340 megabytes.
+>Suha: What's the limit on their portal?
+>Bilal: Oh, no. Fifty.
+>Suha: And that's why we check the day before.
+?How does Suha want to answer line 88?|Honestly, with a plan to fulfil it|By leaving it empty|By writing "Compliant"
+?What problem is discovered at the end?|The file is too large for the portal|The price is wrong|The stamp is missing
+E|as far as we can tell = على حد ما نقدر نعرف; with three minutes to spare = وفاضل ٣ دقايق; What's still open? = إيه اللي لسه مفتوح؟
+S|3|Present your offer to a tender committee: what they fear, how your offer answers it and why you deserve points beyond price.
+W|Write the opening page of a tender offer (140 words): what the client needs and how you'll provide it.|What we understood from your documents // The phrase "uninterrupted operation" appears fourteen times in the specification. We take this to mean that an interruption has happened, and that it mustn't happen again. // We'd like to answer it on one page. Every core device in our design has a second one beside it. The change from the old system will take place on five nights, one building at a time, and the old cameras will stay on until the new ones have run for 48 hours. If we interrupt your service for more than fifteen minutes in total, you'll pay nothing for that building. // On line 88 we've written "partially compliant", because our night support is in Arabic only until sixty days after the award. We'd rather tell you now. // The page numbers for all 212 requirements can be found in Appendix A.
+P|criteria وcriterion|criterion (مفرد) = krai-TEER-ee-un. criteria (جمع) = krai-TEER-ee-uh.|one criterion · two criteria · the evaluation criteria · consortium
+# 152 | Project Finance
+retention money|n|A C1|مبلغ محجوز لحد ضمان الجودة|part of the payment kept until the work is proved good|Retention money is 10% for one year.|-|release the retention money|-|-|the retaining of money > retention money|Put the release date in your calendar.
+collateral|n|A C1|ضمان عيني|property promised in case a loan isn't repaid|The bank wanted the warehouse as collateral.|-|use as collateral; provide collateral|security|-|a collar at all > collateral|In marketing: "sales collateral" = brochures.
+liquidity|n|A C1|سيولة|having enough cash or things easily turned into cash|Profit is nice. Liquidity pays salaries.|-|a liquidity problem; improve liquidity|cash flow|-|the liquid of company > the company's liquidity|Money that can flow, like water.
+insolvent|a|A C1|معسر ومش قادر يسدد|unable to pay your debts|A profitable firm can become insolvent.|-|become insolvent|bankrupt|solvent|unsolved company > an insolvent company|Unsolved = without a solution, like a crime.
+advance payment|n|A B2|دفعة مقدمة|money paid before the work begins|We need a 30% advance payment.|-|request an advance payment|down payment|-|an advanced payment > an advance payment|No -D! "Advanced" means high-level.
+letter of credit|n|A C1|اعتماد مستندي|a bank's promise to pay a supplier|The factory asked for a letter of credit.|-|open a letter of credit|-|-|a credit's letter > a letter of credit|LC for short. Common in imports.
+billing cycle|n|D B2|دورة الفوترة|the regular period between invoices|The system's billing cycle is monthly.|-|a monthly billing cycle|-|-|a bill cyclist > a billing cycle|Shorten it, and cash comes sooner.
+cost code|n|D C1|كود التكلفة|a number used to track spending|Every purchase needs a cost code.|-|assign a cost code|-|-|a code for the coast > a cost code|Coast (kohst) is by the sea. Cost is kost.
+stretched|a|C C1|موارده بالكاد مكفية|having too little money, time or staff|We're rather stretched this month.|-|financially stretched; fully stretched|overloaded|comfortable|we are stretch > we're stretched|A calm way to admit pressure.
+keep your head above water|x|B C1|بالكاد ماشي حاله|to just manage to survive, especially with money|With three kids and one salary, they keep their heads above water.|The loan kept the firm's head above water.|keep your head above water|get by|go under|keep the head up the water > keep your head above water|"Go under" = go bankrupt.
+R|Rich on Paper|Finance explained
+~In March 2019, a contractor that I'll call Delta was the most successful company in its city. It had won five projects within a year. Its profit, on paper, was 2.6 million. In June, it couldn't pay its drivers.
+~People find this puzzling, and it's worth going through slowly, because it's how good companies die.
+~Each project began with buying equipment. The advance payment covered a third of that. The rest came out of Delta's pocket. Work took four months. The invoice was then checked, stamped and discussed for another three. And even when the client did pay, 10% was held back as retention money for a year. With one project, that's an inconvenience. With five at once, Delta had financed its own clients to the extent of four million riyals, and it no longer had any.
+~Growth hadn't saved the company. Growth had emptied it.
+~The bank was willing to help, in the manner of banks, and wanted the owner's house as collateral. He was on the point of agreeing when his sister, a pharmacist with no knowledge of construction, asked why he didn't simply invoice more often. Nobody had thought of it. The billing cycle had been "at the end" since his father's time.
+~From then on, Delta billed on the first of every month for whatever had been done. It asked for 40% in advance and lost one client because of it. It sold the retention money it was owed to a finance company for slightly less than its value, and it kept its head above water.
+~It has never again won five projects in a year. It's turned two of them down on purpose. "I used to ask what a job would earn," the owner told me. "Now I ask what it'll cost me while I'm waiting."
+?Why couldn't a profitable company pay its drivers?|Its money was tied up in unpaid projects|Its projects made losses|The owner had bought a house
+?What was the sister's contribution?|She suggested sending invoices more often|She lent him money|She found a new client
+?How has the owner's thinking changed?|He considers the cash needed during a project|He accepts every project|He works only for banks
+L|Asking for Better Terms|Finance call
+>Suha: I'd like to talk about the payment schedule before we sign.
+>Client: It's our standard schedule. 20% in advance, and the rest on completion.
+>Suha: I understand. My difficulty is that the equipment alone is 60% of the price, and we have to pay the factory first.
+>Client: That's your business, surely.
+>Suha: It is, until it slows down your project. We're fairly stretched in spring.
+>Client: What are you suggesting?
+>Suha: 30% now, 30% when the equipment reaches your site, where you can touch it, and monthly payments after that.
+>Client: So I'd never pay for something I haven't seen.
+>Suha: Not after the first 30, no.
+>Client: And in return?
+>Suha: We'll take a week off the schedule, because we won't be waiting for money.
+?What's Suha's problem with the standard terms?|Her company must buy the equipment before being paid|The price is too low|The client is unreliable
+?What argument persuades the client?|He pays only for what he can see|He'll receive a gift|The factory will wait
+E|to the extent of = لدرجة/بمقدار; on the point of agreeing = كان على وشك يوافق; surely = أكيد (بيضغط بلطف)
+S|3|Explain to a non-financial person how a profitable company can run out of money. Use a simple story.
+W|Write an email negotiating better payment terms (130 words). Explain your reasons and offer something in return.|Dear Mr. Saleh, // Thank you for the draft contract. We're happy with everything except the payment schedule, and I'd like to explain why. // The equipment makes up 60% of the price, and the factory requires us to pay before it ships. With 20% in advance and the rest on completion, we'd be financing your project for about five months. We could do it, but we'd have to order in stages, and that would add time. // Instead, may I suggest 30% on signature, 30% when the equipment has arrived on your site, and monthly payments for work completed? Apart from the first payment, you'd never pay for anything you couldn't see. // In return, we'd shorten the schedule by a week and accept retention money of 10% for twelve months. // Would this work for you? // Regards, Suha
+P|cost / coast|cost = kost (قصيرة). coast = kohst (طويلة). وcaused = kawzd.|the cost of it · the coast road · What caused it? · low cost
+# 153 | Cities We Live In
+skyline|n|B B2|أفق المدينة|the shape of a city's buildings against the sky|The skyline is beautiful at sunset.|The new tower changed the skyline.|the city skyline|-|-|the line of sky > the skyline|Dubai and New York are famous for theirs.
+urban|a|B B2|حضري|connected with cities|Urban life is noisy but convenient.|We specialize in urban projects.|urban life; urban planning|city|rural|an urbane area > an urban area|Urbane means polite and elegant.
+sprawl|n|B C1|توسع عمراني عشوائي|the spread of a city in an unplanned way|Sprawl means everyone needs a car.|Urban sprawl raises our travel costs.|urban sprawl|spread|-|the sprall > the sprawl|Rhymes with "crawl", as in traffic.
+livable|a|B C1|مريح للعيش|pleasant to live in|Trees make a city livable.|Livable cities attract talent.|a livable city|-|unlivable|a lively city > a livable city|Lively = full of energy. British spelling: liveable.
+zoning|n|A C1|تقسيم المناطق واستخداماتها|rules about how land may be used|Zoning doesn't allow warehouses here.|-|zoning laws|-|-|the zones making > zoning|Check it before you sign a lease.
+concrete jungle|n|B C1|غابة إسمنتية|a city with too many buildings and no nature|I grew up in a concrete jungle.|The rooftop garden is an escape from the concrete jungle.|a concrete jungle|-|-|a jungle from cement > a concrete jungle|Concrete, not cement: cement is only one part of it.
+smart city|n|D C1|مدينة ذكية|a city that uses technology and data in its services|Sensors are the nerves of a smart city.|-|a smart city project|-|-|an intelligent town > a smart city|Ask: smart for whom?
+traffic flow|n|D C1|حركة المرور|how easily cars or data move|Adaptive lights improved the traffic flow.|-|improve traffic flow|-|gridlock|the flow for traffics > the traffic flow|"Traffic" is uncountable.
+revitalize|v|A C1|يعيد الحياة لمكان أو نشاط|to give new life to something|The market revitalized the old town.|-|revitalize the area; revitalize the brand|renew|neglect|re-vital the area > revitalize the area|Works for districts and for brands.
+municipality|n|A C1|البلدية|a town or its local government|The municipality approved the poles.|-|approval from the municipality|local authority|-|the baladiya > the municipality|Myoo-nis-i-PAL-uh-tee. Take it slowly.
+R|The Bench|Urban life
+~When the municipality decided to revitalize the old harbour, it hired a famous architect, who produced a square of white stone that photographed magnificently. For two years, nobody sat in it. There was nowhere to sit.
+~A smart city consultant was brought in. Sensors were installed, and they confirmed, in real time and at considerable expense, that the square was empty.
+~What happened next wasn't in any plan. A retired teacher who lived nearby carried a chair down from her kitchen each evening, set it at the edge of the shade and read. After a week, there was a second chair. Somebody began to sell coffee, illegally, since the zoning didn't allow for it. Children came because there were adults, and adults came because there were children.
+~A young engineer at the municipality, whose job was to watch the sensors, noticed a warm spot on his screen, always in the same corner, always at six. He could've reported it. Instead, he went down to see, and he ended up talking to the teacher until eight.
+~His report was a page long. It recommended eleven benches, four trees and a licence for the coffee. It also contained a sentence which was quoted in the newspapers: "The data showed us where people were. It took a chair to show us why."
+~I think of that square whenever I hear of cities being "optimized". Traffic flow can be optimized. A livable place is made out of slightly inefficient things: a corner where you can waste an hour, a shopkeeper who talks too much. Take away the inefficiency, and what remains is a skyline.
+~The original architect, incidentally, came back for a visit. He sat down on one of the benches, looked about him, and asked who'd designed it.
+?Why did people avoid the square at first?|It had no seats or shade|It was too expensive|The sensors frightened them
+?What was wrong with using only sensors?|They showed the problem but not the reason|They were broken|They were illegal
+?What's ironic about the ending?|The architect admires a place created by ordinary people|The architect is tired|The benches are uncomfortable
+L|What Does This Street Need?|Community meeting
+>Official: We're planning to widen the road to improve the traffic flow.
+>Resident: Which would bring it closer to the school.
+>Official: By about two metres, yes.
+>Resident: May I ask who complained about the traffic?
+>Official: Our data shows that cars lose four minutes here every morning.
+>Resident: Those four minutes are parents saying goodbye to their children.
+>Official: I hadn't seen it in that light.
+>Resident: Come at half past seven. You'll see. What we need is a safe place to cross, not a faster road.
+>Official: That would certainly cost less.
+>Resident: And you could tell the newspapers that you'd listened.
+>Official: Would you be willing to show me round tomorrow?
+>Resident: Bring good shoes. And no sensors.
+?What does the data fail to explain?|Why cars are slow at that time|How many cars there are|How wide the road is
+?What does the resident want?|A safe crossing|A wider road|A new school
+E|in that light = من الزاوية دي; incidentally = بالمناسبة; show me round = تفرجني على المكان
+S|3|Is your city livable? Compare it with another city you know, and propose one cheap improvement.
+W|Write a letter to your municipality (140 words) suggesting an improvement to your neighbourhood.|Dear Sir or Madam, // I live on Coral Street, opposite the primary school. I understand that you're considering widening the road, as cars lose about four minutes there each morning. // With respect, I believe that the data has been misread. The delay lasts from 7:25 to 7:45 and is caused by parents who are dropping off some 400 children. A wider road would bring faster cars closer to them. // What the street lacks is a safe place to cross. Two painted crossings, a sign and a pair of benches under the existing trees would cost a fraction of the original plan. The benches aren't a luxury: grandparents who collect children currently wait in the sun. // I'd be glad to show one of your engineers around at half past seven on any school day. The coffee will be ready. // Yours faithfully, Samia Adel
+P|كلمات طويلة على مهل|municipality = myoo-nis-uh-PAL-uh-tee. قسمها من الآخر للأول: ty، ality، pality، cipality، municipality.|municipality · revitalize · neighbourhood · incidentally
+# 154 | Arguments That Hold Together (Assessment)
+coherent|a|C C1|مترابط ومنطقي|clear and well connected|Give me one coherent argument, not six ideas.|-|a coherent argument; a coherent strategy|logical|incoherent|a co-hearing text > a coherent text|Noun: coherence.
+substantiate|v|C C1|يثبت بالدليل|to give facts that prove something|Can you substantiate that claim?|-|substantiate a claim|prove|disprove|give substance the claim > substantiate the claim|A polite and dangerous request.
+anecdotal|a|C C1|مبني على حكايات مش أرقام|based on stories, not on research|The evidence is purely anecdotal.|-|anecdotal evidence|-|scientific|an antidote evidence > anecdotal evidence|Antidote cures poison. Anecdote is a short story.
+synthesize|v|D C1|يجمّع معلومات من مصادر في فكرة واحدة|to combine several things into one whole|The report synthesizes data from nine sites.|-|synthesize information|combine|break down|synthetic the data > synthesize the data|Synthetic = artificial, like some clothes.
+data set|n|D C1|مجموعة بيانات|a collection of related data|The data set covers three years.|-|a large data set|-|-|a set for datas > a data set|Also written "dataset".
+sceptical|a|C C1|متشكك|having doubts|I'm sceptical about the savings.|-|sceptical about; remain sceptical|doubtful|convinced|I am septic about it > I am sceptical about it|American spelling: skeptical. Septic = infected!
+on balance|x|C C1|بعد ما نوازن كل حاجة|after considering everything|On balance, I'd choose the second offer.|-|on balance, I believe|all in all|-|in the balance I think > on balance, I think|A strong way to start a conclusion.
+overstate|v|C C1|يبالغ|to describe something as bigger than it is|Don't overstate the results.|-|overstate the case; it's hard to overstate|exaggerate|understate|over say it > overstate it|"It's hard to overstate" = it's really important.
+diminishing returns|n|A C1|عائد متناقص|getting less and less benefit from more effort|After four rounds of talks, we saw diminishing returns.|-|reach the point of diminishing returns|-|-|the returns that diminished it > diminishing returns|From economics. Useful in every meeting.
+six of one, half a dozen of the other|x|B C1|سيان، مفيش فرق|two things that are really the same|Bus or train? It's six of one, half a dozen of the other.|Between those two suppliers, it's six of one, half a dozen of the other.|six of one, half a dozen of the other|-|-|six and half dozen > six of one, half a dozen of the other|A dozen is twelve, so half a dozen is six.
+R|Do Meetings Work?|Assessment essay
+~Few statements are received as warmly in an office as the claim that meetings are a waste of time. It's repeated so often, frequently in meetings, that one hardly thinks of asking for proof.
+~The evidence usually offered is anecdotal. Everybody remembers the ninety minutes about the new logo. Nobody remembers the quarter of an hour in which a question from the warehouse prevented a disastrous order, since disasters that don't happen leave no trace. We're inclined, therefore, to overstate the cost of meetings and to overlook their benefits.
+~That isn't to say that the critics are wrong. A two-hour meeting of ten people costs twenty working hours, or half of somebody's week, and if it were an invoice, it'd need three signatures. Moreover, there's a point of diminishing returns, which seems to arrive with the eighth participant. Beyond that number, people don't discuss. They perform.
+~What, then, distinguishes the useful ones? The data sets that I've been able to find are small, and I'm sceptical of anyone who draws firm conclusions from them. Three features do appear repeatedly, however. Somebody wrote the question down beforehand. Those present could actually answer it. And the meeting ended when it had been answered rather than when the hour was over.
+~A meeting, on this view, isn't a way of sharing information. A document does that better, and it can be read in bed. It's a way of making up several minds at the same time, which is an expensive thing to do and occasionally a priceless one.
+~On balance, then, I'd resist the fashionable conclusion. We don't suffer from too many meetings so much as from too few questions. If you can't write yours in one sentence, send an email. If you can't write the email either, go for a walk.
+?Why do people underestimate the benefits of meetings, according to the writer?|Prevented problems aren't noticed|The benefits are recorded in secret|Meetings have no benefits
+?What does the comparison with an invoice emphasize?|People spend meeting time without control|Meetings should be paid for by clients|Invoices take too long
+?How does the writer treat the available research?|With caution, as it's limited|As final proof|As completely worthless
+?What is the main conclusion?|Meetings need a clear question more than they need to be fewer|All meetings should be cancelled|Emails are always better
+L|Can You Prove It?|Presentation feedback
+>Yousef: "Our training programme has transformed the company." How does that sound?
+>Nadia: Impressive. Can you substantiate it?
+>Yousef: Well, everybody says so. Bilal told me that his team is much faster.
+>Nadia: That's anecdotal. What do you have in numbers?
+>Yousef: Repeat visits have gone from 31% to 12%.
+>Nadia: Now that's a story! Why isn't it on the slide?
+>Yousef: I thought it was too dry.
+>Nadia: Did anything else change in the same period?
+>Yousef: We bought new testers in March. Hmm. That could explain part of it.
+>Nadia: Then say so. A sceptical audience will find it anyway.
+>Yousef: "Repeat visits fell from 31 to 12 per cent, partly thanks to better tools."
+>Nadia: Much better. You've lost the word "transformed", and I believe you now.
+?What was wrong with Yousef's first sentence?|It made a big claim without evidence|It was too short|It contained a wrong number
+?What else might have improved the results?|New testing equipment|Fewer clients|A new manager
+?Why does Nadia advise him to mention it?|Honesty makes the claim more convincing|The rules require it|The slide is empty
+E|Now that's a story! = أهي دي الحكاية!; so much as = بقدر ما (مش كده، قد ما كده); on this view = من المنطلق ده
+S|3|Argue a position in three minutes: claim, evidence, counterargument and a balanced conclusion.
+W|Write a balanced essay (180 words): "Working from home reduces productivity." Substantiate your points and reach a conclusion.|The claim that people produce less at home is usually made by those who can see an empty office. What they can't see is the work. // There's something to be said for it, nevertheless. New employees learn largely by overhearing others, and this is hard to reproduce on a screen. In my own department, engineers who joined during the period of remote work took about two months longer to handle a site alone. Creative disagreement also seems to suffer, as people are less inclined to interrupt a small picture. // Against this, tasks that require concentration appear to benefit. In the same department, quotations written at home contained a third fewer mistakes. One department isn't a data set, and I wouldn't wish to overstate the case. It does suggest, however, that the question has been badly phrased. // Productivity doesn't depend on the place so much as on the match between the place and the task. On balance, I'd bring people together to learn and to argue, and I'd send them home to write. A rule that treats both in the same way is likely to be wrong half of the time.
+P|sceptical|SKEP-ti-kul. رغم إن الكتابة البريطانية فيها sc، النطق sk.|sceptical · coherent · substantiate · on balance

@@ -1,0 +1,234 @@
+{
+  "day": 51,
+  "week": 8,
+  "date_ar": "الجمعة 12 فبراير 2027",
+  "theme": "إبراز النقاط المهمة · مواقف على الطريق",
+  "words": [
+    {
+      "w": "highlight",
+      "cat": "work",
+      "pos": "verb",
+      "say": "HY-lyt",
+      "ar": "يسلّط الضوء على",
+      "ex": "I'd like to highlight two results.",
+      "ex_ar": "عايز أسلّط الضوء على نتيجتين.",
+      "past": "highlighted"
+    },
+    {
+      "w": "emphasize",
+      "cat": "work",
+      "pos": "verb",
+      "say": "EM-fuh-syz",
+      "ar": "يأكد على",
+      "ex": "She has always emphasized quality over speed.",
+      "ex_ar": "طول عمرها بتأكد على الجودة قبل السرعة.",
+      "past": "emphasized"
+    },
+    {
+      "w": "in a nutshell",
+      "cat": "work",
+      "pos": "expression",
+      "say": "in uh NUT-shel",
+      "ar": "باختصار شديد",
+      "ex": "In a nutshell, we've doubled our reach.",
+      "ex_ar": "باختصار، ضاعفنا وصولنا."
+    },
+    {
+      "w": "to sum up",
+      "cat": "work",
+      "pos": "expression",
+      "say": "too sum UP",
+      "ar": "خلاصة الكلام",
+      "ex": "To sum up, we've already covered the cost.",
+      "ex_ar": "خلاصة الكلام، إحنا غطينا التكلفة خلاص."
+    },
+    {
+      "w": "key takeaway",
+      "cat": "work",
+      "pos": "noun",
+      "say": "kee TAYK-uh-way",
+      "ar": "أهم حاجة تطلع بيها",
+      "ex": "The key takeaway is simple: call back fast.",
+      "ex_ar": "أهم حاجة تطلع بيها بسيطة: رد بسرعة."
+    },
+    {
+      "w": "pothole",
+      "cat": "life",
+      "pos": "noun",
+      "say": "PAHT-hohl",
+      "ar": "حفرة في الشارع",
+      "ex": "They still haven't fixed that pothole.",
+      "ex_ar": "لسه مصلّحوش الحفرة دي."
+    },
+    {
+      "w": "speed limit",
+      "cat": "life",
+      "pos": "noun",
+      "say": "SPEED lim-it",
+      "ar": "السرعة القانونية",
+      "ex": "The speed limit has just changed to 80.",
+      "ex_ar": "السرعة القانونية لسه متغيرة لـ 80."
+    },
+    {
+      "w": "fine",
+      "cat": "life",
+      "pos": "noun",
+      "say": "FYN",
+      "ar": "غرامة",
+      "ex": "I've already paid two fines this month.",
+      "ex_ar": "دفعت غرامتين الشهر ده بالفعل."
+    },
+    {
+      "w": "tow",
+      "cat": "life",
+      "pos": "verb",
+      "say": "TOH",
+      "ar": "يسحب عربية (ونش)",
+      "ex": "My car isn't here. Have they towed it?",
+      "ex_ar": "عربيتي مش هنا. الونش سحبها؟",
+      "past": "towed"
+    },
+    {
+      "w": "license plate",
+      "cat": "life",
+      "pos": "noun",
+      "say": "LY-sunss playt",
+      "ar": "لوحة العربية",
+      "ex": "The camera has recorded your license plate.",
+      "ex_ar": "الكاميرا سجّلت لوحة عربيتك."
+    }
+  ],
+  "quiz": [
+    [
+      "I parked in front of a hospital, and they ______ my car.",
+      "towed"
+    ],
+    [
+      "He got a 500-riyal ______ for using his phone while driving.",
+      "fine"
+    ],
+    [
+      "I don't have time for the full story. Tell me ______.",
+      "in a nutshell"
+    ],
+    [
+      "You're going at 120, and the ______ is 80. Slow down!",
+      "speed limit"
+    ],
+    [
+      "My tire burst when I drove over a deep ______.",
+      "pothole"
+    ]
+  ],
+  "sound": {
+    "title": "الضغط على الكلمة المهمة",
+    "text": "غيّر الكلمة المضغوطة والمعنى يتغيّر.",
+    "practice": "WE doubled sales. · We DOUBLED sales. · We doubled SALES."
+  },
+  "grammar": {
+    "title": "just / already / yet",
+    "text": "just: لسه حالًا. already: خلاص. yet: لسه (في النفي وآخر السؤال).",
+    "examples": [
+      [
+        "a minute ago",
+        "I've just sent it."
+      ],
+      [
+        "earlier than expected",
+        "I've already sent it."
+      ],
+      [
+        "not until now",
+        "I haven't sent it yet."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "ختام العرض",
+    "lines": [
+      [
+        "You",
+        "So, in a nutshell, we've cut delivery time by half."
+      ],
+      [
+        "Client",
+        "Have you tested it in other cities?"
+      ],
+      [
+        "You",
+        "Not yet. We've just started in Dammam."
+      ],
+      [
+        "Client",
+        "What would you emphasize if you had one sentence?"
+      ],
+      [
+        "You",
+        "The key takeaway: faster delivery has already paid for itself."
+      ],
+      [
+        "Client",
+        "Can you highlight the savings again?"
+      ],
+      [
+        "You",
+        "Sure. Roughly 18,000 riyals a month since June."
+      ],
+      [
+        "Client",
+        "Thank you. That's very clear."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "What have you already done this month? What haven't you done yet? What have you just finished?",
+    "ar": "جاوب عن الشغل والبيت، 3 جمل على كل سؤال."
+  },
+  "review": [
+    {
+      "day": 50,
+      "words": [
+        "showcase",
+        "audience",
+        "engage",
+        "visual aid",
+        "rehearse",
+        "commuter",
+        "public transport",
+        "fare",
+        "rush hour",
+        "congestion"
+      ]
+    },
+    {
+      "day": 48,
+      "words": [
+        "by far",
+        "significantly",
+        "slightly",
+        "nowhere near",
+        "roughly",
+        "track an order",
+        "self-checkout",
+        "loyalty card",
+        "cash on delivery",
+        "wait in line"
+      ]
+    },
+    {
+      "day": 44,
+      "words": [
+        "versatile",
+        "compact",
+        "cutting-edge",
+        "outdated",
+        "user-friendly",
+        "impulse buy",
+        "splurge on",
+        "budget-friendly",
+        "second-hand",
+        "return policy"
+      ]
+    }
+  ]
+}

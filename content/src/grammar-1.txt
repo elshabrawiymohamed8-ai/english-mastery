@@ -1,0 +1,420 @@
+# 1|B1|Past simple: telling what happened|الماضي البسيط: احكي اللي حصل
+EN Use the past simple for finished actions at a finished time: yesterday, last week, in 2023, two hours ago.
+EN Regular verbs take -ed (called, visited). Many common verbs change completely (went, sent, met, bought). In questions and negatives, use DID and the basic verb: "Did you send it?" "I didn't send it."
+AR أي حاجة حصلت وخلصت في وقت معروف = past simple. الفعل العادي بياخد ed-، والأفعال الشاذة بتتحفظ.
+AR أهم نقطة: مع did وdidn't الفعل بيرجع لأصله. قول I didn't go مش I didn't went. الـ did شالت الماضي خلاص.
+EX I met Karim last night.; She didn't come to the party.; Where did you buy that jacket?
+BX We installed 40 cameras last month.; The client didn't accept our first offer.; When did they pay the invoice?
+X I didn't went to the site. > I didn't go to the site.; Yesterday I send the quotation. > Yesterday I sent the quotation.; Did you called him? > Did you call him?
+m We ___ the supplier yesterday.|met|meet|have met|"Yesterday" is a finished time, so use the past simple.
+g I ___ the quotation two hours ago. (send)|sent|"Ago" always goes with the past simple. Send becomes sent.
+e She didn't called me back.|She didn't call me back.|After didn't, the verb goes back to its basic form.
+o When did the delivery arrive?|Question word + did + subject + basic verb.
+g They ___ our price last week. (not accept)|didn't accept|Negative past: didn't + basic verb.
+m ___ you finish the report on time?|Did|Were|Have|"Finish" is a normal verb, so the past question starts with Did.
+t The client called at nine. → When ___ at nine or ten? (make the question: "When ... call?")|When did the client call / When did he call / When did she call|Did carries the past, so call stays basic.
+e We buyed ten cables in the morning.|We bought ten cables in the morning.|Buy is irregular: buy, bought.
+g He ___ the meeting because he was ill. (leave)|left|Leave, left. "Leaved" doesn't exist.
+m Why ___ late yesterday?|were you|did you|are you|"Late" is an adjective, so you need the verb be: were you late.
+e I was call the engineer this morning.|I called the engineer this morning.|Don't put "was" before a past action. Just use the past form.
+o The manager didn't sign the contract.|Subject + didn't + basic verb + object.
+g How much ___ it cost? (do)|did|Did makes the question past. "Cost" doesn't change.
+# 2|B1|Past or present? Keeping your story in one time|ماضي ولا مضارع؟ متنطّش بين الأزمنة
+EN When you tell a story, choose the past and stay there: "I arrived, I met the client, and he asked me about the price."
+EN Change to the present only for facts that are still true now or for habits: "I visited a client yesterday. He owns three shops."
+AR أكتر غلطة منتشرة: تبدأ بالماضي وبعدين تنط للمضارع: Yesterday I go there and he tell me. ثبّت كل أحداث القصة في الماضي.
+AR ارجع للمضارع في حالة واحدة: معلومة لسه صحيحة دلوقتي. زي: He works in Jeddah (لسه شغال هناك).
+EX I woke up late, missed the bus and walked to work.; I met Sara, who lives next door.; We went to Alexandria last summer. It's a beautiful city.
+BX The client called, explained the fault and asked for a visit.; We visited a hospital that has 300 cameras.; He said no because the price was too high.
+X Yesterday I go to the client and he tell me the problem. > Yesterday I went to the client and he told me the problem.; I called him and he doesn't answer. > I called him and he didn't answer.; Last year we work on a big project. > Last year we worked on a big project.
+m I arrived at the site and ___ the engineer.|met|meet|am meeting|The story started in the past (arrived), so stay in the past.
+g He opened the box and ___ two broken cameras. (find)|found|Same story, same time: opened, found.
+e I explained the offer and he say yes.|I explained the offer and he said yes.|Both actions are part of the past story.
+m Yesterday I met a client who ___ three shops. He still has them.|owns|owned once|is owning|It's still true now, so the present is right.
+g We finished at six and ___ home. (go)|went|Finished, went: keep the story in the past.
+e Last week I visit a new supplier.|Last week I visited a new supplier.|"Last week" needs the past.
+g The Nile ___ through Cairo. We saw it last week. (run)|runs|A permanent fact stays in the present, even inside a past story.
+o He looked at the price and laughed.|Two past actions in order.
+m She called me, but I ___ the phone.|didn't hear|don't hear|not heard|The call was in the past, so the result is in the past.
+e We waited for an hour, but nobody comes.|We waited for an hour, but nobody came.|Come, came. Don't jump to the present at the end.
+g I ___ the manager in 2021, and he's still my friend. (meet)|met|Meeting him was one finished event.
+g He's a good engineer. He ___ every detail twice. That's his habit. (check)|checks|A habit that's still true takes the present.
+e When I was in Dubai, I stay in a small hotel.|When I was in Dubai, I stayed in a small hotel.|Everything in that trip is finished.
+# 3|B1|Present simple or continuous?|المضارع البسيط ولا المستمر؟
+EN Present simple: habits, facts and permanent situations. "I work in sales." Present continuous: now, or temporary. "I'm working from home this week."
+EN Some verbs hardly ever take -ing, because they're states, not actions: know, want, need, understand, believe, own, belong, cost.
+AR عادة أو حقيقة = simple. دلوقتي أو مؤقت الفترة دي = continuous.
+AR أفعال الحالة زي know, want, need, understand مبتاخدش ing-. قول I need مش I am needing. ومتنساش الـ s مع he/she/it.
+EX She drinks tea every morning.; Be quiet. The baby is sleeping.; I don't understand this word.
+BX We sell cameras and networks.; We're preparing the quotation right now.; This week, Bilal is covering for Omar.
+X I am agree with you. > I agree with you.; He work in Riyadh. > He works in Riyadh.; I am needing the drawing today. > I need the drawing today.
+m Please wait. The engineer ___ the camera now.|is checking|checks|check|"Now" = in progress, so use the continuous.
+g She ___ for a big distributor. It's her permanent job. (work)|works|Permanent situation: present simple with -s.
+e I am knowing the answer.|I know the answer.|Know is a state verb. No -ing.
+m We usually ___ our suppliers on Sundays.|call|are calling|calling|"Usually" shows a habit.
+g This month, I ___ on the airport project. (work)|am working|Temporary period around now: present continuous.
+e He don't like long meetings.|He doesn't like long meetings.|He, she, it take doesn't.
+o What are you working on today?|Question word + are + subject + -ing.
+g This system ___ about 9,000 riyals. (cost)|costs|Cost is a state verb: present simple.
+m ___ you need a receipt?|Do|Are|Does|Need is a normal state verb: Do you need...?
+e She is always arrive on time.|She always arrives on time.|Habit: present simple. No "is" before a normal verb.
+g Look! It ___. (rain)|is raining|"Look!" means that it's happening now.
+m The client ___ the price is too high.|thinks|is think|thinking|Think = have an opinion is a state.
+t Omar's job is to install networks. → Omar ___ networks.|Omar installs networks|His permanent job: present simple with -s.
+# 4|B1|Past continuous: what was going on|الماضي المستمر: إيه اللي كان شغال
+EN Use was/were + -ing for an action in progress in the past. A shorter action (past simple) often interrupts it: "I was driving when he called."
+EN "While" usually comes before the long action and "when" before the short one.
+AR الفعل الطويل اللي كان شغال = was/were + ing. والفعل القصير اللي قطعه = past simple.
+AR while مع الطويل: While I was driving. وwhen مع القصير: when he called.
+EX I was cooking when the lights went out.; They were sleeping at midnight.; While we were waiting, it started to rain.
+BX I was talking to a supplier when you rang.; The guard was watching the screen when the alarm went off.; What were you doing when the system stopped?
+X I was drive when he called. > I was driving when he called.; While he talked, I was take notes. > While he was talking, I was taking notes.; They was waiting for us. > They were waiting for us.
+m I ___ the report when the computer crashed.|was writing|wrote|am writing|The writing was in progress. The crash interrupted it.
+g We were having lunch when the client ___. (arrive)|arrived|The short action takes the past simple.
+e She was talk on the phone at ten.|She was talking on the phone at ten.|Was + -ing.
+o What were you doing at nine?|What + were + you + -ing.
+g While the technician ___ the cable, the power went off. (repair)|was repairing|The long action after while takes the continuous.
+m The guards ___ when the thief entered.|were sleeping|was sleeping|slept every|Guards is plural: were.
+e When he was opening the door, he was seeing a cat.|When he opened the door, he saw a cat.|Two short actions, one after the other: both past simple.
+g It ___ when we left the office. (rain)|was raining|The rain was already in progress.
+m He fell while he ___ the ladder.|was climbing|climbed up to|is climbing|Climbing was in progress when he fell.
+e I wasn't listen to you.|I wasn't listening to you.|Wasn't + -ing.
+t We were in the middle of a meeting. Then the alarm rang. → We ___ when the alarm rang. (have a meeting)|We were having a meeting when the alarm rang|The meeting was in progress.
+g They ___ the price when I came in. (discuss)|were discussing|In progress at the moment you came in.
+m What ___ when you heard the noise?|were you doing|did you do before now|you were doing|Question order: were + you + doing.
+# 5|B1|Present perfect: experience and results|المضارع التام: خبرات ونتايج
+EN Use have/has + past participle when the exact time isn't important or isn't mentioned. It connects the past with now: "I've lost my key" (so I can't get in).
+EN Use it with ever, never, already, yet, just, so far. "Have you ever worked abroad?" "We haven't received it yet."
+AR استخدمه لما الوقت مش مذكور والمهم النتيجة دلوقتي: I've sent the email (وصلك خلاص).
+AR كلمات بتناديه: ever, never, just, already, yet, so far. وyet بتيجي في الآخر مع السؤال والنفي.
+EX I've never seen snow.; She has just left.; Have you eaten yet?
+BX We've installed systems in twelve hospitals.; The client hasn't replied yet.; Have you ever negotiated with a government office?
+X I have sent it yesterday. > I sent it yesterday.; She has went home. > She has gone home.; Did you ever been to Dubai? > Have you ever been to Dubai?
+m We ___ the drawings. Here they are.|have finished|finished yesterday have|are finish|The result is here now: present perfect.
+g I ___ this problem before. (never / see)|have never seen|Have + never + seen.
+e He has wrote the report.|He has written the report.|Write, wrote, written. Use the third form after has.
+m Has the shipment arrived ___?|yet|already not|ago|Yet goes at the end of questions.
+g The client ___ the contract. We can start! (sign)|has signed|Result now: we can start.
+e I have saw that film.|I have seen that film.|See, saw, seen.
+o Have you ever worked with this supplier?|Have + you + ever + past participle.
+g We ___ any complaints so far. (not receive)|haven't received|"So far" = until now.
+m She has ___ left. You can catch her.|just|yet|ever|Just = a very short time ago.
+e Did you finished the test yet?|Have you finished the test yet?|Yet goes with the present perfect in careful English.
+g Have you ever ___ to Oman? (be)|been|Have you ever been to...? asks about experience.
+g How many cameras ___ you installed so far? (have)|have|"So far" connects to now.
+t This is my first visit to Riyadh. → I ___ to Riyadh before. (never / be)|I have never been to Riyadh before|First time now = never before.
+# 6|B1|Present perfect or past simple?|تام ولا ماضي بسيط؟
+EN If you say WHEN, use the past simple: "I met him in May." If you don't say when, or the period isn't finished, use the present perfect: "I've met him twice this year."
+EN Conversations often start with the present perfect and continue in the past simple: "Have you visited the site?" "Yes, I went on Monday."
+AR السؤال السحري: هل الوقت مذكور ومنتهي؟ أيوه = past simple. لأ = present perfect.
+AR yesterday, last, ago, in 2020 = ماضي بسيط دايمًا. today, this week, this year (لسه مخلصتش) = تام.
+EX I've lost my wallet. I lost it on the bus.; She's been to Paris three times. She went last in 2022.; We haven't spoken this week.
+BX We've sold 300 units this year.; We sold 280 last year.; Have you seen the offer? Yes, I read it this morning.
+X I have met him last week. > I met him last week.; We worked together since 2019. > We have worked together since 2019.; When have you sent it? > When did you send it?
+m We ___ three new clients this month. (The month isn't over.)|have signed|signed last|were signing|Unfinished period: present perfect.
+m We ___ three new clients in March.|signed|have signed|sign|March is finished: past simple.
+e I have called him an hour ago.|I called him an hour ago.|Ago = past simple.
+g When ___ you join the company? (do)|did|When asks for a time, so use the past simple.
+g I ___ the client twice since January. (visit)|have visited|Since January = until now.
+e She has started her job in 2020.|She started her job in 2020.|In 2020 is a finished time.
+g They ___ the building last year. (sell)|sold|Last year = past simple.
+o Have you spoken to the engineer today?|Today isn't finished: present perfect.
+m "___ the new office?" "Yes, I went there on Sunday."|Have you seen|Did you saw|Are you seeing|Start with the present perfect to ask about experience.
+e We didn't received an answer yet.|We haven't received an answer yet.|Yet = until now: haven't + past participle.
+g He ___ in sales for ten years, and he still loves it. (be)|has been|It started in the past and continues.
+g He ___ in sales for ten years, and then he retired. (be)|was|It's finished: past simple.
+t The last time I saw her was in 2021. → I ___ her since 2021. (not see)|I haven't seen her since 2021|Since + starting point = present perfect.
+# 7|B1|How long? For, since and have been doing|من إمتى؟ for وsince
+EN Use have/has been + -ing for an activity that started in the past and is still going on: "I've been waiting for an hour."
+EN FOR + a period (two years, ten minutes). SINCE + a starting point (Monday, 2019, I was a child). With state verbs, use have + past participle: "I've known him for years."
+AR في العربي بنقول "أنا بستنى من ساعة" بالمضارع. في الإنجليزي لازم التام: I've been waiting for an hour.
+AR for = مدة (for 3 hours)، since = نقطة بداية (since 9:00). ومع know, have, be قول I've known مش I've been knowing.
+EX I've been learning English since June.; She's been sleeping for ten hours!; We've had this car for six years.
+BX We've been working with this supplier since 2018.; How long have you been using this system?; They've been discussing the price for two hours.
+X I am working here since 2020. > I have been working here since 2020.; I wait for you since one hour. > I have been waiting for you for an hour.; I have been knowing him for years. > I have known him for years.
+m I ___ here for five years, and I'm still here.|have been working|am working|work since|Started in the past and still true.
+g We've been waiting ___ nine o'clock.|since|Nine o'clock is a starting point.
+g They've been negotiating ___ three weeks.|for|Three weeks is a period.
+e She is studying English since March.|She has been studying English since March. / She has studied English since March.|Since needs the perfect.
+o How long have you been selling cameras?|How long + have you been + -ing.
+m I ___ Mr. Adel for ten years.|have known|have been knowing|know since|Know is a state verb: no -ing.
+g It ___ all morning. The streets are wet. (rain)|has been raining|The activity continues until now.
+e We have this problem since Sunday.|We have had this problem since Sunday.|Have, had: "have had" is correct!
+m The system hasn't worked ___ the power cut.|since|for|from|The power cut is a point in time.
+g He ___ on that drawing for two days. (work)|has been working|Activity from the past until now.
+t I started learning English a year ago. → I ___ English for a year. (learn)|I have been learning English for a year / I have learned English for a year / I have learnt English for a year|Started then and continues now.
+e I have been living here since three years.|I have been living here for three years.|Three years is a period: for.
+g How long ___ you had this phone? (have)|have|How long have you had...?
+# 8|B1|Talking about the future|المستقبل: will ولا going to؟
+EN Going to = a plan you've already made. Will = a decision now, a promise or a prediction. Present continuous = an arrangement with a time and other people: "I'm meeting them at ten."
+EN After when, before, after, as soon as and until, use the present, not will: "I'll call you when I arrive."
+AR مخطط له من قبل = going to. قرار لحظي أو وعد = will. ميعاد متفق عليه = am/is/are + ing.
+AR فخ مهم: بعد when / as soon as / before مفيش will. قول when I arrive مش when I will arrive.
+EX I'm going to buy a car this year.; It's cold. I'll close the window.; We're having dinner with my parents tonight.
+BX We're going to open a branch in Dammam.; I'll send you the offer before noon.; I'm meeting the consultant on Tuesday at ten.
+X I will call you when I will arrive. > I will call you when I arrive.; I go to visit the client tomorrow. > I'm going to visit the client tomorrow.; Don't worry, I send it today. > Don't worry, I'll send it today.
+m "The phone's ringing." "I ___ it."|'ll answer|'m going to answering|answer|A decision at this moment: will.
+m We've already decided. We ___ a new van.|'re going to buy|will bought|buy now|A plan made before now: going to.
+e I'll tell him when he will come.|I'll tell him when he comes.|After when, use the present.
+g As soon as we ___ the payment, we'll ship the goods. (receive)|receive|After "as soon as", use the present for the future.
+g I promise I ___ late again. (not be)|won't be|A promise: will/won't.
+o We're meeting the supplier at three.|An arrangement with a time: present continuous.
+m Look at those clouds. It ___.|'s going to rain|will rains|rains|You can see the evidence now: going to.
+e I think he is accept the offer.|I think he will accept the offer. / I think he'll accept the offer.|I think + will for predictions.
+g What time ___ you meeting them tomorrow? (be)|are|Arrangement: are you meeting.
+e We will to start on Sunday.|We will start on Sunday.|Will + basic verb, no "to".
+g Wait here until I ___ back. (come)|come|After until, use the present.
+t It's my plan to change the supplier. → I ___ the supplier. (change)|I am going to change the supplier|A plan: going to.
+m I ___ dinner with the client tonight. It's booked.|'m having|will have maybe|have usually|Fixed arrangement: present continuous.
+# 9|B1|Can, could, should, must and have to|الأفعال الناقصة
+EN After a modal, use the basic verb with no "to" and no -s: "He can speak French." SHOULD = advice. MUST / HAVE TO = necessary. 
+EN Careful: "You mustn't" = it's forbidden. "You don't have to" = it isn't necessary, but you can if you like.
+AR بعد can/should/must الفعل زي ما هو: من غير to ومن غير s.
+AR فرق خطير: mustn't = ممنوع. don't have to = مش لازم (براحتك).
+EX You should see a doctor.; You mustn't smoke here.; Tomorrow's a holiday, so I don't have to get up early.
+BX We have to finish before Ramadan.; You must wear a helmet on site.; You don't have to pay today.
+X He can speaks English. > He can speak English.; You must to wear a helmet. > You must wear a helmet.; I must work yesterday. > I had to work yesterday.
+m You ___ enter without a badge. It's forbidden.|mustn't|don't have to|shouldn't to|Forbidden = mustn't.
+m The training is free. You ___ pay.|don't have to|mustn't|can't to|It isn't necessary.
+e She should to call the client.|She should call the client.|No "to" after should.
+g Yesterday, we ___ to work until ten. (have)|had|The past of must/have to is had to.
+g He ___ to wear a uniform at work. (have)|has|He has to.
+e Do I must sign here?|Do I have to sign here? / Must I sign here?|Use "Do I have to...?"
+o You should check the cable first.|Subject + should + basic verb.
+g When I was young, I ___ run very fast. (can)|could|The past of can is could.
+m You look tired. You ___ take a break.|should|must to|have|Friendly advice: should.
+e He cans repair it.|He can repair it.|Modals never take -s.
+t It isn't necessary to print it. → You ___ print it.|You don't have to print it / You don't need to print it / You needn't print it|Not necessary = don't have to.
+t It's forbidden to park here. → You ___ park here.|You mustn't park here / You must not park here / You can't park here|Forbidden = mustn't.
+g ___ we have to bring our own tools? (do)|do|Questions with have to use do.
+# 10|B1|Polite requests and indirect questions|اطلب واسأل بأدب
+EN Direct questions can sound rude at work. Start with "Could you...?", "Would you mind...-ing?" or "Do you know...?"
+EN In an indirect question, the word order is normal, like a statement: "Could you tell me where the office IS?" and not "where is the office".
+AR بعد Could you tell me / Do you know الترتيب بيرجع عادي: الفاعل قبل الفعل. where the office is.
+AR ومفيش do/does/did جوه السؤال غير المباشر: Do you know when he arrives? وWould you mind بعدها ing-.
+EX Could you open the window, please?; Do you know what time it is?; Would you mind waiting a minute?
+BX Could you send me the drawings?; I was wondering if we could discuss the price.; Could you tell me when the goods will arrive?
+X Could you tell me where is the site? > Could you tell me where the site is?; Do you know when does he arrive? > Do you know when he arrives?; Would you mind to wait? > Would you mind waiting?
+m Could you tell me where the meeting room ___?|is|is it|does it be|Normal order: where + subject + verb.
+g Would you mind ___ this form? (sign)|signing|Would you mind + -ing.
+e Do you know what is the price?|Do you know what the price is?|Statement order after "Do you know".
+o Could you send me the updated quotation?|Could you + basic verb.
+t When does the shop open? → Do you know when ___?|Do you know when the shop opens|No "does", so the verb takes -s.
+t Is he available? → I was wondering if ___.|I was wondering if he is available / I was wondering if he was available|Yes/no questions become "if" + normal order.
+e Can you tell me how much does it cost?|Can you tell me how much it costs?|No does inside an indirect question.
+m I'd like to know ___ you offer discounts.|if|do|that if|Yes/no question: if or whether.
+m Which is the most polite?|I was wondering if you could help me.|Help me.|I want help.|"I was wondering if you could" softens the request.
+e Would you mind to repeat that?|Would you mind repeating that?|Mind + -ing.
+g Could you tell me who ___ responsible for the project? (be)|is|Who is the subject here, so the order doesn't change.
+t Where did he go? → Do you have any idea where ___?|Do you have any idea where he went|Did disappears, and the verb goes into the past: went.
+o I was wondering if we could meet tomorrow.|I was wondering if + subject + could + verb.
+# 11|B1|A, an, the or nothing?|أدوات التعريف والمعدود
+EN A/AN = one, mentioned for the first time. THE = we both know which one. NOTHING = plurals and uncountable nouns in general: "Cameras are expensive." "Information is power."
+EN Uncountable nouns have no plural and no "a": information, equipment, advice, software, work, furniture, news. Say "a piece of equipment".
+AR أول مرة أذكره = a. إحنا الاتنين عارفين أنهي واحد = the. بتكلم بشكل عام = من غير حاجة.
+AR بالعربي "معلومات" و"معدات" و"نصايح" جمع، لكن بالإنجليزي مفيش s: information, equipment, advice. وفي العربي بنقول "الحياة"، بالإنجليزي Life من غير the.
+EX I saw a cat. The cat was black.; She's an engineer.; I love music.
+BX We need a new server. The old one is broken.; Can you give me some information?; The equipment is on site.
+X I need an information. > I need some information.; He is engineer. > He is an engineer.; The life is hard. > Life is hard.
+m She's ___ architect.|an|a|the|Vowel sound: an. Jobs need an article.
+e We received the equipments today.|We received the equipment today.|Equipment is uncountable. No -s.
+g I bought a router. ___ router is very fast.|the|Second mention: the.
+m ___ cameras don't work well in total darkness. (cameras in general)|(no article)|The|A|General plural: no article.
+e Can I give you an advice?|Can I give you some advice? / Can I give you a piece of advice?|Advice is uncountable.
+g It takes ___ hour to get there.|an|The h is silent: an hour.
+m Close ___ door, please.|the|a|(no article)|We both know which door.
+g I need ___ information about the project. (some / an)|some|Uncountable: some.
+e She is best engineer in the team.|She is the best engineer in the team.|Superlatives need the.
+m He goes to ___ work by car.|(no article)|the|a|Go to work, at work, at home: no article.
+e The honesty is important in business.|Honesty is important in business.|Abstract ideas in general take no article.
+g There's ___ problem with the invoice. It's the first time I've seen it.|a|First mention, one problem.
+m How ___ equipment do you need?|much|many|few|Uncountable: much.
+# 12|B1|If: real possibilities|الشرط: احتمال حقيقي
+EN Zero conditional = always true: "If you heat ice, it melts." First conditional = a real future possibility: "If you order today, we'll deliver on Sunday."
+EN The big rule: no WILL after IF. The present goes in the if-part, and will goes in the other part.
+AR القاعدة الذهبية: متحطش will بعد if. If you order today, we will deliver.
+AR ممكن تبدأ بـ if أو تحطها في النص. لو بدأت بيها حط فاصلة. ومع النصيحة استخدم الأمر: If it stops, call me.
+EX If it rains, we'll stay at home.; If you mix blue and yellow, you get green.; Call me if you need anything.
+BX If you pay in advance, we'll give you 5%.; If the light is red, there's no connection.; We'll lose the client if we don't answer today.
+X If you will pay today, we will start tomorrow. > If you pay today, we will start tomorrow.; If he don't come, we cancel. > If he doesn't come, we'll cancel.; If I will see him, I tell him. > If I see him, I'll tell him.
+m If you ___ 100 units, we'll give you a discount.|order|will order|ordered|No will after if.
+g If the power goes off, the battery ___ immediately. It always does. (start)|starts|Always true: present + present.
+e If the client will agree, we'll start on Sunday.|If the client agrees, we'll start on Sunday.|Present after if.
+o If you need help, call me.|If + present, then an instruction.
+g We ___ the deadline if the goods don't arrive today. (miss)|will miss|Future result: will.
+m What will you do if they ___ no?|say|will say|said will|Present after if.
+e If he don't answer, I'll send an email.|If he doesn't answer, I'll send an email.|He doesn't.
+g If I ___ late, start without me. (be)|am|If I am late: present.
+t Order today and we'll deliver on Sunday. → If ___, we'll deliver on Sunday.|If you order today, we'll deliver on Sunday / If you order today|The condition takes the present.
+m If you press this button, the gate ___. That's how it works.|opens|will opened|would open|A fact: zero conditional.
+e I'll be happy if you will come.|I'll be happy if you come.|The rule is the same in the middle of a sentence.
+g If we lower the price, they ___ sign. (will / probably)|will probably|Will probably + basic verb.
+o We won't start if you don't pay.|Won't in the result, don't after if.
+# 13|B1|If: imagining|الشرط: لو كنت مكانك
+EN Second conditional = unreal or unlikely now: "If I had more time, I'd learn French." Past form after IF, WOULD in the result. The meaning isn't past!
+EN "If I were you, I'd..." is a polite way to give advice. It's also useful for soft negotiation: "What would you say if we paid in advance?"
+AR خيال أو احتمال بعيد دلوقتي: if + ماضي، would + مصدر. الشكل ماضي والمعنى حاضر.
+AR If I were you = لو كنت مكانك (were مع كل الضمائر). ومفيش would بعد if.
+EX If I won the lottery, I'd travel the world.; What would you do if you lost your phone?; If I were you, I'd apologize.
+BX If we had more technicians, we'd finish in a week.; If you ordered 500, the price would be lower.; Would you sign if we included the training?
+X If I would have time, I would help you. > If I had time, I would help you.; If I was you, I will call him. > If I were you, I would call him.; If they paid, we will start. > If they paid, we would start.
+m If I ___ the manager, I'd change this rule.|were|am|would be|Unreal now: past form after if.
+g If we had a bigger van, we ___ everything in one trip. (carry)|would carry|Would in the result.
+e If I would know the answer, I'd tell you.|If I knew the answer, I'd tell you.|No would after if.
+o What would you do if the client refused?|Would + you + verb + if + past.
+g If I were you, I ___ a second opinion. (get)|would get|Advice: I'd get.
+m If the price ___ lower, would you buy it?|were|is being|would be|Unreal condition: were.
+e If he worked harder, he will succeed.|If he worked harder, he would succeed.|Past after if goes with would.
+g We'd accept if you ___ us 60 days to pay. (give)|gave|Past form after if.
+t I don't have a car, so I can't drive you. → If I ___, I could drive you.|If I had a car, I could drive you / If I had a car|Unreal now: had.
+m "If I won a million riyals..." means:|it's unlikely, I'm imagining|it happened|it will happen|Second conditional = imagination.
+e What will you do if you lost your job?|What would you do if you lost your job?|Lost goes with would.
+g If the site ___ closer, I'd visit it every day. (be)|were / was|If it were closer. "Was" is common in speech.
+t My advice is to wait. → If ___, I'd wait.|If I were you, I'd wait / If I were you|The standard phrase for advice.
+# 14|B1|Passive: when the action matters more|المبني للمجهول
+EN Use be + past participle when we don't know, or don't care, who did it: "The camera was stolen." "Payments are made monthly."
+EN The tense is in the verb BE: is made, was made, has been made, will be made, must be made. Add BY only if the person matters.
+AR الفعل be بيشيل الزمن، وبعده التصريف التالت: is installed, was installed, will be installed.
+AR مفيد جدًا في الشغل عشان متحرجش حد: A mistake was made بدل You made a mistake.
+EX English is spoken here.; My bike was stolen.; The cake was made by my aunt.
+BX The system was installed in May.; The goods will be delivered on Sunday.; All visitors must be registered.
+X The camera was install yesterday. > The camera was installed yesterday.; The contract signed last week. > The contract was signed last week.; The goods will delivered on Sunday. > The goods will be delivered on Sunday.
+m The cameras ___ last month.|were installed|installed|are install|Plural + past passive: were installed.
+g The invoice ___ yesterday. (send)|was sent|Was + sent.
+e The report is wrote every week.|The report is written every week.|Write, wrote, written.
+o The goods will be delivered on Monday.|Will + be + past participle.
+t They repaired the gate. → The gate ___.|The gate was repaired|Past simple becomes was + participle.
+t Someone must sign the form. → The form ___.|The form must be signed|Modal + be + participle.
+m This phone ___ in Vietnam.|is made|makes|is making|Present passive: is made.
+e The meeting was cancel.|The meeting was cancelled. / The meeting was canceled.|Past participle: cancelled.
+g Your order ___ now. Please wait. (prepare)|is being prepared|In progress now: is being + participle.
+g The contract ___. We can start. (just / sign)|has just been signed|Present perfect passive.
+m The window was broken ___ a ball.|by|from|with a|By shows who or what did it.
+e The thief was arrest by the police.|The thief was arrested by the police.|Was + arrested.
+t They pay the staff on the first of each month. → The staff ___.|The staff are paid on the first of each month / The staff is paid on the first of each month|Present passive.
+# 15|B1|Comparing things|المقارنة
+EN Short adjectives: cheaper, the cheapest. Long adjectives: more expensive, the most expensive. Irregular: good, better, the best; bad, worse, the worst.
+EN Equal: "as fast as". Not equal: "not as cheap as". Make a difference bigger or smaller with much, far, a bit, slightly: "much faster", never "very faster".
+AR كلمة قصيرة: er / est. كلمة طويلة: more / most. ومتجمعش الاتنين: more cheaper غلط.
+AR عشان تقول "أرخص بكتير": much cheaper. مش very cheaper. وبعد المقارنة than مش from.
+EX Cairo is bigger than Alexandria.; This is the best coffee in town.; She's as tall as her mother.
+BX Our delivery is faster than theirs.; This model is much more reliable.; The second offer isn't as good as the first.
+X This one is more cheaper. > This one is cheaper.; It's better from the old one. > It's better than the old one.; It's very faster. > It's much faster.
+m Fibre is ___ than copper.|faster|more fast|fastest|Short adjective: -er.
+g This is ___ project we've ever done. (big)|the biggest|Superlative: the biggest.
+e Our price is lower from yours.|Our price is lower than yours.|Than, not from.
+m The new system is ___ more reliable.|far|very|too|Far/much + comparative.
+g The new office is ___ than the old one. (good)|better|Good, better, best.
+e He is the most smartest engineer here.|He is the smartest engineer here.|Don't use most with -est.
+t The blue one costs 90. The red one costs 90. → The blue one is ___ the red one. (expensive)|The blue one is as expensive as the red one|As + adjective + as.
+o Their service isn't as good as ours.|Not as + adjective + as.
+g The traffic is even ___ today. (bad)|worse|Bad, worse, worst.
+m Which is ___, quality or price?|more important|importanter|most important than|Long adjective: more.
+e This cable is more longer.|This cable is longer.|One form only: longer.
+t No other supplier is cheaper than Delta. → Delta is ___ supplier.|Delta is the cheapest supplier|Superlative.
+t The old one was easier. → The new one isn't ___ the old one.|The new one isn't as easy as the old one|Not as easy as.
+# 16|B1|Who, which, that, where|جمل الوصل
+EN Join two sentences with WHO (people), WHICH (things), THAT (people or things), WHERE (places), WHOSE (possession): "The client who called is here."
+EN Don't repeat the subject or the object: "The man who HE called" is wrong. You can leave out who/which/that when it's the object: "the camera (that) you sold us".
+AR who للناس، which للحاجات، that للاتنين، where للأماكن.
+AR أكبر غلطة: تكرار الضمير زي العربي "الراجل اللي قابلته". بالإنجليزي: the man I met، مش the man that I met him.
+EX The woman who lives next door is a doctor.; That's the shop where I bought it.; This is the book you wanted.
+BX The engineer who designed it has left.; We need a camera that works at night.; The offer you sent is too high.
+X The man who he called is waiting. > The man who called is waiting.; The camera that I bought it is broken. > The camera that I bought is broken.; The client which called you is here. > The client who called you is here.
+m The technician ___ repaired it was very polite.|who|which|where|People: who.
+g That's the hotel ___ we had the conference.|where|Place: where.
+e This is the report that I wrote it.|This is the report that I wrote. / This is the report I wrote.|Don't repeat the object (it).
+m I know a company ___ sells these parts.|that|who's|where|Thing/company: that or which.
+t The client called. He's angry. → The client ___ is angry.|The client who called is angry / The client that called is angry|Who replaces he.
+t You sent an email. I've read it. → I've read the email ___.|I've read the email you sent / I've read the email that you sent / I've read the email which you sent|The object pronoun can disappear.
+g That's the man ___ car was stolen. (possession)|whose|Whose shows possession.
+o The offer you sent was too high.|No pronoun is needed: the offer (that) you sent.
+m A router is a device ___ connects networks.|that|who|what|Things: that or which. Never what.
+e The people which work here are friendly.|The people who work here are friendly. / The people that work here are friendly.|People: who.
+e She's the manager what I told you about.|She's the manager I told you about. / She's the manager who I told you about. / She's the manager that I told you about.|What can't join sentences like this.
+g The building ___ we visited last week has been sold. (which / where)|which / that|We visited the building (object): which or that.
+t I met an engineer. Her company makes gates. → I met an engineer ___ gates.|I met an engineer whose company makes gates|Whose + noun.
+# 17|B1|To do or doing?|to ولا ing؟
+EN Verbs followed by TO: want, need, decide, plan, hope, agree, offer, refuse, promise. Verbs followed by -ING: enjoy, finish, avoid, suggest, mind, keep, consider.
+EN After ANY preposition, use -ing: "interested in learning", "thank you for calling", "before leaving". For purpose, use TO: "I called to ask about the price."
+AR بعد أي حرف جر: ing-. وللسبب "عشان": to + مصدر، مش for: I came to help، مش for help you.
+AR احفظ المجموعتين: want/decide/agree + to. enjoy/finish/avoid/suggest + ing.
+EX I want to sleep.; She enjoys cooking.; Thanks for helping me.
+BX We decided to change the supplier.; I look forward to hearing from you.; He suggested visiting the site first.
+X I enjoy to work here. > I enjoy working here.; I came for see you. > I came to see you.; I look forward to meet you. > I look forward to meeting you.
+m We've decided ___ the offer.|to accept|accepting|accept|Decide + to.
+g She suggested ___ until Sunday. (wait)|waiting|Suggest + -ing.
+e I'm interested in learn more.|I'm interested in learning more.|Preposition + -ing.
+g I'm calling ___ ask about my order. (purpose)|to|Purpose: to + verb.
+m Please avoid ___ during the test.|talking|to talk|talk|Avoid + -ing.
+e We finished to install the cameras.|We finished installing the cameras.|Finish + -ing.
+g I look forward to ___ you on Tuesday. (see)|seeing|Here "to" is a preposition: -ing.
+o They agreed to pay in advance.|Agree + to + verb.
+m He refused ___ the contract.|to sign|signing|sign|Refuse + to.
+e Thank you for call me back.|Thank you for calling me back.|For + -ing.
+g Check the cable before ___ the camera. (change)|changing|Before + -ing.
+e I want that you send me the file.|I want you to send me the file.|Want + person + to + verb.
+t "Let's visit the site," he said. → He suggested ___.|He suggested visiting the site|Suggest + -ing.
+# 18|B1|Used to, would and be used to|كنت بعمل زمان وبقيت متعود
+EN USED TO + verb = a past habit or state that's finished: "I used to smoke." In questions and negatives: did ... use to.
+EN BE USED TO + -ing / noun = it's normal for me: "I'm used to working at night." GET USED TO = become used to it.
+AR used to + مصدر = كنت (وبطلت). am used to + ing = متعود على (دلوقتي).
+AR ومع did الـ d بتقع: Did you use to work there? وwould ممكن للعادات المتكررة بس مش للحالات.
+EX I used to live in Tanta.; She's used to getting up early.; You'll get used to it.
+BX We used to send quotations by fax.; I'm used to negotiating with difficult clients.; The team is getting used to the new app.
+X I am used to work here before. > I used to work here.; I use to play football when I was young. > I used to play football when I was young.; I'm used to wake up early. > I'm used to waking up early.
+m I ___ in Kuwait, but now I live in Jeddah.|used to live|am used to live|use to living|Finished past state: used to + verb.
+g She's used to ___ long hours. (work)|working|Be used to + -ing.
+e Did you used to work in sales?|Did you use to work in sales?|After did: use to.
+o We used to print every report.|Used to + basic verb.
+m It's hard at first, but you'll ___ it.|get used to|used to|be use|Become accustomed: get used to.
+g I ___ to drink four coffees a day, but I stopped. (use)|used|Past habit.
+e He used to working at night, but now he works in the morning.|He used to work at night, but now he works in the morning.|Used to (past habit) + basic verb.
+m "I'm used to the heat" means:|the heat is normal for me|I don't like the heat|it was hot in the past|Be used to = accustomed to.
+t I smoked in the past, but I don't now. → I ___.|I used to smoke|Finished habit.
+t Driving here is normal for me. → I'm ___ here.|I'm used to driving here|Be used to + -ing.
+e I didn't used to like tea.|I didn't use to like tea.|After didn't: use to.
+g When we were children, my uncle ___ tell us stories every Friday. (would / will)|would / used to|Would for repeated past actions.
+g The new engineer isn't used to ___ in this heat. (drive)|driving|Used to + -ing.
+# 19|B1|Asking good questions|إزاي تسأل صح
+EN Order: question word + helper + subject + verb. "Where do you work?" "What did he say?" "How long will it take?"
+EN When WHO or WHAT is the subject, there's no do/did: "Who called?" Question tags check information: "It's ready, isn't it?" "You don't need it, do you?"
+AR الترتيب: كلمة السؤال + المساعد + الفاعل + الفعل. ومتعتمدش على النغمة بس زي العربي.
+AR لو who هي الفاعل مفيش did: Who called? والذيل: جملة مثبتة = ذيل منفي، والعكس.
+EX What time do you get up?; Who told you?; It's cold, isn't it?
+BX How many cameras do you need?; Who signed the contract?; You've received the offer, haven't you?
+X What you want? > What do you want?; Who did call you? > Who called you?; You are the manager, isn't it? > You are the manager, aren't you?
+m ___ does the project start?|When|Who|What time it|When + does + subject + verb.
+e How much you paid?|How much did you pay?|Helper did + basic verb.
+g You sent the email, ___ you? (tag)|didn't|Positive past sentence: didn't you.
+o How long will the installation take?|How long + will + subject + verb.
+m Who ___ the server room last night?|entered|did enter|did entered|Who is the subject: no did.
+g The price includes tax, ___ it? (tag)|doesn't|Includes = present simple: doesn't it.
+e Where he works?|Where does he work?|Does + subject + basic verb.
+t He bought a van. → What ___?|What did he buy|What is the object: did + buy.
+t Sara bought a van. → Who ___ a van?|Who bought a van|Who is the subject: no did.
+m You haven't paid yet, ___?|have you|haven't you|did you|Negative sentence: positive tag.
+e What means this word?|What does this word mean?|What + does + subject + mean.
+g What ___ happened to the server? (have)|has|What is the subject: What has happened?
+o Which model would you recommend?|Which + noun + would + you + verb.
+# 20|B1|Small words, clear sentences: prepositions and linking|حروف الجر وأدوات الربط الأساسية
+EN Time: AT nine, ON Sunday, IN May. Place: AT the office, ON the wall, IN the cabinet. By Sunday = not later than Sunday. Until Sunday = continuing up to Sunday.
+EN Linking: BECAUSE + sentence, BECAUSE OF + noun. SO = result. ALTHOUGH = contrast (and no "but" in the same sentence!).
+AR at للساعة والنقطة، on لليوم والسطح، in للشهر والسنة وجوه الحاجة.
+AR by Sunday = بحد أقصى الأحد. until Sunday = لحد الأحد مستمر. ومتكتبش although وbut مع بعض.
+EX I'll see you on Friday at six.; We were late because of the traffic.; Although it was expensive, I bought it.
+BX Please reply by Thursday.; The cable is in the ceiling.; Although the price was high, they accepted.
+X Although it was late, but he worked. > Although it was late, he worked.; I arrived to the office at nine. > I arrived at the office at nine.; We discussed about the price. > We discussed the price.
+m The meeting is ___ Monday.|on|in|at|Days: on.
+g We opened the branch ___ 2021.|in|Years: in.
+m Please send it ___ Thursday at the latest.|by|until|since|Not later than: by.
+g We're late ___ of the traffic. (reason)|because|Because of + noun.
+e We were late because the traffic.|We were late because of the traffic.|Before a noun: because of.
+e Although he was tired, but he finished.|Although he was tired, he finished. / He was tired, but he finished.|Use although or but, not both.
+g The shop is open ___ ten tonight. After that it's closed.|until / till|Continuing up to a time: until.
+o We discussed the price for an hour.|Discuss has no preposition: discuss the price.
+m It was raining, ___ we stayed inside.|so|because|although|Result: so.
+e I'm good in English.|I'm good at English.|Good at.
+g It depends ___ the quantity.|on|Depend on.
+e He is responsible of the project.|He is responsible for the project.|Responsible for.
+t It was expensive, but they bought it. → Although ___, they bought it.|Although it was expensive, they bought it / Although it was expensive|Although + sentence, no but.

@@ -1,0 +1,211 @@
+{
+  "day": 5,
+  "week": 1,
+  "date_ar": "الاثنين 28 ديسمبر 2026",
+  "theme": "شكاوى العملاء · مشاعر ومواقف",
+  "words": [
+    {
+      "w": "complaint",
+      "cat": "work",
+      "pos": "noun",
+      "say": "kum-PLAYNT",
+      "ar": "شكوى",
+      "ex": "There was a complaint about the service.",
+      "ex_ar": "كان فيه شكوى من الخدمة."
+    },
+    {
+      "w": "refund",
+      "cat": "work",
+      "pos": "noun",
+      "say": "REE-fund",
+      "ar": "استرداد فلوس",
+      "ex": "The customer was happy with the full refund.",
+      "ex_ar": "العميل كان مبسوط إنه استرد فلوسه كلها."
+    },
+    {
+      "w": "compensate",
+      "cat": "work",
+      "pos": "verb",
+      "say": "KAHM-pun-sayt",
+      "ar": "يعوّض",
+      "ex": "We compensated them with a free month.",
+      "ex_ar": "عوّضناهم بشهر مجاني.",
+      "past": "compensated"
+    },
+    {
+      "w": "defective",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "di-FEK-tiv",
+      "ar": "معيوب / فيه عيب صناعة",
+      "ex": "Two of the items were defective.",
+      "ex_ar": "قطعتين منهم كانوا معيوبين."
+    },
+    {
+      "w": "apologize",
+      "cat": "work",
+      "pos": "verb",
+      "say": "uh-PAH-luh-jyz",
+      "ar": "يعتذر",
+      "ex": "I apologized for the delay.",
+      "ex_ar": "اعتذرت عن التأخير.",
+      "past": "apologized"
+    },
+    {
+      "w": "frustrated",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "FRUS-tray-tid",
+      "ar": "متضايق ومحبط",
+      "ex": "She was frustrated because nobody answered.",
+      "ex_ar": "كانت متضايقة عشان محدش رد."
+    },
+    {
+      "w": "relieved",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "ri-LEEVD",
+      "ar": "ارتاح بعد قلق",
+      "ex": "I was relieved when I found my wallet.",
+      "ex_ar": "ارتحت لما لقيت محفظتي."
+    },
+    {
+      "w": "overwhelmed",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "oh-ver-WELMD",
+      "ar": "مضغوط / الحاجات كترت عليه",
+      "ex": "I was overwhelmed with work last month.",
+      "ex_ar": "كنت مضغوط جدًا في الشغل الشهر اللي فات."
+    },
+    {
+      "w": "embarrassed",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "im-BAIR-ust",
+      "ar": "محرج / مكسوف",
+      "ex": "He was embarrassed about his mistake.",
+      "ex_ar": "كان محرج من غلطته."
+    },
+    {
+      "w": "calm down",
+      "cat": "life",
+      "pos": "phrasal verb",
+      "say": "kahm DOWN",
+      "ar": "يهدى",
+      "ex": "He was angry at first, but then he calmed down.",
+      "ex_ar": "كان متعصب في الأول، وبعدين هدي.",
+      "past": "calmed down"
+    }
+  ],
+  "sound": {
+    "title": "حروف ساكنة ورا بعض",
+    "text": "متحطش حركة زيادة بين الحروف: next مش nekist. و l في calm مش بتتنطق.",
+    "practice": "next · asked · helped · complaint · street"
+  },
+  "grammar": {
+    "title": "was / were + مشاعر",
+    "text": "المشاعر في الماضي بتيجي بعد was أو were، من غير did.",
+    "examples": [
+      [
+        "I am frustrated.",
+        "I was frustrated."
+      ],
+      [
+        "She isn't relieved.",
+        "She wasn't relieved."
+      ],
+      [
+        "Are you embarrassed?",
+        "Were you embarrassed?"
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "عميل متضايق",
+    "lines": [
+      [
+        "Customer",
+        "I have a complaint. The printer you sent was defective."
+      ],
+      [
+        "You",
+        "I apologize. You were right to call us."
+      ],
+      [
+        "Customer",
+        "I was really frustrated. It was a busy day."
+      ],
+      [
+        "You",
+        "I understand. We can send a new one or give you a refund."
+      ],
+      [
+        "Customer",
+        "A new one is fine, but it was a lot of trouble."
+      ],
+      [
+        "You",
+        "Of course. We'll compensate you with free ink."
+      ]
+    ]
+  },
+  "quiz": [
+    [
+      "I forgot his name in front of everyone. I was so ______.",
+      "embarrassed"
+    ],
+    [
+      "The doctor said everything was fine, and we were all ______.",
+      "relieved"
+    ],
+    [
+      "The shirt had a hole, so I returned it and got a ______.",
+      "refund"
+    ],
+    [
+      "Take a deep breath and ______. Everything is OK.",
+      "calm down"
+    ],
+    [
+      "He ______ for being rude and said he was sorry.",
+      "apologized"
+    ]
+  ],
+  "speak": {
+    "q": "Tell me about an angry customer. What was the complaint? How were you feeling?",
+    "ar": "اتكلم دقيقة، واستخدم 3 كلمات مشاعر على الأقل."
+  },
+  "review": [
+    {
+      "day": 4,
+      "words": [
+        "durable",
+        "feature",
+        "benefit",
+        "reliable",
+        "guarantee",
+        "break down",
+        "leak",
+        "get rid of",
+        "replace",
+        "worn out"
+      ]
+    },
+    {
+      "day": 2,
+      "words": [
+        "reach out",
+        "inquire",
+        "requirement",
+        "prospect",
+        "schedule",
+        "show up",
+        "on short notice",
+        "punctual",
+        "stuck in traffic",
+        "make it"
+      ]
+    }
+  ]
+}

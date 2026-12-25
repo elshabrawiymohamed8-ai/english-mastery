@@ -1,0 +1,236 @@
+{
+  "day": 49,
+  "week": 7,
+  "date_ar": "الأربعاء 10 فبراير 2027",
+  "theme": "إثبات كلامك بالدليل · إدارة فلوسك",
+  "words": [
+    {
+      "w": "endorse",
+      "cat": "work",
+      "pos": "verb",
+      "say": "in-DORSS",
+      "ar": "يزكّي / يدعم علنًا",
+      "ex": "A famous chef endorsed the product.",
+      "ex_ar": "شيف مشهور زكّى المنتج.",
+      "past": "endorsed"
+    },
+    {
+      "w": "testimonial",
+      "cat": "work",
+      "pos": "noun",
+      "say": "tess-tuh-MOH-nee-ul",
+      "ar": "شهادة عميل راضي",
+      "ex": "One honest testimonial beats ten adverts.",
+      "ex_ar": "شهادة صادقة واحدة أقوى من عشر إعلانات."
+    },
+    {
+      "w": "credible",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "KRED-uh-bul",
+      "ar": "يتصدّق / ذو مصداقية",
+      "ex": "A specific number sounds more credible.",
+      "ex_ar": "الرقم المحدد بيبان أصدق."
+    },
+    {
+      "w": "evidence",
+      "cat": "work",
+      "pos": "noun",
+      "say": "EV-uh-dunss",
+      "ar": "دليل",
+      "ex": "Do you have any evidence for that claim?",
+      "ex_ar": "عندك أي دليل على الكلام ده؟"
+    },
+    {
+      "w": "back up",
+      "cat": "work",
+      "pos": "phrasal verb",
+      "say": "bak UP",
+      "ar": "يدعم كلامه بدليل",
+      "ex": "She backed up every point with data.",
+      "ex_ar": "دعمت كل نقطة ببيانات.",
+      "past": "backed up"
+    },
+    {
+      "w": "consumer",
+      "cat": "life",
+      "pos": "noun",
+      "say": "kun-SOO-mer",
+      "ar": "مستهلك",
+      "ex": "Consumers are more careful than they were.",
+      "ex_ar": "المستهلكين بقوا أحرص من الأول."
+    },
+    {
+      "w": "spending habits",
+      "cat": "life",
+      "pos": "noun",
+      "say": "SPEN-ding HAB-its",
+      "ar": "عادات الصرف",
+      "ex": "Her spending habits are healthier than mine.",
+      "ex_ar": "عادات صرفها أحسن مني."
+    },
+    {
+      "w": "afford",
+      "cat": "life",
+      "pos": "verb",
+      "say": "uh-FORD",
+      "ar": "يقدر على تمن حاجة",
+      "ex": "We can't afford a bigger apartment yet.",
+      "ex_ar": "مش قادرين على تمن شقة أكبر لسه.",
+      "past": "afforded"
+    },
+    {
+      "w": "live within your means",
+      "cat": "life",
+      "pos": "expression",
+      "say": "liv with-IN yor MEENZ",
+      "ar": "يعيش على قد دخله",
+      "ex": "It's wiser to live within your means.",
+      "ex_ar": "الأعقل إنك تعيش على قد دخلك.",
+      "past": "lived within your means"
+    },
+    {
+      "w": "save up",
+      "cat": "life",
+      "pos": "phrasal verb",
+      "say": "sayv UP",
+      "ar": "يحوّش لهدف",
+      "ex": "He saved up for two years to buy it.",
+      "ex_ar": "حوّش سنتين عشان يشتريه.",
+      "past": "saved up"
+    }
+  ],
+  "quiz": [
+    [
+      "If you spend less than you earn, you ______.",
+      "live within your means"
+    ],
+    [
+      "The police had no ______, so they let him go.",
+      "evidence"
+    ],
+    [
+      "She ______ for a year and finally bought her own car.",
+      "saved up"
+    ],
+    [
+      "He lies often, so his story isn't ______.",
+      "credible"
+    ],
+    [
+      "I'd love a new car, but I can't ______ one right now.",
+      "afford"
+    ]
+  ],
+  "sound": {
+    "title": "وقفة قبل الرقم المهم",
+    "text": "قف نص ثانية قبل الرقم وبعده، عشان يوصل.",
+    "practice": "We cut costs by... FORTY percent... in ONE year."
+  },
+  "grammar": {
+    "title": "مراجعة المقارنات",
+    "text": "er / more، و the most، و as ... as، و much / slightly.",
+    "examples": [
+      [
+        "compare two",
+        "X is much cheaper than Y."
+      ],
+      [
+        "compare all",
+        "X is by far the cheapest."
+      ],
+      [
+        "equal",
+        "X is as good as Y."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "عميل عايز دليل",
+    "lines": [
+      [
+        "Client",
+        "These are big claims. Can you back them up?"
+      ],
+      [
+        "You",
+        "Of course. Here's a testimonial from a hotel as big as yours."
+      ],
+      [
+        "Client",
+        "Anyone can write a testimonial."
+      ],
+      [
+        "You",
+        "You're right, so here's the evidence: their bills before and after."
+      ],
+      [
+        "Client",
+        "Hmm. That's more credible than a brochure."
+      ],
+      [
+        "You",
+        "You can call them, too. They agreed to take questions."
+      ],
+      [
+        "Client",
+        "I'll do that. Can we afford to start small?"
+      ],
+      [
+        "You",
+        "Yes. One floor first, and you compare the results yourself."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "Weekly mission: sell your product against two competitors in three minutes. Compare, prove, and be fair.",
+    "ar": "سجّلها كأن العميل قدامك، واستخدم 10 كلمات من الأسبوع ودليل واحد بالأرقام."
+  },
+  "review": [
+    {
+      "day": 48,
+      "words": [
+        "by far",
+        "significantly",
+        "slightly",
+        "nowhere near",
+        "roughly",
+        "track an order",
+        "self-checkout",
+        "loyalty card",
+        "cash on delivery",
+        "wait in line"
+      ]
+    },
+    {
+      "day": 46,
+      "words": [
+        "value for money",
+        "premium",
+        "entry-level",
+        "high-end",
+        "mid-range",
+        "fabric",
+        "loose-fitting",
+        "shrink",
+        "fade",
+        "stain"
+      ]
+    },
+    {
+      "day": 42,
+      "words": [
+        "stick to",
+        "adjust",
+        "ahead of schedule",
+        "behind schedule",
+        "deliver results",
+        "homesick",
+        "culture shock",
+        "adapt to",
+        "open-minded",
+        "unforgettable"
+      ]
+    }
+  ]
+}

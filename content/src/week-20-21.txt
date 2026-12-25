@@ -1,0 +1,289 @@
+# 134 | Managing Change
+transition|n|A C1|انتقال من وضع لوضع|a change from one state to another|The transition to the new system took six weeks.|-|a smooth transition; in transition|changeover|-|a transit to new system > a transition to a new system|Transit is about travel.
+resistance|n|C B2|مقاومة|opposition to a change or idea|Expect resistance in the first month.|-|meet resistance; resistance to change|opposition|acceptance|resistance for change > resistance to change|Resistance TO something.
+embrace|v|C C1|يتقبل بترحيب|to accept something with enthusiasm|The night shift embraced the new app first.|-|embrace change; embrace an idea|welcome|reject|brace the change > embrace the change|Also a formal word for hug.
+phase out|pv|A C1|يلغي بالتدريج|to stop using something slowly|We'll phase out paper forms by June.|-|phase out gradually|discontinue|introduce|face out the paper > phase out the paper|The opposite: phase in.
+disruption|n|A C1|تعطيل واضطراب|an interruption to normal work|We'll work at night to keep disruption low.|-|minimize disruption; cause disruption|interruption|continuity|a disrupting > a disruption|Neutral in projects, exciting in start-ups.
+adoption|n|D C1|بدء الاستخدام الفعلي|starting to use something new|User adoption was slow at first.|-|user adoption; the rate of adoption|uptake|rejection|the adaption of app by users > the adoption of the app|Adopt = start using. Adapt = change to fit.
+sandbox|n|D C1|بيئة تجريبية آمنة|a safe place to test software|Break anything you like in the sandbox.|-|a sandbox environment|test environment|live system|a sand box of children > a sandbox (in software)|From children's play areas.
+interim|a|A C1|مؤقت لحد الحل النهائي|temporary, until something permanent|As an interim measure, we'll use both systems.|-|an interim report; an interim solution|temporary|permanent|in term solution > interim solution|"In the interim" = meanwhile.
+teething problems|n|C C1|مشاكل البدايات|small problems at the start of something new|There were teething problems in week one.|-|have teething problems|initial difficulties|-|teeth problems > teething problems|From babies getting their first teeth.
+old habits die hard|x|B C1|العادة صعب تتغير|it's difficult to change what you've always done|I still reach for a map. Old habits die hard.|He prints every email. Old habits die hard.|old habits die hard|-|-|old habits die difficult > old habits die hard|A full sentence. You can use it on its own.
+R|Mr. Fawzi's Notebook|Change management
+~For thirty-one years, Mr. Fawzi recorded every item that left our warehouse in a green notebook. When we introduced the scanning system, everyone predicted resistance, and everyone looked at him.
+~He attended the training. He nodded politely. Then he scanned each box, as instructed, and wrote it down in the notebook, too.
+~The project manager wanted the notebook taken away. "As long as he has it, he won't embrace the system," she argued. It's a common view: burn the boats, and people will learn to swim. I asked her to wait.
+~In the third week, the system went down for four hours. Such teething problems are perfectly normal, and we'd all been told to expect them. What nobody had expected was that deliveries would carry on as though nothing had happened, because of a man with a green notebook.
+~I've thought about it a good deal since then. We call people "resistant" when they ask what will happen if the new thing fails. We might equally call them experienced. Mr. Fawzi wasn't defending the past. He was running an interim solution, and he was the only one who'd thought of it.
+~We didn't phase out the notebook. We asked him to lead the testing instead, on the grounds that nobody was better at imagining disaster. He found nineteen faults in the sandbox before they reached the warehouse.
+~He retired last spring. On his last day, he handed me the notebook. The final eight months were blank. "I stopped needing it," he said. "I didn't mention it, because you were all enjoying the story."
+?Why did Mr. Fawzi keep writing in his notebook?|He wanted a backup in case the system failed|He couldn't use a scanner|He'd been told to
+?What does the writer say about "resistant" people?|They may simply have useful experience|They should be dismissed|They are usually lazy
+?What does the ending reveal?|He had trusted the system for months|He'd never used the system|He was angry with the company
+L|Launching a New System|Project meeting
+>Mona: The new system goes live on Sunday. How ready are we?
+>Bilal: Technically, very. The people worry me more.
+>Mona: In what way?
+>Bilal: Half of the drivers haven't opened the app yet. They say the paper works.
+>Mona: And does it?
+>Bilal: Honestly, yes. For them, it does. It's the accounts team that suffers.
+>Mona: Do the drivers know that?
+>Bilal: I doubt it. Nobody's told them.
+>Mona: What if Salma from accounts spent a morning riding with them?
+>Bilal: She'd see what the app does to their day, too. The buttons are tiny.
+>Mona: Then let's move the launch by a week. I'd rather be late than unloved.
+?What's the main problem?|The drivers haven't adopted the app|The app has a serious fault|Accounts refuses to use it
+?What might Salma's visit achieve?|Both sides would understand each other|The drivers would be punished|The launch would be cancelled
+E|In what way? = من ناحية إيه؟; I doubt it = أشك; I'd rather be late than unloved = أتأخر أحسن ما يكرهونا
+S|3|Describe a change at work that people resisted. What was behind the resistance, and what would you do differently?
+W|Write a message announcing a change to people who won't like it. Admit the disadvantages.|To all drivers, // From 14 March, delivery notes will be signed in the app and not on paper. // You'll lose something, and I'd like to be honest about it. Paper is quicker for you, and it never runs out of battery. For the first two weeks, each delivery will probably take a minute longer. // Here's why we're doing it anyway. Last month, Salma in accounts spent 41 hours looking for lost notes, and some of you were paid late because of it. // During the transition, you can use both. We've made the buttons bigger, because Hamdi told us that they'd been designed for children. If you find anything else, please tell him or me. Paper will be phased out in May, and not before you say that the app is ready.
+P|الجمل اللي فيها though|as though nothing had HAPpened: اربط as though (az-THOH) كأنها كلمة واحدة.|as though nothing had happened · old habits die hard · in the interim
+# 135 | Honest Performance Conversations
+underperform|v|A C1|أداؤه أقل من المتوقع|to do less well than expected|The branch underperformed last quarter.|-|consistently underperform|-|outperform|perform under > underperform|Used for teams, shares and people.
+merit|n|A C1|استحقاق؛ ميزة|a quality that deserves praise or reward|Promotions are based on merit.|-|on merit; the merits of|worth|-|by merits > on merit|"The merits of a plan" = its advantages.
+shortcoming|n|C C1|نقطة ضعف أو تقصير|a fault that makes something less good|He knows his own shortcomings.|-|have shortcomings|weakness|strength|a short coming late > a shortcoming|Kinder than "failure".
+sugarcoat|v|C C1|يجمّل الحقيقة|to make bad news sound better|I won't sugarcoat it: the numbers are bad.|-|sugarcoat the truth|soften|-|cover by sugar the news > sugarcoat the news|Usually with "don't" or "won't".
+affirm|v|C C1|يؤكد|to say strongly that something is true|She affirmed her trust in the team.|-|affirm your commitment|confirm|deny|a firm him > affirm it|Adjective: affirmative = yes.
+usage data|n|D C1|بيانات الاستخدام|information on how people use a system|Usage data shows that nobody opens this screen.|-|analyse usage data|-|-|the data of use it > usage data|It tells you what people do, not what they say.
+caseload|n|A C1|عدد الحالات أو العملاء المسؤول عنهم|the number of clients or cases one person handles|His caseload doubled after Lina left.|-|a heavy caseload; reduce the caseload|workload|-|a load of cases his > his caseload|Used by support teams, doctors and lawyers.
+overdue conversation|n|C C1|كلام كان المفروض يتقال من زمان|a talk that should have happened earlier|This is an overdue conversation, and that's my fault.|-|have an overdue conversation|-|-|a late speaking > an overdue conversation|Naming it honestly lowers the tension.
+turn over a new leaf|x|B C1|يبدأ صفحة جديدة|to start behaving in a better way|He's turned over a new leaf and stopped smoking.|The supplier promised to turn over a new leaf.|turn over a new leaf|-|-|open a new page > turn over a new leaf|"Leaf" is an old word for a page.
+exemplary|a|A C1|نموذجي يُحتذى به|so good that others should copy it|Her record is exemplary.|-|exemplary service; exemplary conduct|outstanding|poor|exemplar work for example > exemplary work|A wonderful word for a reference letter.
+R|What the Numbers Didn't Say|Performance management
+~On paper, Majed was our worst engineer. He closed eleven faults a month while the others closed thirty. The report had a colour for this, and it was red.
+~I'd prepared for the meeting. I had the usage data printed out, a sentence that affirmed his value, and another that wouldn't sugarcoat his shortcomings. I'd read somewhere that the conversation should be a sandwich.
+~Fortunately, I began with a question. "What's your month been like?"
+~He seemed surprised that I had to ask. His faults, he explained, were the ones that had already been closed two or three times by the others. The support desk had fallen into the habit of sending him everything that came back. Nobody had told me, since nobody had realized that I didn't know. He'd been doing the hardest work in the building and collecting the worst score for it.
+~I put my papers in the bin while he was still in the room, and I hoped that he'd see it as a kind of apology.
+~Numbers are excellent at telling you where to look. They're poor at telling you what you'll find there. When someone appears to underperform, there are at least four possibilities. They can't do the job; they don't want to; something is wrong at home; or you're measuring the wrong thing. Most managers prepare for the first two.
+~We now count faults that stay closed. Majed's record, seen in that light, is exemplary. The engineer who used to lead the list, and who was rather proud of it, has quietly turned over a new leaf.
+?Why did Majed close fewer faults?|He received the most difficult ones|He worked fewer hours|He was poorly trained
+?What saved the writer from a serious mistake?|Starting with an open question|Printing the data|Using the sandwich method
+?What does the last sentence imply about the former leader?|He used to close faults without truly fixing them|He left the company|He was promoted
+L|An Overdue Conversation|Private meeting
+>Suha: Thanks for coming, Amer. This is an overdue conversation, and the delay is my fault.
+>Amer: That sounds serious.
+>Suha: It is, a little. Three clients have told me that you didn't call them back.
+>Amer: Three? I can think of one.
+>Suha: Here are the dates. I'm not going to sugarcoat it. If it continues, we'll lose them.
+>Amer: I know. I've been drowning since Lina left. I've got her clients as well as mine.
+>Suha: All of them?
+>Amer: All 34. Nobody asked. They just started appearing in my list.
+>Suha: Then I owe you half of this conversation. Why didn't you tell me?
+>Amer: You looked busy.
+>Suha: Right. I'll move twenty of them today. And the three who are waiting?
+>Amer: I'll call them before lunch.
+?What explains Amer's poor service?|His workload doubled without anyone noticing|He dislikes his clients|He was on holiday
+?How does Suha share the responsibility?|She admits that she should have noticed|She calls the clients herself|She reduces his salary
+E|I've been drowning since... = غرقان في الشغل من ساعة...; Then I owe you half of this conversation = يبقى نص اللوم عليّا; You looked busy = كان شكلك مشغول
+S|3|Have a difficult performance conversation: facts, a question, listening, agreement. Play both roles.
+W|Write a balanced performance review (130 words) that includes one real shortcoming and evidence for everything you say.|Performance review: Amer Khalil, January to June // Amer looked after 34 accounts between March and June, twice the normal workload. He took them over without being asked, and none of those clients left. That deserves to be said first. // During the same period, three clients waited more than four days for a call. In each case, the delay was avoidable, because Amer didn't tell anyone that he couldn't manage. This is the shortcoming that I'd like us to work on: he asks for help too late. // Since June, his list has been reduced to eighteen accounts, and every call has been returned within a day. // Goal for the next six months: to raise the alarm in the first week, not the tenth. My own goal is to notice.
+P|الجدية الهادية|الأخبار الصعبة تتقال أبطأ وأوطى. وقف بعد كل معلومة وسيب مساحة للرد.|If it continues, | we'll lose them. · This is overdue, | and that's my fault.
+# 136 | Crisis Leadership
+unprecedented|a|C C1|غير مسبوق|never having happened before|The storm caused unprecedented damage.|-|an unprecedented crisis; on an unprecedented scale|unheard-of|common|not presidented > unprecedented|Overused since 2020, so check that it's true.
+unflappable|a|C C1|مبيتهزش تحت الضغط|staying calm in any situation|Rania is unflappable, even with water at her ankles.|-|an unflappable manager|calm|nervous|un-flap person > an unflappable person|From birds flapping their wings in panic.
+triage|n|D C1|ترتيب حسب الخطورة|deciding what needs attention first|Do the triage before you touch a cable.|-|do the triage; triage a fault|prioritizing|-|three-age > triage|French, from hospitals: TREE-ahzh.
+chain of command|n|A C1|تسلسل القيادة|the order of authority|In a crisis, the chain of command must be short.|-|follow the chain of command|hierarchy|-|the chain of commanding > the chain of command|Military in origin.
+pull together|pv|C C1|يتكاتفوا|to work as one group in difficulty|Everyone pulled together that night.|-|pull together as a team|unite|fall apart|pull each other > pull together|"Pull yourself together" is different: calm down!
+debrief|n|A C1|اجتماع مراجعة بعد الحدث|a meeting after an event to learn from it|The debrief starts at nine, with breakfast.|-|hold a debrief|review|briefing|a brief after > a debrief|Before = briefing. After = debrief.
+manual override|n|D C1|تشغيل يدوي بيتخطى النظام|controlling something by hand instead of automatically|Where's the manual override for the gate?|-|use the manual override|-|-|the hand over ride > the manual override|Every client should know where it is.
+fallout|n|C C1|التبعات السيئة|the bad results of an event|We spent a month dealing with the fallout.|-|the fallout from; political fallout|consequences|-|the fall out of the crisis > the fallout from the crisis|One word. "Fall out with" means argue.
+composed|a|C C1|هادي ومسيطر على أعصابه|calm and in control|She sounded composed on the phone.|-|stay composed; look composed|calm|agitated|a composite voice > a composed voice|Adjective of composure (day 133).
+weather the storm|x|B C1|يعدّي الأزمة|to survive a difficult time|Their marriage weathered the storm.|Small firms weathered the storm by cooperating.|weather the storm|survive|-|pass the weather > weather the storm|Here, "weather" is a verb.
+R|The Night the Water Came In|Crisis case study
+~The call came at 2:14 a.m. Water was entering the control room of a hospital with 380 patients. By the time Rania had parked, it was up to her ankles, and nine people were shouting, all of them helpfully.
+~She did something that struck the others as peculiar. She climbed onto a chair and asked everyone to be quiet for sixty seconds. "I need to think," she said, "and I can't do it in this."
+~Then she did the triage. Not "What's broken?" since the answer was everything, but "What can hurt somebody in the next ten minutes?" There were two things: the doors of the intensive care unit and the cabinet carrying the oxygen alarms. All the rest, including 200 cameras and the director's phone calls, could wait. She found the manual override for the doors, put a guard beside each one, and shortened the chain of command to a single sentence. "Tell me, not each other."
+~By six, the water had gone. By nine, people had begun to cry, which, according to Rania, is when a crisis really begins. As long as there's something to carry, everyone pulls together. It's in the fallout that they discover how frightened they were.
+~So the debrief started with breakfast. There was one rule: no names. "What happened?" was allowed, but "Who did it?" wasn't. They produced a list of fourteen lessons. Number one was to move the control room out of the basement. Number fourteen was a chair.
+~There's still one there, in the new room, on the third floor. It isn't for sitting on.
+?What was the purpose of the sixty seconds of silence?|To allow clear thinking|To call the director|To find the water leak
+?How did Rania decide on priorities?|By immediate danger to people|By the cost of the equipment|By the director's requests
+?What does the writer mean by "It isn't for sitting on"?|The chair is a reminder of how to lead in a crisis|The chair is broken|The chair is for the director
+L|Taking Control|Emergency call
+>Guard: Everything's gone black! All the screens, all at once!
+>Rania: All right. I'm here. Is anybody hurt?
+>Guard: No. I don't think so.
+>Rania: Good. Are the emergency lights on?
+>Guard: Yes.
+>Rania: Then we have power somewhere. Now, the main gate. Is it open or closed?
+>Guard: Closed. There's an ambulance waiting outside!
+>Rania: Listen carefully. There's a red handle behind the panel on your left. Pull it down.
+>Guard: It's... yes. It's opening.
+>Rania: Well done. Stay by the gate and let the ambulances in by hand. Forget the screens.
+>Guard: Forget them?
+>Rania: Completely. They're my problem. The gate's yours.
+?What does Rania ask about first?|Whether anyone is injured|Whether the screens work|Who is responsible
+?How does she make the guard's job manageable?|She gives him a single task|She sends him home|She lists all of the faults
+E|all at once = كله مرة واحدة; Listen carefully = اسمعني كويس; They're my problem = دي مشكلتي أنا
+S|3|Lead a team through an emergency by phone: calm the person, ask three questions and give one clear task.
+W|Write a debrief (130 words): what happened, what worked, what didn't, and three actions. No names and no blame.|Debrief: flood in the control room, 3 November // What happened: a pipe burst at 01:50, and water reached the cabinets by 02:10. Oxygen alarms and intensive care doors were at risk for 22 minutes. No patient was harmed. // What worked: priorities were set before any repairs were attempted. The doors were opened by hand, and one person made the decisions. // What didn't: nobody on the night shift knew where the manual override was. The emergency list had two phone numbers that no longer existed. // Actions: the control room will move to the third floor by June. Every guard will practise the override once a month, starting this Sunday. The phone list will be tested on the first of each month by calling it. // Thank you all. You weathered the storm, and the breakfast was well deserved.
+P|صوت الطوارئ|جمل قصيرة، نبرة نازلة، ومن غير "يعني" و"مش عارف": Pull it DOWN. Stay by the GATE.|I'm here. · Listen carefully. · Pull it down. · Stay by the gate.
+# 137 | Designing Networks That Survive
+topology|n|D C1|شكل توصيل الشبكة|the way the parts of a network are connected|A ring topology survives one broken cable.|-|network topology; a star topology|layout|-|the typology of network > the network topology|Typology = classification. Different word.
+segment|v|D C1|يقسّم الشبكة أو السوق|to divide into separate parts|Segment the network so guests can't see the cameras.|-|segment the network; segment the market|divide|merge|cement the network > segment the network|The noun has its stress at the start: SEG-ment.
+load balancing|n|D C1|توزيع الحمل|sharing work between several machines|Load balancing keeps both servers cool.|-|use load balancing|-|-|the balance of loading > load balancing|Works for teams, too.
+hub|n|D B2|مركز التقاء|a central point|Jeddah is the hub of our operations.|-|a regional hub; a transport hub|centre|-|a hop > a hub|Also a simple network device.
+hard-wired|a|D C1|موصول بكابل ثابت|connected by a permanent cable|The panic button is hard-wired.|-|be hard-wired|wired|wireless|hardly wired > hard-wired|About people: "We're hard-wired to notice faces."
+packet loss|n|D C1|فقدان حزم البيانات|when data doesn't reach its destination|Packet loss above 1% ruins a video call.|-|high packet loss; measure packet loss|-|-|the losing of packets > packet loss|Ask for this number when video freezes.
+overengineer|v|D C1|يعقّد التصميم زيادة عن اللزوم|to make something more complicated than necessary|Don't overengineer a system for a kiosk.|-|be overengineered|overcomplicate|simplify|over engineer man > overengineer|Often follows "Let's not..."
+robustness|n|D C1|متانة|the ability to stay strong in bad conditions|Test the robustness of the link in summer.|-|the robustness of|strength|fragility|the robusting > the robustness|Noun of robust.
+as the crow flies|x|B C1|في خط مستقيم|in a straight line|It's two kilometres as the crow flies, but five by road.|The buildings are 400 metres apart as the crow flies.|as the crow flies|in a straight line|-|like the crow is flying > as the crow flies|Useful for wireless links!
+simplicity|n|C C1|بساطة|the quality of being simple|Simplicity is expensive to design and cheap to run.|-|for the sake of simplicity|-|complexity|the simplify of design > the simplicity of the design|A real compliment for engineers.
+R|The Network Nobody Admired|Engineering essay
+~The most beautiful network I ever designed failed on its second day. The ugliest one is nineteen years old and still running.
+~The beautiful one was for a university. It had load balancing in places where there was no load. It had three layers of redundancy, each of them watching the other two. My colleagues admired the drawings. When it stopped, it took us eleven hours to find out why: the two systems that were supposed to rescue each other had each concluded that the other was dead, and both had taken over.
+~The ugly one is in a cement factory. The dust gets into everything, the temperature reaches fifty, and the men who look after it have other things to do. We gave them a simple ring topology, two spare switches in a sealed box, and a drawing on one laminated page. When a cable breaks, the traffic goes the other way round. If a switch dies, somebody opens the box. There's nothing to admire.
+~It took me years to understand that robustness and complexity are different things and often opposite ones. Every clever part you add is a part that can fail in a clever way. We overengineer partly out of fear and partly, let's admit it, out of vanity. Nobody has ever been congratulated on a cable that didn't break.
+~So I've adopted a rule. When a design is finished, I imagine the person who'll repair it: at night, tired, on the phone to his wife, and new to the job. If he'd need to call me, the design isn't finished.
+~Last winter, somebody rang from the cement factory. I braced myself. They wanted to know if they could have a second copy of the drawing. The first had become too dusty to read.
+?Why did the first network fail?|Its backup systems misunderstood each other|It had too little redundancy|The cables were cheap
+?What made the second network last?|Simple design that suited the place and the people|Expensive equipment|Daily visits from engineers
+?How does the writer test a design?|By imagining a tired beginner repairing it|By showing it to colleagues|By calculating its cost
+L|Too Clever|Design review
+>Rana: Walk me through it.
+>Omar: Two core switches, two firewalls, load balancing across four lines...
+>Rana: How many people work in this building?
+>Omar: Twenty-six.
+>Rana: And who looks after the network?
+>Omar: The receptionist, mostly. She restarts things.
+>Rana: Omar.
+>Omar: I know. I got carried away.
+>Rana: What does she need when it stops on a Thursday afternoon?
+>Omar: One light that's red and one thing to unplug.
+>Rana: Design that. Keep a second internet line, because that's what fails. The rest is for your portfolio.
+>Omar: It was a lovely drawing, though.
+>Rana: Frame it.
+?What's wrong with Omar's design?|It's too complicated for a small office|It's too cheap|It has no backup at all
+?What does Rana want to keep?|A second internet connection|The two firewalls|The load balancing
+E|I got carried away = اتحمست زيادة; Walk me through it = اشرحهولي خطوة خطوة; Frame it = بروزها
+S|3|Explain a system that is robust because it is simple. It can be a network, a family rule or a daily routine.
+W|Explain in plain English (120 words) why you chose a simple design over an impressive one.|You asked why our design has fewer boxes than the other offers. It was a deliberate choice. // Your building has 26 people and no engineer. The parts that fail most often in such offices are the internet line and the electricity, so we've doubled those. Everything else is single, standard and available from any shop in Jeddah. // A more impressive design would've cost 40% more, and it would've been harder to repair. When it stopped, you'd have had to wait for a specialist. With this one, your receptionist looks for the red light, unplugs that box and plugs in the spare. We've timed her: it takes four minutes. // For the sake of simplicity, the instructions fit on one page. She wrote them herself.
+P|كلمات بتخوّف وهي سهلة|topology = tuh-POL-uh-jee. throughput = THROO-put. redundancy = ri-DUN-dun-see.|topology · throughput · robustness · as the crow flies
+# 138 | Body, Energy and Health
+well-being|n|B B2|العافية النفسية والجسدية|being healthy and happy|Sleep is essential to your well-being.|The firm measures the well-being of its staff.|physical well-being; staff well-being|welfare|-|the good being > well-being|Two parts: body and mind.
+inactive|a|B B2|قليل الحركة|not doing much exercise|Office jobs make us inactive.|Inactive accounts are closed after a year.|an inactive life; an inactive account|sedentary|active|unactive > inactive|In- is the right prefix here: inactive, indirect, informal.
+ailment|n|B C1|علة صحية بسيطة|an illness that isn't serious|He complains about minor ailments.|The report lists every ailment of the old network.|a minor ailment; a common ailment|illness|-|an element in his back > an ailment in his back|Element and ailment sound close. Listen for the start.
+lethargic|a|B C1|خامل ومفيش طاقة|having no energy|Heavy lunches make me lethargic.|A lethargic market needs a new idea.|feel lethargic|sluggish|energetic|a lethal feeling > a lethargic feeling|Lethal means deadly!
+crash|v|B B1|ينهار من التعب؛ يتعطل|to fall asleep suddenly; to stop working suddenly|I got home and crashed on the sofa.|The server crashed at midnight.|crash on the sofa; the system crashed|collapse|-|the server crush > the server crashed|Crush means press hard. Mind the vowel!
+in small doses|x|B C1|بكميات صغيرة|only a little at a time|I like my cousins in small doses.|Use slides in small doses.|enjoy in small doses|in moderation|-|with a small dose > in small doses|Often used humorously about people.
+slouch|v|B C1|يقعد محني الضهر|to sit or stand with a bent back|Don't slouch at the table.|He slouched through the whole presentation.|slouch in a chair|-|sit up straight|slush in the chair > slouch in the chair|"He's no slouch" = he's very good at something.
+occupational|a|A C1|متعلق بالمهنة|connected with a job|Back pain is an occupational hazard for technicians.|-|an occupational hazard; occupational health|work-related|-|occupied hazard > occupational hazard|"An occupational hazard" is often said as a joke.
+sensor fatigue|n|D C1|تراجع كفاءة الحساس مع الزمن|loss of accuracy after long use|Sensor fatigue explains the false readings.|-|signs of sensor fatigue|wear|-|the sensor is tired > sensor fatigue|Metal and people get it, too.
+overdo it|x|B B2|يزودها على نفسه|to work or exercise too much|You've just been ill, so don't overdo it.|Use colour on the slide, but don't overdo it.|don't overdo it|go too far|take it easy|make it over > overdo it|Friendly advice to a hard worker.
+R|My Doctor Asked for a Drawing|Health and work
+~My doctor doesn't care for the word "tired". When I used it, she handed me a sheet of paper and asked me to draw my energy, from morning to midnight, as a line.
+~It's harder than you'd think. I drew a hill at ten, a cliff at three, a small and artificial peak at five, which was coffee, and then a long slope towards the sofa. She studied it as if it were an X-ray.
+~"And what do you do at ten?" she asked. I answered emails. "And at three?" That was when I had my most difficult meetings.
+~She laughed, not unkindly. I was giving my best hour to my easiest work and my worst hour to the people who paid me.
+~I'd expected a lecture on fatigue and on being inactive, and I did get a short one. My posture came up. So did the fact that I'd been overdoing it since roughly 2015. But what she prescribed was an exchange: difficult things before noon, emails after three, and a walk of eleven minutes at the edge of the cliff. "Why eleven?" I asked. "Because you'll argue with ten," she said, "and you won't do fifteen."
+~Two months later, I feel less lethargic after lunch. Still, I'm suspicious of articles which claim that one small habit changed everything. This one didn't. I still have a chronic weakness for late television, and I take coffee in something larger than small doses. What's changed is the line. I drew it again last month, and the cliff had become a kind of step.
+~She put both drawings in my file. "Most people try to have more energy," she said. "It's considerably easier to stop wasting it."
+?What did the drawing reveal?|He used his best hours for unimportant work|He slept too much|He drank no water
+?Why did the doctor choose eleven minutes?|It was a number he would accept|Research recommends it|She had no time
+?What is the doctor's main point?|Use your existing energy more wisely|Work harder in the evening|Buy a better sofa
+L|Running on Empty|Friends talking
+>Nada: You look exhausted.
+>Tarek: I'm fine. Three hours of sleep, two coffees. The usual.
+>Nada: That's not a routine. That's a warning light.
+>Tarek: The tender's due on Sunday. I'll rest after that.
+>Nada: You said that about the last one.
+>Tarek: Did I?
+>Nada: In March. You fell asleep at my daughter's birthday.
+>Tarek: I was resting my eyes.
+>Nada: Tarek, you're burning the candle at both ends. What would happen if you handed over the pricing section?
+>Tarek: Someone would make a mistake.
+>Nada: You've had three hours of sleep. Someone already is.
+>Tarek: That's... annoyingly logical.
+?What does Nada mean by "Someone already is"?|Tarek himself is probably making mistakes|The team is careless|The tender has been lost
+?Why doesn't Tarek delegate?|He's afraid of errors|Nobody is available|He enjoys the work
+E|Running on empty = شغال على الاحتياطي; The usual = زي كل يوم; annoyingly logical = منطقي لدرجة تغيظ
+S|3|Draw your energy during a normal day in words. What would you move, and what would you stop?
+W|Write an article (130 words) for a company newsletter about energy at work. Avoid clichés.|Try an experiment tomorrow. At ten in the morning, note down what you're doing. Do it again at three. // When we asked forty colleagues to try this, 27 discovered that they were answering emails at their best hour and making decisions at their worst. No one had chosen this. It had simply happened, one invitation at a time. // We aren't going to tell you to drink water. You know about water. We'd like to suggest something smaller: move one difficult thing before noon, and let one email wait. If your manager objects, show them this page. // From next month, there will be no meetings between nine and eleven. This isn't a gift. We've looked at the mistakes in last year's quotations, and most of them were made after four.
+P|ch زي K|chronic = KRON-ik. وزيها: architect, technique, headache, chemistry, scheme.|chronic · architect · headache · technique · chemistry
+# 139 | Doing the Right Thing
+conflict of interest|n|A C1|تعارض مصالح|when personal benefit affects a decision|My cousin owns the firm, so there's a conflict of interest.|-|declare a conflict of interest|-|-|a fight of interests > a conflict of interest|Declare it early, and it usually disappears.
+bribe|n|A C1|رشوة|money given to get an unfair advantage|He was offered a bribe and reported it.|-|offer a bribe; accept a bribe|-|-|a bride > a bribe|A bride is a woman getting married. Careful!
+transparency|n|A C1|شفافية|being open about how things are done|Transparency protects both sides.|-|a lack of transparency; in the interests of transparency|openness|secrecy|the transparent of deal > the transparency of the deal|Transparent also means see-through.
+look the other way|x|C C1|يعمل نفسه مش واخد باله|to ignore something wrong on purpose|Managers looked the other way for years.|-|look the other way|turn a blind eye|confront|see the other road > look the other way|Same meaning as "turn a blind eye".
+whistleblower|n|A C1|مبلّغ عن مخالفات|a person who reports wrongdoing at work|The law protects whistleblowers.|-|protect a whistleblower|informant|-|a whistle player > a whistleblower|From referees and police officers.
+paper trail|n|D C1|مستندات تثبت اللي حصل|documents that show what happened|The changes left a paper trail.|-|leave a paper trail; follow the paper trail|audit trail|-|a trial of papers > a paper trail|Even when there's no paper in it!
+tamper with|pv|D C1|يعبث بشيء|to change something without permission|Someone tampered with the recorder.|-|tamper with evidence|interfere with|-|temper with the lock > tamper with the lock|"Tamper-proof" screws need a special tool.
+moral|a|C B2|أخلاقي|connected with right and wrong|We have a moral duty to tell them.|-|a moral duty; the moral of the story|ethical|immoral|he has a good morale (values) > he has good morals|Morals = values. Morale = team spirit.
+slippery slope|n|C C1|بداية طريق خطير|a small step that leads to worse ones|Small gifts can be a slippery slope.|-|a slippery slope|-|-|a slipping road > a slippery slope|Also a weak kind of argument. Use it carefully.
+have a clear conscience|x|B C1|ضميره مرتاح|to feel that you've done nothing wrong|I returned the wallet and slept with a clear conscience.|We lost the deal with a clear conscience.|have a clear conscience|-|have a guilty conscience|a clean consciousness > a clear conscience|Consciousness = being awake!
+R|The Watch|Business ethics
+~The watch arrived on a Thursday, in a box that weighed more than the watch. With it was a card: "In appreciation of our friendship. No obligation whatsoever."
+~I was thirty and responsible for choosing the supplier of cables for eleven buildings. I'd met the sender twice.
+~What surprises me now, looking back, is how quickly my mind went to work. It produced arguments like a good lawyer. Everybody in the industry accepts gifts, and nobody would call it a bribe. Returning it would insult him. His cables really were the best, so I'd have chosen him anyway. This last argument was particularly comfortable, since it happened to be true.
+~I put the watch in a drawer, and for a week I found reasons not to open it. Then my daughter, who was six, discovered it and asked whose it was. I opened my mouth and noticed that I had no short answer.
+~I've used that as a test ever since. If explaining something to a child requires the word "technically", there's probably something wrong with it.
+~I sent it back with a polite note. I declared it to my manager in writing, because transparency that nobody can see isn't transparency. The supplier wasn't offended. He told me, years later, that of the nine watches he'd sent that month, two had come back, and that those two were the only people he'd ever trusted with real prices.
+~We did buy his cables, by the way. A committee chose them, without me in the room. I had a conflict of interest, I explained, even though the watch had gone. You can return a gift. It takes a little longer to return the feeling.
+?What made the argument "I'd have chosen him anyway" dangerous?|It was true, so it was easy to accept|It was a lie|It insulted the supplier
+?What is the writer's personal test?|Whether he can explain it simply to a child|Whether his manager agrees|Whether everybody does it
+?Why did he stay out of the final decision?|He might still have been influenced by the gift|He was on holiday|He disliked the cables
+L|An Uncomfortable Discovery|Confidential conversation
+>Yousef: Can I close the door? I've found something, and I don't know what to do with it.
+>Hala: Sit down. What is it?
+>Yousef: I was checking the audit trail for something else. Someone's been changing the delivery quantities after they've been signed.
+>Hala: How many times?
+>Yousef: Fourteen since March. Always on a Thursday, always the same login.
+>Hala: Do you know whose?
+>Yousef: Yes. And I've known him for ten years. I almost turned a blind eye.
+>Hala: What stopped you?
+>Yousef: He'd used my name on two of them.
+>Hala: I see. Don't confront him, and don't touch the files. If you open them now, it'll look as if you've tampered with them.
+>Yousef: So what happens next?
+>Hala: I'll write down what you've told me, and we'll both sign it. Then it isn't yours to carry any more.
+?What did Yousef discover?|Records were changed after signature|Money was missing from the safe|A customer had complained
+?Why must he leave the files alone?|He might look guilty himself|The files are too large|The police have them
+E|I don't know what to do with it = مش عارف أتصرف فيه إزاي; What stopped you? = إيه اللي وقفك؟; it isn't yours to carry = ده مبقاش حملك
+S|3|Your best supplier sends you an expensive gift. Explain what you'd do, and why, to a colleague who disagrees.
+W|Write a polite note returning a gift from a supplier. Protect the relationship and your principles.|Dear Mr. Shawky, // Thank you for the watch, and for the kind words that came with it. It's beautiful, and I'm returning it, which I hope you'll understand. // I'm one of the people who'll choose the cables for the northern buildings. If I kept your gift, I'd never be quite sure whether I'd chosen your product or your kindness, and neither would my colleagues. Your cables are good enough not to need the question. // I've informed my manager, simply because that's our rule, and I'll leave the final decision to the committee. // I would be glad to accept a coffee when you're next in Jeddah. I'll pay for my own, and you can tell me how the factory is doing. // With respect, Karim
+P|conscience وconscious|conscience = KON-shuns (الضمير). conscious = KON-shus (واعي). conscientious = kon-shee-EN-shus (مجتهد).|a clear conscience · conscious of the risk · a conscientious worker
+# 140 | Weighing Both Sides (Assessment)
+upside|n|C C1|الجانب الإيجابي|the positive side of a situation|The upside is that the school will be empty.|-|the upside is that; the only upside|advantage|downside|the up of the plan > the upside of the plan|Pairs with downside (day 59).
+dilemma|n|C C1|معضلة|a difficult choice between two options|We faced a dilemma: speed or safety.|-|face a dilemma; a moral dilemma|predicament|-|a delima > a dilemma|One L, two Ms.
+snag list|n|D C1|قايمة ملاحظات التسليم|small things to fix before handover|The snag list has nine items.|-|work through the snag list|punch list|-|a list of snacks > a snag list|Snacks are for the meeting. American: "punch list".
+tip the balance|x|C C1|يرجّح الكفة|to be the thing that decides|Her references tipped the balance.|-|tip the balance in favour of|decide|-|tap the balance > tip the balance|From old weighing scales.
+inevitable|a|C C1|حتمي|certain to happen|Some delay is inevitable.|-|an inevitable result; seem inevitable|unavoidable|avoidable|not evitable > inevitable|Adverb: inevitably.
+trade-in value|n|A C1|قيمة القديم عند الاستبدال|the amount given for an old item|The trade-in value of the old system is 9,000.|-|a high trade-in value|-|-|the value for trading > the trade-in value|Falls every year, so don't wait.
+lifetime cost|n|A C1|التكلفة طول عمر المنتج|everything a product costs until it's replaced|The lifetime cost is almost the same.|-|compare the lifetime cost|-|purchase price|the cost for all life > the lifetime cost|Another way to say "total cost of ownership".
+stress test|v|D C1|يختبر تحت ضغط شديد|to test something in very hard conditions|We stress test every link before handover.|-|stress test a system|-|-|make a test of stress > stress test it|Verb and noun. Banks do it as well.
+wireless range|n|D B2|مدى الإشارة اللاسلكية|the distance a signal can reach|The wireless range drops behind concrete.|-|extend the wireless range|reach|-|the wireless arrange > the wireless range|The box says 100 metres. The wall disagrees.
+sit on the fence|x|B C1|ميخدش موقف|to avoid choosing a side|Pick a restaurant! Stop sitting on the fence.|The committee is still sitting on the fence.|sit on the fence|hesitate|take a side|sit on the wall > sit on the fence|Fences are uncomfortable. So is this.
+R|Repair or Replace?|Assessment report
+~The committee asked for a clear answer. I'd like to explain why it took me nine pages.
+~The question was whether a school group should repair its 2014 alarm system or replace it. Repair would cost 48,000 riyals and replacement 210,000. Put like that, it hardly deserves a page.
+~Yet the purchase price is only the visible part. The old system breaks down seven times a year on average, and every visit costs 1,900. Its parts are no longer manufactured, so the remaining stock, bought from a dealer in another country, becomes dearer each season. When you calculate the total cost of ownership over seven years, the difference shrinks from 162,000 to around 34,000.
+~At that point, I was inclined to recommend replacement. Then I visited the schools.
+~Three of the eight buildings will be sold in 2028. Installing a new system in them would be like buying a suit for someone who's emigrating. Moreover, the caretakers know the old panels by heart. One of them can tell which classroom has a fault from the sound. A new system has one undeniable upside, its reliability, but it can't do that, and for the first year neither could he.
+~So the dilemma was a false one. "Repair or replace?" assumed that there was one decision, whereas there were eight. I recommended replacing the system in the five schools that will remain and using the old parts from those five to keep the other three alive until they're sold. The cost is 139,000 riyals, and nobody has to buy anything from a dealer again.
+~There are drawbacks. For two years, the group will run two systems, and some confusion is inevitable. In my view, the benefits outweigh this by a considerable margin.
+~One member remarked that I'd been asked to choose between A and B and had come back with C. I replied that I hadn't been sitting on the fence. I'd gone round it.
+?What did the total cost of ownership show?|The two options were closer than they first appeared|Repair was free|Replacement was cheaper from the first year
+?Why did visiting the schools change the writer's opinion?|Some buildings would soon be sold|The systems worked perfectly|The caretakers wanted new panels
+?How does the solution use the old equipment?|As spare parts for the remaining three schools|It is sold to a dealer|It is thrown away
+?What does "I'd gone round it" mean?|He found an option outside the original question|He avoided making a decision|He walked around the school
+L|Weighing It Up|Committee discussion
+>Chair: So we have two offers. Let's hear the pros and cons.
+>Nadia: Alpha is cheaper by 30,000, and they can start next week.
+>Fouad: And the cons?
+>Nadia: They've never worked in a school. All of their references are warehouses.
+>Fouad: Does that matter? A wall is a wall.
+>Nadia: A warehouse doesn't have 600 children in it at eleven o'clock.
+>Chair: What about Beta?
+>Nadia: Four schools in the last two years. I called two of them. Both would hire them again.
+>Fouad: But we'd have to wait until July.
+>Nadia: Which is when the children are on holiday.
+>Fouad: Hmm. I hadn't looked at it that way.
+>Chair: Fouad, you've been sitting on the fence for a week.
+>Fouad: I'm climbing down. Beta. But ask them about the price once more.
+?What's the main weakness of Alpha?|No experience with schools|A high price|A late start
+?Why does Beta's later date turn out to be an advantage?|The school will be empty|The price will fall|The weather will be cooler
+?What does Fouad want before the final decision?|One more attempt to reduce the price|A visit to Alpha|Another week to think
+E|Does that matter? = ودي تفرق؟; I hadn't looked at it that way = مبصتلهاش كده; I'm climbing down = خلاص نازل من على السور
+S|3|Present a real dilemma from your work. Weigh up both sides, then propose a third option.
+W|Write a balanced recommendation (150 words): repair or replace an old system? Use evidence and mention drawbacks.|We considered whether to repair the existing alarm system for 48,000 riyals or replace it for 210,000. // Although repair appears far cheaper, the old system fails about seven times a year, and spare parts are becoming scarce. Over seven years, the total costs differ by only 34,000. On the other hand, three of the eight buildings will be sold in 2028, so replacing everything would waste money. // We therefore recommend a combination: new systems in the five permanent schools, with the old parts kept as spares for the other three. This would cost 139,000. // The main drawback is that staff will have to work with two systems for two years. We believe that this can be managed with one day of training per building, and that the savings outweigh the inconvenience. // If the sale of the three buildings is cancelled, the decision should be reviewed.
+P|النبرة في outweigh وقرايبها|الأفعال اللي أولها out النبرة على التاني: outWEIGH, outPERFORM, outLIVE.|outweigh the risks · outperform the market · outlive its use · inevitable

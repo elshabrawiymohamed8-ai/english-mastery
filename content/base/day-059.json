@@ -1,0 +1,233 @@
+{
+  "day": 59,
+  "week": 9,
+  "date_ar": "السبت 20 فبراير 2027",
+  "theme": "العائد والفايدة على المدى الطويل · نمط الحياة",
+  "words": [
+    {
+      "w": "misconception",
+      "cat": "work",
+      "pos": "noun",
+      "say": "miss-kun-SEP-shun",
+      "ar": "فكرة غلط شائعة",
+      "ex": "It's a common misconception that quality is expensive.",
+      "ex_ar": "فكرة غلط شائعة إن الجودة غالية."
+    },
+    {
+      "w": "downside",
+      "cat": "work",
+      "pos": "noun",
+      "say": "DOWN-syd",
+      "ar": "الجانب السلبي",
+      "ex": "If there were a downside, I would tell you.",
+      "ex_ar": "لو كان فيه جانب سلبي كنت هقولك."
+    },
+    {
+      "w": "justify",
+      "cat": "work",
+      "pos": "verb",
+      "say": "JUS-tuh-fy",
+      "ar": "يبرّر",
+      "ex": "How would you justify this cost to your boss?",
+      "ex_ar": "هتبرّر التكلفة دي لمديرك إزاي؟",
+      "past": "justified"
+    },
+    {
+      "w": "in the long run",
+      "cat": "work",
+      "pos": "expression",
+      "say": "in thuh LAWNG run",
+      "ar": "على المدى الطويل",
+      "ex": "It would save you money in the long run.",
+      "ex_ar": "هيوفّرلك فلوس على المدى الطويل."
+    },
+    {
+      "w": "return on investment",
+      "cat": "work",
+      "pos": "noun",
+      "say": "ri-TERN ahn in-VEST-ment",
+      "ar": "العائد على الاستثمار",
+      "ex": "You'd see a return on investment in six months.",
+      "ex_ar": "هتشوف عائد على استثمارك في ست شهور."
+    },
+    {
+      "w": "sedentary",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "SED-un-tair-ee",
+      "ar": "قليل الحركة",
+      "ex": "If my job weren't so sedentary, I'd be fitter.",
+      "ex_ar": "لو شغلي مكانش كله قعدة كنت هبقى أنشط."
+    },
+    {
+      "w": "get in shape",
+      "cat": "life",
+      "pos": "expression",
+      "say": "get in SHAYP",
+      "ar": "يظبط لياقته",
+      "ex": "If I had more time, I'd get in shape.",
+      "ex_ar": "لو كان عندي وقت أكتر كنت هظبط لياقتي.",
+      "past": "got in shape"
+    },
+    {
+      "w": "moderation",
+      "cat": "life",
+      "pos": "noun",
+      "say": "mah-duh-RAY-shun",
+      "ar": "اعتدال",
+      "ex": "Everything is fine in moderation.",
+      "ex_ar": "كل حاجة كويسة باعتدال."
+    },
+    {
+      "w": "metabolism",
+      "cat": "life",
+      "pos": "noun",
+      "say": "muh-TAB-uh-liz-um",
+      "ar": "معدل الحرق",
+      "ex": "Sleep affects your metabolism more than you'd think.",
+      "ex_ar": "النوم بيأثر على الحرق أكتر ما تتخيل."
+    },
+    {
+      "w": "balanced diet",
+      "cat": "life",
+      "pos": "noun",
+      "say": "BAL-unst DY-ut",
+      "ar": "أكل متوازن",
+      "ex": "A balanced diet would give you more energy.",
+      "ex_ar": "الأكل المتوازن هيديك طاقة أكتر."
+    }
+  ],
+  "quiz": [
+    [
+      "I sit at a desk ten hours a day. My life is too ______.",
+      "sedentary"
+    ],
+    [
+      "Chocolate is OK in ______. One piece, not the whole box!",
+      "moderation"
+    ],
+    [
+      "It's hard now, but ______ you'll be glad you did it.",
+      "in the long run"
+    ],
+    [
+      "The flat is perfect. The only ______ is that it has no parking.",
+      "downside"
+    ],
+    [
+      "She joined a gym in January and ______ by the summer.",
+      "got in shape"
+    ]
+  ],
+  "sound": {
+    "title": "would you / could you",
+    "text": "في الكلام السريع بتبقى WOO-juh و KOO-juh.",
+    "practice": "Would you like...? · Could you send...? · What would you do?"
+  },
+  "grammar": {
+    "title": "الشرط التاني: كلام افتراضي",
+    "text": "if + ماضي، والنتيجة would. ومع كل الأشخاص ينفع were.",
+    "examples": [
+      [
+        "I don't have time.",
+        "If I had time, I'd help."
+      ],
+      [
+        "He isn't here.",
+        "If he were here, he'd agree."
+      ],
+      [
+        "You aren't the owner.",
+        "If you were the owner, what would you do?"
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "تبرير السعر للإدارة",
+    "lines": [
+      [
+        "Client",
+        "I like it, but I couldn't justify this price to my director."
+      ],
+      [
+        "You",
+        "What would he say if you showed him the number today?"
+      ],
+      [
+        "Client",
+        "He'd say our current system is free."
+      ],
+      [
+        "You",
+        "That's a common misconception. It costs you two hours a day."
+      ],
+      [
+        "Client",
+        "OK, so what return on investment would we see?"
+      ],
+      [
+        "You",
+        "If you saved only one hour a day, it would pay for itself by August."
+      ],
+      [
+        "Client",
+        "And the downside?"
+      ],
+      [
+        "You",
+        "The first week is slow. In the long run, you'd forget you ever worked the old way."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "If you owned your company, what would you change first? How would you justify it to the team?",
+    "ar": "استخدم would سبع مرات على الأقل."
+  },
+  "review": [
+    {
+      "day": 58,
+      "words": [
+        "incentive",
+        "limited-time offer",
+        "sense of urgency",
+        "risk-free",
+        "no strings attached",
+        "symptom",
+        "prescription",
+        "side effect",
+        "recover",
+        "contagious"
+      ]
+    },
+    {
+      "day": 56,
+      "words": [
+        "call to action",
+        "leave an impression",
+        "field questions",
+        "poised",
+        "memorable",
+        "relocate",
+        "settle down",
+        "outskirts",
+        "amenities",
+        "cost of living"
+      ]
+    },
+    {
+      "day": 52,
+      "words": [
+        "address a concern",
+        "elaborate on",
+        "in other words",
+        "illustrate",
+        "straightforward",
+        "pull over",
+        "overtake",
+        "swerve",
+        "collision",
+        "near miss"
+      ]
+    }
+  ]
+}

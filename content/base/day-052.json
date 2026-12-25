@@ -1,0 +1,237 @@
+{
+  "day": 52,
+  "week": 8,
+  "date_ar": "السبت 13 فبراير 2027",
+  "theme": "الرد على أسئلة الجمهور · حوادث الطريق",
+  "words": [
+    {
+      "w": "address a concern",
+      "cat": "work",
+      "pos": "expression",
+      "say": "uh-DRESS uh kun-SERN",
+      "ar": "يتعامل مع نقطة قلق ويرد عليها",
+      "ex": "Let me address a concern many of you have.",
+      "ex_ar": "خليني أرد على نقطة قلقانة ناس كتير منكم.",
+      "past": "addressed a concern"
+    },
+    {
+      "w": "elaborate on",
+      "cat": "work",
+      "pos": "phrasal verb",
+      "say": "i-LAB-uh-rayt ahn",
+      "ar": "يشرح بتفصيل أكتر",
+      "ex": "Could you elaborate on the second point?",
+      "ex_ar": "ممكن تشرح النقطة التانية أكتر؟",
+      "past": "elaborated on"
+    },
+    {
+      "w": "in other words",
+      "cat": "work",
+      "pos": "expression",
+      "say": "in UTH-er WERDZ",
+      "ar": "بمعنى تاني",
+      "ex": "In other words, we've never missed a deadline.",
+      "ex_ar": "بمعنى تاني، عمرنا ما فوّتنا ميعاد تسليم."
+    },
+    {
+      "w": "illustrate",
+      "cat": "work",
+      "pos": "verb",
+      "say": "IL-uh-strayt",
+      "ar": "يوضّح بمثال أو رسم",
+      "ex": "This chart illustrates how demand has changed.",
+      "ex_ar": "الرسم ده بيوضّح الطلب اتغيّر إزاي.",
+      "past": "illustrated"
+    },
+    {
+      "w": "straightforward",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "strayt-FOR-werd",
+      "ar": "واضح ومباشر",
+      "ex": "The process has been straightforward so far.",
+      "ex_ar": "الموضوع ماشي بشكل واضح وسهل لحد دلوقتي."
+    },
+    {
+      "w": "pull over",
+      "cat": "life",
+      "pos": "phrasal verb",
+      "say": "pul OH-ver",
+      "ar": "يركن على جنب",
+      "ex": "The police asked him to pull over.",
+      "ex_ar": "الشرطة طلبت منه يركن على جنب.",
+      "past": "pulled over"
+    },
+    {
+      "w": "overtake",
+      "cat": "life",
+      "pos": "verb",
+      "say": "oh-ver-TAYK",
+      "ar": "يعدّي عربية قدامه",
+      "ex": "He overtook a truck on a dangerous bend.",
+      "ex_ar": "عدّى تريلا في ملف خطير.",
+      "past": "overtook"
+    },
+    {
+      "w": "swerve",
+      "cat": "life",
+      "pos": "verb",
+      "say": "SWERV",
+      "ar": "ينحرف فجأة",
+      "ex": "I swerved to avoid a cat.",
+      "ex_ar": "انحرفت فجأة عشان أتفادى قطة.",
+      "past": "swerved"
+    },
+    {
+      "w": "collision",
+      "cat": "life",
+      "pos": "noun",
+      "say": "kuh-LIZH-un",
+      "ar": "تصادم",
+      "ex": "There have been four collisions here since May.",
+      "ex_ar": "حصل هنا أربع تصادمات من مايو."
+    },
+    {
+      "w": "near miss",
+      "cat": "life",
+      "pos": "noun",
+      "say": "neer MISS",
+      "ar": "حادثة كانت هتحصل ونجينا منها",
+      "ex": "It was a near miss, but nobody was hurt.",
+      "ex_ar": "كانت هتبقى حادثة، بس محدش اتأذى."
+    }
+  ],
+  "quiz": [
+    [
+      "I don't understand. Could you ______ that idea a little?",
+      "elaborate on"
+    ],
+    [
+      "A ball rolled into the road, and the driver ______ to miss the child.",
+      "swerved"
+    ],
+    [
+      "We almost hit the bus. It was a ______.",
+      "near miss"
+    ],
+    [
+      "Two cars were badly damaged in the ______.",
+      "collision"
+    ],
+    [
+      "If you feel sleepy while driving, ______ and rest.",
+      "pull over"
+    ]
+  ],
+  "sound": {
+    "title": "صوت ZH",
+    "text": "في collision و visual صوت زي (ج) الشامي. مش SH ولا J.",
+    "practice": "collision · visual · decision · usually · measure"
+  },
+  "grammar": {
+    "title": "for و since",
+    "text": "for مع مدة، و since مع نقطة بداية. والاتنين مع have.",
+    "examples": [
+      [
+        "three years",
+        "I've worked here for three years."
+      ],
+      [
+        "2021",
+        "I've worked here since 2021."
+      ],
+      [
+        "wrong: I work here since",
+        "right: I've worked here since"
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "أسئلة صعبة بعد العرض",
+    "lines": [
+      [
+        "Client",
+        "You say it's straightforward. How long have your clients used it?"
+      ],
+      [
+        "You",
+        "The first ones have had it since 2022, so almost five years."
+      ],
+      [
+        "Client",
+        "And have there been any serious failures?"
+      ],
+      [
+        "You",
+        "Let me address that concern directly. Yes, one, last March."
+      ],
+      [
+        "Client",
+        "Can you elaborate on that?"
+      ],
+      [
+        "You",
+        "The system stopped for two hours. In other words, no data was lost."
+      ],
+      [
+        "Client",
+        "And since then?"
+      ],
+      [
+        "You",
+        "We've had no failures for almost a year. This chart illustrates it."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "How long have you lived in your city, worked in sales, and studied English? What has changed since then?",
+    "ar": "استخدم for 3 مرات و since 3 مرات."
+  },
+  "review": [
+    {
+      "day": 51,
+      "words": [
+        "highlight",
+        "emphasize",
+        "in a nutshell",
+        "to sum up",
+        "key takeaway",
+        "pothole",
+        "speed limit",
+        "fine",
+        "tow",
+        "license plate"
+      ]
+    },
+    {
+      "day": 49,
+      "words": [
+        "endorse",
+        "testimonial",
+        "credible",
+        "evidence",
+        "back up",
+        "consumer",
+        "spending habits",
+        "afford",
+        "live within your means",
+        "save up"
+      ]
+    },
+    {
+      "day": 45,
+      "words": [
+        "trade-off",
+        "pros and cons",
+        "weigh up",
+        "narrow down",
+        "opt for",
+        "rip-off",
+        "knockoff",
+        "genuine",
+        "flawless",
+        "clearance sale"
+      ]
+    }
+  ]
+}

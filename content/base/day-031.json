@@ -1,0 +1,225 @@
+{
+  "day": 31,
+  "week": 5,
+  "date_ar": "السبت 23 يناير 2027",
+  "theme": "توزيع الشغل · صفات الناس",
+  "words": [
+    {
+      "w": "deadline",
+      "cat": "work",
+      "pos": "noun",
+      "say": "DED-lyn",
+      "ar": "آخر ميعاد للتسليم",
+      "ex": "The deadline was too close.",
+      "ex_ar": "آخر ميعاد كان قريب جدًا."
+    },
+    {
+      "w": "assign",
+      "cat": "work",
+      "pos": "verb",
+      "say": "uh-SYN",
+      "ar": "يكلّف حد بمهمة",
+      "ex": "She assigned the new client to me.",
+      "ex_ar": "كلّفتني بالعميل الجديد.",
+      "past": "assigned"
+    },
+    {
+      "w": "delegate",
+      "cat": "work",
+      "pos": "verb",
+      "say": "DEL-uh-gayt",
+      "ar": "يفوّض شغل لغيره",
+      "ex": "He didn't delegate, so he was always busy.",
+      "ex_ar": "مكانش بيفوّض، فكان مشغول دايمًا.",
+      "past": "delegated"
+    },
+    {
+      "w": "responsible for",
+      "cat": "work",
+      "pos": "expression",
+      "say": "ri-SPAHN-suh-bul for",
+      "ar": "مسؤول عن",
+      "ex": "I used to be responsible for two cities.",
+      "ex_ar": "كنت زمان مسؤول عن مدينتين."
+    },
+    {
+      "w": "progress report",
+      "cat": "work",
+      "pos": "noun",
+      "say": "PRAH-gress ri-PORT",
+      "ar": "تقرير سير العمل",
+      "ex": "We used to send a progress report weekly.",
+      "ex_ar": "كنا بنبعت تقرير سير عمل كل أسبوع."
+    },
+    {
+      "w": "considerate",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "kun-SID-er-ut",
+      "ar": "بيراعي مشاعر غيره",
+      "ex": "It was considerate of you to call.",
+      "ex_ar": "كان ذوق منك إنك اتصلت."
+    },
+    {
+      "w": "selfish",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "SEL-fish",
+      "ar": "أناني",
+      "ex": "He used to be selfish, but he changed.",
+      "ex_ar": "كان زمان أناني، بس اتغيّر."
+    },
+    {
+      "w": "generous",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "JEN-er-us",
+      "ar": "كريم",
+      "ex": "Her uncle was generous with everyone.",
+      "ex_ar": "عمها كان كريم مع الكل."
+    },
+    {
+      "w": "jealous",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "JEL-us",
+      "ar": "غيران",
+      "ex": "I was a little jealous of my sister.",
+      "ex_ar": "كنت غيران شوية من أختي."
+    },
+    {
+      "w": "easygoing",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "ee-zee-GOH-ing",
+      "ar": "سهل التعامل ومش بيزعل بسرعة",
+      "ex": "My old boss was easygoing.",
+      "ex_ar": "مديري القديم كان سهل التعامل."
+    }
+  ],
+  "quiz": [
+    [
+      "He shares everything he has. He is very ______.",
+      "generous"
+    ],
+    [
+      "She only thinks about herself. She is ______.",
+      "selfish"
+    ],
+    [
+      "The ______ is Thursday. We can't send it later than that.",
+      "deadline"
+    ],
+    [
+      "My manager ______ a difficult task to me yesterday.",
+      "assigned"
+    ],
+    [
+      "He was ______ because his friend got a better car.",
+      "jealous"
+    ]
+  ],
+  "sound": {
+    "title": "used to",
+    "text": "بتتنطق YOOSS-tuh كلمة واحدة، من غير d.",
+    "practice": "used to work · used to live · used to be"
+  },
+  "grammar": {
+    "title": "used to + فعل",
+    "text": "لعادة أو حالة كانت زمان وانتهت.",
+    "examples": [
+      [
+        "I don't smoke now.",
+        "I used to smoke."
+      ],
+      [
+        "He isn't shy now.",
+        "He used to be shy."
+      ],
+      [
+        "We don't live there now.",
+        "We used to live there."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "توزيع المهام",
+    "lines": [
+      [
+        "Manager",
+        "We used to miss every deadline. Let's change that."
+      ],
+      [
+        "You",
+        "I think we should delegate more."
+      ],
+      [
+        "Manager",
+        "Good. Who is responsible for the hotel clients?"
+      ],
+      [
+        "You",
+        "You assigned them to Ali last month."
+      ],
+      [
+        "Manager",
+        "Right. And the progress report?"
+      ],
+      [
+        "You",
+        "I used to write it alone, but now we share it."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "How did you use to be as a teenager? What is different now?",
+    "ar": "اتكلم دقيقة ونص، واستخدم used to 4 مرات."
+  },
+  "review": [
+    {
+      "day": 30,
+      "words": [
+        "bring up",
+        "point out",
+        "suggest",
+        "disagree",
+        "go over",
+        "argue",
+        "make up",
+        "hold a grudge",
+        "forgive",
+        "stubborn"
+      ]
+    },
+    {
+      "day": 28,
+      "words": [
+        "survey",
+        "take into account",
+        "acknowledge",
+        "follow through",
+        "constructive",
+        "atmosphere",
+        "venue",
+        "packed",
+        "run-down",
+        "well-maintained"
+      ]
+    },
+    {
+      "day": 24,
+      "words": [
+        "dissatisfied",
+        "insist on",
+        "threaten",
+        "legitimate",
+        "unacceptable",
+        "downtown",
+        "suburb",
+        "neighborhood",
+        "landmark",
+        "skyscraper"
+      ]
+    }
+  ]
+}

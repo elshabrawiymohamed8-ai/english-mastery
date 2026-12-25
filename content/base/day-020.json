@@ -1,0 +1,224 @@
+{
+  "day": 20,
+  "week": 3,
+  "date_ar": "الثلاثاء 12 يناير 2027",
+  "theme": "التارجت والعمولة · في السوبر ماركت",
+  "words": [
+    {
+      "w": "target",
+      "cat": "work",
+      "pos": "noun",
+      "say": "TAR-git",
+      "ar": "الهدف المطلوب بيعه",
+      "ex": "I hit my target on the 25th.",
+      "ex_ar": "حققت التارجت يوم 25."
+    },
+    {
+      "w": "commission",
+      "cat": "work",
+      "pos": "noun",
+      "say": "kuh-MISH-un",
+      "ar": "عمولة",
+      "ex": "She earned a good commission in May.",
+      "ex_ar": "أخدت عمولة كويسة في مايو."
+    },
+    {
+      "w": "bonus",
+      "cat": "work",
+      "pos": "noun",
+      "say": "BOH-nus",
+      "ar": "مكافأة",
+      "ex": "The team got a bonus at the end of the year.",
+      "ex_ar": "الفريق أخد مكافأة في آخر السنة."
+    },
+    {
+      "w": "quota",
+      "cat": "work",
+      "pos": "noun",
+      "say": "KWOH-tuh",
+      "ar": "الحصة المطلوبة من كل بائع",
+      "ex": "Everyone met the quota except him.",
+      "ex_ar": "الكل حقق الحصة المطلوبة ما عدا هو."
+    },
+    {
+      "w": "fall short",
+      "cat": "work",
+      "pos": "expression",
+      "say": "fawl SHORT",
+      "ar": "ميوصلش للمطلوب",
+      "ex": "We fell short by only two sales.",
+      "ex_ar": "كان ناقصنا بيعتين بس.",
+      "past": "fell short"
+    },
+    {
+      "w": "groceries",
+      "cat": "life",
+      "pos": "noun",
+      "say": "GROH-suh-reez",
+      "ar": "مشتريات البقالة",
+      "ex": "I bought groceries on my way home.",
+      "ex_ar": "اشتريت طلبات البيت وانا راجع."
+    },
+    {
+      "w": "aisle",
+      "cat": "life",
+      "pos": "noun",
+      "say": "YL",
+      "ar": "ممر (سوبر ماركت أو طيارة)",
+      "ex": "I found the rice in aisle four.",
+      "ex_ar": "لقيت الرز في الممر رقم أربعة."
+    },
+    {
+      "w": "expiration date",
+      "cat": "life",
+      "pos": "noun",
+      "say": "ek-spuh-RAY-shun dayt",
+      "ar": "تاريخ انتهاء الصلاحية",
+      "ex": "I forgot to check the expiration date.",
+      "ex_ar": "نسيت أبص على تاريخ الصلاحية."
+    },
+    {
+      "w": "on sale",
+      "cat": "life",
+      "pos": "expression",
+      "say": "on SAYL",
+      "ar": "عليه تخفيض",
+      "ex": "Olive oil was on sale yesterday.",
+      "ex_ar": "زيت الزيتون كان عليه تخفيض امبارح."
+    },
+    {
+      "w": "checkout",
+      "cat": "life",
+      "pos": "noun",
+      "say": "CHEK-owt",
+      "ar": "مكان الدفع",
+      "ex": "There was a long line at the checkout.",
+      "ex_ar": "كان فيه طابور طويل عند الدفع."
+    }
+  ],
+  "quiz": [
+    [
+      "Check the ______ before you buy the yogurt.",
+      "expiration date"
+    ],
+    [
+      "The bread is in the next ______, on the left.",
+      "aisle"
+    ],
+    [
+      "This jacket was ______, so I paid half the price.",
+      "on sale"
+    ],
+    [
+      "We needed ten thousand, but we ______. We made only nine.",
+      "fell short"
+    ],
+    [
+      "For every car he sells, he gets a three percent ______.",
+      "commission"
+    ]
+  ],
+  "sound": {
+    "title": "حروف مبتتنطقش",
+    "text": "حرف s في aisle ساكت، والكلمة بتتنطق زي I'll. وحرف w في sword ساكت.",
+    "practice": "aisle · island · receipt · half · know"
+  },
+  "grammar": {
+    "title": "أفعال شاذة: get, meet, fall",
+    "text": "got, met, fell. وخد بالك: hit و cost و let مبيتغيروش.",
+    "examples": [
+      [
+        "I get a bonus.",
+        "I got a bonus."
+      ],
+      [
+        "We meet the quota.",
+        "We met the quota."
+      ],
+      [
+        "It costs a lot.",
+        "It cost a lot."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "آخر الشهر",
+    "lines": [
+      [
+        "Colleague",
+        "Did you hit your target?"
+      ],
+      [
+        "You",
+        "Almost. I fell short by one sale."
+      ],
+      [
+        "Colleague",
+        "So you didn't get the bonus?"
+      ],
+      [
+        "You",
+        "No, but the commission was good. I met three new clients."
+      ],
+      [
+        "Colleague",
+        "That's great. What was the difference this month?"
+      ],
+      [
+        "You",
+        "I called every client twice, and I kept notes."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "Tell me about your best month in sales. What was your target? What did you do differently?",
+    "ar": "اتكلم 90 ثانية بالماضي من غير ما تقف."
+  },
+  "review": [
+    {
+      "day": 19,
+      "words": [
+        "upgrade",
+        "add-on",
+        "bundle",
+        "throw in",
+        "free trial",
+        "cut down on",
+        "dehydrated",
+        "nutritious",
+        "allergic",
+        "go bad"
+      ]
+    },
+    {
+      "day": 17,
+      "words": [
+        "sell out",
+        "best-seller",
+        "stock up on",
+        "launch",
+        "demand",
+        "portion",
+        "refill",
+        "split the bill",
+        "tip",
+        "make a reservation"
+      ]
+    },
+    {
+      "day": 13,
+      "words": [
+        "commit to",
+        "remind",
+        "arrange",
+        "call off",
+        "availability",
+        "look after",
+        "spoil",
+        "grow up",
+        "behave",
+        "strict"
+      ]
+    }
+  ]
+}

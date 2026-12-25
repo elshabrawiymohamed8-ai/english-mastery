@@ -1,0 +1,343 @@
+# 43 | Comparing Products · A Shopping Trip
+outperform|A B2|to work or do better than something else|The new chip outperforms last year's model by 40%.|outperform competitors; consistently outperform|surpass|underperform|outperform than the old one > outperform the old one|No "than" after outperform.
+superior|A B2|better in quality|The image quality is superior in low light.|superior quality; superior to|better|inferior|superior than > superior to|Superior and inferior take TO, not than.
+inferior|A B2|lower in quality|Inferior cables cause most network faults.|inferior quality; inferior to|worse|superior|inferior than > inferior to|It sounds harsh. With clients, say "more basic".
+comparable|A B2|similar enough to be compared|The two systems are comparable in price.|comparable to; a comparable product|similar|different|comparable with (exact match) > comparable to|"On paper, they're comparable" introduces a "but".
+specification|D B2|a detailed description of a product or requirement|The specification asks for 30 days of storage.|meet the specification; technical specifications|spec|-|specifications of the camera is > specifications of the camera are|People usually say "the specs".
+browse|B B1|to look at things without a plan to buy|Many visitors only browse the website.|browse the web; just browsing|look around|-|I browse in the products > I browse the products|"I'm just browsing, thanks" is what you tell a shop assistant.
+window shopping|B B1|looking at shop windows without buying|-|go window shopping|browsing|-|shopping the windows > window shopping|Clients do it too: they ask for prices but have no project.
+a steal|B B2|something at a surprisingly low price|At that price, the switch is a steal.|an absolute steal|a bargain|a rip-off|It's a stealing > It's a steal|Informal. Steal (verb) means to take illegally.
+try on|B B1|to put on clothes to see if they fit|-|try on a jacket; try it on|-|-|try the shirt > try on the shirt|"Try out" is for products: "Try out the software."
+fitting room|B B1|a room in a shop where you try on clothes|Cameras are never allowed in fitting rooms.|use the fitting room|changing room|-|measure room > fitting room|A legal point: privacy laws protect these areas.
+R|Two Boxes, Two Prices|Buying guide
+~Put two eight-port switches on a table. One costs 190 riyals, and the other costs 540. They have the same number of ports and the same lights. Is the second one overpriced, or is the first one a steal?
+~On paper, they are comparable. Look more closely at the specifications, though, and the differences appear. The cheaper switch gives a total of 60 watts to all its ports. If you connect eight cameras that each need 12 watts, some of them will simply turn off. The more expensive one gives 150 watts, runs cooler and has a five-year warranty.
+~That doesn't mean that the cheaper one is inferior in every situation. For four small indoor cameras, it's perfectly fine. The other one only outperforms it when the load is heavy.
+~So the question isn't "Which one is better?" It's "Better for what?" A good salesperson asks that question before the client does.
+?What is the hidden limit of the cheaper switch?|It can't power eight cameras|It has fewer ports|It has no lights
+?When is the cheaper switch a sensible choice?|For a few small cameras|For a heavy load|When you need a long warranty
+?What is the main idea of the text?|The right product depends on the need|Expensive products are always better|Specifications are not important
+L|Comparing Products for a Client
+?What does this client care about most?|Speed|Price|Size
+?How does the seller treat the competitor's product?|Fairly, saying it suits light use|Rudely, calling it bad|He refuses to discuss it
+E|Fair question = سؤال في محله; On paper, the two are comparable = على الورق الاتنين متقاربين; I wouldn't say that = مقدرش أقول كده
+W|Compare your product with a competitor's. Be fair: give one strength of theirs and two of yours.|Both recorders are comparable in price and storage. The competitor's model is smaller, so it's a good choice for a tiny shop. However, ours outperforms it in two ways. First, it searches one day of video in less than ten seconds. Second, it has a three-year warranty, while theirs has only one. If you check video every day, ours is superior. If you rarely open it, theirs is enough.
+# 44 | Describing Products Precisely · Buying Decisions
+versatile|D B2|able to be used in many different ways|It's a versatile sensor for doors, windows and cabinets.|a versatile tool; highly versatile|flexible|limited|a versatile of uses > versatile|A great compliment for a product or an employee.
+compact|D B1|small and taking little space|The compact model fits behind a TV.|a compact design; compact and lightweight|small|bulky|a compacted device > a compact device|Compact sounds like an advantage. Small may not.
+cutting-edge|D B2|using the newest ideas and technology|They use cutting-edge video analytics.|cutting-edge technology; cutting-edge research|state-of-the-art|outdated|a cut-edge technology > cutting-edge technology|Don't overuse it. Every brochure says it.
+outdated|D B1|old and no longer useful or modern|The outdated firmware is a security risk.|outdated equipment; an outdated system|old-fashioned|up-to-date|an out date system > an outdated system|Out of date = old. Expired = past its valid date.
+user-friendly|D B1|easy to use or understand|Guards like it because it's user-friendly.|a user-friendly interface; user-friendly software|easy to use|complicated|friendly user > user-friendly|You can add -friendly to other words: "budget-friendly".
+impulse buy|B B2|something you buy suddenly without planning|Nobody buys a gate barrier as an impulse buy.|make an impulse buy; avoid impulse buys|-|planned purchase|I bought it by impulse > I bought it on impulse|"On impulse" is the adverb phrase.
+splurge on|B B2|to spend a lot of money on something enjoyable|The hotel splurged on the lobby and saved on security.|splurge on a meal|spend freely on|save on|splurge in > splurge on|The opposite pattern: "splurge on X, save on Y".
+budget-friendly|B B1|not expensive|We have a budget-friendly option for small sites.|a budget-friendly option|affordable|expensive|a friend of budget > budget-friendly|A positive alternative to "cheap".
+second-hand|B B1|not new; owned by someone before|We don't install second-hand equipment.|a second-hand car; buy second-hand|used|brand new|a second hand of car > a second-hand car|"Pre-owned" sounds more elegant in luxury markets.
+return policy|B B1|the rules for giving back a product|Our return policy allows exchanges within 14 days.|a 30-day return policy; check the return policy|-|-|a politics of return > a return policy|Policy = rules. Politics = government.
+R|The Camera Nobody Used|Product story
+~A clinic in Tanta bought a cutting-edge camera system in 2022. It could recognize faces, count people, read number plates and send alerts in eleven languages. The owner had seen it at an exhibition and bought it the same day. It was, he admits, an expensive impulse buy.
+~Two years later, our technician visited the clinic. He asked the receptionist which features she used. "I can see the door," she said. That was all. The screen was full of small icons that nobody had explained, and the menu was in English only.
+~He suggested a compact, budget-friendly system with one large button for each camera. It looked almost outdated beside the old one. But it was user-friendly, and within a day all five receptionists were using it.
+~The lesson is simple. A versatile product isn't the one with the most functions. It's the one whose functions people actually use. Before you splurge on technology, ask who will touch it every morning.
+?How did the clinic owner choose the first system?|Suddenly, after seeing it at an exhibition|After asking his staff|After a long comparison
+?Why did staff use so little of it?|It was complicated and unexplained|It was broken|It was too slow
+?What question does the writer recommend?|Who will use it every day?|How many functions does it have?|How new is it?
+L|Choosing the Right Device
+?What are the client's two needs?|A small size and easy use|A low price and a long warranty|A modern look and high speed
+?What does the seller say about the design?|It's old, but the technology inside is new|It's the newest one|It will change soon
+E|That depends = على حسب; What matters most to you? = إيه أهم حاجة بالنسبالك؟; My staff change a lot = الموظفين عندي بيتغيروا كتير
+W|Describe a product for someone who isn't technical. Use at least three adjectives from today.|This small device controls your front door. It's compact, so it fits next to any door frame, and it's very user-friendly: you press one button to open and one to lock. It is also versatile, because it works with a card, a code or your phone. It isn't the most cutting-edge model we have, but it's a budget-friendly choice for a small office.
+# 45 | Helping a Client Decide · Real or Fake
+trade-off|A B2|a balance between two things you can't have together|There's a trade-off between image quality and storage.|a trade-off between; make a trade-off|balance|-|a trade-off of price with quality > a trade-off between price and quality|Honest sellers explain trade-offs before the client finds them.
+pros and cons|C B1|advantages and disadvantages|Let me list the pros and cons of wireless.|weigh the pros and cons; list the pros and cons|advantages and disadvantages|-|the pros and the corns > the pros and cons|Always in this order: pros, then cons.
+weigh up|C B2|to think carefully before you decide|We're weighing up two locations for the control room.|weigh up the options; weigh up the risks|consider|-|weight up > weigh up|Weigh is the verb. Weight is the noun.
+narrow down|C B2|to reduce the number of choices|We narrowed the list down to two suppliers.|narrow down the options; narrow it down to|reduce|widen|narrow down for two > narrow down to two|Use TO before the final number.
+opt for|A B2|to choose one thing|Most hotels opt for the silent alarm.|opt for the cheaper option|choose|reject|opt to the first > opt for the first|Opt FOR a thing, opt TO do something.
+rip-off|B B2|something that costs far more than it should|-|a complete rip-off; What a rip-off!|-|a bargain|a rap-off > a rip-off|Very informal. Never write it to a supplier.
+knockoff|B B2|a cheap illegal copy of a product|Knockoff chargers have started several fires.|a cheap knockoff; knockoff brands|fake|genuine product|a copy product > a knockoff|In formal writing, use "counterfeit".
+genuine|B B2|real and not false|We only supply genuine parts with serial numbers.|genuine leather; genuine parts; genuine interest|authentic|fake|a geniune > genuine|People can be genuine too: honest and sincere.
+flawless|B B2|perfect, with no mistakes|The live demonstration was flawless.|flawless English; a flawless performance|perfect|faulty|without flawless > flawless|You don't need flawless English to win a client!
+clearance sale|B B1|a sale to get rid of old stock|We're having a clearance sale on analog recorders.|an end-of-season clearance sale|-|-|a clear sale > a clearance sale|"Customs clearance" is a different phrase.
+R|How to Spot a Fake|Safety bulletin
+~Last month, a contractor bought forty "original" power supplies for a third of the usual price. The seller called it a clearance sale. Eleven units failed within two weeks, and one of them burned a cabinet.
+~Knockoffs have become very good. The box, the logo and even the hologram may look flawless. So how can you tell?
+~Weigh it. Genuine power supplies contain more metal, so they are as heavy as the data sheet says. Fakes are often 20 to 30% lighter. Check the serial number on the manufacturer's website. Finally, trust the price. If it seems too good to be true, it probably is.
+~Some buyers argue that there is a trade-off: a small risk for a big saving. Weigh up the numbers honestly. The contractor saved 2,100 riyals. The cabinet, the lost working day and the angry client cost him almost 30,000.
+~When you've narrowed your list down to two sellers, opt for the one who gives you serial numbers before you ask.
+?What happened to some of the power supplies?|They stopped working quickly|They were stolen|They were returned
+?What is a quick physical test?|Checking the weight|Looking at the logo|Opening the box
+?How does the writer answer the "small risk" argument?|By comparing the saving with the real cost|By saying fakes are illegal|By blaming the contractor
+L|A Client Torn Between Two Offers
+?What is the disadvantage of the cheaper option?|A shorter warranty|A slower speed|A bigger size
+?How long can the client change his mind?|Thirty days|A week|He can't
+E|let's weigh up the pros and cons = تعالى نوزن المميزات والعيوب; You've helped me narrow it down = ساعدتني أضيّق الاختيارات; I'll opt for yours = هختار بتاعكم
+W|A client must choose between wired and wireless cameras. Explain the trade-off and give your advice.|Both options have pros and cons. Wireless cameras are quicker to install, and you don't need to open the walls. The trade-off is reliability: thick concrete can weaken the signal. Wired cameras take longer, but they are as stable as your electricity. Your building is new and the ceilings are still open, so I'd opt for wired. If the building were finished, my answer would be different.
+# 46 | Product Categories · Fabric and Clothes
+value for money|A B1|how good something is compared with its price|This kit is excellent value for money.|good value for money; offer value for money|worth|waste of money|a good value of money > good value for money|No "a" before good value.
+premium|A B2|of very high quality and price|The premium plan includes a visit every month.|a premium product; pay a premium|high-quality|basic|a premium quality product price > a premium price|"Pay a premium" means to pay extra.
+entry-level|A B2|the simplest and cheapest of its type; for beginners|The entry-level model has no night vision.|an entry-level model; an entry-level job|basic|advanced|an enter level > an entry-level|"An entry-level job" needs little experience.
+high-end|A B2|expensive and excellent quality|High-end hotels want invisible cameras.|a high-end product; high-end customers|luxury|low-end|a high-ended hotel > a high-end hotel|Similar to premium, but also for shops and markets.
+mid-range|A B2|between cheap and expensive|Mid-range systems are our main business.|a mid-range price; a mid-range phone|moderate|-|a middle price product > a mid-range product|Most buyers choose the middle of three options.
+fabric|B B1|cloth used for clothes or furniture|-|cotton fabric; soft fabric|material; cloth|-|a fabric of cars > a car factory|False friend: a factory makes things. Fabric is cloth.
+loose-fitting|B B2|(clothes) not tight|-|loose-fitting clothes|baggy|tight|wide clothes > loose-fitting clothes|Lose (verb) and loose (adjective) are different words.
+shrink|B B1|to become smaller|Profit margins shrank last year.|shrink in the wash; a shrinking market|get smaller|expand|The shirt was shrinked > The shirt shrank|Irregular: shrink, shrank, shrunk.
+fade|B B1|to lose colour or slowly disappear|The label faded in the sun, so nobody can read it.|colours fade; fade away|-|brighten|The color is fading out from sun > The colour is fading in the sun|Interest and memories can fade too.
+stain|B B1|a dirty mark that is hard to remove|-|a coffee stain; remove a stain|mark|-|a stained of oil > an oil stain|"Stainless steel" is steel that doesn't stain.
+R|Good, Better, Best|Pricing article
+~Why do so many companies offer three versions of the same product? Because people don't judge prices alone. They compare.
+~Show a client one system for 9,000 riyals, and he asks, "Is that expensive?" Show him three, an entry-level one for 5,500, a mid-range one for 9,000 and a premium one for 16,000, and the question changes to "Which one is right for me?" The more clearly you describe each level, the easier the choice becomes.
+~The secret is to write who each level is for, not only what it contains. "For shops with one entrance." "For offices with up to fifty people." "For high-end hotels that need 24-hour support." Most clients recognize themselves immediately.
+~Be careful, though. If the entry-level version is so weak that nobody should buy it, clients will feel the trick, and their trust will fade. Each level must be good value for money for somebody. The best salespeople sometimes say, "You don't need the premium one." It's surprising how often that client comes back.
+?How does offering three options change the client's question?|From the price to the best fit|From quality to price|From one supplier to another
+?What should you write for each level?|The type of customer it suits|A long list of functions|The profit margin
+?What does the writer warn against?|A bad basic version used as a trick|Selling to hotels|Describing the levels clearly
+L|Choosing the Right Level
+?How big is the client's hotel?|Twelve rooms|Fifty rooms|A hundred rooms
+?Why does the client trust the seller?|He didn't push the most expensive option|He offered a big discount|He has worked in hotels
+E|does the job = بتأدي الغرض; the best value for money = أحسن قيمة مقابل السعر; I appreciate that = أقدّر لك ده
+W|Describe three packages for one service: entry-level, mid-range and premium. Say who each one is for.|Our maintenance service has three levels. The entry-level plan includes two visits a year, and it's for small shops with up to eight cameras. The mid-range plan adds phone support and spare parts. It offers the best value for money for offices and schools. The premium plan includes a monthly visit and a technician within four hours. It's designed for high-end hotels and hospitals. The more critical your site is, the more sense it makes.
+# 47 | What Makes You Different · Fashion and Taste
+distinguish|A B2|to see or show the difference between things|The software can distinguish a cat from a person.|distinguish between; distinguish A from B|differentiate|confuse|distinguish the good and bad > distinguish the good from the bad|The adjective is distinctive: "a distinctive style".
+resemble|A B2|to look like or be similar to|Their interface resembles ours.|closely resemble; resemble each other|look like|differ from|resemble to his father > resemble his father|No preposition and no -ing form in normal use.
+equivalent|A B2|equal in value, meaning or purpose|Is there an equivalent model from another brand?|equivalent to; an equivalent product; the equivalent of|equal|different|equivalent with > equivalent to|A key tender phrase: "or equivalent".
+unique selling point|A B2|the thing that makes a product different from all others|Our unique selling point is same-day service.|identify your unique selling point|USP|-|our unique point for sell > our unique selling point|Often shortened to USP. Say each letter.
+compatible|D B2|able to work together|The new cameras are compatible with your recorder.|compatible with; fully compatible|suited|incompatible|compatible to > compatible with|Always check compatibility before you quote.
+trendy|B B1|modern and fashionable|-|a trendy café; trendy clothes|fashionable|old-fashioned|a trend shop > a trendy shop|Informal. It can suggest "won't last long".
+timeless|B B2|never becoming old-fashioned|A simple, timeless design suits any office.|a timeless design; a timeless classic|classic|dated|without time design > a timeless design|The opposite idea of trendy.
+suit|B B1|to look good on someone; to be right for someone|Would Thursday suit you?|suit someone's needs; it suits you|be right for|-|This colour is suitable on you > This colour suits you|Fit = right size. Suit = looks good or is convenient.
+go with|B B1|to match or look good together; to choose|Let's go with the white model.|go with a shirt; go with the first option|match|clash with|This tie goes on the shirt > This tie goes with the shirt|"Let's go with..." is a natural way to announce a choice.
+old-fashioned|B B1|not modern|Paper visitor books look old-fashioned today.|an old-fashioned idea; look old-fashioned|dated|modern|an old fashion phone > an old-fashioned phone|Don't forget the -ed ending.
+R|What Only You Can Say|Marketing column
+~Read these sentences: "We offer high quality." "Our team is professional." "Customer satisfaction is our priority." Now imagine them on your competitor's website. Do they still work? Then they aren't unique selling points. They are wallpaper.
+~A real USP passes a simple test: your competitor can't honestly say it. "We answer calls in Arabic, English and Urdu, 24 hours a day." "All our cameras are compatible with systems from the last ten years, so you don't have to replace anything." These sentences distinguish you, because they are specific and can be checked.
+~Many companies resemble each other so closely that clients choose by price. That isn't the client's fault. If you give people two equivalent offers, the cheaper one is the logical choice.
+~To find your USP, don't sit in a meeting room. Call five clients and ask why they chose you. Their answers are often surprising. One company believed that its strength was technology. Its clients said, "Your driver always calls before he arrives."
+?Why does the writer call the first sentences "wallpaper"?|Everyone uses them, so nobody notices them|They are beautiful|They are about offices
+?What makes a selling point strong?|It is specific and checkable|It is short|It uses modern words
+?What does the example of the driver show?|Clients may value things you don't expect|Technology isn't important|Drivers should speak three languages
+L|A Tough Question from a Buyer
+?What number does the seller use?|Repairs are 40% faster|Prices are 40% lower|40 clients have changed supplier
+?Why would changing supplier be cheap for this buyer?|The old system can stay|There is a discount|Training is free
+E|What distinguishes you? = إيه اللي بيميزكم؟; Everyone says that = الكل بيقول كده; there's no need to replace anything = مش محتاج تغيّر حاجة
+W|Write your company's unique selling point in three sentences. It must be specific and possible to check.|We repair any system within one working day, or the visit is free. Our products are compatible with equipment from eight different brands, so our clients keep what they already have. Other companies may resemble us on paper, but last year 91% of our clients renewed their contracts, and you can call any of them.
+# 48 | Numbers and Differences · Shopping Online
+by far|A B2|by a large amount|This is by far the busiest entrance.|by far the best; by far the largest|easily|-|by far more better > by far the best|Use it with superlatives: the best, the most, the fastest.
+significantly|A B2|by an amount large enough to notice|The new lens is significantly sharper.|significantly higher; significantly improve|considerably|slightly|significant better > significantly better|You need the adverb (-ly) before a comparative.
+slightly|A B1|a little|The black version is slightly more expensive.|slightly higher; slightly different|a bit|significantly|a slightly change > a slight change|Slightly + adjective, slight + noun.
+nowhere near|A B2|not at all close to|We're nowhere near the end of the project.|nowhere near enough; nowhere near ready|far from|close to|no where near from > nowhere near|Informal but strong. Follow with a noun or adjective.
+roughly|A B1|about, not exactly|The site needs roughly sixty cameras.|roughly half; roughly speaking|approximately|exactly|roughly about 60 > roughly 60|Don't use roughly and about together.
+track an order|B B1|to follow where your order is|Clients can track an order on our website.|track your order online; a tracking number|follow|-|trace my order's track > track my order|The "tracking number" is what the courier gives you.
+self-checkout|B B1|a machine where customers pay by themselves|We install cameras above every self-checkout.|use the self-checkout|-|cashier|a self service cash > a self-checkout|A growing market for loss prevention cameras.
+loyalty card|B B1|a card that gives regular customers rewards|-|collect points on a loyalty card|rewards card|-|a card of loyal > a loyalty card|Today most are apps, not cards.
+cash on delivery|B B1|paying when the product arrives|New clients pay cash on delivery.|pay cash on delivery|COD|prepayment|cash in delivery > cash on delivery|Shortened to COD in documents.
+wait in line|B B1|to stand behind others until it's your turn|Visitors wait in line for a paper pass.|wait in line for; cut in line|queue|-|wait in the queue line > wait in line|British English says "queue".
+R|Queues Cost More Than You Think|Retail report
+~We measured waiting times in eleven supermarkets for one month, using cameras that count people. The results surprised the owners.
+~Shoppers waited for roughly six minutes on average. That is only slightly longer than last year. But the average hides the real story. Between six and eight on Thursday evening, by far the busiest time, customers waited in line for up to nineteen minutes. In that period, about one basket in twenty was left on the floor. Its owner had simply walked out.
+~The stores with self-checkouts did significantly better: 40% fewer abandoned baskets. They were nowhere near perfect, though. Older customers avoided the machines, and staff had to help with one purchase in four.
+~Our recommendation isn't to buy more machines immediately. First, move two employees from the morning to Thursday evening. It costs nothing. Then measure again.
+?When was the longest waiting time?|Thursday evening|Every morning|Friday at noon
+?What did some customers do because of the wait?|They left without buying|They complained to staff|They used a loyalty card
+?What does the report recommend first?|Changing staff hours|Buying machines|Closing earlier
+L|A Report for Management
+?How did store sales change?|They fell a little|They rose sharply|They stayed exactly the same
+?What could help sales in Jeddah?|Letting customers pay when the order arrives|Opening more stores|Lower prices
+E|Riyadh, by far = الرياض بفارق كبير; nowhere near it yet = لسه بعيدة جدًا عنها; What would close the gap? = إيه اللي يسد الفجوة؟
+W|Compare two months, branches or products with numbers. Use "roughly", "slightly" and "significantly".|In May, we received roughly 140 orders, compared with 120 in April. The Riyadh branch grew significantly, by 28%, because of a new contractor. Jeddah was slightly lower than the month before. By far our best product was the outdoor camera, which represented almost half of all orders. We are nowhere near our yearly target yet, but the direction is good.
+# 49 | Proving Your Claims · Managing Money
+endorse|A C1|to publicly say that you support or approve something|A well-known hospital endorsed our system.|endorse a product; officially endorse|support|criticize|endorse on the product > endorse the product|The noun is endorsement.
+testimonial|A B2|a written statement from a happy client|Can we use your comment as a testimonial?|a client testimonial; collect testimonials|recommendation|-|a testimony from client > a testimonial from a client|Testimony is what you say in a court.
+credible|A B2|able to be believed|You need credible numbers, not big promises.|a credible source; a credible offer|believable|unbelievable|a credit man > a credible man|The noun is credibility: "build credibility".
+evidence|A B1|facts that show something is true|The video was used as evidence.|strong evidence; evidence of|proof|-|an evidence > a piece of evidence|Uncountable: no "a" and no plural.
+back up|A B1|to support with facts; to make a copy of data|The system backs up the video every night.|back up a claim; back up data|support|undermine|back up with evidences > back up with evidence|Two useful meanings: arguments and data.
+consumer|B B1|a person who buys things for personal use|Consumer cameras are not made for factories.|consumer rights; consumer behaviour|buyer|producer|the consuming people > consumers|B2C = business to consumer. B2B = business to business.
+spending habits|B B2|the usual way that you use money|The app shows customers' spending habits.|change your spending habits|-|-|habits of spend > spending habits|"Old habits die hard" is a well-known saying.
+afford|B B1|to have enough money or time for something|Small shops can't afford a full-time guard.|afford to buy; can't afford|manage to pay for|-|I can't afford buying > I can't afford to buy|Usually with can or can't: "We can't afford a delay."
+live within your means|B B2|to spend only what you can pay for|-|learn to live within your means|-|overspend|live inside my means > live within my means|The opposite: "live beyond your means".
+save up|B B1|to keep money for a future purpose|They're saving up for a second branch.|save up for a car|put aside|spend|save up money to a car > save up for a car|Save up FOR something.
+R|Can You Prove It?|Assessment article
+~A salesman tells you that his system "reduces theft dramatically". Do you believe him? Probably not. The word "dramatically" costs nothing. Now he says, "A shop in Khobar lost goods worth 7,400 riyals a month before the installation, and 1,900 after it. Here's the manager's number." Suddenly the claim is credible.
+~There are three levels of proof. The weakest is an adjective: excellent, leading, unique. The second is a testimonial. It is stronger, because someone else is speaking, but everyone knows that companies only publish the good ones. The strongest is evidence that the client can check without you: a phone number, a visit, a before-and-after report.
+~Collect this evidence before you need it. When an installation goes well, ask two questions after three months. What has changed? May we mention it? Most clients are happy to endorse a company that solved a real problem.
+~And if you can't back up a claim, don't make it. Buyers forget many things, but they rarely forget the moment when they discovered an exaggeration. One weak number can make them doubt ten strong ones.
+?Why does the second statement sound more believable?|It gives numbers and a way to check them|It uses stronger adjectives|It mentions a lower price
+?What is the weakness of testimonials?|Companies choose only positive ones|They are too long|They come from employees
+?When should you ask clients for evidence?|A few months after a successful installation|Before you install the system|When you need a new sale
+?What is the danger of exaggerating?|It damages trust in everything you say|It increases the price|It makes clients buy too quickly
+L|A Client Who Wants Proof
+?What evidence does the seller show?|Bills from before and after|A new brochure|A video of the hotel
+?How will the client begin?|With one floor only|With the whole hotel|With a free trial at home
+?Why isn't the testimonial enough for this client?|Anyone could have written it|It was in another language|It was too old
+E|These are big claims = ده كلام كبير; Can you back them up? = تقدر تثبت ده؟; Here's the evidence = وده الدليل
+W|Write 100 words to persuade a client. Make one claim and back it up with numbers and a source they can check.|Dear Mr. Nasser, // You asked whether our system really saves time. I'd rather show you evidence than promises. A logistics company with a gate similar to yours used to register 160 trucks a day by hand, and each truck waited for about four minutes. After we installed number plate cameras, the wait dropped to thirty seconds. That is more than nine hours saved every day. The operations manager, Mr. Tariq, has agreed to take your call, and he can show you his reports. If his answers convince you, we could test one gate for a month. // Kind regards, Dina
+# 50 | Preparing a Presentation · Public Transport
+showcase|C B2|to show the best parts of something|The exhibition is a chance to showcase our work.|showcase a product; showcase your skills|display|hide|make a showcase of our skills in the CV > showcase our skills|As a noun, a glass cabinet or a special event.
+audience|C B1|the people who watch or listen to something|Our audience will be engineers, not managers.|engage an audience; the target audience|listeners|-|the audiences was happy > the audience was happy|Know your audience before you make one slide.
+engage|C B2|to get and keep someone's attention or interest|A question engages people faster than a fact.|engage an audience; engage with clients|involve|bore|engage to the audience > engage the audience|The adjective is engaging: "an engaging speaker".
+visual aid|C B2|a picture, chart or object that helps people understand|One floor plan is the best visual aid.|use visual aids|illustration|-|a visible help > a visual aid|Slides, photos, videos and samples are all visual aids.
+rehearse|C B2|to practise something before you do it in public|We rehearsed the demo three times.|rehearse a presentation; rehearse a speech|practise|improvise|I repeated my presentation to be ready > I rehearsed my presentation|Rehearse aloud, not in your head.
+commuter|B B2|a person who travels to work regularly|Commuters need fast gates at the station.|daily commuters; a commuter train|traveller|-|a commute (person) > a commuter|The person: commuter. The trip: commute.
+public transport|B B1|buses, trains and the metro|There's no public transport near the site.|use public transport; by public transport|mass transit|private car|the general transports > public transport|Uncountable. American English: public transportation.
+fare|B B1|the price of a journey|-|a bus fare; pay the fare|ticket price|-|the fair of the bus > the bus fare|Fare (price) and fair (just) sound the same.
+rush hour|B B1|the time when traffic is heaviest|Avoid deliveries during rush hour.|during rush hour; rush-hour traffic|peak time|off-peak|in the rush time > during rush hour|Singular: rush hour, not "rush hours".
+congestion|B B2|too much traffic or data in one place|Network congestion made the video slow.|traffic congestion; network congestion|crowding|-|the road is congestion > the road is congested|Works for roads and networks.
+R|Your First Two Minutes|Presentation guide
+~You have rehearsed your presentation. You have checked the projector and the clicker. Now forty people are looking at you, and you have about two minutes before some of them look at their phones.
+~Don't waste that time. The usual opening, "Good morning, my name is Sherif, and today I'm going to talk about our company", tells the audience nothing they don't already know. Save your name for later.
+~Start with something they have felt. If you are speaking to people who manage a metro station, ask, "Have you ever stood behind a broken gate at rush hour?" They have. They were angry commuters before they were managers. In one sentence, you've engaged the whole room.
+~Then use one visual aid, not ten. A single photo of the crowd at that gate will showcase the problem better than a page of statistics.
+~Finally, tell them where you're going: "In the next fifteen minutes, I'll show you how one city reduced this congestion by half." Now they have a reason to listen.
+?What is wrong with the usual opening?|It gives no new or interesting information|It is too long|It is impolite
+?Why does the question about the broken gate work?|The listeners have had this experience|It is about technology|It is a joke
+?How many images does the writer recommend at the start?|One|Ten|None
+L|The Day Before the Presentation
+?What is new for the speaker tomorrow?|The size of the audience|The topic|The language
+?How will the presentation begin?|With a question|With a chart|With a video
+E|Big day tomorrow = بكرة يوم مهم; I've rehearsed it every day = اتدربت عليه كل يوم; I'd rather engage them than read to them = أفضّل أشركهم بدل ما أقرالهم
+W|Write the opening of a presentation (60 to 80 words). Start with a question and say what the audience will learn.|Have you ever searched for one minute of video and lost a whole morning? Most security managers have. I've met eleven of them this month, and they all told me the same story. In the next ten minutes, I'll show you how a hospital in Jeddah reduced its search time from three hours to forty seconds. I'll use one floor plan and one live demo. Please stop me if you have a question.
+# 51 | Highlighting Key Points · On the Road
+highlight|C B1|to make people notice something important; the best part|I'd like to highlight two changes in the contract.|highlight a problem; the highlight of the day|stress|ignore|highlight on the problem > highlight the problem|No preposition after the verb.
+emphasize|C B2|to show that something is especially important|The consultant emphasized the need for backup power.|emphasize the importance of; strongly emphasize|stress|play down|emphasize on > emphasize|Common mistake: no ON after the verb. But "put emphasis on".
+in a nutshell|C B2|in very few words|In a nutshell, we save you two hours a day.|put it in a nutshell|briefly|in detail|in the nutshell > in a nutshell|A nutshell is tiny. So is your summary.
+to sum up|C B1|used to introduce a short final summary|To sum up, the project is on time and within budget.|to sum up the main points|in conclusion|-|for sum up > to sum up|Use it once, at the end. People expect you to finish soon.
+key takeaway|C B2|the main thing to remember from a talk|The key takeaway is that delay costs more than quality.|the key takeaways from|main point|-|the key take away food > the key takeaway|Takeaway food is the same word in British English.
+pothole|B B1|a hole in the surface of a road|The truck hit a pothole and two screens broke.|hit a pothole; fix the potholes|-|-|a road hole > a pothole|You can say "potholes in the plan" for small problems.
+speed limit|B B1|the maximum legal speed|The cameras check the speed limit near the school.|break the speed limit; within the speed limit|-|-|cut the speed limit > break the speed limit|You break a speed limit, a law or a rule.
+fine|B B1|money you pay as punishment|There's a fine for every day of delay.|pay a fine; get a fine; a heavy fine|penalty|reward|a fine of speed > a speeding fine|In contracts, "a late penalty" is the usual phrase.
+tow|B B2|to pull a vehicle with another vehicle|Cars parked at the loading gate will be towed.|tow a car; a tow truck|pull|push|The car was toed > The car was towed|Sounds exactly like toe.
+license plate|B B1|the metal sign with a car's number|The camera reads license plates at 80 km/h.|license plate recognition|number plate|-|the car's number board > the license plate|British English: number plate. The technology is called LPR or ANPR.
+R|What People Remember|Communication article
+~Researchers have tested this many times. After a one-hour presentation, most people have forgotten more than half of it by the next day. They remember a story, one number and how they felt.
+~This is bad news if you have thirty important points. It's good news if you have one. So decide on your key takeaway before you open PowerPoint. Write it in one sentence of fewer than twelve words. For example: "A plate-reading camera pays for itself in seven months."
+~Then say it three times. Say it in the first minute, highlight it in the middle with an example, and use it again at the end. "To sum up, the camera has paid for itself in every city we've tested." This isn't boring. It's kind. You have already done the thinking, so your audience doesn't have to.
+~When you want to emphasize something, slow down. Most speakers get louder. A short silence is far more powerful. In a nutshell: say less, say it again, and stop.
+?What do people usually remember from a presentation?|A story, a number and a feeling|All the main points|The first slide
+?How long should the main sentence be?|Under twelve words|Two or three lines|Exactly seven words
+?What is the best way to emphasize a point, according to the writer?|Pausing|Speaking louder|Using colours
+L|Closing the Presentation
+?How much has delivery time changed?|It is 50% shorter|It is 15% shorter|It hasn't changed
+?Where has the company just started?|In Dammam|In Jeddah|In Cairo
+E|in a nutshell = باختصار شديد; The key takeaway = أهم حاجة تفتكروها; it has already paid for itself = غطى تكلفته خلاص
+W|Choose a topic from your work. Write one key takeaway in fewer than twelve words. Then write a closing for your presentation.|Key takeaway: "Good cabling costs less than one bad week." // To sum up, we've looked at two offices with the same cameras and different cables. The first has already had five failures this year, and the second has had none. I'd like to emphasize one point: you only open the ceiling once. In a nutshell, good cabling costs less than one bad week. Thank you. I'm happy to take your questions.
+# 52 | Answering Questions · Accidents on the Road
+address a concern|C B2|to deal with or answer a worry|Let me address your concern about privacy.|address a concern directly; address an issue|respond to|ignore|address to the concern > address the concern|Address (verb) has two uses: deal with, and speak to.
+elaborate on|C B2|to explain with more details|Could you elaborate on the installation plan?|elaborate on a point; elaborate further|expand on|summarize|elaborate about > elaborate on|A polite way to ask for more: "Could you elaborate?"
+in other words|C B1|used to explain something in a simpler way|It's end-to-end encrypted. In other words, nobody else can see it.|-|that is to say|-|by other words > in other words|Use it after a technical sentence.
+illustrate|C B2|to make something clear with an example or picture|This chart illustrates the difference.|illustrate a point; clearly illustrate|demonstrate|-|illustrate you the idea > illustrate the idea for you|"To illustrate, ..." introduces an example.
+straightforward|C B2|easy to understand or do; honest|The setup is straightforward and takes an hour.|a straightforward process; fairly straightforward|simple|complicated|a straight process > a straightforward process|Also a compliment for an honest person.
+pull over|B B1|to drive to the side of the road and stop|-|pull over to the side; pull over and call|stop|drive on|stop on the side > pull over|"Pull over!" is what police officers say.
+overtake|B B2|to pass another vehicle or company|They overtook us in market share last year.|overtake a car; dangerous overtaking|pass|fall behind|overtaked > overtook|Used in business: "overtake a competitor".
+swerve|B B2|to change direction suddenly|-|swerve to avoid|veer|go straight|I swerved from the cat > I swerved to avoid the cat|Usually followed by "to avoid".
+collision|B B2|an accident when two things hit each other|A sensor prevents collisions between forklifts.|a head-on collision; avoid a collision|crash|-|a collusion on the road > a collision on the road|Collusion is a secret illegal agreement!
+near miss|B B2|an accident that almost happened|Report every near miss on site.|report a near miss|close call|-|a near accident miss > a near miss|An important phrase in site safety reports.
+R|When You Don't Know the Answer|Presentation skills
+~The presentation went well. Then someone in the third row asks a question, and your mind goes blank. It happens to everybody, and it isn't a disaster. It's a near miss, if you handle it calmly.
+~First, buy a little time honestly. Repeat the question in other words: "So you're asking whether it works during a power cut." This helps you, and it helps people who didn't hear. Sometimes the person corrects you, and the real question turns out to be easier.
+~Second, answer the part you know. "The cameras have batteries for four hours. I've seen that myself. As for the gates, I'd like to check with our engineer." A straightforward "I don't know, but I'll write to you today" has never destroyed a deal. A confident wrong answer has.
+~Third, address the concern behind the question. A person who asks about power cuts has probably lived through one. You might ask, "Has that happened to you?" Let him elaborate. His story often illustrates the need for your product better than your slides do.
+?What is the first technique?|Repeating the question differently|Changing the subject|Asking for a break
+?What is worse than "I don't know"?|A wrong answer given with confidence|A long silence|A short answer
+?Why should you ask about the person's experience?|It shows the real worry behind the question|It wastes time politely|It makes them feel guilty
+L|Hard Questions After the Presentation
+?What happened last March?|The system stopped for two hours|Data was stolen|A client cancelled
+?How does the speaker deal with the failure?|Admits it openly and explains|Denies it|Changes the subject
+E|Let me address that directly = خليني أرد على ده بصراحة; Can you elaborate on that? = ممكن توضح أكتر؟; In other words = بمعنى تاني
+W|A client asks: "What happens to our video if your company closes?" Write a clear and honest answer.|That's an important question, so let me address it directly. Your video is stored on a recorder in your own building. In other words, it belongs to you, and it doesn't depend on us. If our company closed tomorrow, the system would continue to work. You would lose our support, but any certified engineer could maintain it, because we use standard equipment. To illustrate, two of our clients have moved to other companies, and neither of them lost a single file.
+# 53 | A Tailored Solution · City and Environment
+tailor|A B2|to change something to fit a particular need|We tailored the reports to the hotel's needs.|tailor a solution; tailored to|customize|-|tailor for your needs it > tailor it to your needs|Tailor something TO someone's needs.
+pain point|A B2|a problem that a customer wants to solve|Their biggest pain point is slow visitor registration.|a key pain point; identify pain points|problem|-|the point of pain > the pain point|Sales jargon. With the client, simply say "problem".
+streamline|A B2|to make a process simpler and faster|One app streamlined the approval process.|streamline a process; streamline operations|simplify|complicate|streamline on the process > streamline the process|A strong verb for proposals and CVs.
+hassle-free|A B2|without problems or difficulty|We offer a hassle-free installation at night.|a hassle-free process|easy|troublesome|free from hassles > hassle-free|A hassle is an annoying small problem.
+customize|D B2|to change something for a particular user|You can customize the alerts for each guard.|customize the settings; fully customized|personalize|standardize|customize to me the report > customize the report for me|Arabic speakers often stress it wrongly: CUS-tomize.
+infrastructure|D B2|the basic systems a place or company needs|The building's network infrastructure is ten years old.|IT infrastructure; invest in infrastructure|-|-|infrastructures of the city is > the city's infrastructure is|Usually uncountable.
+sustainable|B B2|able to continue without harming the environment|Solar power makes the remote site sustainable.|sustainable growth; a sustainable solution|eco-friendly|harmful|sustained energy > sustainable energy|Also means "can continue": "This discount isn't sustainable."
+pollution|B B1|damage to air, water or land from waste|Dust and pollution block the lens in months.|air pollution; reduce pollution|contamination|-|the pollutions > pollution|Uncountable.
+overcrowded|B B1|with too many people or things|The server room is overcrowded and hot.|an overcrowded city; overcrowded trains|packed|empty|over crowd > overcrowded|Too many = over. Overworked, overpriced, overcrowded.
+green space|B B2|areas with grass and trees in a city|The new district has 30% green space.|create green space; public green spaces|parks|-|green areas yards > green space|A common phrase in city planning.
+R|Smart City, Simple Problem|Case study
+~The city of Al Madar is a planned district for 60,000 people, with wide green spaces and modern infrastructure. Its management company had a surprising pain point: rubbish bins.
+~Trucks collected them on a fixed schedule. Some bins were overcrowded with bags by Tuesday, while others were still empty on Friday. Residents complained about the smell, and the trucks added pollution for no reason.
+~Several suppliers offered large, expensive platforms. One small company did something different. Its engineer spent two days riding in a truck. After that, he proposed a small sensor under each lid that sends one message: "I'm full." He also customized the drivers' map so that it shows only the bins they need to visit.
+~The process has been streamlined completely. Trucks drive 38% fewer kilometres, and complaints have almost disappeared. "Everyone tried to sell us a smart city," says the operations manager. "They were the only ones who tailored the solution to our bins."
+?What was the problem with the old system?|Trucks followed a schedule, not the real need|There weren't enough bins|Drivers worked too slowly
+?How did the engineer learn about the problem?|He travelled with the drivers|He read a report|He asked the residents
+?Why did the small company win?|It solved the specific problem simply|It offered the biggest platform|It was already working there
+L|Discovering What the Client Needs
+?What wastes this client's time?|Paperwork|Travelling|Meetings
+?What has the client tried already?|Hiring another person|Buying software|Changing the forms
+E|what has frustrated you most this year? = إيه أكتر حاجة ضايقتك السنة دي؟; So that's the real pain point = يبقى دي المشكلة الحقيقية; Not at all = على الإطلاق
+W|Describe a client's pain point and the solution you tailored for them. Write 70 to 90 words.|A large gym had one pain point: its reception was overcrowded every evening. Members waited in line to show a card, and staff checked it by hand. We didn't offer a standard gate. We tailored the solution to their members, who often have wet hands and no pockets, and installed readers that recognize a face. We also customized the screen so it shows the member's name. The process has been streamlined, and the queue has disappeared.
+# 54 | A Convincing Presentation · Getting Around Town
+eye-catching|C B2|attracting your attention because it looks unusual or attractive|The stand was simple but eye-catching.|an eye-catching design; an eye-catching title|striking|dull|catching the eye design > an eye-catching design|Good for titles, colours, stands and adverts.
+compelling|C B2|so interesting or strong that you must pay attention or agree|They made a compelling case for upgrading.|a compelling argument; a compelling reason; compelling evidence|convincing|weak|a compelled story > a compelling story|"Make a compelling case for" is excellent in a proposal.
+jargon|C B2|technical words that other people don't understand|Avoid jargon when you speak to the owner.|technical jargon; full of jargon|technical language|plain language|many jargons > a lot of jargon|Uncountable.
+concise|C B2|short and clear, with no extra words|Keep the proposal concise: two pages at most.|clear and concise; a concise summary|brief|wordy|a conscious summary > a concise summary|"Clear and concise" is a common pair.
+body language|C B1|what your movements and face show|Her body language told me she wasn't convinced.|positive body language; read body language|gestures|-|the language of the body > body language|Uncountable.
+get around|B B1|to move from place to place; to avoid a problem|How do the guards get around the site?|get around the city; get around a rule|travel|-|get around in the city by > get around the city by|Also "find a way around": "We got around the problem."
+within walking distance|B B1|near enough to walk to|The hotel is within walking distance of the venue.|within walking distance of|nearby|far away|in the walk distance > within walking distance|Followed by OF, not from.
+ride-hailing|B B2|ordering a car with an app|Ride-hailing cars stop at the wrong gate.|a ride-hailing app|-|-|a taxi application car > a ride-hailing app|Say the brand name in conversation: "Let's get an Uber."
+shuttle|B B1|a bus that goes back and forth between two places|A shuttle runs between the site and the camp.|a shuttle bus; an airport shuttle|-|-|a shuttled bus > a shuttle bus|As a verb: "He shuttles between Riyadh and Dubai."
+drop-off point|B B1|the place where people or goods are left|We need one camera at the drop-off point.|a delivery drop-off point|-|pick-up point|the point of dropping > the drop-off point|The verb is "drop off" with no hyphen.
+R|Death by Bullet Point|Opinion
+~I have watched about two hundred technical presentations in my career. I can remember perhaps six.
+~The others were the same presentation with different logos. Forty slides. Seven bullet points on each. The speaker turned his back to us and read them aloud, as if we couldn't read. The jargon was heavy: "leveraging edge-based analytics for holistic situational awareness". Someone next to me once whispered, "Does it open the door or not?"
+~The six that I remember had something in common. They were concise, and somebody had thought about us. One engineer began with an eye-catching photo of a flooded server room and said, "This was my fault." We listened for twenty minutes. Another woman used no slides at all. She walked around the room, asked three people about their work and built her whole case on their answers. It was the most compelling pitch I've ever seen.
+~Your slides aren't the presentation. You are. If the projector fails and you can't continue, you haven't prepared a presentation. You've prepared a document.
+?What does the writer think of most technical presentations?|They are all alike and forgettable|They are too short|They have too many photos
+?Why did the engineer's opening work?|It was honest and visually strong|It was full of technical words|It was funny
+?What does the last paragraph mean?|A good speaker doesn't depend on slides|Projectors often fail|Documents are better than presentations
+L|Feedback on a Colleague's Pitch
+?What was good about the pitch?|Body language and the first half|The technical words|The number of slides
+?What should be changed?|Make it shorter and simpler|Add more slides|Speak more loudly
+E|Be honest. How was my pitch? = بصراحة، العرض كان عامل إزاي؟; I got lost = توهت منك; Be concise = اختصر
+W|Rewrite this sentence for a shop owner, and explain why yours is better: "We leverage AI-driven analytics to optimize loss prevention."|My version: "Our cameras tell you when someone hides a product, so you lose less money." // The original sentence is full of jargon, and a shop owner may not understand it. Mine is concise. It says what the product does and why it matters, and it uses words that he uses every day. If he wants the technical details, he can ask me, and then I can explain them.
+# 55 | Breaking the Ice · Describing Cities
+rapport|C B2|a friendly understanding between people|She built a good rapport with the consultant.|build rapport; establish a rapport with|connection|-|pronounced "ra-port" > pronounced "ra-POR" (silent T)|The T is silent because it comes from French.
+break the ice|C B2|to make people feel relaxed at the start|A question about the building broke the ice.|help break the ice; an icebreaker|-|-|break the snow > break the ice|An icebreaker is a short activity or question.
+small talk|C B1|polite conversation about unimportant things|We made small talk while the laptop started.|make small talk; engage in small talk|chat|-|do a small talk > make small talk|Safe topics: travel, weather, the building, food, sport.
+first impression|C B1|what you think when you first meet someone|A late arrival ruins the first impression.|make a good first impression|-|-|give a first impression good > make a good first impression|MAKE an impression ON someone.
+come across as|C B2|to seem to have a particular quality|He came across as honest and experienced.|come across as rude; come across as confident|seem|-|he came across like nervous > he came across as nervous|"Come across" alone means to find by chance.
+bustling|B B2|full of busy activity|The shop is on a bustling street.|a bustling market; a bustling city|lively|quiet|a busting street > a bustling street|A positive word. "Overcrowded" is negative.
+vibrant|B B2|full of life and energy|Jeddah has a vibrant business community.|a vibrant city; vibrant colours|lively|dull|a vibrated city > a vibrant city|Good for cities, colours and cultures.
+cosmopolitan|B B2|with people from many countries|Dubai is a cosmopolitan city.|a cosmopolitan city; a cosmopolitan atmosphere|multicultural|provincial|a cosmopolit city > a cosmopolitan city|A positive word for a city or a person.
+hectic|B B2|very busy and full of activity|The last week before handover is always hectic.|a hectic week; a hectic schedule|frantic|calm|I'm hectic today > My day is hectic|Days and schedules are hectic. People are busy.
+quaint|B B2|attractive in an old-fashioned way|-|a quaint village; quaint streets|charming|modern|a quiet village (old and pretty) > a quaint village|Quaint and quiet are different words!
+R|Ninety Seconds in the Lift|People skills
+~The doors close. It's you, your new client and eleven floors. What do you say?
+~Many people take out their phones. That makes a poor first impression, because silence comes across as cold, even if you're only shy. Small talk isn't about information. It's a signal that says, "I'm friendly, and I'm interested in you."
+~The easiest way to break the ice is to mention something you can both see. "I've never been in this building before. How long have you worked here?" A question like that is safe and easy to answer. Avoid politics, money and "You look tired."
+~Then listen for a hook. If he says, "Three years, but it's been hectic since we moved," you have something to ask about. Rapport grows from the second question, not the first.
+~When the doors open, don't stop suddenly and talk about business. Use a bridge: "Speaking of hectic, that's exactly what we'd like to help with." You've arrived on the eleventh floor, and the meeting has already started.
+?How does silence often seem to others?|Unfriendly|Professional|Respectful
+?What is a good topic for starting?|Something you can both see|The client's salary|Politics
+?What does "Rapport grows from the second question" mean?|Following up on an answer shows real interest|You should ask many questions quickly|The first question is a mistake
+L|The First Three Minutes of a Meeting
+?What do they decide to do?|Have the meeting at the café|Cancel the meeting|Meet in the office
+?What does the client say about the time since March?|It has been very busy|It has been boring|It has been quiet
+E|Thanks for having me = شكرًا على الاستضافة; I can imagine = متخيل; I've heard good things = سمعت عنه كلام حلو
+W|Write a short dialogue: you meet a new client in a lift. Break the ice and move to business naturally.|A: Good morning. Have you been in this building long? // B: Since January. It's been hectic. We moved from a small office downtown. // A: I like the area. It's so vibrant. Have you tried any of the restaurants? // B: Only one, but it was excellent. // A: You'll have to give me the name. By the way, did the network move with you, or did you build a new one? // B: Ha, that's a long story. // A: That's exactly why I'm here.
+# 56 | A Strong Finish · Moving to a New City
+call to action|C B2|a sentence that asks people to do something specific|End with a call to action, not with "That's all."|a clear call to action|-|-|a call for do action > a call to action|One action only. Three choices mean no choice.
+leave an impression|C B2|to make people remember you|Her honesty left a strong impression on the board.|leave a lasting impression on|-|-|leave an impression at them > leave an impression on them|A "lasting" impression stays for a long time.
+field questions|C C1|to answer many questions from a group|The engineer fielded questions for half an hour.|field questions from the audience|answer|-|field on questions > field questions|From sport: catching the ball. Also "take questions".
+poised|C C1|calm, confident and in control|She stayed poised when the video failed.|look poised; poised to grow|composed|nervous|a poisoned speaker > a poised speaker|"Poised to" also means ready to: "poised to expand".
+memorable|C B2|easy to remember because it's special|A memorable example is worth ten slides.|a memorable event; a memorable speech|unforgettable|forgettable|a memory day > a memorable day|From memory + able.
+relocate|B B2|to move to a new place to live or work|The client is relocating its data centre.|relocate to; relocate an office|move|stay|relocate in Dubai > relocate to Dubai|Formal word for move, common in business.
+settle down|B B1|to start living a quiet life in one place; to become calm|Prices should settle down after the holiday.|settle down in; settle down to work|-|-|settle down at Cairo to > settle down in Cairo|"Settle in" means to get comfortable in a new home or job.
+outskirts|B B2|the areas far from the centre of a city|The warehouse is on the outskirts of Riyadh.|on the outskirts of|suburbs|centre|in the outskirt of > on the outskirts of|Always plural, with ON.
+amenities|B B2|useful things in a place that make life easier|The compound's amenities include a gym and a pool.|local amenities; basic amenities|facilities|-|the amenity are near > the amenities are nearby|Usually plural.
+cost of living|B B1|how much money you need for everyday life|Salaries rose with the cost of living.|a high cost of living; the rising cost of living|-|-|the living costs is high > the cost of living is high|Common in job and relocation talks.
+R|The Last Slide Problem|Assessment article
+~Watch the end of almost any presentation. The speaker reaches a slide that says "Thank you" or "Questions?" and stops. The energy leaves the room. People collect their bags.
+~The ending is the part that audiences remember best, and most of us give it no thought at all. We've spent hours on slide twelve and none on the final sentence.
+~A strong finish has three parts. First, field questions before your conclusion, not after it. If the last question is negative or strange, you still have the final word. Second, return to your opening. If you began with a story about a warehouse on the outskirts of the city, tell us what happened to it. The circle feels complete, and it makes the talk memorable. Third, finish with one clear call to action. "Think about it" isn't an action. "Give us one branch for thirty days" is.
+~Then comes the hardest part: stop talking. Stay poised, look at the audience and count to three. Don't fill the silence with "So, yeah, that's it." Speakers who can stand quietly for three seconds leave an impression of complete confidence, even when their hands are shaking.
+?Why should you take questions before the conclusion?|So that you control the final message|So that people don't leave early|Because questions are not important
+?What does "return to your opening" do?|It gives the talk a feeling of completeness|It wastes time|It surprises the audience
+?Which is the best call to action?|"Test it in one shop this month."|"Think about what I said."|"Thank you for listening."
+?What does the writer say about silence at the end?|It makes the speaker look confident|It makes the audience uncomfortable|It should be avoided
+L|Ending with a Clear Request
+?What does the speaker ask the client to do?|Test the product in one branch for thirty days|Buy it for all branches|Pay in advance
+?What does the client keep if they are not satisfied?|The report|The equipment|The money
+?Where is the client's partner?|In Dubai|In the same building|On holiday
+E|Here's my call to action = وده طلبي منكم; you've lost nothing = مش هتخسر حاجة; I'm happy to field questions = يسعدني أرد على الأسئلة
+W|Write the last minute of a presentation to a new client (80 to 100 words). Finish with one clear call to action.|At the beginning, I told you about a school that needed two hours to check one visitor. Today, that school needs eleven seconds, and the head teacher drinks her coffee while it's still hot. You've told me that your reception has the same problem, and you've seen the numbers. So I'd like to ask for one thing. Give us your main gate for thirty days. We'll install the system on Thursday and remove it for free if your team doesn't like it. If they do, we'll talk about the other gates. Shall we start with the main one?

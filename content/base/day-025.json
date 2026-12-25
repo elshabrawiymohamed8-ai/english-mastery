@@ -1,0 +1,228 @@
+{
+  "day": 25,
+  "week": 4,
+  "date_ar": "الأحد 17 يناير 2027",
+  "theme": "تعويض العميل · مباني قديمة وجديدة",
+  "words": [
+    {
+      "w": "make up for",
+      "cat": "work",
+      "pos": "phrasal verb",
+      "say": "mayk UP for",
+      "ar": "يعوّض عن (غلطة)",
+      "ex": "The discount made up for the delay.",
+      "ex_ar": "الخصم عوّض عن التأخير.",
+      "past": "made up for"
+    },
+    {
+      "w": "goodwill",
+      "cat": "work",
+      "pos": "noun",
+      "say": "good-WIL",
+      "ar": "حسن نية",
+      "ex": "We sent a gift as a sign of goodwill.",
+      "ex_ar": "بعتنا هدية كنوع من حسن النية."
+    },
+    {
+      "w": "waive",
+      "cat": "work",
+      "pos": "verb",
+      "say": "WAYV",
+      "ar": "يعفي من (رسوم)",
+      "ex": "They waived the delivery fee.",
+      "ex_ar": "أعفونا من رسوم التوصيل.",
+      "past": "waived"
+    },
+    {
+      "w": "store credit",
+      "cat": "work",
+      "pos": "noun",
+      "say": "stor KRED-it",
+      "ar": "رصيد شراء من المحل بدل الفلوس",
+      "ex": "He didn't want store credit. He wanted cash.",
+      "ex_ar": "مكانش عايز رصيد شراء. كان عايز كاش."
+    },
+    {
+      "w": "exchange",
+      "cat": "work",
+      "pos": "verb",
+      "say": "iks-CHAYNJ",
+      "ar": "يبدّل",
+      "ex": "I exchanged the shirt for a bigger size.",
+      "ex_ar": "بدّلت القميص بمقاس أكبر.",
+      "past": "exchanged"
+    },
+    {
+      "w": "construction site",
+      "cat": "life",
+      "pos": "noun",
+      "say": "kun-STRUK-shun syt",
+      "ar": "موقع بناء",
+      "ex": "There was a construction site near the school.",
+      "ex_ar": "كان فيه موقع بناء جنب المدرسة."
+    },
+    {
+      "w": "demolish",
+      "cat": "life",
+      "pos": "verb",
+      "say": "duh-MAH-lish",
+      "ar": "يهدم",
+      "ex": "Why did they demolish the old theater?",
+      "ex_ar": "ليه هدموا المسرح القديم؟",
+      "past": "demolished"
+    },
+    {
+      "w": "abandoned",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "uh-BAN-dund",
+      "ar": "مهجور",
+      "ex": "There was an abandoned house on the corner.",
+      "ex_ar": "كان فيه بيت مهجور على الناصية."
+    },
+    {
+      "w": "collapse",
+      "cat": "life",
+      "pos": "verb",
+      "say": "kuh-LAPSS",
+      "ar": "ينهار",
+      "ex": "The roof collapsed after heavy rain.",
+      "ex_ar": "السقف انهار بعد مطرة شديدة.",
+      "past": "collapsed"
+    },
+    {
+      "w": "vacant",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "VAY-kunt",
+      "ar": "فاضي (مكان أو وظيفة)",
+      "ex": "Three offices on this floor were vacant.",
+      "ex_ar": "تلات مكاتب في الدور ده كانوا فاضيين."
+    }
+  ],
+  "quiz": [
+    [
+      "Nobody lived in the ______ building for twenty years.",
+      "abandoned"
+    ],
+    [
+      "The shoes were too small, so I ______ them.",
+      "exchanged"
+    ],
+    [
+      "The bank ______ the fee, so I paid nothing.",
+      "waived"
+    ],
+    [
+      "They ______ the old stadium and built a mall there.",
+      "demolished"
+    ],
+    [
+      "He forgot her birthday, but he ______ it with a lovely dinner.",
+      "made up for"
+    ]
+  ],
+  "sound": {
+    "title": "V و W",
+    "text": "في V سنانك على شفتك، وفي W شفايفك مدوّرة من غير سنان. waive فيها الاتنين.",
+    "practice": "waive · wave · very well · vacant · warranty"
+  },
+  "grammar": {
+    "title": "There was / There were",
+    "text": "was مع المفرد، و were مع الجمع. وفي السؤال: Was there...? Were there...?",
+    "examples": [
+      [
+        "There is a problem.",
+        "There was a problem."
+      ],
+      [
+        "There are two errors.",
+        "There were two errors."
+      ],
+      [
+        "Is there a fee?",
+        "Was there a fee?"
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "ترضية العميل",
+    "lines": [
+      [
+        "Customer",
+        "There were two broken cups in the box."
+      ],
+      [
+        "You",
+        "I'm so sorry. Did you want a refund or an exchange?"
+      ],
+      [
+        "Customer",
+        "I'd like to exchange them, but I don't want to pay for shipping again."
+      ],
+      [
+        "You",
+        "Of course not. We'll waive the fee."
+      ],
+      [
+        "Customer",
+        "Thank you. That's fair."
+      ],
+      [
+        "You",
+        "And to make up for the trouble, here is 50 riyals in store credit."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "How did a company make up for a mistake with you? What did they offer? Was it enough?",
+    "ar": "اتكلم دقيقة، واستخدم did في سؤال واحد على الأقل."
+  },
+  "review": [
+    {
+      "day": 24,
+      "words": [
+        "dissatisfied",
+        "insist on",
+        "threaten",
+        "legitimate",
+        "unacceptable",
+        "downtown",
+        "suburb",
+        "neighborhood",
+        "landmark",
+        "skyscraper"
+      ]
+    },
+    {
+      "day": 22,
+      "words": [
+        "malfunction",
+        "troubleshoot",
+        "technician",
+        "spare part",
+        "warranty",
+        "renovate",
+        "spacious",
+        "cramped",
+        "ceiling",
+        "basement"
+      ]
+    },
+    {
+      "day": 18,
+      "words": [
+        "competitor",
+        "match a price",
+        "undercut",
+        "stand out",
+        "market share",
+        "bland",
+        "savory",
+        "crispy",
+        "tender",
+        "rotten"
+      ]
+    }
+  ]
+}

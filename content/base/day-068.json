@@ -1,0 +1,234 @@
+{
+  "day": 68,
+  "week": 10,
+  "date_ar": "الاثنين 1 مارس 2027",
+  "theme": "حركات التفاوض · الاحتيال والأمان",
+  "words": [
+    {
+      "w": "stall",
+      "cat": "work",
+      "pos": "verb",
+      "say": "STAWL",
+      "ar": "يماطل ليكسب وقت",
+      "ex": "They're stalling because they have another offer.",
+      "ex_ar": "بيماطلوا عشان عندهم عرض تاني.",
+      "past": "stalled"
+    },
+    {
+      "w": "bluff",
+      "cat": "work",
+      "pos": "verb",
+      "say": "BLUF",
+      "ar": "يهوّش",
+      "ex": "I think he's bluffing about the other supplier.",
+      "ex_ar": "أعتقد إنه بيهوّش في موضوع المورد التاني.",
+      "past": "bluffed"
+    },
+    {
+      "w": "ultimatum",
+      "cat": "work",
+      "pos": "noun",
+      "say": "ul-tuh-MAY-tum",
+      "ar": "إنذار نهائي",
+      "ex": "An ultimatum should be your last choice.",
+      "ex_ar": "الإنذار النهائي لازم يكون آخر اختيار."
+    },
+    {
+      "w": "tactic",
+      "cat": "work",
+      "pos": "noun",
+      "say": "TAK-tik",
+      "ar": "حركة / أسلوب تكتيكي",
+      "ex": "Silence is a simple but powerful tactic.",
+      "ex_ar": "السكوت أسلوب بسيط بس قوي."
+    },
+    {
+      "w": "on the table",
+      "cat": "work",
+      "pos": "expression",
+      "say": "ahn thuh TAY-bul",
+      "ar": "معروض ومتاح للنقاش",
+      "ex": "Our first offer is still on the table.",
+      "ex_ar": "عرضنا الأول لسه قائم."
+    },
+    {
+      "w": "fraud",
+      "cat": "life",
+      "pos": "noun",
+      "say": "FRAWD",
+      "ar": "احتيال",
+      "ex": "The bank's fraud team was informed at once.",
+      "ex_ar": "فريق مكافحة الاحتيال اتبلّغ فورًا."
+    },
+    {
+      "w": "scam",
+      "cat": "life",
+      "pos": "noun",
+      "say": "SKAM",
+      "ar": "نصبة",
+      "ex": "That message must be a scam.",
+      "ex_ar": "الرسالة دي أكيد نصبة."
+    },
+    {
+      "w": "identity theft",
+      "cat": "life",
+      "pos": "noun",
+      "say": "y-DEN-tuh-tee theft",
+      "ar": "سرقة هوية",
+      "ex": "She was a victim of identity theft.",
+      "ex_ar": "كانت ضحية سرقة هوية."
+    },
+    {
+      "w": "suspicious",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "suh-SPISH-us",
+      "ar": "مريب",
+      "ex": "A suspicious payment was blocked last night.",
+      "ex_ar": "عملية دفع مريبة اتوقفت امبارح."
+    },
+    {
+      "w": "verify",
+      "cat": "life",
+      "pos": "verb",
+      "say": "VAIR-uh-fy",
+      "ar": "يتأكد من صحة",
+      "ex": "Your identity must be verified first.",
+      "ex_ar": "لازم يتأكدوا من هويتك الأول.",
+      "past": "verified"
+    }
+  ],
+  "quiz": [
+    [
+      "\"You won a million dollars! Send us your card number.\" It's a ______.",
+      "scam"
+    ],
+    [
+      "He said he had a better offer, but he lied. He ______.",
+      "bluffed"
+    ],
+    [
+      "\"Sign today or we leave.\" That was their ______.",
+      "ultimatum"
+    ],
+    [
+      "The police stopped a ______ car with no plates.",
+      "suspicious"
+    ],
+    [
+      "Please ______ your email by clicking the link.",
+      "verify"
+    ]
+  ],
+  "sound": {
+    "title": "المقطع المضغوط يتغيّر",
+    "text": "لما الكلمة تطول الضغط بيتنقل: neGOtiate ثم negotiAtion.",
+    "practice": "VERify / verifiCAtion · iDENtity / idenTIfy"
+  },
+  "grammar": {
+    "title": "must / can't / might للاستنتاج",
+    "text": "must: أكيد. might: يمكن. can't: مستحيل.",
+    "examples": [
+      [
+        "I'm sure it is.",
+        "It must be a scam."
+      ],
+      [
+        "Maybe it is.",
+        "It might be a scam."
+      ],
+      [
+        "I'm sure it isn't.",
+        "It can't be real."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "قراءة الطرف التاني",
+    "lines": [
+      [
+        "Manager",
+        "They've gone quiet for ten days. What's going on?"
+      ],
+      [
+        "You",
+        "They might be stalling. Or they must be talking to someone else."
+      ],
+      [
+        "Manager",
+        "He said he had a lower offer. Do you believe him?"
+      ],
+      [
+        "You",
+        "It can't be the same product at that price. I think he's bluffing."
+      ],
+      [
+        "Manager",
+        "Should we give them an ultimatum?"
+      ],
+      [
+        "You",
+        "I'd avoid that. A softer tactic could work better."
+      ],
+      [
+        "Manager",
+        "Such as?"
+      ],
+      [
+        "You",
+        "A friendly note: \"Our offer is on the table until the 15th.\""
+      ]
+    ]
+  },
+  "speak": {
+    "q": "You get a strange call from \"your bank\". What do you think? What must be true? What can't be?",
+    "ar": "استخدم must و might و can't، واحكي هتعمل إيه."
+  },
+  "review": [
+    {
+      "day": 67,
+      "words": [
+        "ballpark figure",
+        "wiggle room",
+        "lowball",
+        "reasonable",
+        "non-negotiable",
+        "subscription",
+        "auto-renewal",
+        "hidden fees",
+        "opt out of",
+        "fine print"
+      ]
+    },
+    {
+      "day": 65,
+      "words": [
+        "deadlock",
+        "mediator",
+        "win-win",
+        "meet halfway",
+        "give and take",
+        "loan",
+        "interest rate",
+        "mortgage",
+        "debt",
+        "pay off"
+      ]
+    },
+    {
+      "day": 61,
+      "words": [
+        "indecisive",
+        "have second thoughts",
+        "get cold feet",
+        "commitment",
+        "peace of mind",
+        "checkup",
+        "blood pressure",
+        "diagnose",
+        "chronic",
+        "immune system"
+      ]
+    }
+  ]
+}

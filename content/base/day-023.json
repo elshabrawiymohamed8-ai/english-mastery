@@ -1,0 +1,226 @@
+{
+  "day": 23,
+  "week": 4,
+  "date_ar": "الجمعة 15 يناير 2027",
+  "theme": "الاعتراف بالغلط · في المبنى",
+  "words": [
+    {
+      "w": "root cause",
+      "cat": "work",
+      "pos": "noun",
+      "say": "root KAWZ",
+      "ar": "السبب الجذري",
+      "ex": "We didn't know the root cause at first.",
+      "ex_ar": "مكناش عارفين السبب الجذري في الأول."
+    },
+    {
+      "w": "oversight",
+      "cat": "work",
+      "pos": "noun",
+      "say": "OH-ver-syt",
+      "ar": "غلطة سهو",
+      "ex": "It was an oversight, and we fixed it.",
+      "ex_ar": "كانت غلطة سهو، وصلّحناها."
+    },
+    {
+      "w": "blame",
+      "cat": "work",
+      "pos": "verb",
+      "say": "BLAYM",
+      "ar": "يلوم",
+      "ex": "He didn't blame the driver.",
+      "ex_ar": "ملامش السواق.",
+      "past": "blamed"
+    },
+    {
+      "w": "admit",
+      "cat": "work",
+      "pos": "verb",
+      "say": "ud-MIT",
+      "ar": "يعترف",
+      "ex": "They admitted their mistake quickly.",
+      "ex_ar": "اعترفوا بغلطتهم بسرعة.",
+      "past": "admitted"
+    },
+    {
+      "w": "take responsibility",
+      "cat": "work",
+      "pos": "expression",
+      "say": "tayk ri-spon-suh-BIL-uh-tee",
+      "ar": "يتحمل المسؤولية",
+      "ex": "The manager took responsibility for the delay.",
+      "ex_ar": "المدير اتحمل مسؤولية التأخير.",
+      "past": "took responsibility"
+    },
+    {
+      "w": "lobby",
+      "cat": "life",
+      "pos": "noun",
+      "say": "LAH-bee",
+      "ar": "مدخل / استقبال المبنى",
+      "ex": "We waited for him in the lobby.",
+      "ex_ar": "استنيناه في الاستقبال."
+    },
+    {
+      "w": "emergency exit",
+      "cat": "life",
+      "pos": "noun",
+      "say": "i-MER-jun-see EG-zit",
+      "ar": "مخرج طوارئ",
+      "ex": "There were two emergency exits.",
+      "ex_ar": "كان فيه مخرجين طوارئ."
+    },
+    {
+      "w": "elevator",
+      "cat": "life",
+      "pos": "noun",
+      "say": "EL-uh-vay-ter",
+      "ar": "أسانسير",
+      "ex": "The elevator didn't stop at our floor.",
+      "ex_ar": "الأسانسير موقفش في دورنا."
+    },
+    {
+      "w": "hallway",
+      "cat": "life",
+      "pos": "noun",
+      "say": "HAWL-way",
+      "ar": "طُرقة",
+      "ex": "There were boxes in the hallway.",
+      "ex_ar": "كان فيه كراتين في الطرقة."
+    },
+    {
+      "w": "floor plan",
+      "cat": "life",
+      "pos": "noun",
+      "say": "FLOR plan",
+      "ar": "رسم تقسيمة المكان",
+      "ex": "The floor plan didn't show the balcony.",
+      "ex_ar": "رسم الشقة مكانش مبيّن البلكونة."
+    }
+  ],
+  "quiz": [
+    [
+      "There was a fire, so everyone left by the ______.",
+      "emergency exit"
+    ],
+    [
+      "It was my fault. Please don't ______ my team.",
+      "blame"
+    ],
+    [
+      "He finally ______ that he broke the window.",
+      "admitted"
+    ],
+    [
+      "Let's meet downstairs in the hotel ______.",
+      "lobby"
+    ],
+    [
+      "The mistake wasn't planned. It was just an ______.",
+      "oversight"
+    ]
+  ],
+  "sound": {
+    "title": "didn't من غير حركة زيادة",
+    "text": "بتتقال DID-nt، والـ t بتكاد متتسمعش. متقولش did-int.",
+    "practice": "didn't · wasn't · couldn't · hadn't"
+  },
+  "grammar": {
+    "title": "السؤال بـ Did",
+    "text": "في السؤال did هي اللي شايلة الماضي، والفعل بيفضل على أصله.",
+    "examples": [
+      [
+        "You called him.",
+        "Did you call him?"
+      ],
+      [
+        "She admitted it.",
+        "Did she admit it?"
+      ],
+      [
+        "They knew.",
+        "Did they know?"
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "مين المسؤول؟",
+    "lines": [
+      [
+        "Manager",
+        "Why did the wrong order go out?"
+      ],
+      [
+        "You",
+        "It was an oversight. I didn't check the last page."
+      ],
+      [
+        "Manager",
+        "Did you find the root cause?"
+      ],
+      [
+        "You",
+        "Yes. There were two orders with the same name."
+      ],
+      [
+        "Manager",
+        "I'm glad you admitted it. Did you tell the customer?"
+      ],
+      [
+        "You",
+        "I did. I took responsibility, and he accepted it."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "Tell me about a mistake at work. What was the root cause? Did you take responsibility?",
+    "ar": "اسأل نفسك 3 أسئلة بـ Did وجاوب عليها."
+  },
+  "review": [
+    {
+      "day": 22,
+      "words": [
+        "malfunction",
+        "troubleshoot",
+        "technician",
+        "spare part",
+        "warranty",
+        "renovate",
+        "spacious",
+        "cramped",
+        "ceiling",
+        "basement"
+      ]
+    },
+    {
+      "day": 20,
+      "words": [
+        "target",
+        "commission",
+        "bonus",
+        "quota",
+        "fall short",
+        "groceries",
+        "aisle",
+        "expiration date",
+        "on sale",
+        "checkout"
+      ]
+    },
+    {
+      "day": 16,
+      "words": [
+        "profit margin",
+        "revenue",
+        "expense",
+        "break even",
+        "invest",
+        "ingredient",
+        "recipe",
+        "chop",
+        "stir",
+        "seasoning"
+      ]
+    }
+  ]
+}

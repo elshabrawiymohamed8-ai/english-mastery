@@ -1,0 +1,535 @@
+# 92 | Procurement
+procurement|n|A B2|المشتريات والتوريد|the process of buying things for an organization|Procurement asked for two more quotes.|-|the procurement department; the procurement process|purchasing|sales|the procure department > the procurement department|Purchasing is one step. Procurement is the whole process.
+shortlist|v|A B2|يختار قايمة نهائية قصيرة|to choose the best few from a larger group|We've been shortlisted for the metro project.|-|be shortlisted for; a shortlist of three|select|reject|a small list of winners > a shortlist|Great news in an email: "You've been shortlisted."
+due diligence|n|A C1|الفحص اللازم قبل القرار|careful checking before a business decision|We did our due diligence on the new supplier.|-|do due diligence on|background check|-|a due diligent > due diligence|Uncountable. DO due diligence ON someone.
+purchase order|n|A B2|أمر شراء|an official document that asks for goods|We start work when we receive the purchase order.|-|issue a purchase order; PO number|-|-|an order of purchasing > a purchase order|Everyone says "PO".
+approval chain|n|A C1|سلسلة الموافقات|the list of people who must say yes|The approval chain has five signatures.|-|a long approval chain|-|-|the chain for accept > the approval chain|Ask early: "Who else needs to approve this?"
+total cost of ownership|n|A C1|التكلفة الكلية طول العمر|everything you pay for a product during its life|The total cost of ownership includes repairs and power.|-|calculate the total cost of ownership; TCO|-|-|the whole price of owning > the total cost of ownership|Your best argument against a cheap competitor.
+interchangeable|a|D C1|ينفع مكان بعض|able to be used in place of each other|The two power supplies are interchangeable.|-|interchangeable parts; largely interchangeable|equivalent|unique|exchangeable parts > interchangeable parts|Exchangeable means you can return it to the shop.
+datasheet|n|D B2|ورقة المواصفات الفنية|a document with technical details of a product|The answer is on page two of the datasheet.|-|read the datasheet; a product datasheet|spec sheet|-|the data's paper > the datasheet|Read it before the client does.
+get back on track|x|C B2|يرجع للمسار الصح|to return to normal progress|One call got the order back on track.|-|get back on track|recover|go off the rails|return on track > get back on track|For projects, health and habits.
+penny-wise|a|B C1|بيوفّر في الصغيرة ويخسر في الكبيرة|careful about small amounts but careless about large ones|Buying the cheapest tyres was penny-wise and pound-foolish.|A penny-wise buyer pays twice.|penny-wise and pound-foolish|stingy|-|cheap-minded > penny-wise|From the saying "penny-wise and pound-foolish".
+R|Inside the Buyer's Head|Sales insight
+~Salespeople often imagine that a purchasing manager has one goal: to make them suffer. I spent eleven years in procurement, and I'd like to offer a different picture.
+~A buyer's nightmare isn't paying too much. It's being asked, a year later, "Who chose this company?" So when I shortlisted three suppliers, I wasn't looking for the lowest number. I was looking for the one that I could defend.
+~The salespeople who understood this made my life easier. They sent the datasheet, the certificates and two references before I had asked, so that my due diligence was half finished. They gave me one page on the total cost of ownership that I could show to my director without changing a word. And they asked a question that very few people ask: "What does your approval chain look like?" It told them that my yes was only the first of four.
+~The others called me every morning to ask whether there was "any news about the PO".
+~Was price important? Of course. I've also seen companies save 5% on equipment and spend 20% on repairs, which is the very definition of penny-wise. But when two offers were close, I chose the person who had made me look good. Buyers never write that in the report.
+?What do buyers fear most?|Having to defend a bad choice later|Paying too much|Talking to salespeople
+?Why was the one-page summary useful?|The buyer could show it directly to the director|It was cheaper to print|It replaced the contract
+?What does the final sentence imply?|Personal trust affects decisions more than people admit|Buyers often write false reports|Reports are never read
+L|A Call from Procurement|Phone call
+>Buyer: I'm calling from the procurement department. You've been shortlisted.
+>Tarek: That's great to hear. May I ask how many companies are left?
+>Buyer: Three. I need your best price by Thursday.
+>Tarek: You'll have it. Could I ask how the decision will be made?
+>Buyer: Price is 60%, and the technical score is 40%.
+>Tarek: And who signs after you?
+>Buyer: The IT director, then finance, then the general manager.
+>Tarek: Would it help if I prepared a one-page comparison of costs over five years?
+>Buyer: Actually, yes. Finance always asks for that.
+>Tarek: You'll have it by tomorrow, on your company's template if you send it to me.
+?How is the decision divided?|60% price and 40% technical|40% price and 60% technical|Only on price
+?How does Tarek try to help the buyer?|By preparing a document for the finance team|By lowering the price at once|By calling the general manager
+E|You've been shortlisted = وصلتوا للقايمة النهائية; Who signs after you? = مين بيوقّع بعدك؟; Would it help if I prepared...? = هيفيدك لو جهزت؟
+S|2|You are the buyer. Explain to a salesperson what you need from them and what annoys you.
+W|Write a one-paragraph justification that a buyer could show to their director. Focus on total cost, not price.|We recommend Supplier B, although its purchase price is 9% higher than Supplier A's. Over five years, the total cost of ownership is lower: 412,000 riyals compared with 468,000. The difference comes from three points. Supplier B's warranty lasts for five years instead of two, its cameras use 30% less storage, and spare parts are held in Riyadh. We have contacted two of its clients, and both confirmed that repairs are normally completed within 24 hours. In our view, this is the option with the lowest risk.
+P|الاختصارات|PO = "pee-OH". وTCO = "tee-see-OH". وSLA = "ess-el-AY". النبرة دايمًا على آخر حرف.|PO · SLA · TCO · ROI · BOQ
+# 93 | Telephone English
+put through|pv|C B2|يحوّل مكالمة|to connect someone on the phone|I'll put you through to accounts.|-|put you through to; put a call through|connect|cut off|pass you through > put you through|The classic receptionist phrase.
+speak up|pv|C B1|يعلّي صوته|to talk louder; to say what you think|Could you speak up, please? The line is weak.|-|speak up; speak up for someone|raise your voice|keep quiet|raise your voice please > could you speak up, please?|"Raise your voice" sounds like shouting in anger.
+extension|n|C B1|رقم داخلي؛ تمديد|an internal phone number; extra time or length|My extension is 204.|-|call extension 204; ask for an extension|-|-|my inner number > my extension|Also: an extension cable, and a deadline extension.
+cut off|pv|C B1|الخط قطع|to end a phone call suddenly; to stop a supply|Sorry, we got cut off.|-|get cut off; cut off the power|disconnect|reconnect|the line cut > we got cut off|Say who will call back: "Shall I call you back?"
+take a message|x|C B1|ياخد رسالة لحد|to write information for someone who isn't there|He's out. Can I take a message?|-|take a message; leave a message|-|-|receive a message for him? > can I take a message?|You TAKE it, the caller LEAVES it.
+hold the line|x|C B2|خليك على الخط|to wait on the phone|Please hold the line while I check.|-|hold the line, please|hang on|hang up|stay in the line > hold the line|Informal: "Hang on a second."
+bear with me|x|C C1|معلش استحملني دقيقة|please be patient|Bear with me a moment while I open the file.|-|please bear with me; bear with me a second|be patient|-|bare with me > bear with me|"Bare" means naked, so spell it carefully!
+muffled|a|D C1|صوت مكتوم|(of sound) not clear because something blocks it|The audio from the door station is muffled.|-|a muffled voice; muffled sound|unclear|clear|a closed sound > a muffled sound|Useful when you test intercoms.
+reception|n|D B2|قوة الإشارة؛ الاستقبال|the quality of a phone or radio signal|There's no reception in the basement.|-|poor reception; good reception|signal|-|my net is weak > I have poor reception|Also the front desk of a hotel or office.
+play phone tag|x|B C1|كل واحد يتصل والتاني ميردش|to keep missing each other's calls|My cousin and I have been playing phone tag all week.|We've been playing phone tag, so I'm sending an email.|play phone tag with|miss each other|-|play a phone game > play phone tag|A light, friendly way to say it.
+R|Why Phone Calls Are Harder|Learning article
+~You understand your English colleagues in meetings. You understand films, more or less. Then the phone rings, and suddenly you're a beginner again. Why?
+~Because a surprising amount of listening is done with the eyes. We read lips, faces and hands, and we guess the rest. On the phone, all of that disappears. Add poor reception, a muffled speaker and an unfamiliar accent, and even native speakers struggle.
+~The good news is that phone calls are predictable. Nearly every business call has the same five parts: greeting, reason, details, confirmation and goodbye. If you prepare one sentence for each part, you've already written most of the conversation.
+~The better news is that it's completely normal to stop people. "Sorry, you're breaking up." "Could you speak up a little?" "Bear with me, I'm writing this down." "Could you spell that for me?" Nobody will think that your English is weak. They'll think that you're careful.
+~Numbers deserve special attention, since fifteen and fifty sound almost the same. Repeat them in a different form: "Fifty, five zero."
+~Finally, don't hide behind email. If you've played phone tag with a client for three days, send a message with a time: "I'll call you at 2:15." People answer calls that they expect.
+?Why are phone calls difficult, according to the text?|You lose visual information|People speak more formally|Calls are always long
+?How can you prepare?|Prepare one sentence for each part of the call|Write down every word|Ask for an email instead
+?What's a safe way to confirm the number 50?|Say "Fifty, five zero"|Say it louder|Say it three times
+L|A Bad Line|Telephone conversation
+>Reception: Good morning, NorthGate Systems. How can I help?
+>Caller: Hello, could I speak to Mr. Hisham, please?
+>Reception: May I ask who's calling?
+>Caller: It's Peter Novak, from Prague. N-O-V-A-K.
+>Reception: I'm sorry, you're breaking up. Could you speak up a little?
+>Caller: Is this better? Novak. It's about the order for fifteen gates.
+>Reception: Fifteen, one five?
+>Caller: That's right.
+>Reception: Bear with me a moment. I'm afraid he's on another call. Shall I take a message?
+>Caller: Yes, please. Could he call me back before four, Prague time?
+>Reception: Before four, Prague time. That's six here in Riyadh, isn't it?
+>Caller: In winter, yes. Thank you.
+?Why does the receptionist say "one five"?|To confirm the number|To give an extension|To say the time
+?What does Mr. Novak want?|A call back before four in Prague|Fifty gates|To speak to accounts
+E|May I ask who's calling? = مين معايا؟; you're breaking up = صوتك بيقطّع; Shall I take a message? = تحب أوصّل رسالة؟
+S|2|Role-play a difficult phone call: the line is bad, and you need a name, a number and a time.
+W|Write a voicemail script (30 seconds): your name, company, reason, number and a clear request.|Hello, Ms. Karen. This is Hisham from NorthGate Systems in Riyadh. I'm calling about the drawings that you sent on Monday. I have one question about the second gate, and it will take about two minutes. Could you call me back today before five, Riyadh time? My number is nine six six, five zero, one two three, four five six seven. I'll repeat that: nine six six, five zero, one two three, four five six seven. If you'd prefer to write, my email is in the last message. Thank you, and have a good day.
+P|15 ولا 50؟|fif-TEEN النبرة على الآخر، وFIF-ty النبرة على الأول. ده الفرق الحقيقي بينهم.|fifteen, fifty · thirteen, thirty · sixteen, sixty · nineteen, ninety
+# 94 | Presenting Figures
+soar|v|A C1|يرتفع بسرعة شديدة|to increase very quickly|Demand soared after the new regulations.|-|soar by 40%; soaring prices|shoot up|plunge|prices sored > prices soared|For news and reports. In conversation: "went way up".
+plunge|v|A C1|ينخفض فجأة|to fall suddenly and by a lot|Orders plunged in August.|-|plunge by; plunge to|plummet|soar|plunge with 20% > plunge by 20%|Fall BY an amount, fall TO a level.
+level off|pv|A B2|يستقر بعد حركة|to stop rising or falling|Sales levelled off in the third quarter.|-|level off at|stabilize|fluctuate|level at off 30 > level off at 30|Often after a period of growth.
+peak|v|A B2|يوصل لأعلى نقطة|to reach the highest point|Visits peaked at 900 on Thursday.|-|peak at; at its peak; peak season|-|bottom out|the pick of the season > the peak of the season|Also a noun and an adjective: "peak hours".
+account for|pv|A B2|يمثّل نسبة أو يفسّر|to form a part of a total; to explain|Projects account for 70% of revenue.|-|account for half of|make up|-|account 70% from > account for 70% of|Two uses: percentages and explanations.
+year-on-year|a|A C1|مقارنة بنفس الفترة السنة اللي فاتت|compared with the same time last year|We saw 12% year-on-year growth.|-|year-on-year growth|annual|-|year to year growth than last > year-on-year growth|American English: "year over year".
+outlier|n|D C1|قيمة شاذة عن الباقي|a result very different from the others|April is an outlier because of one huge order.|-|a statistical outlier|exception|-|an outliner > an outlier|Always explain outliers before someone asks.
+dashboard|n|D B2|لوحة متابعة|a screen that shows the most important numbers|The dashboard shows all sites in real time.|-|a live dashboard; a sales dashboard|-|-|a dash board of car (screen) > a dashboard|Cars have one too.
+walk someone through|x|C B2|يشرح خطوة خطوة|to explain something step by step|Let me walk you through the figures.|-|walk you through the process|explain|-|walk with you in the numbers > walk you through the numbers|The best opening for any chart or demo.
+make ends meet|x|B B2|يكفّي مصاريفه بالعافية|to have just enough money to live|After the baby, it was hard to make ends meet.|Small installers struggle to make ends meet in summer.|struggle to make ends meet|get by|live comfortably|make the ends meat > make ends meet|Nothing to do with meat!
+R|One Chart, One Sentence|Presentation skills
+~Here's an experiment. Show a chart to ten people for five seconds, take it away, and ask what it said. You'll get ten answers. One person noticed the peak in March. Another saw the red line. A third was reading the small text at the bottom.
+~A chart doesn't speak. You do. Before you walk an audience through any figure, write the one sentence that you want them to remember: "Maintenance now accounts for more profit than installation." Then make that sentence the title. Not "Profit by department, 2021 to 2025." Titles like that are labels, not messages.
+~Next, describe the shape before the details. "Sales soared in spring, levelled off in summer and plunged in August." People need the story first, and the numbers can follow.
+~If there's an outlier, point to it yourself. "You're probably looking at April. That was a single airport order, so please ignore it." If you don't mention it, the whole room will think about nothing else.
+~Finally, compare. "We answered 4,100 calls" means nothing by itself. "That's 300 more than last year, with the same team" means a great deal. A number without a neighbour is only decoration.
+?What should a chart's title be?|The main message as a sentence|A neutral description|The year and department
+?What should you do with an unusual result?|Explain it before people ask|Remove it from the chart|Hide it at the end
+?What does "a number without a neighbour" mean?|A figure with nothing to compare it to|A number that is wrong|A very small number
+L|Presenting the Quarterly Results|Presentation
+>Omar: Let me walk you through the quarter. This is the only chart I'm going to show you.
+>Omar: As you can see, revenue peaked in April at 1.9 million. That was one airport order, so let's put it to one side.
+>Omar: Without it, we've grown by 12% year on year, which is steady but not spectacular.
+>Omar: Now look at the green line. Service contracts accounted for 18% of revenue last year. Today, it's 31%.
+>Director: What's behind that?
+>Omar: One decision. Since January, every quote has included three years of maintenance as the first option.
+>Director: And if clients don't want it?
+>Omar: They can remove it. Four out of five don't.
+>Director: So what are you asking us for?
+>Omar: Two more technicians. The contracts are signed, and somebody has to keep the promises.
+?What does Omar say about April?|It was an exception|It was a normal month|It was a bad month
+?Why have service contracts grown?|They are included in every quote|They are cheaper|There is a new team
+E|let's put it to one side = نسيبه على جنب; What's behind that? = إيه السبب ورا ده؟; steady but not spectacular = ثابت بس مش مبهر
+S|2|Present a chart from your work in one minute. Start with the message, then the shape, then one number.
+W|Describe a year of sales in 90 words. Include a rise, a fall, a stable period, an outlier and a comparison.|Our sales rose steadily from January to March and peaked in April at 1.9 million. April was an outlier, however, since a single airport order accounted for more than half of it. In May, revenue returned to normal, and in August it plunged by 35%, as it does every summer. From September, it recovered quickly and then levelled off at around 900,000 a month. Overall, we achieved 12% year-on-year growth. More importantly, service contracts now account for 31% of the total, compared with 18% last year.
+P|قراية الأرقام الكبيرة|1.9 million = one point nine million. و31% = thirty-one per cent. وفي النص العشري قول كل رقم لوحده: 3.14 = three point one four.|1.9 million · 12 per cent · 4,100 · 0.5 · 2027
+# 95 | Power and Backup
+backup power|n|D B2|كهرباء احتياطية|electricity from another source when the main one fails|The control room has backup power for eight hours.|-|provide backup power|emergency power|mains|a reserve of electric > backup power|Backup (noun), back up (verb).
+generator|n|D B1|مولّد|a machine that produces electricity|The generator starts within ten seconds.|-|a diesel generator; run on a generator|-|-|the generation machine > the generator|It needs fuel and regular tests.
+surge|n|D B2|ارتفاع مفاجئ في الكهرباء أو الطلب|a sudden increase|A power surge destroyed two recorders.|-|a power surge; a surge in demand|spike|drop|a serge of electricity > a surge of electricity|Works for power, demand and emotions.
+grounding|n|D C1|تأريض|connecting equipment safely to the earth|Poor grounding caused the interference.|-|proper grounding|earthing|-|make earth for the device > ground the device|British English: earthing.
+voltage|n|D B1|الجهد الكهربائي|the force of an electric current|The voltage drops over long cables.|-|high voltage; a voltage drop|-|-|the volt is high > the voltage is high|Measured in volts.
+kick in|pv|D B2|يبدأ يشتغل تلقائي|to start working or having an effect|The batteries kick in when the mains fails.|-|kick in automatically|start|cut out|kick on > kick in|Informal but used by every technician.
+on standby|x|D B2|جاهز للاستدعاء|ready to be used or called|An engineer is on standby during the event.|-|be on standby; keep on standby|ready|unavailable|in stand by > on standby|For people and machines.
+redundant|a|D C1|احتياطي مكرر؛ زائد عن الحاجة|extra, in case the main one fails; no longer needed|The server has a redundant power supply.|-|a redundant link; make someone redundant|spare|essential|he is redundant (as praise) > the system is redundant|Careful! In the UK, "made redundant" means losing your job.
+foresee|v|C C1|يتوقع أو يتنبأ|to know that something will happen|I don't foresee any problems.|-|foresee a problem; in the foreseeable future|predict|-|forsee > foresee|Foresee, foresaw, foreseen.
+burn the candle at both ends|x|B C1|يرهق نفسه صبح وليل|to get tired by doing too much|You're burning the candle at both ends. Get some sleep.|Our night team is burning the candle at both ends.|burn the candle at both ends|overwork|take it easy|burn the candle from two sides > burn the candle at both ends|A kind way to warn a friend.
+R|Ten Seconds of Darkness|Technical story
+~The clinic had everything: a diesel generator in the yard, a full tank and a technician who tested it on the first of each month. When the mains failed on a hot evening in July, the generator kicked in exactly as designed, ten seconds later.
+~Those ten seconds were the problem. A generator needs time to start, and electronics don't wait. The recorder switched off, came back, found a damaged file and stopped, waiting for somebody to press a button. Nobody did, because nobody knew. The clinic had backup power and no cameras for nine days.
+~What was missing was a UPS, a box of batteries that costs less than a good office chair. A generator covers hours. A UPS covers seconds. You need both, just as you need both a spare tyre and a seat belt: they protect you from different things.
+~There was a second surprise. When the mains returned, a surge damaged two power supplies. The grounding in the cabinet had been removed by a painter who wanted to clean behind it.
+~I don't suppose anyone could have foreseen the painter. But "What happens in the first ten seconds?" is a question that belongs in every site survey, and I'd never asked it before. I haven't forgotten to ask since.
+?Why did the recorder stop?|It lost power for the ten seconds before the generator started|The generator failed|The tank was empty
+?What does the comparison with the tyre and seat belt mean?|A UPS and a generator do different jobs|Both are cheap|Cars need backup power
+?How was the grounding lost?|A painter took it off|A surge burned it|It was never installed
+L|Planning Backup Power|Technical meeting
+>Client: We have a generator. Do we really need batteries as well?
+>Bilal: How long does the generator take to start?
+>Client: Ten, maybe fifteen seconds.
+>Bilal: Your servers will restart in those fifteen seconds, and that takes them six minutes.
+>Client: Six minutes without cameras? Not acceptable.
+>Bilal: A small UPS would cover the gap. I'd size it for thirty minutes, though.
+>Client: Why so much?
+>Bilal: In case the generator doesn't start. It gives somebody time to drive here.
+>Client: Has that ever happened to you?
+>Bilal: Twice. Once there was no fuel, and once there was a bird's nest.
+?Why does Bilal recommend thirty minutes?|The generator might fail to start|The servers need thirty minutes|It is the smallest size
+?How long would the cameras be off without a UPS?|About six minutes|Fifteen seconds|Thirty minutes
+E|Not acceptable = غير مقبول; cover the gap = يغطي الفترة دي; In case the generator doesn't start = تحسبًا لو المولد مشتغلش
+S|2|Explain to a client why they need both a UPS and a generator. Use a comparison from daily life.
+W|Write a short recommendation for backup power at a clinic. Explain the risk, the solution and the cost of doing nothing.|The clinic's generator starts about ten seconds after the mains fails. During this time, the recorder shuts down, and it may not restart correctly. In July, this left the site without cameras for nine days. // We recommend a UPS that supports the recorder and network for thirty minutes. It would cover the gap before the generator kicks in and protect the equipment from surges. The cost is 2,900 riyals, including installation. By comparison, the last incident cost 4,600 riyals in repairs, not counting the missing footage. We also advise checking the grounding every six months.
+P|التقاء حرفين ساكنين|في backup power وkick in وred lights: متحطش كسرة بين الكلمتين. black bag مش "blackibag".|backup power · kick in · desk job · first step · next phase
+# 96 | Cabling and Installation
+trench|n|D C1|خندق للكابلات|a long narrow hole in the ground|The trench is sixty centimetres deep.|-|dig a trench|ditch|-|a drench for cables > a trench for cables|Remember to ask who digs it and who repairs the road.
+label|v|D B2|يكتب عليه اسم أو رقم|to put a name or number on something|Label both ends of every cable.|-|label a cable; clearly labelled|mark|-|put a sticker name to > label|An unlabelled cable is a future problem.
+tidy|a|D B1|مرتب|neat and in order|A tidy rack is easier to repair.|-|a tidy desk; neat and tidy|neat|messy|an arranged rack > a tidy rack|Clients judge what they can't understand by how tidy it looks.
+drill|v|D B1|يخرّم بشنيور؛ تدريب متكرر|to make a hole with a tool|Check for water pipes before you drill.|-|drill a hole; a fire drill|bore|-|make a hall in the wall > drill a hole in the wall|A "fire drill" is a practice for an emergency.
+hazard|n|D B2|خطر محتمل|something that could cause harm|Loose cables are a trip hazard.|-|a safety hazard; a fire hazard|danger|-|a hazardous (noun) > a hazard|Hazardous is the adjective: "hazardous materials".
+protective gear|n|D B2|معدات حماية|clothes and equipment that keep you safe|Everybody on site must wear protective gear.|-|wear protective gear|safety equipment|-|protecting gears > protective gear|Also called PPE. Gear here is uncountable.
+workmanship|n|A C1|جودة التنفيذ|the skill with which something is made|The warranty covers materials and workmanship.|-|poor workmanship; excellent workmanship|craftsmanship|-|the work man job > the workmanship|Look for this word in warranties.
+sloppy|a|C B2|مهمل وغير متقن|careless and untidy|Sloppy work costs us repeat visits.|-|sloppy work; a sloppy mistake|careless|careful|sleepy work > sloppy work|Strong criticism. In a report, say "below standard".
+snag|n|A C1|عيب صغير لازم يتصلح|a small problem|We found eleven snags on the final visit.|-|hit a snag; a snag list|hitch|-|a sneak in the work > a snag in the work|The "snag list" is checked before handover.
+do it yourself|x|B B1|اعملها بنفسك|making or repairing things without a professional|I tried a do-it-yourself bathroom repair and flooded the flat.|Do-it-yourself camera kits are popular with small shops.|a do-it-yourself project; DIY|-|professional|make it by yourself store > a DIY store|Shortened to DIY.
+R|What the Client Can't See|Quality article
+~A client can't judge your cable. He doesn't know whether the connectors were tested or whether the trench is deep enough. So he judges what he can see, and he draws conclusions about the rest.
+~I learned this from a man who refused to pay. The system worked perfectly. "Come here," he said, and he opened the cabinet. It looked like a plate of spaghetti. "If this is what you let me see," he asked, "what have you done above the ceiling?"
+~He was right to ask. When we checked, we found two sloppy joints and a cable that had been left beside a hot water pipe. Bad workmanship is rarely lonely.
+~Since then, we've had four rules that have nothing to do with technology. Label both ends of every cable, in capital letters. Sweep the floor before you leave, even if the dust isn't yours. Drill once, after measuring twice. And photograph everything that's about to be hidden, because in three years somebody will need to know what's behind that wall.
+~The last rule has saved us most often. A hotel called recently to ask whether it could safely hang a heavy mirror. We sent a photo from 2021 with the cables marked in red. "Do all companies do this?" the manager asked. I'm happy to say that they don't.
+?Why did the man refuse to pay?|The untidy cabinet made him doubt the rest|The system didn't work|The price had changed
+?What does "Bad workmanship is rarely lonely" mean?|One careless job is usually a sign of others|Poor workers work in teams|Clients complain together
+?Why does the company photograph hidden work?|For future reference|For advertising|To check working hours
+L|Final Inspection|On site
+>Consultant: Overall, I'm impressed. I have a few snags, though.
+>Yousef: Please go ahead. I'll write them down.
+>Consultant: On the second floor, three cables aren't labelled.
+>Yousef: Those were added yesterday. I'll have them labelled within the hour.
+>Consultant: There's a loose cable across the corridor. Somebody will trip over it.
+>Yousef: That's a hazard. I'll deal with it before we go any further.
+>Consultant: And there's dust all over the reception desk.
+>Yousef: The painters came after us, but we'll clean it anyway.
+>Consultant: I like that. Most contractors would have argued.
+>Yousef: It takes two minutes to clean and twenty to argue. Is there anything else?
+>Consultant: No. Fix those three, and I'll sign.
+?What does Yousef handle immediately?|The dangerous cable|The labels|The dust
+?Why does Yousef agree to clean the desk?|It is quicker than arguing|His team made the dust|The consultant ordered him to
+E|before we go any further = قبل ما نكمل; Somebody will trip over it = حد هيتكعبل فيها; Is there anything else? = فيه حاجة تانية؟
+S|2|You're inspecting a site with a consultant. Respond politely to three complaints, one of which isn't your fault.
+W|Write a snag list for a site: four items, each with a location, a problem and an action.|Snag list: Al Rawda Clinic, 12 June // 1. Second floor corridor: a loose cable crosses the walkway and is a trip hazard. Fixed during the visit. // 2. Second floor, room 208: three cables have no labels. To be labelled today. // 3. Main cabinet: one fan is noisy. A replacement will be installed on Sunday. // 4. Reception: dust on the desk after drilling. Cleaned. // All other work was accepted. The consultant noted that the workmanship in the main rack was excellent. Final signature is expected after item 3 is completed.
+P|ركز على ou / ow|في found وout وground: الصوت زي "آو". متقولهاش "أو" طويلة.|found · ground · loud · power · tower
+# 97 | Health and Energy
+posture|n|B B2|وضعية الجسم|the way you hold your body|Sitting badly ruins your posture.|Bad posture is common in control rooms.|good posture; improve your posture|-|-|my body's sit > my posture|"Sit up straight" is what parents say.
+hydrate|v|B B2|يشرب مية كفاية|to drink enough water|I hydrate well before a football match.|Site teams must hydrate every hour in summer.|stay hydrated; hydrate well|-|dehydrate|be hydrate > stay hydrated|Stay HYDRATED is the common form.
+fatigue|n|B C1|إرهاق شديد|extreme tiredness|Fatigue made me forget where I had parked.|Driver fatigue is a serious safety risk.|suffer from fatigue; mental fatigue|exhaustion|energy|pronounced "fati-goo" > pronounced "fuh-TEEG"|More medical and formal than tiredness.
+nap time|n|B B1|وقت القيلولة|a time for a short sleep|It's nap time for the kids, so speak quietly.|-|at nap time|-|-|the sleep hour for baby noon > nap time|Used mainly about children.
+take a toll|x|B C1|يأثر سلبًا مع الوقت|to have a bad effect over time|Working nights took a toll on his health.|The delays have taken a toll on the team.|take a toll on; take its toll|damage|-|take a tall on > take a toll on|Take a toll ON someone or something.
+absenteeism|n|A C1|كثرة الغياب|the habit of being away from work|Absenteeism fell after the new schedule.|-|reduce absenteeism; high absenteeism|-|attendance|the absent of workers > absenteeism|An HR word. For one person: "He's often absent."
+ergonomic|a|D C1|مصمم لراحة الجسم|designed for comfort and good health|We supply ergonomic desks for operators.|-|an ergonomic chair; an ergonomic design|comfortable|-|a healthy chair > an ergonomic chair|A selling point for control room furniture.
+shift|n|A B1|وردية؛ تحوّل|a period of work; a change|The night shift starts at ten.|-|the night shift; a shift in demand|-|-|a turn of work at night > the night shift|Two meanings: working hours and change.
+wellbeing|n|C B2|الصحة والراحة النفسية|the state of being healthy and happy|The company takes wellbeing seriously.|-|employee wellbeing; mental wellbeing|welfare|-|the well being of good > wellbeing|Also written well-being.
+catch your breath|x|C B2|ياخد نفسه|to rest for a moment|Let's stop for five minutes to catch our breath.|-|catch your breath|take a breather|-|catch the breathe > catch your breath|Breath is the noun. Breathe is the verb.
+R|The Eleventh Hour|Workplace health
+~In a control room outside Dammam, a researcher asked for permission to do something slightly unkind. During a normal shift, she had a man in a yellow jacket walk slowly past camera nine. She wanted to know how many operators would notice.
+~In the first hour, almost all of them did. In the fourth, it was about half. In the eleventh hour of a twelve-hour shift, nobody saw him, though several operators had been looking straight at the screen.
+~Fatigue doesn't feel like sleep. That's what makes it dangerous. The operators believed that they were working normally, and some of them were offended by the results.
+~The company could have bought better software. Instead, it began with cheaper things: eight-hour shifts, ergonomic chairs, water on every desk and a rule that nobody watches screens for longer than ninety minutes without a break. It also moved the monitors, since poor posture had been taking a toll on necks and tempers alike.
+~The wellbeing programme cost less than one camera per person. Absenteeism fell by a third. The man in the yellow jacket returned the following spring, and this time he was noticed in the seventh hour, by a guard who offered him a glass of water.
+?What did the researcher want to find out?|How attention changes during a shift|Whether the cameras worked|Who was the best operator
+?Why is fatigue described as dangerous?|People don't realize that it affects them|It causes accidents on the road|It can't be measured
+?What was the company's first response?|Improving working conditions|Buying new software|Replacing the operators
+L|Two Colleagues After Lunch|Informal conversation
+>Hana: You look exhausted. Late night?
+>Karim: Not really. I just can't concentrate after two o'clock.
+>Hana: What did you have for lunch?
+>Karim: Rice. A lot of rice.
+>Hana: Well, there's your answer. I used to be the same.
+>Karim: So what changed?
+>Hana: Smaller lunches, and I walk around the building for ten minutes. It wakes me up better than coffee.
+>Karim: In this heat?
+>Hana: Inside! Up and down the stairs. Come with me tomorrow.
+>Karim: Fine, but if I collapse on the third floor, you're finishing my report.
+?What helps Hana in the afternoon?|A light lunch and a short walk|Strong coffee|A nap
+?What does Karim agree to do?|Walk with Hana the next day|Stop eating rice|Finish her report
+E|there's your answer = أهو ده السبب; I used to be the same = كنت زيك بالظبط; It wakes me up better than coffee = بتفوّقني أحسن من القهوة
+S|2|What does your work do to your health? Describe one habit you want to start and one you want to stop.
+W|Write a message to your manager suggesting one change that would improve the team's wellbeing. Give a business reason.|Dear Mr. Hisham, // I'd like to suggest a small change to the control room schedule. At the moment, operators watch the screens for up to four hours without a break. Research shows that attention falls sharply after ninety minutes, and last month two incidents were missed near the end of a shift. // If we rotated the tasks every ninety minutes, nobody would need to work longer, and it would cost nothing. Fatigue is taking a toll on the team, and I believe that this would reduce both mistakes and sick days. Could we try it for one month? // Regards, Hana
+P|breath وbreathe|breath (نَفَس) قصيرة وآخرها TH همس. وbreathe (يتنفس) طويلة وآخرها TH بصوت.|breath, breathe · bath, bathe · cloth, clothes
+# 98 | Testing and Handover
+commissioning|n|D C1|اختبار وتشغيل النظام|testing a new system and putting it into use|Commissioning takes three days.|-|testing and commissioning|start-up|-|the commission of the system (test) > the commissioning of the system|Don't confuse it with sales commission.
+handover|n|D B2|تسليم المشروع|giving a finished project to the client|The handover is planned for Sunday.|-|the final handover; a handover document|-|-|the hand over date > the handover date|Verb: "hand over the keys".
+as-built drawings|n|D C1|مخططات التنفيذ الفعلي|drawings that show what was really installed|We never close a project without as-built drawings.|-|submit as-built drawings|-|-|the drawings as it built > the as-built drawings|They show reality, not the original plan.
+acceptance test|n|D C1|اختبار القبول|a test that a client must approve|The system passed the acceptance test.|-|pass the acceptance test; site acceptance test|-|-|the accepting exam > the acceptance test|FAT is in the factory, SAT is on site.
+user manual|n|D B1|دليل الاستخدام|a book that explains how to use a product|The user manual is available in Arabic.|-|read the user manual|handbook|-|the catalog of using > the user manual|A manual explains. A catalogue sells.
+fine-tune|v|D B2|يظبط ضبط دقيق|to make small changes to improve something|We'll fine-tune the alerts after a week.|-|fine-tune the settings|adjust|-|fine tuning it well > fine-tune it|For machines, plans and presentations.
+milestone payment|n|A C1|دفعة مرتبطة بمرحلة|money paid when a stage is completed|The last milestone payment follows the handover.|-|release a milestone payment|-|-|payment of the mile > a milestone payment|Connect payment to something that can be proved.
+loose end|n|C B2|حاجة لسه متقفلتش|a small thing that isn't finished|There are two loose ends before we can close the file.|-|tie up loose ends|unfinished business|-|an open end > a loose end|"Tie up the loose ends" is the full expression.
+tick off|pv|C B2|يعلّم إنه خلص|to mark something as done|Let's tick off the items one by one.|-|tick off a list; tick it off|check off|-|tick on the item > tick off the item|American English: "check off".
+bittersweet|a|B C1|مزيج فرحة وحزن|happy and sad at the same time|Leaving our old house was bittersweet.|The last day on a long project is bittersweet.|a bittersweet moment; bittersweet memories|-|-|sweet and bitter day > a bittersweet day|A beautiful word for goodbyes.
+R|The Day After the Handover|Assessment article
+~Most contractors think of the handover as the end. The client thinks of it as the beginning. A surprising number of arguments come from this difference alone.
+~Consider what usually happens. The acceptance test is passed at eleven. Hands are shaken, photographs are taken, and by noon the installers have driven to another city. At four, a guard who wasn't at the training wants to print a picture from camera six. He can't. He calls his manager, who calls the project manager, who is asleep. By the next morning, the opinion of the whole building is that "the new system doesn't work".
+~Nothing had failed. It's simply that commissioning had tested the machines, and nobody had tested the people.
+~A better handover has a second half. On day one, tick off the technical list as usual: the test results, the as-built drawings, the passwords in a sealed envelope. On day two, send someone back with no tools at all. Let the staff use the system while your colleague watches, says nothing and writes down every moment when they hesitate. These are your real loose ends. Most of them can be fixed in minutes, by moving a button or fine-tuning an alert.
+~Clients rarely remember the test certificate. They remember that somebody came back on a day when nothing was wrong. It's no coincidence that the companies who do this are also the ones who receive the final milestone payment on time.
+?What is the main difference between how contractors and clients see the handover?|One sees an end, the other a beginning|One sees a risk, the other a cost|One sees a party, the other a test
+?Why did people say that the system didn't work?|A user hadn't been trained|The cameras failed the test|The passwords were lost
+?What should the visitor do on day two?|Watch quietly and note where people hesitate|Repeat the training|Bring tools for repairs
+?What business benefit is mentioned at the end?|The last payment arrives on time|The next project is cheaper|Fewer installers are needed
+L|Handing Over the Keys|Handover meeting
+>Yousef: Here's the folder: test results, as-built drawings and the user manual in both languages.
+>Client: And the passwords?
+>Yousef: In this envelope. Please change them today. After that, even we can't get in.
+>Client: That's reassuring. Is there anything still open?
+>Yousef: Two loose ends. The sign for gate three arrives on Monday, and we'd like to fine-tune the night alerts after a week of real use.
+>Client: Will that cost extra?
+>Yousef: No, it's part of the handover. I'd also like to come back tomorrow, just to watch.
+>Client: Watch what?
+>Yousef: Your team. If they're comfortable with it, you'll never need to call me.
+>Client: And if I miss you?
+>Yousef: Then I'll put you down for coffee.
+?What should the client do today?|Change the passwords|Pay the final amount|Order a new sign
+?Why does Yousef want to return tomorrow?|To see how the staff use the system|To repair gate three|To collect the documents
+?What is the tone at the end of the conversation?|Friendly and humorous|Cold and formal|Angry
+E|Is there anything still open? = فيه حاجة لسه مفتوحة؟; it's part of the handover = ده جزء من التسليم; put you down for coffee = هسجلك على قهوة معايا
+S|2|You're handing over a finished project. Present the documents, the open points and the next steps.
+W|Write a handover letter: what was completed, what's included, what is still open and who to call.|Dear Ms. Reem, // I'm pleased to confirm that the system at your main branch passed its acceptance test on 28 June. The handover folder contains the test results, the as-built drawings, the user manual in Arabic and English, and a list of all devices. // Two items remain open. The sign for gate three will be installed on Monday, and we'll fine-tune the night alerts on 6 July. Neither of them affects security. // Your warranty starts today and covers three years of parts and workmanship. For any question, large or small, please call Bilal directly. It has been a real pleasure to work with your team. // Kind regards, Yousef
+P|الأسماء المركبة|في الاسم المركب النبرة على الكلمة الأولى: USer manual وHANDover وACCESS control.|user manual · handover · access control · data centre · site visit
+# 99 | Marketing Channels
+brand awareness|n|A B2|معرفة الناس بالعلامة|how well people know a company|The campaign increased brand awareness in Jeddah.|-|build brand awareness; raise brand awareness|recognition|-|the brand is aware > brand awareness is high|Awareness comes before sales, sometimes long before.
+target audience|n|A B2|الجمهور المستهدف|the people you want to reach|Our target audience is facility managers.|-|reach your target audience; define a target audience|-|-|the aimed people > the target audience|"Everybody" isn't a target audience.
+word of mouth|n|A B2|كلام الناس عن بعض|when people tell each other about something|Most of our work comes through word of mouth.|-|by word of mouth; word-of-mouth marketing|recommendation|advertising|from mouth to mouth > by word of mouth|"Mouth to mouth" is emergency breathing!
+niche|n|A C1|شريحة سوق متخصصة|a small, special part of a market|They found a niche in museum security.|-|a niche market; find your niche|specialty|mass market|a nice market > a niche market|Pronounced "neesh" or "nich".
+campaign|n|A B2|حملة|a planned series of actions with one goal|The email campaign starts on Monday.|-|launch a campaign; a marketing campaign|drive|-|a company for ads > a campaign for ads|Company and campaign sound similar. Be careful!
+webinar|n|D B2|ندوة أونلاين|a class or talk on the internet|Forty installers joined our webinar.|-|host a webinar; join a webinar|online seminar|-|a web seminar meeting > a webinar|Record it, because half the people watch later.
+subject line|n|C B1|عنوان الإيميل|the title of an email|A short subject line gets more replies.|-|write a clear subject line|-|-|the topic row > the subject line|Fewer than nine words is a good rule.
+jump on the bandwagon|x|C C1|يركب الموجة|to do something because others are doing it|We won't jump on the bandwagon just because it's popular.|-|jump on the bandwagon|follow the crowd|-|ride the wave car > jump on the bandwagon|Slightly negative.
+gimmick|n|C C1|حركة دعائية من غير قيمة|a trick to attract attention|The talking gate was only a gimmick.|-|a marketing gimmick|trick|-|a magic for selling > a gimmick|Always negative. The opposite: "a genuine benefit".
+rave about|pv|B B2|يمدح بحماس شديد|to talk about something with great enthusiasm|Everybody is raving about that new restaurant.|The client raved about our technicians.|rave about a film; a rave review|praise|criticize|rave on it > rave about it|"Rave reviews" are extremely positive.
+R|Small Pond, Big Fish|Marketing strategy
+~In 2019, two brothers in Amman spent their entire marketing budget on billboards. "Complete security solutions for everyone," the posters said. Brand awareness rose, a little. Sales didn't.
+~The younger brother, who had a degree in history and no patience, asked a simple question. "Who raves about us?" They looked through their old emails and found something odd. Three of their happiest clients were museums.
+~Museums, it turns out, have peculiar needs. You can't drill into a 400-year-old wall. The lights are low. A camera mustn't be uglier than the thing it protects. No large supplier wanted to deal with such fussy customers.
+~So the brothers stopped speaking to everyone. They wrote a short guide called "How to protect a building you're not allowed to touch" and offered a free webinar to museum directors in four countries. Fifty-one people registered. For a company used to billboards, it felt like failure. But every one of the fifty-one was the right person, and museum directors talk to one another. Within two years, word of mouth had brought them projects in Muscat, Tunis and Seville.
+~They could have jumped on the bandwagon and paid for videos and influencers. They found a niche instead. As the younger brother likes to say, "We're unknown to millions, and we answer the phone when the Louvre calls." It hasn't called yet. He's ready.
+?What was wrong with the billboards?|They spoke to everyone and to nobody in particular|They were too expensive to print|They contained a mistake
+?How did the brothers discover their niche?|By noticing who their happiest clients were|By paying for research|By copying a competitor
+?Why was the number 51 a success?|They were all exactly the right people|It was more than the billboards reached|They all bought immediately
+L|Where Should We Spend the Budget?|Marketing meeting
+>Mona: We have 40,000 for the next quarter. I suggest social media advertising.
+>Hisham: Who exactly are we trying to reach?
+>Mona: Facility managers and consultants.
+>Hisham: Do they spend their evenings looking for access control on social media?
+>Mona: Probably not. But everybody's doing it.
+>Hisham: That's what worries me. How did our last ten clients find us?
+>Mona: Six through word of mouth, three from the exhibition and one by accident.
+>Hisham: Then let's put the money where the clients are. What about a breakfast for consultants?
+>Mona: Two hours, one real project, no sales pitch?
+>Hisham: And good coffee. If ten people come, I'll be delighted.
+?Why does Hisham reject the social media idea?|It doesn't reach the people they need|It is too expensive|He doesn't understand it
+?How did most recent clients find the company?|Through recommendations|At an exhibition|Through advertising
+E|everybody's doing it = الكل بيعمل كده; put the money where the clients are = نصرف في المكان اللي فيه العملاء; by accident = بالصدفة
+S|2|You have a small marketing budget. Explain who you'd target, which channel you'd use and why.
+W|Write a short plan for a campaign: the target audience, the message, the channel and how you'll measure it.|Target audience: consultants who design schools and clinics in Riyadh, around sixty people. // Message: "Show us your hardest entrance, and we'll design it with you." // Channel: a two-hour breakfast in our showroom, with one real project and no sales pitch. Invitations will be sent personally, because our clients come through word of mouth and not through adverts. // Measurement: we'll count how many consultants send us a drawing within thirty days. If ten people attend and three send a project, the event will have paid for itself.
+P|كلمات أصلها فرنساوي|niche = neesh. وrapport = ra-POR. وdebut = DAY-byoo. الحرف الأخير غالبًا مش بيتنطق.|niche · rapport · debut · genre · technique
+# 100 | Working with Distributors
+distributor|n|A B2|موزّع|a company that supplies products to shops and businesses|We're the only authorized distributor in the region.|-|an authorized distributor; a local distributor|wholesaler|manufacturer|the distribute company > the distributor|Manufacturer, distributor, reseller, end user: the usual chain.
+reseller|n|A B2|بائع بيعيد البيع|a company that buys products to sell them again|Our resellers get technical training.|-|a certified reseller|dealer|end user|a second seller > a reseller|IT companies also say "channel partner".
+end user|n|A B2|المستخدم النهائي|the person who finally uses a product|The end user never sees the installer's price.|-|the needs of the end user|customer|-|the last using person > the end user|The buyer and the end user are often different people.
+markup|n|A C1|نسبة الزيادة على التكلفة|the amount added to the cost to make a price|A 30% markup is normal for accessories.|-|a high markup; add a markup|-|discount|a mark on price up > a markup|Markup is based on cost, margin on price.
+authorized|a|A B2|معتمد|having official permission|Only authorized partners can order this model.|-|an authorized dealer; authorized personnel only|approved|unauthorized|an authority dealer > an authorized dealer|"Authorized personnel only" is on many doors.
+territory|n|A B2|منطقة البيع|an area that someone is responsible for|The western territory is growing fastest.|-|a sales territory; exclusive territory|region|-|my land of sales > my sales territory|Also land belonging to a country.
+grey market|n|A C1|سوق غير رسمية|selling real products through unofficial ways|Grey market cameras have no local warranty.|-|grey market goods|parallel imports|authorized channel|the gray shop > the grey market|The products are genuine, but the channel isn't.
+firmware|n|D B2|البرنامج الداخلي للجهاز|software stored inside a device|Update the firmware before installation.|-|update the firmware; a firmware version|-|-|firm software > firmware|Uncountable, like software and hardware.
+serial number|n|D B1|الرقم التسلسلي|a unique number on each product|Please read me the serial number.|-|check the serial number|-|-|the series number > the serial number|Letters are hard on the phone: "B as in Berlin".
+middleman|n|B B2|وسيط|a person who buys from one side and sells to another|I bought the honey directly and avoided the middleman.|A good distributor is much more than a middleman.|cut out the middleman|intermediary|-|the medium man > the middleman|"Cut out the middleman" means buy directly.
+R|"Why Don't We Buy Directly?"|Business debate
+~It's a fair question, and every distributor hears it. The client has found the factory's website. The price looks 25% lower. Why pay a middleman?
+~Let's take the question seriously, because sometimes the client is right. If you need 10,000 identical units, have your own warehouse and employ engineers, buy directly. A distributor would only slow you down.
+~Now consider everyone else. A contractor in Abha needs fourteen cameras by Thursday, two of them in black. The factory's minimum order is 200, and the lead time is six weeks. A distributor has already bought the 200, paid the customs, updated the firmware and kept fourteen on a shelf. That's what the markup is for.
+~Then comes the part nobody thinks about until it happens. A device fails. If it came through an authorized channel, you give someone a serial number and receive another device tomorrow. If it came from the grey market, you have a genuine product, a polite email from the factory and no warranty at all.
+~The honest answer, then, isn't "You can't buy directly." It's "You can, and here's what you'd be doing yourself." I've written that list for several clients. It has eleven lines. Two of them read it and went to the factory, and I wished them luck. One came back in the spring. He asked me for the list again, this time for his boss.
+?When does the writer think buying directly makes sense?|For huge orders by companies with their own resources|Whenever the price is lower|Never
+?What is the disadvantage of grey market products?|They have no local warranty|They are fake|They arrive late
+?How does the writer answer clients who want to buy directly?|He lists the work they would have to do|He lowers his price|He refuses to help them
+L|A New Reseller|Partnership meeting
+>Reseller: We'd like to sell your brand in the south. What would our margin be?
+>Lamia: It depends on the level. Bronze partners get 15%, and gold partners get 25.
+>Reseller: How do we become gold?
+>Lamia: Two certified engineers and 300,000 in sales in the first year.
+>Reseller: That's a lot for a new territory.
+>Lamia: It is, so I'd start you at silver for six months.
+>Reseller: And would the territory be exclusive?
+>Lamia: Not at the beginning. If you reach the target, we can discuss it.
+>Reseller: What about support?
+>Lamia: Free training, demo units and a technician on the phone. But the end user is yours. We'll never contact your clients without you.
+>Reseller: That last point matters more to me than the margin.
+?At what level will the reseller start?|Silver|Gold|Bronze
+?What is most important to the reseller?|That the distributor won't take the clients|A high margin|Free training
+E|It depends on the level = على حسب الفئة; I'd start you at silver = هبدأ معاك بالفضي; the end user is yours = العميل النهائي بتاعك
+S|2|A client asks: "Why shouldn't I buy directly from the factory?" Give an honest and convincing answer.
+W|Write to a client who wants to buy from the factory. Be honest about when that's a good idea.|Dear Mr. Turki, // You're right that the factory's price is lower, and for some orders buying directly makes perfect sense. Before you decide, here is what our price includes. The products are already in Riyadh, so delivery takes one day instead of six weeks. There is no minimum quantity. Customs and transport have been paid. The firmware is updated and tested. And if a device fails, you give us the serial number and receive another one the next day. // If you ever need 5,000 identical units, I'll happily give you the factory's number. For fourteen cameras by Thursday, I believe that we're the better choice. // Regards, Lamia
+P|هجاء الحروف في التليفون|قول الحرف مع كلمة: B as in Berlin, P as in Paris, V as in Vienna, F as in France.|B as in Berlin · P as in Paris · V as in Vienna · G as in Germany · J as in Japan
+# 101 | Writing Reports
+findings|n|C B2|نتايج البحث أو الفحص|what you learn from a study or inspection|The main findings are on page two.|-|the main findings; present your findings|results|-|the founds of report > the findings of the report|Usually plural.
+conclude|v|C B2|يستنتج أو يختم|to decide after thinking; to end|We concluded that the cable was at fault.|-|conclude that; to conclude|infer|begin|conclude to that > conclude that|The noun: "come to a conclusion".
+recommendation|n|C B2|توصية|advice about what to do|My recommendation is to repair, not replace.|-|make a recommendation; a strong recommendation|suggestion|-|a recommend > a recommendation|Start it with a verb: "Replace the switch."
+factual|a|C C1|مبني على حقايق|based on facts, not opinions|Keep the incident report factual.|-|factual information; purely factual|objective|subjective|a fact report > a factual report|Use it to calm emotions: "Let's stay factual."
+stick out|pv|C B2|يلفت النظر لأنه مختلف|to be very easy to notice|One number sticks out in this table.|-|stick out like a sore thumb|be obvious|blend in|sticks up out > sticks out|"Like a sore thumb" makes it stronger.
+proofread|v|C B2|يراجع النص قبل الإرسال|to check a text for mistakes|Could you proofread this before I send it?|-|proofread a report|check|-|proofreaded > proofread|The past is spelled the same: proofread (sounds like "red").
+appendix|n|C C1|ملحق|extra information at the end of a document|The full data is in the appendix.|-|see the appendix|annex|-|the add page last > the appendix|Also a part of the body. Plural: appendices.
+benchmark test|n|D C1|اختبار أداء قياسي|a test that compares performance|The benchmark test shows a 20% improvement.|-|run a benchmark test|-|-|a test of bench > a benchmark test|Say what you compared with, or it means nothing.
+log|v|D B2|يسجّل في سجل|to write down events officially|Every visit is logged automatically.|-|log a call; a log file|record|-|loge the call > log the call|"Log in" and "log out" come from this.
+in black and white|x|B B2|مكتوب بوضوح|written clearly, so there is no doubt|I want your promise in black and white.|The clause is there in black and white.|in black and white|in writing|-|in white and black > in black and white|The order is fixed: black first.
+R|Nobody Reads Page Nine|Business writing
+~A consultant I know charges a lot of money for reports, and she writes them backwards.
+~Most of us write a report in the order in which we did the work. First we describe the background, then the method, then everything we measured. On page nine, tired and proud, we finally say what we think. By then our reader has gone to lunch.
+~Her reports begin with the end. The first sentence is a recommendation, and it starts with a verb: "Replace the main switch before October." The second gives the reason. The third gives the cost of doing nothing. If the director stops there, he already knows enough to act.
+~After that come the findings, and they are strictly factual. She doesn't write "The cabinet was in a terrible state." She writes "The cabinet temperature was 61 degrees." The number does the shouting. Everything else, the tables and the forty photographs, goes into an appendix, where the two people who need it can find it.
+~Before sending anything, she proofreads it aloud. "Your eyes forgive mistakes," she says. "Your ears don't."
+~I once asked whether clients complained that her reports were too short. "One did," she said. "I sent him the first draft. It had thirty-one pages. He called the next day and asked for the short one."
+?What is unusual about the consultant's reports?|They start with the recommendation|They have no numbers|They are written by hand
+?Why does she write the temperature instead of "terrible"?|Facts are more powerful than opinions|She isn't allowed to criticize|The client asked for numbers
+?Why does she read her reports aloud?|She notices more mistakes that way|She wants to practise presenting|Clients like recordings
+L|Feedback on a Draft Report|Office conversation
+>Sara: I've read your report. The content is excellent.
+>Omar: But?
+>Sara: But I found the conclusion on page eight. I nearly gave up on page three.
+>Omar: I wanted to explain how we got there.
+>Sara: I know, and it's logical. The board has five minutes, though. What's the one thing they must decide?
+>Omar: Whether to repair the old system or replace it.
+>Sara: And your recommendation?
+>Omar: Replace it. The repairs already cost more than a new one would.
+>Sara: That's your first sentence. Move the tables to an appendix.
+>Omar: Should I cut the part about the history?
+>Sara: Keep two lines. And ask somebody to proofread it. You've written "public" without the L.
+>Omar: Oh no.
+?What is Sara's main criticism?|The conclusion comes too late|There are too few details|The recommendation is wrong
+?What is Omar's recommendation?|Buy a new system|Repair the old one|Wait for a year
+E|But? = بس إيه؟; how we got there = وصلنا للنتيجة إزاي; I nearly gave up = كنت هزهق وأسيبه
+S|2|Give a one-minute oral report: start with your recommendation, then the reason, then the facts.
+W|Write the first page of a report (90 to 110 words): recommendation, reason, cost of doing nothing and two findings.|Recommendation: Replace the recording system at the Olaya branch before October. // Reason: Repairs over the last twelve months have cost 27,400 riyals, while a new system would cost 24,000. // If nothing is done: The manufacturer will stop producing spare parts in December, and the next failure may be permanent. // Findings: The temperature inside the cabinet was 61 degrees, compared with the recommended maximum of 40. In addition, nine days of footage were missing in May. We conclude that further repairs cannot be justified. The test results and photographs are included in the appendix.
+P|read في الماضي|read المضارع = "reed"، والماضي بنفس الكتابة = "red". ونفس الحكاية في proofread.|I read every day · I read it yesterday · Have you read it? · Please proofread it
+# 102 | Cybersecurity
+vulnerability|n|D C1|ثغرة أو نقطة ضعف|a weakness that can be attacked|The scan found three vulnerabilities.|-|a security vulnerability; fix a vulnerability|weakness|strength|a hole of hacking > a vulnerability|The adjective is vulnerable TO attack.
+patch|n|D C1|تحديث لسد ثغرة|a small update that fixes a problem in software|Install the patch before the weekend.|-|install a patch; a security patch|update|-|a batch for software > a patch for software|Batch (group) and patch (fix) differ in one letter.
+default password|n|D B2|كلمة السر الافتراضية|the password a device has when it's new|Change the default password on day one.|-|change the default password|-|-|the fault password > the default password|Default means "what happens if you choose nothing".
+breach of data|x|D C1|تسريب بيانات|when private information is seen by the wrong people|A breach of data must be reported in 72 hours.|-|a data breach; report a breach|leak|-|a breach on data > a data breach|More common as "a data breach".
+firewall|n|D B2|جدار حماية|a system that blocks unwanted network traffic|The firewall blocks unknown connections.|-|behind a firewall; configure a firewall|-|-|a fire's wall program > a firewall|It was originally a real wall that stops fire.
+phishing|n|D B2|تصيد البيانات بإيميل مزيف|tricking people into giving passwords|Phishing emails look more real every year.|-|a phishing email; a phishing attack|-|-|fishing email > a phishing email|Same sound as fishing, and the same idea.
+safeguard|v|A C1|يحمي|to protect|We safeguard our clients' data.|-|safeguard against; safeguard the data|protect|endanger|safe guard to > safeguard|Also a noun: "a legal safeguard".
+turn a blind eye|x|C C1|يتعامى عن غلط|to pretend not to see something wrong|Managers turned a blind eye to shared passwords.|-|turn a blind eye to|ignore|take action|close my eyes about it > turn a blind eye to it|Turn a blind eye TO something.
+common sense|n|C B2|المنطق والبديهة|the ability to make sensible decisions|Good security is mostly common sense.|-|use common sense; it's common sense|good judgment|-|a public sense > common sense|Uncountable, no article.
+fall for|pv|B B2|ينخدع بـ؛ يقع في حب|to be tricked by something; to start to love|I can't believe I fell for that trick!|Even the IT manager fell for the fake email.|fall for a trick; fall for someone|be fooled by|see through|fall in the trick > fall for the trick|Two very different meanings, both common.
+R|admin / 12345|Security awareness
+~Last year, a student in Finland showed journalists a website. On it, you could watch, live, more than 70,000 private cameras from around the world: babies sleeping, shops closing, a man in Italy talking to his plants. Nobody had been hacked in any clever way. The cameras still had their default passwords.
+~This is the uncomfortable truth about our industry. We sell devices that safeguard buildings, and we sometimes install them in a way that opens a window into them.
+~Why does it happen? Hardly ever because of ignorance. Every installer knows that he should change the password. But it's six in the evening, there are forty cameras, and the client says, "Make it easy to remember." So everyone turns a blind eye, and "12345" goes to work.
+~The remedy is mostly common sense. Change the default password before the device leaves your office, not after. Give each client a different one. Keep cameras on their own network, behind a firewall, so that a vulnerability in one device doesn't become a problem for the whole company. Install patches on a fixed day, like cleaning a filter.
+~And talk to the client about it. Many salespeople avoid the subject, since they're afraid of sounding negative. In fact, it's a rare chance to show that you're thinking about him after the invoice. Would you trust a locksmith who left the key in the door?
+?How could the website show private cameras?|Their original passwords had never been changed|A student had broken into them|The owners had agreed
+?According to the writer, why do installers leave weak passwords?|They are tired and the client wants something easy|They don't know the risk|Strong passwords cost more
+?What does the locksmith question suggest?|Installing security carelessly makes no sense|Locks are safer than cameras|Clients should change their own keys
+L|A Suspicious Email|IT support call
+>Karim: Hi, I think I've done something stupid.
+>IT: Don't worry. You did the right thing by calling. What happened?
+>Karim: I got an email about a delivery. I clicked the link and typed my password.
+>IT: When was this?
+>Karim: About five minutes ago. Then the page went white, and I realized.
+>IT: OK. First, unplug the network cable. Don't switch the computer off.
+>Karim: Done. Am I going to be in trouble?
+>IT: Not at all. Three managers fell for the same one this morning, and they waited until lunch.
+>Karim: What happens now?
+>IT: I'll reset your password and check your account. And could you forward me the email? Your five minutes may have saved us a very bad week.
+?What was Karim's mistake?|He entered his password on a fake page|He deleted an email|He switched off the computer
+?Why is IT pleased with Karim?|He reported it quickly|He found the attacker|He knew it was fake
+E|You did the right thing by calling = عملت الصح إنك كلمتنا; Am I going to be in trouble? = هتحصلي مشكلة؟; Not at all = خالص
+S|2|Explain to a small business owner three simple steps to protect their cameras and data.
+W|Write a one-page security checklist for clients who have just received a new camera system.|Your new system protects your building. Here is how you protect your system. // 1. We have already changed the default passwords. Please don't share yours by message, and never use the same one for email. // 2. Give each user their own account, so that you can see who did what. When an employee leaves, delete the account on the same day. // 3. We install security patches on the first Sunday of every month. You don't need to do anything. // 4. If someone calls and asks for your password, it isn't us. We will never ask. // 5. If something looks strange, call us immediately. Nobody has ever been in trouble for calling too early.
+P|ph = ف|phishing وphone وphase: الـ ph دايمًا "ف". ومتقولش "بـ".|phishing · phase · photograph · graph · emphasize
+# 103 | Training Users
+hands-on|a|C B2|عملي وبالإيد|with practical experience, not only theory|The course is 80% hands-on.|-|hands-on training; hands-on experience|practical|theoretical|a hand in training > hands-on training|A hands-on manager is involved in the daily work.
+learning curve|n|C B2|صعوبة التعلم في البداية|how quickly people learn something new|The new software has a steep learning curve.|-|a steep learning curve|-|-|a high learning line > a steep learning curve|Steep = difficult at the beginning.
+refresher course|n|C C1|دورة تنشيطية|a short course to renew old skills|We offer a refresher course every year.|-|attend a refresher course|-|-|a fresh course again > a refresher course|A good service to sell with maintenance.
+demonstration|n|A B1|عرض عملي|showing how something works|After the demonstration, everybody tried it.|-|give a demonstration; a live demonstration|demo|-|make a demonstrate > give a demonstration|Also a public protest. The context tells you.
+trainee|n|A B2|متدرب|a person who is learning a job|Each trainee gets a tablet.|-|a trainee engineer|apprentice|trainer|the trainer learns > the trainee learns|-er does the action, -ee receives it: employer, employee.
+patience|n|C B1|الصبر|the ability to wait or stay calm|Thank you for your patience.|-|lose patience; have the patience to|calm|impatience|patients > patience|Patients are people in a hospital. Same sound!
+intuitive|a|D C1|سهل ويتفهم من غير شرح|easy to use without explanation|The menu is intuitive, so training took an hour.|-|an intuitive interface; highly intuitive|user-friendly|confusing|an instinct menu > an intuitive menu|A high compliment for software.
+shortcut key|n|D B2|اختصار كيبورد|a key that does an action quickly|The shortcut key for a screenshot is F9.|-|use a shortcut key|hotkey|-|the short button > the shortcut key|Teach three, not thirty.
+troubleshooting guide|n|D C1|دليل حل الأعطال|instructions for solving common problems|Keep the troubleshooting guide next to the screen.|-|consult the troubleshooting guide|-|-|the guide for shooting trouble > the troubleshooting guide|One laminated page works better than a book.
+practice makes perfect|x|B B1|التكرار يعلّم الشطار|you get better by repeating something|Don't give up on parking. Practice makes perfect.|Practice makes perfect, so repeat the drill monthly.|practice makes perfect|-|-|practise makes the perfect > practice makes perfect|In British English, practice is the noun and practise the verb.
+R|How to Teach Someone Who Doesn't Want to Learn|Training article
+~Abu Fahad had guarded the same gate for twenty-six years. When the new system arrived, he sat at the back of the training room with his arms crossed.
+~The trainer was young, talented and fast. He showed the group forty functions in fifty minutes. "Any questions?" There weren't any. There never are, when people are completely lost. The following week, Abu Fahad turned the screen to the wall and went back to his notebook.
+~The company sent another trainer, a woman called Areej. She didn't open the software. She asked Abu Fahad to tell her about his job. It took a while, and she had the patience for it. At some point he mentioned that he wrote about two hundred car numbers a day, and that his eyes weren't what they used to be.
+~"May I show you one thing?" she said. She pressed a button, and a number plate filled the screen, as large as a book. He uncrossed his arms.
+~That was the whole first lesson. The next day he asked for a second function, and on the third day, for two. The learning curve was steep, but he was climbing it himself. By the end of the month, he was correcting the other guards.
+~Hands-on training isn't about letting people touch the keyboard. It's about beginning with their problem and stopping before they're full. Areej still visits the site. Abu Fahad always turns the screen towards her, so that she can see it better.
+?Why did nobody ask the first trainer a question?|They had understood nothing|They had understood everything|There was no time
+?How did Areej begin?|By listening to the guard's daily work|By explaining the menu|By replacing the notebook
+?What is the main message about training?|Start with the learner's own problem and go step by step|Older people can't learn technology|Show every function in the first lesson
+L|A First Lesson at the Reception Desk|Training session
+>Areej: Today we're only going to do one thing. How do you open the gate for a visitor?
+>Reception: I press this. No, wait. This one?
+>Areej: Try it. You can't break anything.
+>Reception: It opened! And how do I see who it was?
+>Areej: Good question. Where would you look for it?
+>Reception: Maybe here, under "History"?
+>Areej: Exactly. You see? You didn't need me for that one.
+>Reception: It's more intuitive than the old system. What if I make a mistake?
+>Areej: You will, and so did I. This page shows you what to do. Keep it beside the phone.
+>Reception: Can we do the visitor cards now?
+>Areej: Tomorrow. Today, open the gate for ten people. Practice makes perfect.
+?Why does Areej ask, "Where would you look for it?"|So that the receptionist discovers the answer alone|Because she doesn't know|To test the software
+?What will they do tomorrow?|Visitor cards|The same lesson again|The troubleshooting page
+E|You can't break anything = مش هتخربي حاجة; You didn't need me for that one = دي عملتيها لوحدك; You will, and so did I = هيحصل، وأنا كمان حصلي
+S|2|Teach a colleague one simple task in English, step by step. Check that they understand without asking "OK?"
+W|Write simple instructions for one task in a system you know. Use short sentences and numbers.|How to find a car in the recordings // 1. Click "Search" at the top of the screen. // 2. Choose the camera. For cars, it's usually "Gate 1". // 3. Choose the day and the hour. If you aren't sure, choose two hours. // 4. Type the last three numbers of the plate. // 5. Click the picture that looks right. It will become larger. // 6. To save it, press F9. The file goes to the folder called "Today". // If nothing appears, check the date first. That's the reason nine times out of ten. If it still doesn't work, call Areej on extension 118.
+P|er وee|trainer = TRAY-ner، وtrainee = tray-NEE. النبرة بتتنقل على الآخر: employee, interviewee.|trainer, trainee · employer, employee · interviewer, interviewee
+# 104 | Money at Home and at Work
+frugal|a|B C1|مقتصد|careful with money|My grandmother was frugal but never mean.|A frugal company grows more slowly and survives longer.|a frugal lifestyle; frugal with money|thrifty|wasteful|he is stingy (as praise) > he is frugal|Frugal is positive. Stingy and cheap are negative.
+squander|v|B C1|يبدد|to waste money, time or chances|He squandered his savings on cars.|Don't squander the first five minutes of a meeting.|squander money; squander an opportunity|waste|save|squander from > squander|Stronger than waste.
+set aside|pv|B B2|يجنّب مبلغ أو وقت|to keep for a special purpose|I set aside 500 riyals every month.|We set aside a day for training.|set aside money; set aside time|put away|use up|set beside money > set aside money|Works for money, time and disagreements.
+nest egg|n|B C1|تحويشة العمر|money saved for the future|Their nest egg paid for the wedding.|-|build a nest egg|savings|debt|an egg of nest > a nest egg|Informal and warm.
+cash flow|n|A C1|حركة الفلوس الداخلة والخارجة|the movement of money in and out of a business|Profitable companies can die from poor cash flow.|-|positive cash flow; cash flow problems|-|-|the flow of cashing > cash flow|Profit is an opinion, cash is a fact, as accountants say.
+receivables|n|A C1|مستحقات عند العملاء|money that customers owe to a company|Our receivables are 60 days old on average.|-|collect receivables; accounts receivable|-|payables|the receiving money > receivables|The opposite is "accounts payable".
+write off|pv|A C1|يعدم دين أو يشطبه|to accept that money is lost|We wrote off 12,000 in bad debts.|-|write off a debt|cancel|recover|write of the debt > write off the debt|A car that can't be repaired is "a write-off".
+credit limit|n|A B2|حد ائتماني|the most you may owe|The client has reached his credit limit.|-|exceed the credit limit; raise the credit limit|-|-|the limited of credit > the credit limit|Explain it before the first order, not after the fifth.
+automate|v|D B2|يؤتمت|to make a process work by itself|We automated the payment reminders.|-|automate a process; fully automated|-|-|automatic the process > automate the process|The noun is automation.
+nudge|v|C C1|يزق حد بلطف يعمل حاجة|to push gently|A friendly message nudged him to pay.|-|nudge someone to; a gentle nudge|encourage|force|a noodge > a nudge|"Just a gentle nudge about the invoice" is a kind reminder.
+R|Rich on Paper|Finance made simple
+~Can a company make a profit every month and still go bankrupt? It happens so often that accountants hardly look up when you mention it.
+~Take a small contractor called Fares. In March, he wins a job worth 200,000 riyals. His costs are 150,000. A profit of 50,000: excellent. But the equipment must be paid for in April, the salaries in April and May, and the client pays ninety days after the handover, which is to say, in September. For five months, Fares is a successful man who can't pay his rent.
+~The more he sells, the worse it gets. Every new project needs cash today and returns it in the autumn. His receivables grow, his bank account shrinks, and his friends congratulate him.
+~What could he do? Ask for 30% upfront, for one thing. Set credit limits, and respect them even when the client is charming. Send the invoice on the day of the handover rather than "when things calm down". Automate a polite nudge a week before the date, not a month after it. And set aside a small part of every payment, until there's enough for three quiet months.
+~None of this is complicated. Our grandparents, who were frugal without having read a book about it, would have understood it immediately. You don't eat the wheat that you haven't harvested.
+?Why does Fares have a problem although he's profitable?|He pays his costs long before he is paid|His costs are too high|His clients never pay
+?Why does selling more make things worse at first?|New projects need money immediately|New clients are difficult|Prices fall
+?What does the last sentence mean?|Don't spend money before you receive it|Farming is a good business|Save food for the winter
+L|A Difficult Talk About Money|Meeting between partners
+>Partner: Sales are up 30%. Why are we talking about problems?
+>Dina: Because we have eleven days of cash.
+>Partner: That can't be right.
+>Dina: It is. Clients owe us 640,000. Two of them account for half of it.
+>Partner: They're our best clients!
+>Dina: They're our biggest clients. They haven't paid since February.
+>Partner: If I push them, we might lose them.
+>Dina: If we don't, we'll lose the technicians. I'm not suggesting anything dramatic. A call, not a letter.
+>Partner: What would I say?
+>Dina: That we'd love to start the next phase, and we can do it as soon as the last one is settled.
+>Partner: That's clever. It's a nudge, not a threat.
+?What is the company's real problem?|Clients haven't paid|Sales have fallen|Technicians have left
+?What does Dina suggest saying?|The next phase starts after the old payment|The contract will be cancelled|The price will rise
+E|That can't be right = مستحيل يكون ده صح; They're our biggest, not our best = دول الأكبر مش الأحسن; as soon as it is settled = أول ما يتسدد
+S|2|Explain the difference between profit and cash flow to a friend who wants to open a business.
+W|Write a tactful message to a big client whose payment is late, without damaging the relationship.|Dear Mr. Saud, // Thank you for the feedback on phase two. My team was delighted. We'd love to begin phase three on the 1st, and the engineers are ready. // Before I can release the equipment, I need a small favour. The invoice for phase one, 180,000 riyals, has been open since February. I realize that these things often get stuck between departments. Would it help if I spoke to your finance team directly? // As soon as it's settled, I can confirm the start date the same day. // Warm regards, Dina
+P|الـ s في آخر الكلمة|بعد صوت همس = s: costs, clients. وبعد صوت مجهور = z: goods, bills. وبعد s, ch, sh = iz: invoices.|costs · clients · goods · bills · invoices
+# 105 | After-Sales Service
+turnaround time|n|A C1|الوقت من الاستلام للإنجاز|how long it takes to complete a job|Our turnaround time for repairs is two days.|-|a fast turnaround time|-|-|the time of turning > the turnaround time|Measure it from the client's call, not from your visit.
+touchpoint|n|A C1|كل نقطة احتكاك مع العميل|any moment when a customer meets your company|The invoice is a touchpoint too.|-|a customer touchpoint|contact|-|a touching point > a touchpoint|A marketing word. With clients, say "every contact".
+churn|n|A C1|نسبة فقد العملاء|customers who stop buying from you|Churn fell from 14% to 9%.|-|customer churn; reduce churn|-|retention|the churning of clients is loud > customer churn is high|The opposite is retention.
+upsell|v|A C1|يبيع نسخة أعلى|to persuade a customer to buy something better|Technicians shouldn't upsell during a repair.|-|upsell a service|-|-|up sell him > upsell to him|Cross-sell means sell something different.
+preventive|a|D C1|وقائي|done to stop problems before they happen|Preventive maintenance costs less than repairs.|-|preventive maintenance; a preventive measure|protective|reactive|preventing maintenance > preventive maintenance|Also spelled preventative.
+wear and tear|n|D C1|استهلاك طبيعي|damage from normal use|The warranty doesn't cover wear and tear.|-|normal wear and tear|-|-|the wearing and tearing > wear and tear|Uncountable, always in this order.
+diagnostics|n|D C1|أدوات أو فحص التشخيص|tests that find technical problems|Remote diagnostics saved us a visit.|-|run diagnostics; remote diagnostics|-|-|make a diagnostic exam > run diagnostics|RUN diagnostics.
+follow-up|n|C B2|متابعة|an action after an earlier one|The follow-up is as important as the repair.|-|a follow-up call; a quick follow-up|-|-|a following call > a follow-up call|Verb: follow up (two words).
+appreciative|a|C C1|ممتن ومقدّر|showing thanks|The client was very appreciative.|-|appreciative of|grateful|ungrateful|he was appreciated of > he was appreciative of|Appreciative OF something.
+fall through the cracks|x|B C1|يتنسي وسط الزحمة|to be forgotten or not noticed|My birthday fell through the cracks that year.|Two service requests fell through the cracks.|fall through the cracks|be overlooked|be handled|fall between the cracks holes > fall through the cracks|A calm way to say "we forgot".
+R|The Boring Secret of Good Service|Assessment article
+~When a company loses a client, somebody usually asks what went wrong. It's the wrong question, because very often nothing did. The client wasn't angry. He'd simply been forgotten.
+~A maintenance firm in Alexandria studied the 62 clients who had left it in three years. Only seven had complained. The rest had gone silently, and when they were asked why, they gave answers like "I don't know. We just never heard from you." In other words, churn wasn't caused by bad service. It was caused by silence between services.
+~The firm considered several expensive ideas, among them an app. What it finally did was embarrassingly simple. It made a list of every touchpoint in a client's year and discovered that nine out of ten were either an invoice or a problem. Imagine having a friend who only calls when he needs money or when something is on fire.
+~So it added three moments with neither. A preventive visit in the quiet season. A phone call a week after each repair, with a single question: "Is it still working?" And, once a year, one page that told the client what his system had done for him: so many visitors, so many alarms, so many hours without a fault.
+~Nobody was allowed to upsell during these contacts. That was the hardest rule to keep, and the owner believes it was the most important one. Within eighteen months, churn had halved. Oddly enough, sales of extra services rose as well. "They started asking us," he says. "It seems that people buy more easily from someone who isn't selling."
+?Why did most clients leave?|They felt forgotten|They were angry about repairs|A competitor was cheaper
+?What does the comparison with a friend illustrate?|The company only made contact about money or problems|Clients should be friends|The invoices were too high
+?What was forbidden during the new contacts?|Trying to sell something|Asking questions|Visiting without an appointment
+?What unexpected result is mentioned?|Clients began asking for extra services|The app became popular|Repairs became more expensive
+L|A Call a Week Later|Follow-up call
+>Nada: Hello, Mr. Ihab. It's Nada from Delta Service. We repaired your gate last Tuesday.
+>Ihab: Oh no. Is there a problem with the invoice?
+>Nada: Not at all. I'm only calling to ask if it's still working.
+>Ihab: It is. Is that really all?
+>Nada: That's all.
+>Ihab: Well, that's a first. Actually, since you're here, it's a bit slow in the morning.
+>Nada: Slow to open, or slow to react to the card?
+>Ihab: To open. Only before eight.
+>Nada: That might be the cold. I can run diagnostics from here tonight, if you don't mind.
+>Ihab: Please do. I wouldn't have called you about something so small.
+>Nada: That's exactly why I called you.
+?What did Mr. Ihab expect the call to be about?|Money|A new product|A complaint
+?What problem did the call uncover?|The gate opens slowly in the early morning|The card doesn't work|The gate is noisy
+?Why does Nada say, "That's exactly why I called you"?|Clients often don't report small problems|She wanted to sell something|The gate is under warranty
+E|that's a first = دي أول مرة تحصل; since you're here = بما إنك معايا; if you don't mind = لو معندكش مانع
+S|2|Make a follow-up call one week after a repair. Don't sell anything. Discover one small problem.
+W|Write a one-page yearly summary for a client that shows what your service has done for them.|Dear Mr. Ihab, // Here is what your system has quietly done this year. It opened the gate 61,400 times and stopped nine cars that weren't on your list. It lost power twice, for a total of eleven minutes, and the batteries took over both times. We visited you three times: two preventive checks and one repair, with a turnaround time of five hours. // One thing to watch: the gate motor is showing normal wear and tear, and it will probably need replacing in about two years. There's nothing to do now. // Thank you for another year of trust. // Nada
+P|كلمات بتتقال كأنها واحدة|follow-up = "FOLL-oh-wup"، وset aside = "se-ta-side". لما الكلمة تنتهي بساكن واللي بعدها حرف علة، اربطهم.|follow-up · set aside · run out of it · wear and tear · an hour ago

@@ -1,0 +1,420 @@
+# 21|B2|Past perfect: the earlier past|الماضي التام: قبل الماضي
+EN When you're already telling a story in the past and need to go further back, use HAD + past participle: "When I arrived, they had left."
+EN You don't need it if the order is clear: "I arrived, sat down and ordered." Too many "hads" make a story heavy. Use HAD BEEN + -ing for a longer activity before that moment.
+AR لو بتحكي في الماضي ومحتاج ترجع لحاجة حصلت قبلها: had + تصريف تالت.
+AR لو الأحداث بترتيبها الطبيعي، الماضي البسيط كفاية. وhad been + ing لنشاط طويل قبل النقطة دي.
+EX The train had left when we got there.; I was tired because I hadn't slept.; She'd been waiting for an hour when he finally came.
+BX When we opened the box, we saw that someone had used the camera.; They'd already signed with a competitor.; The server failed because nobody had updated it.
+X When I arrived, the meeting already started. > When I arrived, the meeting had already started.; He was angry because I didn't tell him before. > He was angry because I hadn't told him before.; After I had went home, he called. > After I had gone home, he called.
+m When we got to the site, the guard ___ home.|had gone|has gone|goes|He went before we arrived: past perfect.
+g She was nervous because she ___ a presentation before. (never / give)|had never given|Had never given: experience before that moment.
+e By the time the police came, the thief escaped already.|By the time the police came, the thief had already escaped. / By the time the police came, the thief had escaped already.|By the time + past: the earlier action takes had.
+m I opened the door, ___ the light and saw him.|turned on|had turned on|have turned on|Natural order: past simple is enough.
+g The floor was wet because the pipe ___ for days. (leak)|had been leaking|A longer activity before that moment: had been + -ing.
+o They had already signed the contract.|Had + already + past participle.
+t First the system failed. Then I called them. → When I called them, the system ___.|When I called them, the system had failed / When I called them, the system had already failed|The earlier action takes had.
+e I realized that I forgot my badge at home.|I realized that I had forgotten my badge at home. / I realized that I had left my badge at home.|Forgetting happened before realizing.
+g He asked why we ___ the price. (change / earlier)|had changed|The change came before the question.
+m "When I arrived, she left" means:|she left after I arrived|she left before I arrived|she never left|Two past simples = one after the other.
+e Had you ate before the meeting?|Had you eaten before the meeting?|Eat, ate, eaten.
+g We couldn't enter because someone ___ the lock. (change)|had changed|Earlier cause: past perfect.
+t We waited for three hours. Then the client came. → We ___ for three hours when the client came. (wait)|We had been waiting for three hours when the client came / We had waited for three hours when the client came|A period before a past moment.
+# 22|B2|Reported speech: he said that...|الكلام المنقول
+EN When you report words from the past, the verb usually goes one step back: "I'm busy" → He said he WAS busy. "I sent it" → She said she HAD SENT it. "I'll call" → He said he WOULD call.
+EN SAY has no person directly after it; TELL needs one: "He said that..." / "He told ME that...". Pronouns and time words change as well: tomorrow → the next day.
+AR بنرجع الفعل خطوة لورا: am→was، sent→had sent، will→would، can→could.
+AR said مبييجيش بعدها شخص على طول، وtold لازم شخص: He told me. ومتقولش He said me.
+EX "I'm tired." → She said she was tired.; "I'll help." → He said he would help.; "We've finished." → They told us they'd finished.
+BX He told me that the goods had arrived.; They said they couldn't lower the price.; The consultant said that he'd check the drawings the next day.
+X He said me that he was busy. > He told me that he was busy.; She told that it was ready. > She said that it was ready.; He said that he will call yesterday. > He said that he would call.
+m "I'm on site," he said. He said that he ___ on site.|was|is being|were|Am/is goes back to was.
+g "We'll deliver on Sunday." They said they ___ on Sunday. (deliver)|would deliver|Will goes back to would.
+e The client said me that the price was high.|The client told me that the price was high. / The client said that the price was high.|Tell + person, or say without a person.
+t "I sent the email," she said. → She said that ___.|She said that she had sent the email / She said that she sent the email|Past simple goes back to past perfect (often left as past simple in speech).
+m He ___ us that the port was closed.|told|said|spoke|A person follows: told.
+g "I can't open the file." He said he ___ open the file.|couldn't|Can't becomes couldn't.
+o She said that she had already paid.|Have paid becomes had paid.
+t "We're preparing the offer," they told me. → They told me that ___.|They told me that they were preparing the offer|Are preparing becomes were preparing.
+g "I've never seen this fault." He said that he ___ this fault. (never / see)|had never seen|Have seen becomes had seen.
+e He told that he would be late.|He said that he would be late. / He told me that he would be late.|Tell needs a person.
+m "I'll call you tomorrow." He said he would call me ___.|the next day|tomorrow ago|the last day|Time words change with the point of view.
+e She said she is coming, but she never came.|She said she was coming, but she never came.|She didn't come, so the statement belongs to the past.
+t "I don't need a receipt," he said. → He said that ___.|He said that he didn't need a receipt|Don't becomes didn't.
+# 23|B2|Reported questions and useful reporting verbs|نقل الأسئلة وأفعال النقل
+EN Reported questions have normal word order and no do/did: "Where do you live?" → He asked me where I lived. Yes/no questions take IF.
+EN Better verbs than "say": advise / ask / remind / warn someone TO DO; promise / refuse / offer / agree TO DO; admit / deny / suggest DOING; apologize FOR doing.
+AR السؤال المنقول ترتيبه عادي زي الجملة: He asked me where I lived.
+AR أفعال أدق من said: advised me to, offered to, refused to, suggested + ing, apologized for + ing. دي بترفع مستواك بسرعة.
+EX She asked me if I was hungry.; He asked where the station was.; My mother reminded me to call.
+BX The client asked how long it would take.; They refused to sign without a discount.; He apologized for sending the wrong file.
+X He asked me where do I live. > He asked me where I lived.; She suggested to wait. > She suggested waiting.; He advised me that I check the cable. > He advised me to check the cable.
+m She asked me ___.|when the shop opened|when did the shop open|when the shop does open|Statement order, one step back.
+t "Are you ready?" he asked. → He asked me ___.|He asked me if I was ready / He asked me whether I was ready|Yes/no question: if + normal order.
+g They offered ___ the camera for free. (replace)|to replace|Offer to do.
+e He asked me what did I want.|He asked me what I wanted.|No did in a reported question.
+g The engineer admitted ___ the wrong cable. (use)|using / having used|Admit doing.
+t "Don't touch the panel," she told us. → She warned us ___.|She warned us not to touch the panel|Warn someone (not) to do.
+o He apologized for missing the meeting.|Apologize for + -ing.
+m My manager ___ me to call the client first.|advised|suggested|said|Advise + person + to. Suggest doesn't work this way.
+t "How much does it cost?" asked the client. → The client asked ___.|The client asked how much it cost|Normal order; cost doesn't change in the past.
+e They refused paying in advance.|They refused to pay in advance.|Refuse to do.
+g He reminded me ___ the drawings. (bring)|to bring|Remind someone to do.
+m She denied ___ the file.|deleting|to delete|delete|Deny doing.
+e I asked him if he can come on Sunday.|I asked him if he could come on Sunday.|Can goes back to could.
+# 24|B2|Third conditional: a different past|لو كان حصل: ماضي متخيل
+EN Imagine a different past: IF + had done, WOULD HAVE done. "If we'd checked the cable, we would have found the fault." (We didn't check it.)
+EN Could have = it was possible. Might have = perhaps. In speech: "would've", "could've". Never write "would of".
+AR ندم أو تخيل ماضي مختلف: If + had + تصريف تالت، would have + تصريف تالت.
+AR المعنى دايمًا عكس اللي حصل: If you had told me = إنت مقولتليش. والنطق: would've (وودڤ) ومتكتبهاش would of.
+EX If I'd known, I would have called you.; We would have missed the plane if we'd stopped for lunch.; If she'd studied, she could have passed.
+BX If we'd replied sooner, we wouldn't have lost the client.; They might have signed if the price had been clearer.; If you'd told us, we could have changed the drawing.
+X If I would have known, I would have come. > If I had known, I would have come.; If he had call, I would help. > If he had called, I would have helped.; We would of won. > We would have won.
+m If you ___ me earlier, I would have helped you.|had told|would have told|told|If-part: had + participle. No would.
+g If we'd had a backup, we ___ the data. (not lose)|wouldn't have lost|Result: wouldn't have + participle.
+e If I would have seen him, I would have told him.|If I had seen him, I would have told him.|No would in the if-part.
+t We didn't check the cable, so we didn't find the fault. → If we ___, we would have found the fault.|If we had checked the cable, we would have found the fault / If we had checked the cable / If we had checked it, we would have found the fault|Opposite of what happened: had checked.
+m "If he'd driven slowly, he wouldn't have crashed." Did he crash?|Yes|No|We don't know|The sentence imagines the opposite of the real past.
+g They might ___ the offer if we'd explained it better. (accept)|have accepted|Might have + participle.
+o If you had called, I would have waited.|If + had done, would have done.
+e We could finished on time if it hadn't rained.|We could have finished on time if it hadn't rained.|Could have + participle.
+t She was late because she missed the bus. → If she ___, she wouldn't have been late.|If she hadn't missed the bus, she wouldn't have been late / If she hadn't missed the bus|Real past negative/positive is reversed.
+g What ___ you have done in my position? (will / would)|would|What would you have done?
+m Which is correct in writing?|would have|would of|would has|"Would of" is a common spelling mistake of would've.
+g If they ___ the contract carefully, they'd have noticed the clause. (read)|had read|Had read (pronounced "red").
+e If you didn't help me, I would have failed.|If you hadn't helped me, I would have failed.|Past situation: hadn't helped.
+# 25|B2|Mixed conditionals: past and present together|شرط مختلط: ماضي وحاضر
+EN Past cause, present result: "If we HAD SIGNED last year, we WOULD BE working with them now."
+EN Present state, past result: "If I WERE more organized, I WOULDN'T HAVE LOST the file."
+AR سبب في الماضي ونتيجة دلوقتي: If + had done، would + مصدر (now).
+AR صفة دايمة ونتيجة في الماضي: If I were more careful, I wouldn't have made that mistake. اسأل نفسك: كل نص بيتكلم عن إمتى؟
+EX If I'd slept, I wouldn't be so tired now.; If she were taller, she'd have reached it.; If they hadn't met, their children wouldn't exist!
+BX If we'd bought the spare, we'd be working now.; If he were more patient, he wouldn't have lost that client.; If we hadn't trained them, we'd still be getting calls at night.
+X If I had studied engineering, I would have been an engineer now. > If I had studied engineering, I would be an engineer now.; If he was careful, he didn't make this mistake. > If he were careful, he wouldn't have made this mistake.; If we saved money last year, we would be fine now. > If we had saved money last year, we would be fine now.
+m If I hadn't missed the flight, I ___ in Dubai now.|would be|would have been|will be|The result is now: would + basic verb.
+g If we ___ the system last year, we'd be safe today. (replace)|had replaced|Past cause: had replaced.
+m If he were a better listener, he ___ what she meant yesterday.|would have understood|would understand|understood|The result is yesterday: would have + participle.
+e If you had told me about the party, I would have been there now.|If you had told me about the party, I would be there now.|Now = would be.
+t I didn't learn French, so I can't talk to them now. → If I ___, I could talk to them now.|If I had learned French, I could talk to them now / If I had learnt French, I could talk to them now / If I had learned French|Past cause.
+g If she weren't so honest, she ___ us the truth last week. (not tell)|wouldn't have told|Present character, past result.
+o If we had saved more, we would be fine now.|Past cause, present result.
+g If they'd used better cable, we ___ this problem now. (not have)|wouldn't have|Result now.
+m "If I'd taken that job, I'd be living in London." I ___ in London now.|don't live|live|used to live|Imagined present.
+e If I were you, I wouldn't say that yesterday.|If I were you, I wouldn't have said that yesterday.|Yesterday: wouldn't have said.
+t He isn't careful. That's why he lost the keys. → If he ___, he wouldn't have lost the keys.|If he were careful, he wouldn't have lost the keys / If he was careful, he wouldn't have lost the keys / If he were careful / If he were more careful, he wouldn't have lost the keys|Permanent state: were.
+g If it hadn't rained last night, the ground ___ dry now. (be)|would be|Result now.
+e If we had more staff, we would finished yesterday.|If we had more staff, we would have finished yesterday.|Yesterday: would have finished.
+# 26|B2|Beyond if: unless, provided that, as long as, in case|بدايل if في الشغل
+EN UNLESS = if not: "We can't start unless you pay" (= if you don't pay). PROVIDED THAT / AS LONG AS = only if. IN CASE = as a precaution, before the problem.
+EN The rule for if also applies here: no WILL directly after these words.
+AR unless = إلا لو. وفيها النفي جاهز، فمتحطش not تاني. as long as / provided that = بشرط.
+AR in case مش معناها if: Take a spare in case it breaks = خد احتياطي تحسبًا. مش لو حصل.
+EX I won't go unless you come.; You can borrow it as long as you bring it back.; Take an umbrella in case it rains.
+BX We can offer 5%, provided that you sign this week.; The price is fixed unless the scope changes.; Keep a spare switch in case one fails.
+X Unless you don't pay, we can't start. > Unless you pay, we can't start.; I'll take a coat in case it will rain. > I'll take a coat in case it rains.; You can go as long as you will finish. > You can go as long as you finish.
+m We can't deliver ___ you confirm the address.|unless|if|in case|Unless = if you don't.
+g You may use the car ___ long as you fill the tank.|as|As long as = on condition that.
+e Unless you don't hurry, we'll be late.|Unless you hurry, we'll be late.|Unless already contains the negative.
+m Keep the receipt ___ you want to return it.|in case|unless|provided|A precaution: in case.
+t If you don't sign today, the price will change. → Unless ___, the price will change.|Unless you sign today, the price will change / Unless you sign today|Unless = if not.
+g We'll reduce the price, provided that you ___ 500 units. (order)|order|No will after provided that.
+o Take a spare battery in case this one fails.|In case + present.
+e I'll write it down in case I will forget.|I'll write it down in case I forget.|No will after in case.
+m "Provided that" means:|only if|although|because|A condition, slightly formal.
+g The offer is valid ___ the exchange rate changes. (= if it doesn't change)|unless|Unless = except if.
+t You can leave early, but only if you finish the report. → You can leave early as long ___.|You can leave early as long as you finish the report|As long as + present.
+e We won't start except you pay.|We won't start unless you pay.|Except can't introduce a condition here.
+m Call me ___ there's a problem. (at the moment when it happens)|if|in case of that|unless|If = when the problem happens. In case = before, as a precaution.
+# 27|B2|Longer passives|المبني للمجهول المتقدم
+EN Continuous: is being repaired. Perfect: has been repaired. Modal: must be repaired. Past modal: should have been repaired.
+EN After verbs that need -ing or to: "I hate being interrupted", "She expects to be promoted". With two objects, start with the person: "I was given a badge."
+AR being للشغال دلوقتي، been للتام: is being installed / has been installed.
+AR should have been checked = كان المفروض يتفحص (ومتفحصش). وI was given = اتدّاني: ابدأ بالشخص.
+EX The road is being repaired.; Dinner has been served.; I don't like being told what to do.
+BX The system is being tested at the moment.; The client should have been informed.; We were offered a better price.
+X The gate is been repaired now. > The gate is being repaired now.; The report has being sent. > The report has been sent.; He should have been call. > He should have been called.
+m The cameras ___ right now, so there's no picture.|are being cleaned|are been cleaned|have cleaned|In progress: are being + participle.
+g The invoice has already ___. (pay)|been paid|Has been + participle.
+e The room is been painted this week.|The room is being painted this week.|In progress = being.
+t They should have told the client. → The client ___.|The client should have been told|Modal perfect passive.
+g I don't enjoy ___ in front of others. (criticize)|being criticized / being criticised|Enjoy + being + participle.
+t They gave me a badge. → I ___.|I was given a badge|Start with the person.
+o The new software is being tested.|Is + being + participle.
+m The parcel must ___ yesterday.|have been delivered|be delivered|has been delivered|Past deduction: must have been + participle.
+e We have been offer a discount.|We have been offered a discount.|Participle: offered.
+g She hopes ___ next year. (promote)|to be promoted|Hope + to be + participle.
+t Someone is following us. → We ___.|We are being followed|Present continuous passive.
+m Which sounds best in an apology?|The order wasn't checked properly.|You checked nothing.|Was not the order checking.|The passive talks about the problem without blaming.
+e The data had be deleted before we arrived.|The data had been deleted before we arrived.|Had been + participle.
+# 28|B2|It is said that... / Have something done|يُقال إن... / خليت حد يعملهالي
+EN Reporting without naming the source: "It is said that he's rich" = "He is said to be rich." For the past: "He is said to HAVE LOST a fortune."
+EN HAVE / GET something DONE = somebody else does it for you: "We had the gate repaired" (we paid someone). Compare: "We repaired the gate" (ourselves).
+AR للأخبار من غير مصدر: It is believed that... أو He is believed to... مفيدة جدًا في التقارير.
+AR have + حاجة + تصريف تالت = خليت حد يعملها: I had my hair cut. لو قلت I cut my hair يبقى إنت اللي قصيته!
+EX He's said to be very kind.; I had my car washed.; She's getting her eyes tested.
+BX The fault is thought to be in the main cable.; We're having the server room painted.; Prices are expected to rise.
+X I cut my hair at the barber's. > I had my hair cut at the barber's.; He is said that he is rich. > He is said to be rich.; We had repaired the gate by a company. > We had the gate repaired by a company.
+m We ___ last week by a specialist.|had the system checked|had checked the system by|checked|Have + object + participle.
+g Prices are expected ___ next year. (rise)|to rise|Be expected to + verb.
+e It is say that the company is for sale.|It is said that the company is for sale.|Passive: is said.
+t People believe that he lives abroad. → He is ___ abroad.|He is believed to live abroad / He is believed to be living abroad|Is believed to + verb.
+g I need to have my passport ___. (renew)|renewed|Have + object + participle.
+t They say that he lost millions. → He is said ___ millions.|He is said to have lost millions|Past event: to have + participle.
+o We are having the lights replaced.|Have + object + participle.
+m "She had her house painted." Who painted it?|Somebody else|She did|Nobody|Have something done = by others.
+e I must get repaired my phone.|I must get my phone repaired.|Object before the participle.
+g It is ___ that the storm caused the fault. (think)|thought|It is thought that...
+t An electrician is checking our wiring. → We're having ___.|We're having our wiring checked / We are having our wiring checked|Have + object + participle.
+e The manager is known be strict.|The manager is known to be strict.|Is known to be.
+g The thief is believed ___ through the window. (enter: past)|to have entered|Past event: to have entered.
+# 29|B2|Must be, might be, can't be: guessing about now|التخمين المنطقي عن الحاضر
+EN MUST BE = I'm almost sure it's true. MIGHT / MAY / COULD BE = it's possible. CAN'T BE = I'm almost sure it isn't true.
+EN The opposite of "must be" is "can't be", not "mustn't be". For something happening now, use be + -ing: "He must be driving."
+AR must be = أكيد. might/could be = يمكن. can't be = مستحيل يكون.
+AR نفي الاستنتاج can't مش mustn't. mustn't معناها ممنوع.
+EX You've worked all day. You must be tired.; She might be at home.; That can't be true!
+BX The light's off. The power supply must be faulty.; It could be the cable or the switch.; They can't be serious about that price.
+X He mustn't be at home. His car isn't here. > He can't be at home. His car isn't here.; It must to be the cable. > It must be the cable.; Maybe he is can be late. > He might be late.
+m His car's outside. He ___ at home.|must be|can't be|mustn't be|Strong evidence: must be.
+m It ___ the battery. I changed it this morning.|can't be|must be|might to be|Almost impossible: can't be.
+g He isn't answering. He might ___. (drive: now)|be driving|Might be + -ing for now.
+e She must to be the new manager.|She must be the new manager.|No to after must.
+t Perhaps the server is overloaded. → The server ___ overloaded.|The server might be overloaded / The server may be overloaded / The server could be overloaded|Perhaps = might/may/could.
+t I'm sure he isn't the engineer. → He ___ the engineer.|He can't be the engineer / He cannot be the engineer|Sure it isn't: can't be.
+o It could be a problem with the cable.|Could be = possible.
+g You've been awake for 20 hours. You ___ be exhausted. (sure)|must|Logical certainty.
+e He mustn't know the answer. He looks confused.|He can't know the answer. He looks confused.|Negative deduction: can't.
+m "Where's Bilal?" "I'm not sure. He ___ in the store."|might be|must be|can't be|Not sure: might.
+g They must ___ about us. Everybody stopped speaking when we came in. (talk)|have been talking / be talking|They were talking before we came in.
+t It's possible that they don't understand English. → They ___ English.|They might not understand English / They may not understand English|Might not / may not.
+e This can to be the reason.|This could be the reason. / This might be the reason. / This may be the reason.|For possibility now, use could/might/may be.
+# 30|B2|Must have, should have, could have: thinking about the past|أكيد حصل، كان المفروض، كان ممكن
+EN Deduction: "They MUST HAVE left" (I'm sure). "They MIGHT HAVE left" (maybe). "They CAN'T HAVE left" (impossible).
+EN Regret or criticism: "I SHOULD HAVE called" (but I didn't). "You COULD HAVE told me" (it was possible, and you didn't). Always modal + have + past participle.
+AR must have left = أكيد مشيوا. should have called = كان المفروض أتصل (ومتصلتش).
+AR النطق السريع: should've = شُدڤ، must've = مَستڤ. وبعد have دايمًا التصريف التالت.
+EX I must have left my keys at work.; You should have seen his face!; She can't have forgotten.
+BX Someone must have changed the password.; We should have asked about parking.; They could have warned us.
+X I should called him. > I should have called him.; He must have went home. > He must have gone home.; They mustn't have received it. > They can't have received it.
+m The office is dark. They ___ home.|must have gone|must go|should have go|Deduction about the past.
+g I'm sorry. I ___ you earlier. (should / tell)|should have told|Regret: should have + participle.
+e You should have ask me first.|You should have asked me first.|Participle: asked.
+t I'm sure he didn't see us. → He ___ us.|He can't have seen us / He couldn't have seen us|Sure it didn't happen: can't have.
+t It was a mistake not to check. → We ___.|We should have checked|Regret.
+m "You could have called!" The speaker is:|annoyed that you didn't call|happy that you called|asking permission|Could have = it was possible, but you didn't.
+o Someone must have changed the settings.|Must have + participle.
+g They ___ the email. It's possible. (might / not receive)|might not have received|Possible negative past.
+e He must have forget the meeting.|He must have forgotten the meeting.|Forget, forgot, forgotten.
+g We ___ so much stock. Half of it is still here. (should / not order)|shouldn't have ordered|Regret about something we did.
+m The road was empty. You ___ so early.|needn't have left|must have left|can't leave|It wasn't necessary, but you did it.
+t Perhaps she missed the train. → She ___ the train.|She might have missed the train / She may have missed the train / She could have missed the train|Perhaps + past.
+e The guard should of locked the gate.|The guard should have locked the gate.|"Should of" is a spelling mistake.
+# 31|B2|Will be doing, will have done|المستقبل المستمر والتام
+EN WILL BE DOING = in progress at a future moment: "At ten tomorrow, I'll be flying." It's also a polite way to ask about plans: "Will you be using the car tonight?"
+EN WILL HAVE DONE = finished before a future moment, often with BY: "By Friday, we'll have finished."
+AR will be + ing = هكون بعمل في وقت معين. وسؤال مهذب عن الخطط: Will you be joining us?
+AR will have + تصريف تالت = هكون خلصت. كلمة السر: by (بحلول).
+EX This time tomorrow, I'll be lying on a beach.; By 2030, she'll have finished university.; Will you be staying long?
+BX We'll be installing the cameras all week.; By the end of May, we'll have tested every door.; Will you be attending the handover?
+X By Sunday, we will finish the work already. > By Sunday, we will have finished the work.; Tomorrow at ten I will flying. > Tomorrow at ten I will be flying.; We will have finish by June. > We will have finished by June.
+m Don't call at nine. I ___ the board then.|'ll be meeting|'ll have met|meet|In progress at nine.
+g By next month, they ___ the building. (complete)|will have completed|Finished before a future point.
+e By Friday, I will sent all the drawings.|By Friday, I will have sent all the drawings.|By + time: will have + participle.
+o This time next week, we will be testing the system.|Will be + -ing.
+m ___ your laptop this afternoon? I'd like to borrow it.|Will you be using|Will you have used|Do you using|Polite question about plans.
+g In March, I ___ here for ten years. (work)|will have worked / will have been working|Duration up to a future point.
+t We'll finish before Thursday. → By Thursday, we ___.|By Thursday, we will have finished|By = finished before.
+m By the time you arrive, we ___.|will have left|will leave already been|have leave|Earlier than your arrival.
+g At eight tonight, everybody ___ the match. (watch)|will be watching|In progress at eight.
+e We will be have a meeting at noon.|We will be having a meeting at noon.|Will be + having.
+g They ___ by the end of the year, I'm afraid. (not finish)|won't have finished|Negative: won't have + participle.
+e By the time he will get here, we'll have eaten.|By the time he gets here, we'll have eaten.|No will after "by the time".
+o We will have trained forty people by June.|Will have + participle + by.
+# 32|B2|Although, despite, however, whereas|التناقض بأشكاله
+EN ALTHOUGH / EVEN THOUGH + sentence. DESPITE / IN SPITE OF + noun or -ing (never "despite of"). HOWEVER starts a new sentence, with a comma.
+EN WHEREAS / WHILE compare two different things: "Ours is wireless, whereas theirs needs cables."
+AR although بعدها جملة، despite بعدها اسم أو ing-: Despite the rain / Despite being tired.
+AR مفيش despite of. وHowever بنقطة قبلها وفاصلة بعدها: ... . However, ...
+EX Although it was raining, we went out.; Despite the rain, we went out.; I like tea, whereas my wife prefers coffee.
+BX Despite the delay, the client was satisfied.; The price is high. However, it includes maintenance.; Even though we were the most expensive, we won.
+X Despite of the delay, we finished. > Despite the delay, we finished.; Despite it was late, he stayed. > Although it was late, he stayed.; It's good, however it's expensive. > It's good. However, it's expensive.
+m ___ the high price, they bought it.|Despite|Although|However|Before a noun: despite.
+g ___ though he was ill, he came to work.|Even|Even though = stronger than although.
+e In spite of the traffic was bad, we arrived on time.|In spite of the bad traffic, we arrived on time. / Although the traffic was bad, we arrived on time.|In spite of + noun.
+t Although she had a cold, she gave the presentation. → Despite ___, she gave the presentation.|Despite having a cold, she gave the presentation / Despite her cold, she gave the presentation / Despite having a cold|Despite + -ing or noun.
+m The old system was slow, ___ the new one is instant.|whereas|despite|because|Compare two things: whereas.
+g The offer was good. ___, we decided to wait. (contrast)|However / Nevertheless|New sentence + comma.
+o Despite being tired, he finished the report.|Despite + -ing.
+e Although the price was high, but the quality was poor.|Although the price was high, the quality was poor.|Although and but don't go together.
+t He was tired, but he continued. → Despite ___, he continued.|Despite being tired, he continued / Despite being tired|Despite + being.
+m Which is correct?|It's cheap. However, it breaks easily.|It's cheap, however, it breaks easily.|It's cheap however it breaks easily.|A full stop (or semicolon) before however.
+g We were late in ___ of leaving early.|spite|In spite of.
+e Despite he knew the answer, he said nothing.|Although he knew the answer, he said nothing. / Despite knowing the answer, he said nothing.|Despite can't take subject + verb.
+t They had problems. They finished on time. → Even ___, they finished on time.|Even though they had problems, they finished on time / Even though they had problems|Even though + sentence.
+# 33|B2|Cause, result and purpose|السبب والنتيجة والغرض
+EN Cause: because + sentence; because of / due to / owing to + noun. Result: so; as a result; therefore; so...that; such a...that.
+EN Purpose: to / in order to / so as to + verb; so that + person + can/could: "I'll write it down so that we don't forget."
+AR so + صفة + that: so slow that. وsuch + (a) + صفة + اسم + that: such a slow system that.
+AR عشان + فعل = to/in order to. عشان + شخص تاني يقدر = so that he can.
+EX It was so cold that the pipes froze.; It was such a good film that I saw it twice.; I took a taxi so that I wouldn't be late.
+BX Due to the holiday, delivery will take longer.; The report was so long that nobody read it.; We labelled the cables in order to save time.
+X Due to the port was closed, we waited. > Because the port was closed, we waited.; It was so good offer that we accepted. > It was such a good offer that we accepted.; I called for ask about the price. > I called to ask about the price.
+m ___ the strike, the goods are delayed.|Due to|Because|So that|Before a noun: due to.
+g The noise was ___ loud that we couldn't hear him.|so|So + adjective + that.
+g It was ___ a big project that we hired ten people.|such|Such a + adjective + noun.
+e We labelled the cables so that find them easily.|We labelled the cables so that we could find them easily. / We labelled the cables to find them easily. / We labelled the cables so that we can find them easily.|So that + subject + can/could.
+t The system was very slow. Nobody used it. → The system was so ___.|The system was so slow that nobody used it|So + adjective + that.
+m The fan stopped. ___, the server overheated.|As a result|In order to|Due to|Result in a new sentence.
+o We test everything in order to avoid surprises.|In order to + verb.
+t It was a very difficult client. We stopped working with him. → He was such ___ that we stopped working with him.|He was such a difficult client that we stopped working with him / such a difficult client|Such a + adjective + noun + that.
+e Because of it was late, we went home.|Because it was late, we went home.|Because + sentence.
+g I'm writing ___ order to confirm our meeting.|in|In order to: formal purpose.
+m Speak slowly ___ everyone can follow.|so that|in order to|because of|So that + subject + can.
+e He left early for to catch the train.|He left early to catch the train. / He left early in order to catch the train.|Purpose: to, never "for to".
+g The delay was due ___ bad weather.|to|Due to.
+# 34|B2|Extra information, commas and shorter relative clauses|جمل الوصل المتقدمة
+EN With commas = extra information you could remove: "Mr. Adel, who runs the port, called." Never use THAT here. Without commas = we need it to know which one.
+EN WHICH can refer to a whole sentence: "They paid early, which surprised us." Shorten clauses with -ing (active) or -ed (passive): "the man standing there", "the cable used in this job".
+AR لو المعلومة إضافية حط فاصلتين واستخدم who/which مش that.
+AR اختصار أنيق: The engineer working on it (اللي شغال)، The cameras installed last year (اللي اتركبت).
+EX My brother, who lives in Doha, is a pilot.; It rained all day, which was a pity.; The woman sitting by the window is my aunt.
+BX Our main supplier, which is based in Jeddah, has raised its prices.; They signed in one day, which almost never happens.; All cameras installed before 2018 need replacing.
+X My manager, that is new, is very friendly. > My manager, who is new, is very friendly.; They cancelled, what was a surprise. > They cancelled, which was a surprise.; The man stands there is my boss. > The man standing there is my boss.
+m Mr. Nabil, ___ owns the building, wants to meet you.|who|that|which|Extra information about a person: who, with commas.
+g They agreed immediately, ___ surprised us.|which|Which = the whole fact.
+e The new office, that is in Dammam, opens in May.|The new office, which is in Dammam, opens in May.|No that after a comma.
+t The engineer who is working on the gate is ill. → The engineer ___ the gate is ill.|The engineer working on the gate is ill|Active: -ing.
+t The cable that was damaged by the storm has been replaced. → The cable ___ has been replaced.|The cable damaged by the storm has been replaced|Passive: participle.
+m "My sister who lives in Oman is a doctor" (no commas) suggests:|I have more than one sister|I have only one sister|she isn't a doctor|Without commas, the clause tells us which sister.
+o Anyone needing help should call this number.|Anyone needing = anyone who needs.
+g The people ___ in the lobby are waiting for you. (sit)|sitting|Who are sitting.
+e He arrived late, that annoyed the client.|He arrived late, which annoyed the client.|Whole fact: which.
+g Offers ___ after noon will not be considered. (receive)|received|That are received: passive.
+m The company, ___ products we sell, has been sold.|whose|which|who's|Possession: whose.
+e The contract signing last week is missing.|The contract signed last week is missing.|The contract was signed: passive.
+t We hired Areej. Her idea saved us a fortune. → We hired Areej, ___ a fortune.|We hired Areej, whose idea saved us a fortune|Whose + noun, extra information.
+# 35|B2|Stop to do or stop doing?|to وing بتغير المعنى
+EN STOP doing = quit. STOP to do = pause in order to do. REMEMBER / FORGET to do = a duty; REMEMBER doing = a memory. TRY to do = make an effort; TRY doing = experiment.
+EN REGRET to say = bad news now. REGRET saying = sorry about the past. Also: make / let someone DO (no to), but allow / get someone TO DO.
+AR stopped smoking = بطل التدخين. stopped to smoke = وقف عشان يدخن!
+AR remember to lock = متنساش تقفل. remember locking = فاكر إني قفلت. let him go (من غير to)، allow him to go.
+EX He stopped smoking in 2020.; We stopped to buy water.; I'll never forget meeting her.
+BX Remember to send the invoice.; I remember sending it on Monday.; We regret to inform you that the price has changed.
+X I stopped to smoke last year (quit). > I stopped smoking last year.; My boss let me to leave early. > My boss let me leave early.; Don't forget calling him tomorrow. > Don't forget to call him tomorrow.
+m Please remember ___ the lights when you leave.|to switch off|switching off|switch off|A duty: to do.
+g I remember ___ him at a conference years ago. (meet)|meeting|A memory: -ing.
+m "We stopped to check the map" means:|we paused in order to check it|we no longer check maps|we forgot the map|Stop to do = purpose.
+e The manager made us to work on Friday.|The manager made us work on Friday.|Make someone do: no to.
+g If the screen is black, try ___ it off and on again. (turn)|turning|An experiment: try + -ing.
+g We regret ___ you that the event is cancelled. (inform)|to inform|Formal bad news: regret to inform.
+o They don't allow visitors to take photos.|Allow + person + to.
+e I regret to tell him my secret last year.|I regret telling him my secret last year. / I regret having told him my secret last year.|Sorry about the past: -ing.
+m He went on ___ for two hours without a break.|talking|to talk|talk|Go on doing = continue.
+t It was my duty to lock the door, and I didn't do it. → I forgot ___.|I forgot to lock the door|Forgotten duty: to do.
+g She let me ___ her laptop. (use)|use|Let + person + verb.
+e Stop to talk and listen to me!|Stop talking and listen to me!|Quit talking: -ing.
+g I got the engineer ___ the drawing again. (check)|to check|Get someone to do.
+# 36|B2|Prepositions that travel with words|حروف الجر الملازمة
+EN Learn the preposition together with its word. Verbs: rely ON, consist OF, result IN (effect), result FROM (cause), apply FOR, deal WITH. Adjectives: capable OF, aware OF, similar TO, familiar WITH.
+EN Nouns: a demand FOR, a reason FOR, an increase IN, an alternative TO, a solution TO, the advantage OF.
+AR متترجمش حرف الجر من العربي. احفظ الكلمة وحرفها مع بعض كأنهم كلمة واحدة.
+AR result in = يؤدي إلى، result from = ينتج عن. وincrease in prices مش of.
+EX I'm not aware of any problem.; It depends on the weather.; She's married to a dentist.
+BX There's a strong demand for cloud systems.; The delay resulted in a penalty.; We have a solution to that problem.
+X It consists from three parts. > It consists of three parts.; We're looking for a solution for this. > We're looking for a solution to this.; He's married with a doctor. > He's married to a doctor.
+m The package consists ___ a camera and a recorder.|of|from|in|Consist of.
+g The error resulted ___ the loss of all data. (effect)|in|Result in = lead to.
+g There has been an increase ___ sales.|in|Increase in.
+e I'm agree on your opinion.|I agree with your opinion.|Agree with a person or an opinion.
+m She's capable ___ managing the whole team.|of|to|for|Capable of + -ing.
+g Is there an alternative ___ this cable?|to|Alternative to.
+o We rely on our local partners.|Rely on.
+e The new model is similar with the old one.|The new model is similar to the old one.|Similar to.
+m What's the reason ___ the delay?|for|of|to|Reason for.
+g We need to deal ___ this complaint today.|with|Deal with.
+e He was accused for stealing the laptop.|He was accused of stealing the laptop.|Accuse of.
+g The fault resulted ___ poor installation. (cause)|from|Result from = caused by.
+m I'm not familiar ___ this software.|with|to|on|Familiar with.
+# 37|B2|How phrasal verbs work|تركيب الـ phrasal verbs
+EN Separable verbs let the object go in the middle: "turn off the light" / "turn the light off". With IT, HIM, THEM, it MUST go in the middle: "turn it off".
+EN Inseparable verbs keep together: "look after the baby", "look after her". Three-part verbs never split: "put up with it", "look forward to it".
+AR لو المفعول ضمير (it/them) لازم يدخل في النص: turn it off، مش turn off it.
+AR الأفعال التلاتية مبتتفصلش: put up with him, come up with an idea, run out of time.
+EX Take your shoes off.; Put it on.; I can't put up with this noise.
+BX Let's set up a meeting. Let's set it up.; They called off the project. They called it off.; We've run out of cable.
+X Please turn off it. > Please turn it off.; I look forward it. > I look forward to it.; We ran out from time. > We ran out of time.
+m The alarm's too loud. Please ___.|turn it down|turn down it|turn it|Pronoun in the middle.
+t Call off the meeting. → Call ___. (it)|Call it off|It goes in the middle.
+e We need to set up it before noon.|We need to set it up before noon.|Pronoun in the middle.
+g I'm looking forward ___ the holiday.|to|Look forward to: three parts.
+m She's ___ three children.|looking after|looking them after|looking three after|Look after can't be split.
+g We've run out ___ paper.|of|Run out of.
+o I can't put up with the noise.|Put up with = tolerate.
+t They put off the visit. → They put ___. (it)|They put it off|Separable + pronoun.
+e He came up a great idea.|He came up with a great idea.|Come up with.
+m Which sentence is WRONG?|Fill in it.|Fill it in.|Fill in the form.|With "it", the particle goes last.
+g The client is late again. How do you put up ___ him?|with|Put up with.
+t Who will look after the office? → Who will look ___? (it)|Who will look after it|Look after is inseparable.
+e I'll pick up you at seven.|I'll pick you up at seven.|Pronoun in the middle.
+# 38|B2|How much, how many, and is it is or are?|الكميات ومطابقة الفعل
+EN FEW / LITTLE = almost none (negative). A FEW / A LITTLE = some (positive). "We have little time" is a problem; "We have a little time" is good news.
+EN EACH, EVERY, EVERYONE, NOBODY take a singular verb. "The number of cameras IS..." but "A number of cameras ARE...". "The equipment IS...", "The news IS...".
+AR a few = شوية (كويس)، few = قليل قوي (وحش). ونفس الحكاية a little / little.
+AR everyone/each/nobody فعلها مفرد: Everyone is here. وخد بالك: The list of names is long (الفعل على list).
+EX I have a few friends here.; Few people know the answer.; Everyone wants to go home.
+BX There's little chance of a discount.; Each camera has its own address.; A number of clients have complained.
+X Everyone are happy. > Everyone is happy.; The news are bad. > The news is bad.; Each cameras has a number. > Each camera has a number.
+m Hurry! We have ___ time.|little|a little|few|Almost none, uncountable: little.
+m Don't worry, we still have ___ minutes.|a few|few|a little|Some, countable: a few.
+g Every door ___ been tested. (have)|has|Every + singular.
+e The number of complaints are falling.|The number of complaints is falling.|The number (one number) is.
+g A number of clients ___ complained. (have)|have|A number of = several: plural verb.
+e Nobody know the password.|Nobody knows the password.|Nobody + singular.
+o Neither of the offers is acceptable.|Neither of + plural noun + singular verb.
+m The box of cables ___ too heavy.|is|are|have been|The subject is box.
+g There are ___ mistakes in this report than in the last one. (few: comparative)|fewer|Countable: fewer. Uncountable: less.
+e We have much problems today.|We have many problems today. / We have a lot of problems today.|Countable: many.
+m ___ of the information was wrong.|Most|Many|A few|Uncountable: most, much, some.
+g Neither the manager nor the engineers ___ available. (be)|are / were|The verb agrees with the nearer subject.
+e Every employees must sign.|Every employee must sign.|Every + singular noun.
+# 39|B2|I wish, if only, it's time|ياريت
+EN Now: I WISH + past form: "I wish I had more time." Past regret: I WISH + had done: "I wish I'd bought it." Other people's behaviour: I WISH + would: "I wish they'd answer."
+EN IT'S (HIGH) TIME + past form, with present meaning: "It's time we left." For possible things use HOPE, not wish: "I hope you win."
+AR ياريت دلوقتي: I wish I had (شكل ماضي ومعنى حاضر). ياريت كان: I wish I had bought.
+AR الأمنية الممكنة hope مش wish: I hope you get well soon. وIt's time we left = آن الأوان نمشي.
+EX I wish I spoke Spanish.; I wish I hadn't said that.; It's time you went to bed.
+BX I wish we had more technicians.; I wish they would confirm the date.; It's high time we updated the system.
+X I wish I have a bigger team. > I wish I had a bigger team.; I wish you will win. > I hope you win.; It's time we go. > It's time we went.
+m I wish I ___ the answer, but I don't.|knew|know|will know|Now: past form.
+g I wish I ___ to him yesterday. I'm sorry now. (listen)|had listened|Past regret: had + participle.
+e I wish it stops raining.|I wish it would stop raining.|Change I'd like: would.
+t I'm sorry that I sold the car. → I wish ___.|I wish I hadn't sold the car|Past regret reversed.
+g It's high time we ___ this old server. (replace)|replaced|It's time + past form.
+m I ___ you have a safe journey.|hope|wish|would|Possible and good: hope.
+o If only we had more time!|If only = strong wish.
+t We don't have a bigger van. That's a pity. → I wish ___.|I wish we had a bigger van|Present wish: past form.
+e I wish I would be taller.|I wish I were taller. / I wish I was taller.|About yourself now: were/was.
+g I wish the client ___ our emails. He never does. (answer)|would answer / answered|Annoying behaviour: would.
+m "If only I'd known" means:|I didn't know, and I'm sorry|I know now and always did|I want to know|Past regret.
+e It's time you tell him the truth.|It's time you told him the truth.|Past form after it's time.
+g I'd rather you ___ smoke here. (not)|didn't|I'd rather + person + past form.
+# 40|B2|One idea, many ways: sentence transformation|نفس الفكرة بأكتر من طريقة
+EN Advanced speakers have a choice. "It's too small for us" = "It isn't big enough for us." "I haven't seen him for a month" = "It's a month since I saw him."
+EN Practise useful pairs: prefer A to B = would rather A than B; it's possible that = may; not necessary = needn't; because = since/as.
+AR المستوى العالي معناه إن عندك اختيارات. اتدرب تقول الفكرة بطريقتين.
+AR too small = not big enough. وprefer tea to coffee = would rather have tea than coffee.
+EX The box is too heavy to lift.; The box is so heavy that I can't lift it.; It's such a heavy box that I can't lift it.
+BX This is the first time we've used fibre. = We've never used fibre before.; We last raised prices in 2020. = We haven't raised prices since 2020.; There's no point in waiting. = It isn't worth waiting.
+X This is the first time I visit Riyadh. > This is the first time I've visited Riyadh.; I prefer tea than coffee. > I prefer tea to coffee.; It's not worth to repair it. > It's not worth repairing it.
+t The van isn't big enough. → The van is too ___.|The van is too small|Not big enough = too small.
+t I've never eaten this before. → It's the first ___.|It's the first time I've eaten this / It's the first time I have eaten this / It is the first time I have ever eaten this|First time + present perfect.
+m I'd rather walk ___ take a taxi.|than|to|from|Would rather A than B.
+t He last called in May. → He hasn't ___ May.|He hasn't called since May|Last + past = hasn't since.
+g It's not worth ___ the old one. (repair)|repairing|Worth + -ing.
+t The offer was so good that we accepted. → It was such ___.|It was such a good offer that we accepted|So + adj → such a + adj + noun.
+e There's no point to argue.|There's no point in arguing. / There's no point arguing.|No point in + -ing.
+t "You broke it," she told him. → She accused him ___.|She accused him of breaking it / She accused him of having broken it|Accuse someone of doing.
+t It wasn't necessary for you to come, but you did. → You needn't ___.|You needn't have come|Needn't have + participle.
+g She prefers working alone ___ working in a team.|to|Prefer A to B.
+t I regret not studying engineering. → I wish ___.|I wish I had studied engineering|Regret = wish + had done.
+t Only Omar can open the safe. → Nobody except ___.|Nobody except Omar can open the safe|Only X = nobody except X.
+e This is the best offer we ever received.|This is the best offer we've ever received. / This is the best offer we have ever received.|Superlative + present perfect.

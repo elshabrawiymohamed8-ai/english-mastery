@@ -1,0 +1,183 @@
+{
+  "day": 1,
+  "week": 1,
+  "date_ar": "الخميس 24 ديسمبر 2026",
+  "theme": "التفاوض وإقناع العميل · مواقف كل يوم",
+  "words": [
+    {
+      "w": "negotiate",
+      "cat": "work",
+      "pos": "verb",
+      "say": "ni-GOH-shee-ayt",
+      "ar": "يتفاوض",
+      "ex": "We negotiated for two hours, but the price was still too high.",
+      "ex_ar": "اتفاوضنا ساعتين، بس السعر كان لسه عالي.",
+      "past": "negotiated"
+    },
+    {
+      "w": "convince",
+      "cat": "work",
+      "pos": "verb",
+      "say": "kun-VINSS",
+      "ar": "يُقنع",
+      "ex": "I convinced him to try the new model.",
+      "ex_ar": "أقنعته يجرب الموديل الجديد.",
+      "past": "convinced"
+    },
+    {
+      "w": "objection",
+      "cat": "work",
+      "pos": "noun",
+      "say": "ub-JEK-shun",
+      "ar": "اعتراض",
+      "ex": "His main objection was the delivery time.",
+      "ex_ar": "اعتراضه الأساسي كان على وقت التوصيل."
+    },
+    {
+      "w": "reluctant",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "ri-LUK-tunt",
+      "ar": "متردد / مش متحمس",
+      "ex": "The customer was reluctant to sign the contract.",
+      "ex_ar": "العميل كان متردد يمضي العقد."
+    },
+    {
+      "w": "close a deal",
+      "cat": "work",
+      "pos": "expression",
+      "say": "KLOHZ uh DEEL",
+      "ar": "يقفل صفقة / يتمم بيعة",
+      "ex": "We closed a big deal last Thursday.",
+      "ex_ar": "قفلنا صفقة كبيرة الخميس اللي فات.",
+      "past": "closed a deal"
+    },
+    {
+      "w": "run out of",
+      "cat": "life",
+      "pos": "phrasal verb",
+      "say": "run OUT uv",
+      "ar": "يخلص منه (حاجة كانت عنده)",
+      "ex": "We ran out of milk this morning.",
+      "ex_ar": "اللبن خلص من عندنا الصبح.",
+      "past": "ran out of"
+    },
+    {
+      "w": "put off",
+      "cat": "life",
+      "pos": "phrasal verb",
+      "say": "put OFF",
+      "ar": "يأجّل",
+      "ex": "I put off my dentist appointment twice.",
+      "ex_ar": "أجّلت ميعاد دكتور السنان مرتين.",
+      "past": "put off"
+    },
+    {
+      "w": "end up",
+      "cat": "life",
+      "pos": "phrasal verb",
+      "say": "end UP",
+      "ar": "ينتهي بيه الحال",
+      "ex": "The restaurant was full, so we ended up at home.",
+      "ex_ar": "المطعم كان مليان، فانتهى بينا الحال في البيت.",
+      "past": "ended up"
+    },
+    {
+      "w": "exhausted",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "ig-ZAW-stid",
+      "ar": "مُرهق جدًا / هلكان",
+      "ex": "I was exhausted after the long drive.",
+      "ex_ar": "كنت هلكان بعد السواقة الطويلة."
+    },
+    {
+      "w": "inconvenient",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "in-kun-VEE-nyunt",
+      "ar": "مش مناسب (وقت أو مكان)",
+      "ex": "Sorry, was my call at an inconvenient time?",
+      "ex_ar": "آسف، هي مكالمتي كانت في وقت مش مناسب؟"
+    }
+  ],
+  "sound": {
+    "title": "صوت P وصوت B",
+    "text": "في P بيطلع نَفَس من بُقك، وفي B مفيش نَفَس. حط ورقة قدام بُقك: لازم تتحرك مع P بس.",
+    "practice": "price · people · put off   |   objection · better · busy"
+  },
+  "grammar": {
+    "title": "was / were",
+    "text": "am و is في الماضي بيبقوا was، و are بتبقى were.",
+    "examples": [
+      [
+        "I am exhausted.",
+        "I was exhausted yesterday."
+      ],
+      [
+        "They are reluctant.",
+        "They were reluctant."
+      ],
+      [
+        "The time is inconvenient.",
+        "The time was inconvenient."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "عميل متردد بسبب السعر",
+    "lines": [
+      [
+        "Customer",
+        "To be honest, I was reluctant to come back. The price was too high."
+      ],
+      [
+        "You",
+        "I understand. Was the price your only objection?"
+      ],
+      [
+        "Customer",
+        "No. The delivery date was inconvenient too."
+      ],
+      [
+        "You",
+        "Let's negotiate. What if we deliver on Sunday and take 5% off?"
+      ],
+      [
+        "Customer",
+        "OK, you convinced me. But please hurry, we ran out of stock yesterday."
+      ],
+      [
+        "You",
+        "No problem. Let's close the deal today."
+      ]
+    ]
+  },
+  "quiz": [
+    [
+      "We ______ coffee, so I went to the shop to buy more.",
+      "ran out of"
+    ],
+    [
+      "He worked 14 hours. He was completely ______.",
+      "exhausted"
+    ],
+    [
+      "She was ______ to pay because she was not sure about the quality.",
+      "reluctant"
+    ],
+    [
+      "They ______ the meeting from Monday to Thursday.",
+      "put off"
+    ],
+    [
+      "We got lost and ______ in the wrong city.",
+      "ended up"
+    ]
+  ],
+  "speak": {
+    "q": "Tell me about a customer who was reluctant to buy. What was the objection? How did you convince them?",
+    "ar": "اتكلم دقيقة من غير ما تقرأ، واستخدم 4 كلمات من كلمات النهارده على الأقل."
+  },
+  "review": []
+}

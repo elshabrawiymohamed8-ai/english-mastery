@@ -1,0 +1,227 @@
+{
+  "day": 16,
+  "week": 3,
+  "date_ar": "الجمعة 8 يناير 2027",
+  "theme": "أرقام الشغل · وصفة في المطبخ",
+  "words": [
+    {
+      "w": "profit margin",
+      "cat": "work",
+      "pos": "noun",
+      "say": "PRAH-fit MAR-jin",
+      "ar": "هامش الربح",
+      "ex": "Our profit margin fell in the summer.",
+      "ex_ar": "هامش الربح عندنا نزل في الصيف."
+    },
+    {
+      "w": "revenue",
+      "cat": "work",
+      "pos": "noun",
+      "say": "REV-uh-noo",
+      "ar": "الإيرادات",
+      "ex": "The company made more revenue in Ramadan.",
+      "ex_ar": "الشركة عملت إيرادات أكتر في رمضان."
+    },
+    {
+      "w": "expense",
+      "cat": "work",
+      "pos": "noun",
+      "say": "ik-SPENSS",
+      "ar": "مصروف",
+      "ex": "Rent was our biggest expense.",
+      "ex_ar": "الإيجار كان أكبر مصروف عندنا."
+    },
+    {
+      "w": "break even",
+      "cat": "work",
+      "pos": "expression",
+      "say": "brayk EE-vun",
+      "ar": "يغطي مصاريفه من غير مكسب ولا خسارة",
+      "ex": "The shop broke even in its first year.",
+      "ex_ar": "المحل غطى مصاريفه في أول سنة.",
+      "past": "broke even"
+    },
+    {
+      "w": "invest",
+      "cat": "work",
+      "pos": "verb",
+      "say": "in-VEST",
+      "ar": "يستثمر",
+      "ex": "He invested his savings in a small business.",
+      "ex_ar": "استثمر تحويشته في مشروع صغير.",
+      "past": "invested"
+    },
+    {
+      "w": "ingredient",
+      "cat": "life",
+      "pos": "noun",
+      "say": "in-GREE-dee-unt",
+      "ar": "مكوّن (في وصفة)",
+      "ex": "I forgot one important ingredient.",
+      "ex_ar": "نسيت مكوّن مهم."
+    },
+    {
+      "w": "recipe",
+      "cat": "life",
+      "pos": "noun",
+      "say": "RESS-uh-pee",
+      "ar": "وصفة أكل",
+      "ex": "My mother gave me her rice recipe.",
+      "ex_ar": "أمي ادّتني وصفة الرز بتاعتها."
+    },
+    {
+      "w": "chop",
+      "cat": "life",
+      "pos": "verb",
+      "say": "CHAHP",
+      "ar": "يقطّع حتت صغيرة",
+      "ex": "I chopped the onions and cried.",
+      "ex_ar": "قطّعت البصل وعيّطت.",
+      "past": "chopped"
+    },
+    {
+      "w": "stir",
+      "cat": "life",
+      "pos": "verb",
+      "say": "STER",
+      "ar": "يقلّب",
+      "ex": "She stirred the soup slowly.",
+      "ex_ar": "قلّبت الشوربة بالراحة.",
+      "past": "stirred"
+    },
+    {
+      "w": "seasoning",
+      "cat": "life",
+      "pos": "noun",
+      "say": "SEE-zun-ing",
+      "ar": "بهارات / تتبيلة",
+      "ex": "The chicken had very little seasoning.",
+      "ex_ar": "الفراخ كانت بهاراتها قليلة جدًا."
+    }
+  ],
+  "quiz": [
+    [
+      "We didn't win or lose money. We just ______.",
+      "broke even"
+    ],
+    [
+      "This ______ tells you how to make the cake step by step.",
+      "recipe"
+    ],
+    [
+      "He ______ the vegetables into small pieces.",
+      "chopped"
+    ],
+    [
+      "Salaries are the biggest ______ for our company.",
+      "expense"
+    ],
+    [
+      "Put sugar in your tea and ______ it with a spoon.",
+      "stir"
+    ]
+  ],
+  "sound": {
+    "title": "كلمات بتتنطق غير كتابتها",
+    "text": "recipe آخرها بيتنطق (pee). متقولش risayp.",
+    "practice": "recipe · receipt · revenue · ingredient"
+  },
+  "grammar": {
+    "title": "أفعال شاذة: make, give, have",
+    "text": "أفعال بتستخدمها كل يوم في الشغل: made, gave, had, got.",
+    "examples": [
+      [
+        "We make a profit.",
+        "We made a profit."
+      ],
+      [
+        "He gives a discount.",
+        "He gave a discount."
+      ],
+      [
+        "They have costs.",
+        "They had costs."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "نتيجة الشهر",
+    "lines": [
+      [
+        "Manager",
+        "So, how did we do last month?"
+      ],
+      [
+        "You",
+        "We had more revenue, but the profit margin was lower."
+      ],
+      [
+        "Manager",
+        "Why did that happen?"
+      ],
+      [
+        "You",
+        "We gave big discounts, and the delivery expense went up."
+      ],
+      [
+        "Manager",
+        "Did we make any profit?"
+      ],
+      [
+        "You",
+        "Yes, but not much. We almost broke even."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "Tell me about a meal you cooked. What did you put in it? How did it taste?",
+    "ar": "احكي الخطوات بالماضي: First I took..., then I put..."
+  },
+  "review": [
+    {
+      "day": 15,
+      "words": [
+        "bargain",
+        "charge",
+        "overpriced",
+        "in bulk",
+        "cost-effective",
+        "crave",
+        "leftovers",
+        "takeout",
+        "starving",
+        "eat out"
+      ]
+    },
+    {
+      "day": 13,
+      "words": [
+        "commit to",
+        "remind",
+        "arrange",
+        "call off",
+        "availability",
+        "look after",
+        "spoil",
+        "grow up",
+        "behave",
+        "strict"
+      ]
+    },
+    {
+      "day": 9,
+      "words": [
+        "interrupt",
+        "misunderstand",
+        "rephrase",
+        "spell out",
+        "double-check",
+        "oversleep",
+        "set an alarm",
+        "skip",
+        "rush",
+        "grab a bite"
+      ]
+    }
+  ]
+}

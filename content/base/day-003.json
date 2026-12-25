@@ -1,0 +1,197 @@
+{
+  "day": 3,
+  "week": 1,
+  "date_ar": "السبت 26 ديسمبر 2026",
+  "theme": "عروض الأسعار والدفع · مشاوير اليوم",
+  "words": [
+    {
+      "w": "quote",
+      "cat": "work",
+      "pos": "noun",
+      "say": "KWOHT",
+      "ar": "عرض سعر",
+      "ex": "The first quote was too high for them.",
+      "ex_ar": "أول عرض سعر كان عالي عليهم."
+    },
+    {
+      "w": "estimate",
+      "cat": "work",
+      "pos": "verb",
+      "say": "ES-ti-mayt",
+      "ar": "يقدّر (تكلفة أو وقت)",
+      "ex": "We estimated the cost at 5,000 riyals.",
+      "ex_ar": "قدّرنا التكلفة بـ 5000 ريال.",
+      "past": "estimated"
+    },
+    {
+      "w": "affordable",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "uh-FOR-duh-bul",
+      "ar": "سعره في المتناول",
+      "ex": "The smaller package was more affordable.",
+      "ex_ar": "الباقة الأصغر كان سعرها أنسب."
+    },
+    {
+      "w": "upfront",
+      "cat": "work",
+      "pos": "adverb",
+      "say": "up-FRUNT",
+      "ar": "مقدمًا (دفع)",
+      "ex": "The customer paid half upfront.",
+      "ex_ar": "العميل دفع النص مقدمًا."
+    },
+    {
+      "w": "installment",
+      "cat": "work",
+      "pos": "noun",
+      "say": "in-STAWL-ment",
+      "ar": "قسط",
+      "ex": "The last installment was in March.",
+      "ex_ar": "آخر قسط كان في مارس."
+    },
+    {
+      "w": "run errands",
+      "cat": "life",
+      "pos": "expression",
+      "say": "run EH-rundz",
+      "ar": "يقضي مشاوير",
+      "ex": "I ran errands all morning.",
+      "ex_ar": "قضيت مشاوير طول الصبح.",
+      "past": "ran errands"
+    },
+    {
+      "w": "drop off",
+      "cat": "life",
+      "pos": "phrasal verb",
+      "say": "drop OFF",
+      "ar": "يوصّل ويسيب (حد أو حاجة)",
+      "ex": "I dropped off the kids at school.",
+      "ex_ar": "وصّلت العيال المدرسة.",
+      "past": "dropped off"
+    },
+    {
+      "w": "pick up",
+      "cat": "life",
+      "pos": "phrasal verb",
+      "say": "pik UP",
+      "ar": "ياخد / يستلم (حد أو حاجة)",
+      "ex": "She picked up the package after work.",
+      "ex_ar": "استلمت الطرد بعد الشغل.",
+      "past": "picked up"
+    },
+    {
+      "w": "detour",
+      "cat": "life",
+      "pos": "noun",
+      "say": "DEE-toor",
+      "ar": "تحويلة / طريق أطول",
+      "ex": "There was a detour because of the road work.",
+      "ex_ar": "كان فيه تحويلة بسبب شغل في الطريق."
+    },
+    {
+      "w": "shortcut",
+      "cat": "life",
+      "pos": "noun",
+      "say": "SHORT-kut",
+      "ar": "طريق مختصر",
+      "ex": "This street was a great shortcut.",
+      "ex_ar": "الشارع ده كان طريق مختصر ممتاز."
+    }
+  ],
+  "sound": {
+    "title": "صوت TH زي think",
+    "text": "طلّع طرف لسانك بين سنانك وانفخ. متقولهاش S ولا T.",
+    "practice": "think · thanks · Thursday   |   sink · tanks · tree"
+  },
+  "grammar": {
+    "title": "Was...? / Were...?",
+    "text": "للسؤال هات was أو were في أول الجملة.",
+    "examples": [
+      [
+        "It was expensive.",
+        "Was it expensive?"
+      ],
+      [
+        "They were at home.",
+        "Were they at home?"
+      ],
+      [
+        "You were busy.",
+        "Were you busy?"
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "الدفع بالتقسيط",
+    "lines": [
+      [
+        "Customer",
+        "Was this your final quote? It's not very affordable."
+      ],
+      [
+        "You",
+        "It was, but we can divide the price."
+      ],
+      [
+        "Customer",
+        "OK. How much do I pay upfront?"
+      ],
+      [
+        "You",
+        "Only 25%. The rest is in three installments."
+      ],
+      [
+        "Customer",
+        "Good. Can I pick up the order myself?"
+      ],
+      [
+        "You",
+        "Sure, or we can drop it off at your office."
+      ]
+    ]
+  },
+  "quiz": [
+    [
+      "The road was closed, so we took a long ______.",
+      "detour"
+    ],
+    [
+      "I took a ______ through the park and saved ten minutes.",
+      "shortcut"
+    ],
+    [
+      "He paid the full price ______, before the work started.",
+      "upfront"
+    ],
+    [
+      "I ______ my car at the garage in the morning and took a taxi to work.",
+      "dropped off"
+    ],
+    [
+      "It costs only 20 riyals. It's very ______.",
+      "affordable"
+    ]
+  ],
+  "speak": {
+    "q": "What errands did you run last weekend? Were the streets busy? Was there a detour?",
+    "ar": "اتكلم دقيقة، وبعدها اسأل نفسك 3 أسئلة بـ Was أو Were وجاوب عليها."
+  },
+  "review": [
+    {
+      "day": 2,
+      "words": [
+        "reach out",
+        "inquire",
+        "requirement",
+        "prospect",
+        "schedule",
+        "show up",
+        "on short notice",
+        "punctual",
+        "stuck in traffic",
+        "make it"
+      ]
+    }
+  ]
+}

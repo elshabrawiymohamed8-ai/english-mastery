@@ -1,0 +1,225 @@
+{
+  "day": 37,
+  "week": 6,
+  "date_ar": "الجمعة 29 يناير 2027",
+  "theme": "نمو الشركة · في المطار",
+  "words": [
+    {
+      "w": "expand",
+      "cat": "work",
+      "pos": "verb",
+      "say": "ik-SPAND",
+      "ar": "يتوسّع",
+      "ex": "The company will expand to Dammam.",
+      "ex_ar": "الشركة هتتوسّع في الدمام.",
+      "past": "expanded"
+    },
+    {
+      "w": "growth",
+      "cat": "work",
+      "pos": "noun",
+      "say": "GROHTH",
+      "ar": "نمو",
+      "ex": "We expect faster growth next year.",
+      "ex_ar": "متوقعين نمو أسرع السنة الجاية."
+    },
+    {
+      "w": "strategy",
+      "cat": "work",
+      "pos": "noun",
+      "say": "STRAT-uh-jee",
+      "ar": "استراتيجية",
+      "ex": "This strategy will take time.",
+      "ex_ar": "الاستراتيجية دي هتاخد وقت."
+    },
+    {
+      "w": "potential",
+      "cat": "work",
+      "pos": "noun",
+      "say": "puh-TEN-shul",
+      "ar": "إمكانيات / فرصة للنجاح",
+      "ex": "This market has huge potential.",
+      "ex_ar": "السوق ده فيه فرصة كبيرة جدًا."
+    },
+    {
+      "w": "long-term",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "LAWNG term",
+      "ar": "طويل المدى",
+      "ex": "They want a long-term partner.",
+      "ex_ar": "عايزين شريك طويل المدى."
+    },
+    {
+      "w": "boarding pass",
+      "cat": "life",
+      "pos": "noun",
+      "say": "BOR-ding pass",
+      "ar": "بطاقة صعود الطيارة",
+      "ex": "You'll need your boarding pass at the gate.",
+      "ex_ar": "هتحتاج بطاقة الصعود عند البوابة."
+    },
+    {
+      "w": "layover",
+      "cat": "life",
+      "pos": "noun",
+      "say": "LAY-oh-ver",
+      "ar": "وقت انتظار بين رحلتين",
+      "ex": "We'll have a four-hour layover in Dubai.",
+      "ex_ar": "هننتظر أربع ساعات في دبي بين الرحلتين."
+    },
+    {
+      "w": "carry-on",
+      "cat": "life",
+      "pos": "noun",
+      "say": "KAIR-ee ahn",
+      "ar": "شنطة إيد في الطيارة",
+      "ex": "I'll take only a carry-on.",
+      "ex_ar": "هاخد شنطة إيد بس."
+    },
+    {
+      "w": "check in",
+      "cat": "life",
+      "pos": "phrasal verb",
+      "say": "chek IN",
+      "ar": "يسجّل دخول (فندق أو طيارة)",
+      "ex": "We'll check in online tonight.",
+      "ex_ar": "هنسجّل دخول أونلاين النهارده بالليل.",
+      "past": "checked in"
+    },
+    {
+      "w": "aisle seat",
+      "cat": "life",
+      "pos": "noun",
+      "say": "YL seet",
+      "ar": "كرسي على الممر",
+      "ex": "Could I have an aisle seat, please?",
+      "ex_ar": "ممكن كرسي على الممر لو سمحت؟"
+    }
+  ],
+  "quiz": [
+    [
+      "I like to stand up during the flight, so I always ask for an ______.",
+      "aisle seat"
+    ],
+    [
+      "She is young, but she has great ______. She will be a star.",
+      "potential"
+    ],
+    [
+      "You can't get on the plane without your ______.",
+      "boarding pass"
+    ],
+    [
+      "There is no direct flight. We have a six-hour ______ in Paris.",
+      "layover"
+    ],
+    [
+      "They have one shop now, but they want to ______ to five cities.",
+      "expand"
+    ]
+  ],
+  "sound": {
+    "title": "will المختصرة",
+    "text": "I'll بتتنطق زي aisle بالظبط، و we'll زي wheel.",
+    "practice": "I'll · you'll · we'll · they'll · it'll"
+  },
+  "grammar": {
+    "title": "will للقرار اللحظي والتوقع",
+    "text": "قرار أخدته دلوقتي، أو توقع: I think it will...",
+    "examples": [
+      [
+        "The phone is ringing.",
+        "I'll answer it."
+      ],
+      [
+        "a guess",
+        "I think sales will grow."
+      ],
+      [
+        "a promise",
+        "I won't be late."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "عند كاونتر المطار",
+    "lines": [
+      [
+        "Agent",
+        "Good evening. Are you checking in for Cairo?"
+      ],
+      [
+        "You",
+        "Yes. Can I take this as a carry-on?"
+      ],
+      [
+        "Agent",
+        "Sure. Would you like a window or an aisle seat?"
+      ],
+      [
+        "You",
+        "Aisle, please. Will there be a layover?"
+      ],
+      [
+        "Agent",
+        "Yes, two hours in Jeddah. Here is your boarding pass."
+      ],
+      [
+        "You",
+        "Thank you. I'll go to the gate now."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "Where do you think your company will be in five years? What will change in your market?",
+    "ar": "استخدم I think و will، و I don't think."
+  },
+  "review": [
+    {
+      "day": 36,
+      "words": [
+        "objective",
+        "milestone",
+        "set a goal",
+        "achievable",
+        "forecast",
+        "itinerary",
+        "book in advance",
+        "accommodation",
+        "destination",
+        "budget"
+      ]
+    },
+    {
+      "day": 34,
+      "words": [
+        "consensus",
+        "majority",
+        "approve",
+        "reject",
+        "compromise",
+        "count on",
+        "let down",
+        "keep a promise",
+        "gossip",
+        "open up"
+      ]
+    },
+    {
+      "day": 30,
+      "words": [
+        "bring up",
+        "point out",
+        "suggest",
+        "disagree",
+        "go over",
+        "argue",
+        "make up",
+        "hold a grudge",
+        "forgive",
+        "stubborn"
+      ]
+    }
+  ]
+}

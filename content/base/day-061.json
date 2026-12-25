@@ -1,0 +1,234 @@
+{
+  "day": 61,
+  "week": 9,
+  "date_ar": "الاثنين 22 فبراير 2027",
+  "theme": "عميل متردد · الكشف والتحاليل",
+  "words": [
+    {
+      "w": "indecisive",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "in-di-SY-siv",
+      "ar": "متردد ومبيعرفش يقرر",
+      "ex": "If he weren't so indecisive, we'd be finished.",
+      "ex_ar": "لو مكانش متردد كده كنا خلصنا."
+    },
+    {
+      "w": "have second thoughts",
+      "cat": "work",
+      "pos": "expression",
+      "say": "hav SEK-und THAWTSS",
+      "ar": "يرجع يفكر ويقلق من قراره",
+      "ex": "She had second thoughts the night before signing.",
+      "ex_ar": "رجعت تفكر الليلة اللي قبل التوقيع.",
+      "past": "had second thoughts"
+    },
+    {
+      "w": "get cold feet",
+      "cat": "work",
+      "pos": "expression",
+      "say": "get KOHLD FEET",
+      "ar": "يخاف ويتراجع في آخر لحظة",
+      "ex": "Buyers get cold feet if you rush them.",
+      "ex_ar": "المشترين بيتراجعوا لو استعجلتهم.",
+      "past": "got cold feet"
+    },
+    {
+      "w": "commitment",
+      "cat": "work",
+      "pos": "noun",
+      "say": "kuh-MIT-ment",
+      "ar": "التزام",
+      "ex": "A smaller first step means less commitment.",
+      "ex_ar": "خطوة أولى أصغر معناها التزام أقل."
+    },
+    {
+      "w": "peace of mind",
+      "cat": "work",
+      "pos": "noun",
+      "say": "PEESS uv MYND",
+      "ar": "راحة بال",
+      "ex": "The extended warranty gives you peace of mind.",
+      "ex_ar": "الضمان الممتد بيديك راحة بال."
+    },
+    {
+      "w": "checkup",
+      "cat": "life",
+      "pos": "noun",
+      "say": "CHEK-up",
+      "ar": "كشف دوري",
+      "ex": "You should have a checkup once a year.",
+      "ex_ar": "المفروض تعمل كشف دوري مرة في السنة."
+    },
+    {
+      "w": "blood pressure",
+      "cat": "life",
+      "pos": "noun",
+      "say": "BLUD presh-er",
+      "ar": "ضغط الدم",
+      "ex": "His blood pressure would drop if he cut out salt.",
+      "ex_ar": "ضغطه هينزل لو قطع الملح."
+    },
+    {
+      "w": "diagnose",
+      "cat": "life",
+      "pos": "verb",
+      "say": "dy-ug-NOHSS",
+      "ar": "يشخّص",
+      "ex": "They diagnosed the problem from one blood test.",
+      "ex_ar": "شخّصوا المشكلة من تحليل دم واحد.",
+      "past": "diagnosed"
+    },
+    {
+      "w": "chronic",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "KRAH-nik",
+      "ar": "مزمن",
+      "ex": "Chronic back pain is common among drivers.",
+      "ex_ar": "ألم الضهر المزمن منتشر بين السواقين."
+    },
+    {
+      "w": "immune system",
+      "cat": "life",
+      "pos": "noun",
+      "say": "i-MYOON siss-tum",
+      "ar": "جهاز المناعة",
+      "ex": "Lack of sleep weakens your immune system.",
+      "ex_ar": "قلة النوم بتضعف جهاز المناعة."
+    }
+  ],
+  "quiz": [
+    [
+      "He can never choose from a menu. He's so ______.",
+      "indecisive"
+    ],
+    [
+      "She was ready to jump, but she ______ at the last second.",
+      "got cold feet"
+    ],
+    [
+      "The doctors ______ her illness quickly and started treatment.",
+      "diagnosed"
+    ],
+    [
+      "I lock the doors twice at night. It gives me ______.",
+      "peace of mind"
+    ],
+    [
+      "Asthma is often a ______ disease. People live with it for years.",
+      "chronic"
+    ]
+  ],
+  "sound": {
+    "title": "CH زي K",
+    "text": "في chronic و stomach و technician الـ ch بتتنطق K.",
+    "practice": "chronic · stomach · technician · schedule · mechanic"
+  },
+  "grammar": {
+    "title": "should / ought to / had better للنصيحة",
+    "text": "should: نصيحة. had better: نصيحة قوية فيها تحذير. وبعدهم الفعل على طول.",
+    "examples": [
+      [
+        "advice",
+        "You should see a doctor."
+      ],
+      [
+        "a warning",
+        "You'd better call him now."
+      ],
+      [
+        "softer",
+        "If I were you, I'd wait."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "عميل اتراجع في آخر لحظة",
+    "lines": [
+      [
+        "Customer",
+        "I'm sorry, but I'm having second thoughts."
+      ],
+      [
+        "You",
+        "That's completely normal. May I ask what changed?"
+      ],
+      [
+        "Customer",
+        "Nothing, really. It's just a big commitment."
+      ],
+      [
+        "You",
+        "If the commitment were smaller, would you feel better?"
+      ],
+      [
+        "Customer",
+        "Probably. A year is a long time."
+      ],
+      [
+        "You",
+        "Then let's do three months. You'd have peace of mind, and I'd earn your trust."
+      ],
+      [
+        "Customer",
+        "You'd really do that?"
+      ],
+      [
+        "You",
+        "Yes. I'd rather have a happy client in March than a worried one today."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "A friend wants to leave a stable job for a risky business. What advice would you give?",
+    "ar": "استخدم should و had better و If I were you."
+  },
+  "review": [
+    {
+      "day": 60,
+      "words": [
+        "appeal to",
+        "relate to",
+        "storytelling",
+        "social proof",
+        "authentic",
+        "burnout",
+        "cope with",
+        "anxious",
+        "mindful",
+        "unplug"
+      ]
+    },
+    {
+      "day": 58,
+      "words": [
+        "incentive",
+        "limited-time offer",
+        "sense of urgency",
+        "risk-free",
+        "no strings attached",
+        "symptom",
+        "prescription",
+        "side effect",
+        "recover",
+        "contagious"
+      ]
+    },
+    {
+      "day": 54,
+      "words": [
+        "eye-catching",
+        "compelling",
+        "jargon",
+        "concise",
+        "body language",
+        "get around",
+        "within walking distance",
+        "ride-hailing",
+        "shuttle",
+        "drop-off point"
+      ]
+    }
+  ]
+}

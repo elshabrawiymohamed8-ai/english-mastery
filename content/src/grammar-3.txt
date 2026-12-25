@@ -1,0 +1,420 @@
+# 41|C1|Inversion: never have I seen...|القلب للتأكيد
+EN When a negative or limiting expression opens the sentence, the verb goes before the subject, as in a question: "Never have I seen such a mess." "Not only did they arrive late, but they also forgot the cable."
+EN Common openers: never, rarely, seldom, not only, no sooner...than, hardly...when, under no circumstances, only then, only after. It's formal and strong: one in a speech is powerful, five are comic.
+AR لو بدأت بكلمة نفي أو تقييد (Never, Rarely, Not only, Under no circumstances) اقلب زي السؤال: Never have I seen.
+AR مع Only after / Only when القلب بيحصل في الجزء التاني: Only when he left did we understand.
+EX Rarely do we see snow here.; Not only is she clever, but she's also kind.; No sooner had I sat down than the phone rang.
+BX Under no circumstances should this door be locked.; Only after the test did we find the fault.; Not only did they reduce the price, but they also extended the warranty.
+X Never I have seen this. > Never have I seen this.; Not only they came late, but they forgot the file. > Not only did they come late, but they forgot the file.; Only when he left we understood. > Only when he left did we understand.
+m Never ___ such a generous offer.|have we received|we have received|we received|Never at the start: invert.
+g Rarely ___ clients complain about good service. (do / does)|do|Rarely + do + subject + verb.
+t Visitors must not enter alone under any circumstances. → Under no circumstances ___ alone.|Under no circumstances must visitors enter alone / Under no circumstances should visitors enter alone / Under no circumstances may visitors enter alone|Opener + modal + subject.
+e Not only he lost the file, but he also blamed me.|Not only did he lose the file, but he also blamed me.|Did + subject + basic verb.
+m Only after he'd left ___ the mistake.|did we notice|we noticed|we did notice|Inversion in the main part.
+t I had hardly arrived when the alarm went off. → Hardly ___ when the alarm went off.|Hardly had I arrived when the alarm went off|Hardly had + subject + participle + when.
+g No sooner had we signed ___ the price rose. (when / than)|than|No sooner... than. Hardly... when.
+o Seldom have I met such a patient man.|Seldom + have + subject + participle.
+t We didn't realize the danger until later. → Only ___ the danger.|Only later did we realize the danger / Only later did we realise the danger|Only later + did + subject.
+m Which sentence needs NO inversion?|Sometimes we work at night.|Seldom we work at night.|Never before we worked at night.|"Sometimes" isn't negative or limiting.
+e Under no circumstances you should share the password.|Under no circumstances should you share the password.|Modal before the subject.
+g Not until the next day ___ they call back. (do)|did|Not until... + did + subject.
+e Little he knew that the client was listening.|Little did he know that the client was listening.|Little did + subject + know.
+# 42|C1|Had I known: conditionals without if|شرط من غير if
+EN In formal English, you can drop IF and put the verb first: "Had I known..." (= if I had known), "Should you need help..." (= if you need), "Were we to accept..." (= if we accepted).
+EN BUT FOR + noun = if it weren't / hadn't been for: "But for your help, we'd have failed." These forms are ideal for contracts, letters and speeches.
+AR صيغة رسمية وأنيقة: Had I known = If I had known. Should you need = If you need. Were we to = If we did.
+AR النفي مش بيتدمج: Had it not been for... مش Hadn't it been. ممتازة في الإيميلات: Should you have any questions...
+EX Had I seen him, I'd have said hello.; Were she here, she would know.; But for the rain, it would have been perfect.
+BX Should you require further details, please contact us.; Were we to lower the price, we'd lose money.; Had the test been done, this wouldn't have happened.
+X Should you will need help, call me. > Should you need help, call me.; Had I knew, I would have come. > Had I known, I would have come.; Hadn't it been for you, we'd have failed. > Had it not been for you, we'd have failed.
+m ___ you have any questions, please call me.|Should|Would|Had|Formal "if you have".
+g ___ I known about the delay, I would have warned you.|Had|Had I known = if I had known.
+t If we were to accept, what would change? → Were ___, what would change?|Were we to accept, what would change / Were we to accept|Were + subject + to + verb.
+t If it hadn't been for Omar, we would have lost the data. → Had it ___, we would have lost the data.|Had it not been for Omar, we would have lost the data / Had it not been for Omar|The "not" stays separate.
+m But ___ your support, the project would have stopped.|for|of|if|But for + noun.
+e Should the client agrees, we can start on Sunday.|Should the client agree, we can start on Sunday.|After should, the basic verb.
+o Had they asked us, we would have helped.|Had + subject + participle.
+g ___ the price to rise, we would inform you at once. (be)|Were|Were + subject + to.
+t If you need a copy, please ask. → Should ___, please ask.|Should you need a copy, please ask / Should you need a copy|Formal.
+m "Were it not for the noise, I'd live here." Does the speaker live here?|No|Yes|He used to|Unreal present: the noise stops him.
+e Had I would know the price, I'd have refused.|Had I known the price, I'd have refused.|Had + participle.
+g But for the backup, we ___ everything. (would / lose: past)|would have lost|Past unreal result.
+m Which is best in a formal letter?|Should you wish to cancel, please let us know.|If you wanna cancel, tell us.|Had you wish to cancel, let us know.|Should you + basic verb is polite and formal.
+# 43|C1|What we need is...: focusing with what|What-clefts: ركّز الضوء
+EN Compare: "We need time" / "What we need is time." The second version makes people wait for the important word. It's natural in speech, and good speakers use it constantly.
+EN Patterns: What I like is..., What happened was that..., What we did was (to) call..., The thing that worries me is..., All I'm asking is...
+AR What + جملة + is + النقطة المهمة: What we need is time. بتخلي السامع يستنى الكلمة المهمة.
+AR للأفعال: What we did was call the client. وAll I want is... = كل اللي عايزه.
+EX What I love about this city is the sea.; What happened was that I overslept.; All I want is some sleep.
+BX What matters to us is reliability.; What we did was test every cable.; The thing that worries me is the deadline.
+X What we need it is time. > What we need is time.; What I did was called him. > What I did was call him.; That I like is the design. > What I like is the design.
+t We need a clear answer. → What ___.|What we need is a clear answer|What + subject + verb + is.
+m What worries me ___ the price.|is|it is|are|What-clause + is.
+t His honesty impressed me. → What ___ honesty.|What impressed me was his honesty|Past: was.
+e What we want it is a longer warranty.|What we want is a longer warranty.|No extra "it".
+g All I'm asking for ___ ten minutes. (be)|is|All + clause + is.
+t We called the supplier directly. → What we did ___.|What we did was call the supplier directly / What we did was to call the supplier directly|Did was + (to) verb.
+o What I like about them is their patience.|What I like about X is...
+m "What happened was that the fan stopped." The focus is on:|the fan stopping|the time|the speaker|What... was introduces the key fact.
+t I don't understand why they waited. → What I don't understand ___.|What I don't understand is why they waited|Is + question clause.
+g The ___ that surprised me was the silence. (what: noun)|thing|The thing that... was...
+e What surprised us was that the price it was so low.|What surprised us was that the price was so low.|No repeated subject.
+t Only your signature is missing. → All that's ___ your signature.|All that's missing is your signature|All that's missing is...
+m Which is the strongest way to begin?|What this building needs is one good door.|This building needs one good door, I think.|One good door is maybe needed.|The cleft delays and highlights the key words.
+# 44|C1|It was the cable that failed: it-clefts and emphatic do|التأكيد بـ It was... that وdo
+EN IT IS/WAS + the important part + THAT/WHO: "It was the cable that failed" (not the camera). Use it to correct someone or to highlight.
+EN DO/DOES/DID before a verb adds emphasis: "I DO understand." "We DID send it." Your voice goes up on the do.
+AR It was X that... = X هو اللي (مش غيره). ممتازة لتصحيح معلومة بأدب.
+AR do/does/did قبل الفعل = توكيد: We did send it = إحنا بعتناه فعلًا. والنبرة على did.
+EX It was my sister who called.; I do like your new haircut!; It's in the morning that I work best.
+BX It was the power supply that failed, not the camera.; We did inform you on 3 May.; It's the running costs that matter.
+X It was the manager which called. > It was the manager who called.; We did sent it. > We did send it.; Was the cable that failed. > It was the cable that failed.
+t The fan caused the problem. → It ___.|It was the fan that caused the problem / It was the fan which caused the problem|It was + focus + that.
+m It was in 2021 ___ we opened the branch.|that|when it|which|It was + time + that.
+g We ___ send the invoice, on 3 May. Please check again. (emphatic)|did|Did + basic verb.
+e It were the engineers who found it.|It was the engineers who found it.|Always "it was", even with a plural.
+t Sara didn't call you. I did. → It ___ called you, not Sara.|It was me who called you, not Sara / It was I who called you, not Sara / It was me that called you, not Sara|It was me who.
+o It is the running costs that worry me.|It is + focus + that.
+e I do agreed with you on that point.|I do agree with you on that point. / I did agree with you on that point.|Do/did + basic verb.
+m "He DOES work hard" suggests:|somebody doubted it|he works now|he stopped|Emphatic do answers a doubt.
+t We only noticed the fault at night. → It was only ___ the fault.|It was only at night that we noticed the fault|It was only + time + that.
+g It wasn't the price ___ worried them. It was the delay.|that / which|It wasn't X that...
+t She works for the client, not for us. → It's ___ she works for, not us.|It's the client that she works for, not us / It's the client she works for, not us|Highlighting the object.
+e She does speaks English very well.|She does speak English very well.|Does + basic verb.
+m Which sentence politely corrects "The camera failed"?|Actually, it was the cable that failed.|The cable is failing what.|It did the cable fail.|It-cleft for correction.
+# 45|C1|Hedging: careful, not weak|التحفظ الذكي
+EN Educated English avoids claiming too much: seem to, appear to, tend to, may well, is likely to, to some extent, in most cases, arguably, as far as I know.
+EN One hedge is precise. Three hedges are weak: "It might perhaps possibly be..." says nothing.
+AR العربي بيأكد، والإنجليزي المهني بيتحفظ: This suggests بدل This proves. It tends to بدل It always.
+AR تحفظ واحد = دقة. تلاتة = ضعف. اختار واحد بس.
+EX He seems to be tired.; Children tend to learn faster.; She may well be right.
+BX The fault appears to be in the switch.; The results suggest that training helps.; Costs are likely to rise next year.
+X It seems that be a problem. > There seems to be a problem.; He is tend to be late. > He tends to be late.; It is likely rise. > It is likely to rise.
+m The data ___ that clients prefer phone calls.|suggests|proves for ever|is sure|One study suggests. It rarely proves.
+g Prices are likely ___ next year. (increase)|to increase|Likely to + verb.
+e Small firms are tend to answer faster.|Small firms tend to answer faster.|Tend is a verb: no "are".
+t The problem is in the cable, I think. → The problem appears ___ in the cable.|The problem appears to be in the cable|Appear to be.
+m "He may well be right" means:|he's probably right|he's healthy|he's certainly wrong|May well = it's quite probable.
+g There ___ to be a misunderstanding. (seem)|seems|There seems to be.
+o This would seem to support our view.|Would seem to: very careful.
+m Which is best in a report?|The delay was largely due to the weather.|The delay was 100% the weather's fault!|The delay was maybe perhaps a bit weather.|One precise hedge: largely.
+t It is probable that they will refuse. → They are ___ refuse.|They are likely to refuse / They're likely to refuse|Likely to.
+e It is seem that the client has changed his mind.|It seems that the client has changed his mind.|Seem is a normal verb.
+g As ___ as I know, the contract hasn't been signed.|far|As far as I know.
+t All clients dislike long forms. (Make it careful: use "tend") → Clients ___ long forms.|Clients tend to dislike long forms|Tend to + verb.
+m What's wrong with "It could possibly perhaps be a small issue"?|There are too many hedges|It has no verb|It's too direct|One hedge is enough.
+# 46|C1|We suggest that he be informed: the subjunctive|صيغة الاقتراح الرسمية
+EN After suggest, recommend, insist, demand, request and it's essential/vital/important THAT, formal English uses the basic verb for everybody: "We recommend that he GO", "It's vital that she BE told."
+EN The negative is NOT + verb: "We ask that you not smoke." British speakers often use SHOULD instead: "that he should go". Both are correct.
+AR بعد recommend/insist/essential that الفعل بييجي مجرد مع الكل: that he be, that she call. من غير s.
+AR ممكن تحط should لو أسهل: that he should be informed. الاتنين صح ورسميين.
+EX I suggest that he see a doctor.; It's important that everybody be on time.; She insisted that he stay.
+BX We recommend that the system be tested monthly.; The client requested that the price remain fixed.; It is essential that nobody enter the room.
+X I suggest him to go. > I suggest that he go.; We recommend that he goes. > We recommend that he go.; It is vital that she is informed immediately. > It is vital that she be informed immediately.
+m We recommend that he ___ the site first.|visit|to visit|visiting|Basic verb after recommend that.
+g It is essential that the door ___ closed. (be)|be|Subjunctive: be.
+e I suggest you to call the supplier.|I suggest that you call the supplier. / I suggest you call the supplier.|Suggest that + subject + basic verb.
+t He should apologize. I insist. → I insist that ___.|I insist that he apologize / I insist that he apologise / I insist that he should apologize|Insist that + basic verb.
+g The consultant demanded that the wall ___ painted again. (be)|be / should be|Passive subjunctive: be + participle.
+m We ask that visitors ___ photographs.|not take|don't to take|not taking|Negative: not + basic verb.
+o It is vital that everyone be informed.|It is vital that + subject + be.
+t The manager must be told. It's important. → It's important that ___.|It's important that the manager be told / It's important that the manager should be told / It's important that the manager is told|Formal: be told.
+e The client requested that the meeting is moved to Monday.|The client requested that the meeting be moved to Monday. / The client requested that the meeting should be moved to Monday.|Request that + be.
+m Which is NOT possible in formal English?|We suggest him to wait.|We suggest that he wait.|We suggest that he should wait.|Suggest never takes "someone to do".
+g I'd recommend that she ___ a lawyer. (consult)|consult / should consult|No -s.
+t "Let's postpone it," Hala said. → Hala suggested that the meeting ___.|Hala suggested that the meeting be postponed / Hala suggested that the meeting should be postponed|Suggested that + be postponed.
+e It is important that he not to miss the deadline.|It is important that he not miss the deadline. / It is important that he should not miss the deadline.|Not + basic verb.
+# 47|C1|Participle clauses: having finished, we left|جمل -ing و-ed المختصرة
+EN Join ideas elegantly: "Feeling tired, she went home" (because). "Having checked the cable, he restarted the system" (after). "Built in 1990, the tower needs repairs" (passive).
+EN The hidden subject must be the same as the main subject. "Walking to work, the rain started" is wrong: the rain wasn't walking!
+AR اختصار أنيق للسبب والزمن: Having finished = بعد ما خلصنا. Built in 1990 = اللي اتبنى.
+AR شرط مهم: الفاعل المخفي = فاعل الجملة الأساسية. وإلا المعنى بيبقى مضحك.
+EX Not knowing the way, we asked a policeman.; Having lost his keys, he slept at a friend's.; Seen from above, the city looks like a star.
+BX Having tested every door, we handed over the building.; Designed for hot countries, the camera works at 60 degrees.; Hoping to save time, he skipped the check.
+X Having finish the job, we left. > Having finished the job, we left.; Walking into the office, the phone rang. > As I was walking into the office, the phone rang.; Not know the answer, he smiled. > Not knowing the answer, he smiled.
+m ___ the contract, she noticed an error.|Reading|Read|Having been read|She was reading: active.
+t After we had checked the system, we left. → Having ___, we left.|Having checked the system, we left / Having checked the system|Having + participle.
+t Because he didn't know the code, he called us. → Not ___, he called us.|Not knowing the code, he called us / Not knowing the code|Not + -ing.
+m ___ in 1985, the building has no fire doors.|Built|Building|Having built|Passive: past participle.
+e Having wrote the report, she went home.|Having written the report, she went home.|Having + written.
+m Which sentence is WRONG?|Opening the box, the cable fell out.|Opening the box, I saw the cable.|Having opened the box, I called him.|The cable didn't open the box.
+o Having signed the contract, they shook hands.|Having + participle, main sentence.
+g ___ from a distance, the fence looks solid. (see)|Seen|It is seen: passive.
+t Since she is an engineer, she understood at once. → ___ an engineer, she understood at once.|Being an engineer, she understood at once / Being|Reason: being.
+g He left early, ___ to avoid the traffic. (hope)|hoping|At the same time: -ing.
+e Been told the truth, he apologized.|Having been told the truth, he apologized. / Told the truth, he apologized.|Passive perfect: having been + participle.
+t The server was damaged by water, so it couldn't be repaired. → ___ by water, the server couldn't be repaired.|Damaged by water, the server couldn't be repaired / Damaged|Passive: past participle.
+m "Having paid, he left." What happened first?|He paid|He left|Both together|Having done = the earlier action.
+# 48|C1|Nominalization: from verbs to nouns|تحويل الفعل لاسم في الكتابة الرسمية
+EN Formal writing turns verbs into nouns: "We analysed the data and found..." → "An analysis of the data revealed..." It sounds objective and helps you to link sentences.
+EN But too many nouns kill a text: "The implementation of the installation of..." In speech and email, prefer verbs. In reports, use nouns with strong verbs: carry out, reach, provide, cause.
+AR التقارير بتحب الأسماء: decide → a decision, fail → failure, grow → growth, expand → expansion.
+AR بس متزودهاش. في الإيميل العادي قول We decided مش A decision was reached by us.
+EX They arrived late → their late arrival; He refused → his refusal; It grew quickly → its rapid growth
+BX The failure of one fan led to a delay.; There has been a sharp increase in demand.; The installation of the system took nine days.
+X The grow of the market is fast. > The growth of the market is fast.; They took the decide to stop. > They took the decision to stop.; There was an improve in quality. > There was an improvement in quality.
+t The system failed suddenly. → The sudden ___ of the system|The sudden failure of the system / failure|Fail → failure.
+g The ___ of the port caused delays. (close)|closure / closing|Close → closure.
+m "They refused, which surprised us" becomes:|Their refusal surprised us.|Their refuse surprised us.|Their refusing it surprise us.|Refuse → refusal.
+e We noticed a grow in sales.|We noticed growth in sales. / We noticed a growth in sales.|Grow → growth.
+g There has been a significant ___ in costs. (reduce)|reduction|Reduce → reduction.
+t We must decide by Monday. → A ___ must be made by Monday.|A decision must be made by Monday / decision|Decide → decision.
+o The analysis revealed two problems.|Noun + strong verb.
+m Which is best for a friendly email?|We decided to wait.|A decision to wait was reached.|The reaching of a waiting decision occurred.|Speech and email prefer verbs.
+g The ___ of the new branch attracted the press. (open)|opening|Open → opening.
+t The client complained, so we changed the design. → The client's ___ led to a change in the design.|The client's complaint led to a change in the design / complaint|Complain → complaint.
+e The arrive of the goods was delayed.|The arrival of the goods was delayed.|Arrive → arrival.
+g We need your ___ before Thursday. (approve)|approval|Approve → approval.
+m Which text is too heavy?|The implementation of the improvement of the organization of files|We improved our filing system.|Better filing saved us time.|Three nouns in a row with "of" are hard to read.
+# 49|C1|Keeping your distance: reports without a finger|المسافة الرسمية
+EN Distance yourself from a claim: "is thought to", "is reported to have", "it has been suggested that", "there is believed to be". Use the perfect infinitive for the past: "is said to have left".
+EN Distancing with the past also makes requests softer: "I was hoping...", "I wanted to ask...", "We were wondering...". The meaning is present; the past is only polite.
+AR لما مش عايز تتحمل مسؤولية المعلومة: He is reported to have left. There are believed to be...
+AR الماضي للتهذيب: I was hoping you could... = أتمنى (دلوقتي). الشكل ماضي والمعنى حاضر.
+EX He's said to have written it in a week.; There are thought to be 20 people inside.; I was wondering if you were free.
+BX The device is reported to have failed twice.; It has been suggested that the design be changed.; I was hoping we could revisit the price.
+X He is reported that he left. > He is reported to have left.; There is believed that a leak. > There is believed to be a leak.; I am wondering if you could help me yesterday. > I was wondering if you could help me.
+t People think that the fault began in May. → The fault is thought ___ in May.|The fault is thought to have begun in May|Past event: to have + participle.
+m There ___ to be three buyers.|are believed|is believed|believe|Plural: there are believed to be.
+g He is alleged ___ the documents. (steal: past)|to have stolen|To have + participle.
+e It has suggested that we postpone the launch.|It has been suggested that we postpone the launch.|Passive: has been suggested.
+m "I was hoping you could help." When does the speaker need help?|Now|Yesterday|Never|The past is only for politeness.
+t They report that the company is losing money. → The company is ___ money.|The company is reported to be losing money|In progress: to be + -ing.
+o The building is known to be unsafe.|Is known to be.
+g It is not yet known what ___ the fire. (cause: past)|caused|A question clause keeps normal order.
+t It is said that he owned half the city. → He is said ___ half the city.|He is said to have owned half the city|Past: to have owned.
+g We were ___ whether you'd be willing to extend the deadline. (wonder)|wondering|Polite distance.
+e She is believed that she lives in Oman.|She is believed to live in Oman. / She is believed to be living in Oman. / It is believed that she lives in Oman.|Is believed to.
+m Which claim keeps the most distance?|The manager is alleged to have known.|The manager knew.|The manager obviously knew.|Alleged = claimed but not proved.
+g The price is expected to ___ announced on Sunday. (be)|be|To be + participle.
+# 50|C1|Leaving words out: so, one, do, to|الحذف والاستبدال
+EN Good English avoids repetition: "Do you want the big one?" "I think so." "I hope not." "He said he'd call, but he didn't." "You can come if you want to."
+EN SO / NEITHER + helper + subject: "I'm tired." "So am I." "I don't like it." "Neither do I." In formal writing: "that of", "those of", "the former / the latter".
+AR متكررش: I think so، I hope not، if you want to (من غير الفعل).
+AR So do I = وأنا كمان. Neither do I = ولا أنا. المساعد بيتغير حسب الجملة الأولى.
+EX "Is it open?" "I think so."; "I've finished." "So have I."; I'd like to go, but I'm not able to.
+BX Our prices are lower than those of our competitors.; "Will they sign?" "I hope so."; We offer two options. The latter is cheaper.
+X "I like it." "So I do." > "I like it." "So do I."; Our service is better than of theirs. > Our service is better than theirs.; I think yes. > I think so.
+m "I can't open it." "___ I."|Neither can|So can't|Neither do|Negative + can: neither can I.
+m "Will it work?" "I ___."|hope so|hope yes|hope it so|Hope so / think so.
+g "I've been to Oman." "So ___ I."|have|Same helper: have.
+e I wanted to call you, but I couldn't to.|I wanted to call you, but I couldn't.|After could, nothing more.
+g The quality of this cable is better than ___ of the old one. (the quality)|that|That of = the quality of.
+t "She works late." (you too) → "So ___."|So do I|Works → do.
+o You can stay if you want to.|"To" replaces "to stay".
+m We make indoor and outdoor models. ___ is waterproof.|The latter|The later|The last one of|The second of two: the latter.
+g Our results are better than ___ of last year. (the results)|those|Plural: those of.
+e "Is he coming?" "I don't think yes."|"Is he coming?" "I don't think so."|I don't think so.
+t "Is there a problem?" (you hope there isn't) → "I ___."|I hope not|Hope not.
+g He promised to send it, but he ___. (not)|didn't|The helper replaces the whole verb.
+m "I didn't enjoy it." "___"|Neither did I.|So did I.|Neither I did.|Didn't → neither did I.
+# 51|C1|Sophisticated linking|روابط المستوى المتقدم
+EN Beyond "and, but, so": moreover, furthermore (add); nevertheless, nonetheless (surprising contrast); hence, thus, thereby + -ing (result); whereby (= by which); albeit (= although, before an adjective); given that; insofar as.
+EN The best link is often no link. Use a strong connector only where the reader could get lost, and vary their position: "The price, however, is high."
+AR albeit = وإن كان: a good, albeit expensive, option. thereby + ing = وبكده: thereby reducing costs.
+AR متبدأش كل جملة برابط. النص القوي روابطه قليلة وفي مكانها.
+EX It was a kind, albeit strange, gift.; Given that it's late, let's stop.; He sold the car, thereby solving two problems.
+BX We merged the teams, thereby saving 90,000.; The offer is attractive. The warranty, however, is short.; We have a system whereby each call is recorded.
+X Moreover of that, it is cheap. > Moreover, it is cheap.; We cut the staff, thereby reduced costs. > We cut the staff, thereby reducing costs.; It's a good albeit it's expensive option. > It's a good, albeit expensive, option.
+m We simplified the form, ___ saving time.|thereby|therefore of|whereby|Thereby + -ing.
+m It was a useful, ___ tiring, trip.|albeit|despite|however|Albeit + adjective.
+g ___ that nobody has complained, we should keep it. (considering)|Given|Given that + sentence.
+e The price is high. Nevertheless the quality is high, we refused.|The quality is high. Nevertheless, we refused.|Nevertheless starts the contrasting sentence.
+m They've introduced a rule ___ each visitor gets a badge.|whereby|thereby|which by it|Whereby = by which.
+g The plan is risky. ___, we support it. (surprising contrast: N...)|Nevertheless / Nonetheless|In spite of that.
+o The price, however, is not included.|However can stand in the middle, between commas.
+m "Hence" is closest to:|for this reason|in addition|although|Hence = therefore.
+t They automated the process, and this reduced errors. → They automated the process, thereby ___ errors.|They automated the process, thereby reducing errors / reducing|Thereby + -ing.
+e Furthermore the price, the service was poor.|In addition to the price, the service was poor. / Furthermore, the service was poor.|Furthermore + comma + sentence.
+g The two systems are similar ___ as both use fibre. (to the extent that: in...)|insofar|Insofar as.
+m Which paragraph is better?|One with a few links in the right places|One with a link at the start of each sentence|One with "moreover" four times|Too many links tire the reader.
+t It was a success, although a small one. → It was a success, ___ a small one.|It was a success, albeit a small one / albeit|Albeit replaces although + be.
+# 52|C1|Register: choosing the right clothes for your words|مستوى اللغة: رسمي ولا ودّي
+EN The same message has different clothes. Informal: "Can you get back to me ASAP?" Neutral: "Could you reply by Thursday?" Formal: "We would appreciate a response by Thursday."
+EN Formal English prefers Latin words (obtain, require, inform) and full forms. Informal English prefers phrasal verbs (get, need, tell) and contractions. The mistake is mixing them in one text.
+AR get = obtain، need = require، tell = inform، ask for = request، put off = postpone.
+AR الغلطة مش إنك رسمي ولا ودّي، الغلطة إنك تخلطهم في نفس الإيميل.
+EX Sorry I'm late. (friend) / I apologize for the delay. (client); Thanks a lot. / We are most grateful.; Let me know. / Please inform us.
+BX We regret to inform you that the item is no longer available.; Just checking in on the drawings.; Please find the invoice attached.
+X Dear Sir, what's up with my order? > Dear Sir, I am writing to enquire about my order.; Hey boss, I hereby request a day off. > Hi Hala, could I take Thursday off?; We are sorry for inform you. > We are sorry to inform you.
+m Formal version of "We got your letter":|We have received your letter.|We've got hold of your letter.|Your letter's here.|Receive is formal.
+m Which is the most formal?|We would be grateful if you could reply.|Drop us a line.|Can you reply?|Would be grateful if you could.
+g Formal: "The meeting has been ___ until Monday." (put off)|postponed|Put off → postpone.
+e Dear Mr. Adel, wanna talk about the contract?|Dear Mr. Adel, would you like to discuss the contract? / Dear Mr. Adel, I would like to discuss the contract.|"Wanna" doesn't fit with "Dear Mr."
+g Informal: "Can you ___ out what happened?" (discover)|find|Find out is informal; discover/establish is formal.
+t (Make it formal) We need more information. → We ___ further information.|We require further information / require|Need → require; more → further.
+o I am writing to enquire about your prices.|A standard formal opening.
+m To a colleague you know well, which is natural?|Could you send me the file when you get a chance?|I hereby request the aforementioned file.|Send file.|Friendly and polite.
+g Formal: "Please do not ___ to contact us."|hesitate|A fixed formal phrase.
+t (Make it formal) Sorry about the mistake. → We ___ the error.|We apologize for the error / We apologise for the error / apologize for / apologise for|Apologize for.
+m Which text mixes registers?|"We regret to inform you that your stuff's gone."|"Your parcel has been lost. We apologize."|"Sorry, we've lost your parcel."|"Regret to inform" and "stuff's gone" don't match.
+g Formal: "We are ___ to offer a refund." (can't: not able)|unable|Can't → unable to.
+e I look forward to hear from you soon.|I look forward to hearing from you soon.|Look forward to + -ing, in any register.
+# 53|C1|Where to put the important part: fronting and end-focus|ترتيب المعلومات في الجملة
+EN English puts known information first and new information last. "The report was written by Areej" is right if we're talking about the report; the news is Areej.
+EN You can bring something to the front for contrast or drama: "This I can't accept." "On the wall hung a map." "Clever he may be, but he isn't kind."
+AR الجديد والمهم في آخر الجملة. لو بتتكلم عن التقرير: It was written by Areej (المعلومة الجديدة أريج).
+AR التقديم للتأكيد: This I like. وبعد مكان في الأول ممكن تقلب: In the corner stood an old safe.
+EX That I didn't know.; Down came the rain.; Tired though she was, she smiled.
+BX The problem we solved. The cause we never found.; Attached are the drawings.; Included in the price is a two-year warranty.
+X Attached is the drawings. > Attached are the drawings.; In the corner an old safe it stood. > In the corner stood an old safe.; Tired although she was, she smiled. > Tired though she was, she smiled.
+m We're talking about the camera. Which continues best?|It was invented by a doctor.|A doctor invented it once.|By a doctor it invented.|Known (it) first, new (a doctor) last.
+g Attached ___ the two drawings you asked for. (be)|are|The subject is drawings.
+t A guard stood at the door. → At the door ___.|At the door stood a guard|Place + verb + subject.
+e Included in the price are a free visit.|Included in the price is a free visit.|The subject is a free visit.
+m "The first problem we solved. The second we're still working on." The fronting shows:|contrast|a question|the past|Two objects contrasted.
+t Although he was tired, he drove home. → Tired ___, he drove home.|Tired though he was, he drove home / Tired as he was, he drove home / Tired though he was / Tired as he was|Adjective + though/as + subject + be.
+o On the table lay a single key.|Place + verb + subject.
+m Which ending is strongest?|What saved the hospital was one small door.|One small door was, I think, what saved the hospital.|The hospital was saved, by one small door, it seems.|End on the key words.
+t I can't agree to that. → That ___.|That I can't agree to / That I cannot agree to|Object first, normal order after it.
+g Enclosed ___ our price list. (be)|is|The subject is price list.
+e Here the bus comes!|Here comes the bus!|Here + verb + noun subject.
+m "Here ___!" (the client: he)|he comes|comes he|is he come|With a pronoun: no inversion.
+g Strange ___ it may seem, I enjoyed the exam.|as / though|Strange as it may seem.
+# 54|C1|Modals with attitude|الأفعال الناقصة بمعاني أدق
+EN WOULD for typical behaviour, sometimes with annoyance: "He WOULD say that!" WILL for habits: "She'll sit there for hours." MIGHT AS WELL = there's no better option. NEEDN'T HAVE = it wasn't necessary. BE BOUND TO = certainly will.
+EN BE TO = official plans or orders: "The minister is to open the port." "You're not to leave." SHOULD for surprise: "I'm surprised that he should think so."
+AR might as well = خلاص نعملها بما إن مفيش أحسن. is bound to = أكيد هيحصل.
+AR needn't have done = عملتها ومكانش ليها لازمة. didn't need to do = مكانش لازم (وغالبًا متعملتش).
+EX We might as well walk.; It's bound to rain.; You needn't have bought flowers!
+BX There are bound to be some delays.; All bids are to be submitted by noon.; We might as well order both.
+X We might as well to wait. > We might as well wait.; He is bound to being late. > He is bound to be late.; You needn't have came. > You needn't have come.
+m The bus has gone. We ___ walk.|might as well|had better to|are bound|No better option.
+g There are ___ to be questions after the talk. (certain)|bound|Be bound to.
+t It wasn't necessary for you to wait, but you did. → You ___.|You needn't have waited|Needn't have + participle.
+m "The two leaders are to meet in May" is:|an official plan|a wish|a guess|Be to = arranged officially.
+e You might as well to accept the offer.|You might as well accept the offer.|No to.
+t He will certainly notice. → He is ___ notice.|He is bound to notice / He's bound to notice|Bound to.
+o Visitors are not to touch the equipment.|Be not to = a formal order.
+m "He WOULD forget his keys today!" The speaker is:|annoyed; it's typical of him|polite|making an offer|Stressed would = typical behaviour.
+g When I was a child, my father ___ read to us every night. (will / would)|would|Repeated past habit.
+g All forms ___ to be signed in blue ink. (be: instruction)|are|Are to be + participle.
+e We didn't needed to pay.|We didn't need to pay.|Did + basic verb.
+m "I didn't need to pay" probably means:|I didn't pay|I paid and was sorry|I must pay|Not necessary, so usually not done.
+t It would be sensible to leave now, or we'll miss it. → We had ___ now.|We had better leave now|Had better + basic verb.
+# 55|C1|The more, the better: advanced comparison|مقارنات متقدمة
+EN THE + comparative, THE + comparative: "The sooner we start, the better." Multiples: "three times as fast as", "twice the price". Degree: "nowhere near as good", "by far the best", "every bit as strong as".
+EN Also: "not so much X as Y" (more Y than X); "increasingly difficult"; "more and more".
+AR كل ما... كل ما...: The more you practise, the easier it gets. ومتنساش the في الاتنين.
+AR ضعف السعر = twice the price أو twice as expensive as. مش two times more.
+EX The older he gets, the kinder he is.; It's twice as far as I thought.; It's by far the best film.
+BX The more cameras you order, the lower the unit price.; Our response time is half that of our competitors.; This isn't so much a cost as an investment.
+X More you wait, more it costs. > The more you wait, the more it costs.; It's three times bigger as the old one. > It's three times as big as the old one.; It's by far better the system. > It's by far the better system.
+t If we start sooner, we'll finish sooner. → The sooner we start, ___.|The sooner we start, the sooner we'll finish / The sooner we start, the sooner we will finish / the sooner we'll finish|The... the...
+m This router is twice ___ the old one.|as fast as|faster as|so fast than|Twice as + adjective + as.
+g It isn't ___ much a price problem as a trust problem.|so|Not so much X as Y.
+e The more you practise, better you speak.|The more you practise, the better you speak.|The in both parts.
+m Their service is ___ near as good as ours.|nowhere|anywhere not|no|Nowhere near as... as.
+g She is by ___ the most experienced engineer.|far|By far + superlative.
+o The longer we wait, the more it will cost.|The + comparative, the + comparative.
+t The new cable costs 40. The old one cost 20. → The new cable costs twice ___ the old one.|The new cable costs twice as much as the old one|Twice as much as.
+m "It's becoming increasingly hard" means:|harder and harder|a little easier|hard as before|Increasingly = more and more.
+e This building is three times taller as that one.|This building is three times as tall as that one. / This building is three times taller than that one.|As... as, or taller than.
+g Your idea is every ___ as good as mine.|bit|Every bit as = just as.
+t It's more a habit than a rule. → It's not so ___ a habit.|It's not so much a rule as a habit|Not so much X as Y.
+g The fewer steps there are, the ___ mistakes people make. (few)|fewer|Countable: fewer.
+# 56|C1|The finer points of the|أدوات التعريف: المستوى الأعلى
+EN THE + adjective = a group of people: the rich, the unemployed. THE + singular = the whole kind: "The camera has changed policing." Uncountable nouns take THE when we specify: "the information that you sent".
+EN No article: most countries, single mountains, meals, languages, "at school/in hospital" (as a pupil/patient). With THE: the UAE, the Red Sea, the Nile, the Netherlands, the Gulf.
+AR the + صفة = فئة: the elderly (كبار السن). وفعلها جمع: The rich are...
+AR the مع البحار والأنهار والدول الجمع (the UAE, the Red Sea). ومن غيرها: Egypt, Lake Nasser, lunch.
+EX The young learn faster.; He's in hospital. (patient) / He's at the hospital. (visiting); Life is short. / The life he led was hard.
+BX The information you sent was very useful.; We have offices in the UAE and Oman.; The smartphone has changed the way we sell.
+X She lives in United Kingdom. > She lives in the United Kingdom.; The poors need help. > The poor need help.; We had the lunch at one. > We had lunch at one.
+m ___ need better access to public buildings.|The elderly|The elderlies|Elderly|The + adjective = group.
+g He works in ___ United Arab Emirates.|the|Plural country names take the.
+m He was ill, so he spent a week ___.|in hospital|in a hospital building's|at an hospital|As a patient: in hospital (BrE).
+e The nature is beautiful in spring.|Nature is beautiful in spring.|Nature in general: no article.
+m ___ advice you gave me was excellent.|The|An|(no article)|Specified: the advice you gave me.
+g ___ telephone was invented in the nineteenth century. (the invention in general)|The|The + singular = the kind.
+o The rich are not always happy.|The rich takes a plural verb.
+e We travelled along Nile.|We travelled along the Nile.|Rivers take the.
+m Which is correct?|I had breakfast with the director.|I had the breakfast with director.|I had a breakfasts with the director.|Meals: no article.
+g She's studying to become ___ lawyer.|a|One of many: a.
+e The unemployed needs support.|The unemployed need support.|Plural verb.
+m ___ Lake Victoria is in Africa.|(no article)|The|A|Single lakes: no article.
+g What ___ surprise! I didn't expect you.|a|What a + singular noun.
+# 57|C1|Packing information into noun phrases|العبارات الاسمية المركبة
+EN English builds long names by placing nouns before nouns: "a two-year on-site maintenance contract". Read it from the end: it's a contract, for maintenance, on site, for two years.
+EN Nouns in front stay singular: "a five-star hotel", "a ten-minute walk", "a car park". Use hyphens to join words that work together.
+AR اقرا من الآخر: a two-year maintenance contract = عقد صيانة لمدة سنتين. الاسم الأساسي آخر كلمة.
+AR اللي قبله مفرد: a ten-minute call مش ten-minutes. وبشرطة بين الكلمات.
+EX a three-day trip; a coffee cup / a cup of coffee; a well-known writer
+BX a 24-hour customer support line; the project handover date; a cost-saving measure
+X a two-years contract > a two-year contract; a ten minutes walk > a ten-minute walk; the date of handover of project > the project handover date
+t a contract that lasts two years → a ___ contract|a two-year contract / two-year|Singular + hyphen.
+m "Security camera installation company" is:|a company|a camera|an installation|The last word is the head.
+g It's a five-___ hotel. (stars)|star|Singular in front.
+e We had a three-hours meeting.|We had a three-hour meeting.|Three-hour.
+t a policy for saving energy → an ___ policy|an energy-saving policy / energy-saving|Noun + -ing + hyphen.
+m What's the difference: "a tea cup" and "a cup of tea"?|The first is the object, the second has tea in it|None|The first is full|Noun + noun = type of thing.
+o We offer a two-year on-site warranty.|Number-noun + type + noun.
+t a report of 44 pages → a ___ report|a 44-page report / a forty-four-page report / 44-page|Singular page.
+g They're looking for a well-___ brand. (know)|known|Well-known.
+e He's a ten-years-old boy.|He's a ten-year-old boy.|Ten-year-old.
+m Which is clearest?|the main entrance access control system|the system for the control of the access of the main entrance|the access main control entrance system|Noun phrases are shorter, if the order is right.
+t the date on which the project is handed over → the project ___ date|the project handover date / handover|Noun + noun + noun.
+g We need a cost-___ solution. (it gives good value: effect...)|effective|Cost-effective.
+# 58|C1|Punctuation and long sentences|الترقيم والجمل الطويلة
+EN SEMICOLON joins two complete, related sentences: "The price is high; the quality is higher." COLON introduces an explanation or list: "One thing is missing: your signature."
+EN Never join two sentences with only a comma ("It's late, let's go home." is common in chat, but wrong in a report). Use a dash rarely, and keep most sentences under 25 words. After a long one, write a short one.
+AR ; بين جملتين كاملتين مرتبطتين. : قبل شرح أو قايمة. والفاصلة لوحدها مبتربطش جملتين.
+AR سر الإيقاع: جملة طويلة، وبعدها جملة قصيرة. القارئ بيتنفس.
+EX I came； nobody was there.; Bring three things: water, a hat and patience.; It was cold. We went in.
+BX We tested the system twice； both tests succeeded.; Two items are missing: the cable and the invoice.; The client, however, disagrees.
+X It's expensive, it's very good. > It's expensive, but it's very good.; The companys' logo is blue. > The company's logo is blue.; We need: cables and tools. > We need cables and tools.
+m Which is correct in a report?|The test failed; we repeated it.|The test failed, we repeated it.|The test failed we repeated it.|Two full sentences: semicolon.
+m One thing worries me___ the date.|:|;|,|A colon introduces the explanation.
+e The systems new features are useful.|The system's new features are useful.|Possessive: system's.
+m Which means "it is"?|it's|its|its'|It's = it is. Its = belonging to it.
+e The company lost it's best client.|The company lost its best client.|Possessive its: no apostrophe.
+m Where does the comma go?|When the alarm rings, leave the building.|When the alarm, rings leave the building.|When the alarm rings leave, the building.|After the introductory clause.
+o Two items are missing: the cable and the invoice.|Full sentence + colon + list.
+m "My clients' offices" means:|the offices of several clients|the offices of one client|clients who are offices|After the plural s: clients'.
+e However we decided to wait.|However, we decided to wait.|Comma after however at the start.
+m Which rhythm is best?|a long sentence followed by a short one|ten sentences of 40 words|every sentence with 5 words|Variation helps the reader.
+e I like working with Omar, he is very patient.|I like working with Omar; he is very patient. / I like working with Omar because he is very patient. / I like working with Omar. He is very patient.|A comma can't join two sentences.
+m Which is right?|the 1990s|the 1990's|the 1990s'|Plural years: no apostrophe.
+m The manager___ who joined in May___ is leaving. (extra information)|, / ,|; / ;|: / :|Extra information goes between commas.
+# 59|C1|Sounding natural: markers of spoken English|علامات الكلام الطبيعي
+EN Small words guide the listener: "Well," (thinking), "Actually," (correcting gently), "Mind you," (adding a contrast), "Anyway," (returning to the topic), "I mean," (explaining), "The thing is," (introducing a problem).
+EN "Actually" doesn't mean "now", and "by the way" adds a side topic. Two or three markers in a minute sound natural; "you know" in every sentence doesn't.
+AR Actually مش "حاليًا". معناها "في الواقع" وبتصحح بلطف. The thing is = المشكلة إن.
+AR دي كلمات بتكسبك وقت تفكير بدل "ااا": Well, let me see. / Let me think.
+EX "Are you from Cairo?" "Well, near Cairo."; The food's bad. Mind you, it's cheap.; Anyway, as I was saying...
+BX The thing is, we don't have the budget.; Actually, the price includes installation.; By the way, how did the presentation go?
+X Actually I work in Jeddah now (currently). > Currently, I work in Jeddah.; The thing is that is late. > The thing is, it's late.; By the way of the price, it's 900. > As for the price, it's 900.
+m "You're the engineer, aren't you?" "___, I'm the client."|Actually|Anyway|Mind you|Gentle correction: actually.
+m "Where was I? Oh, yes. ___, the client signed."|Anyway|Actually|I mean|Back to the topic: anyway.
+g The ___ is, we've already promised it to someone else.|thing|The thing is = here's the problem.
+m "The hotel was old. ___, it was very clean."|Mind you|By the way|So|Adds a balancing contrast.
+e Actually, I live in Riyadh at this time (= now).|At the moment, I live in Riyadh. / Currently, I live in Riyadh. / I live in Riyadh at the moment.|Actually ≠ now.
+m You want to change to a new, small topic:|By the way,|Mind you,|I mean,|By the way = a side topic.
+o The thing is, we don't have enough time.|The thing is + comma + sentence.
+g ___ for the delivery date, I'll confirm it tomorrow. (= about)|As|As for = turning to.
+m "It's difficult. ___, it's not impossible, but it'll take weeks."|I mean|By the way|Anyway|Explaining what you said: I mean.
+m Best way to gain a second to think:|"Well, let me see."|"Eeeh... aaah..."|total panic|A natural filler.
+g "Was it good?" "___ of. The start was slow." (= partly: S...)|Sort|Sort of / kind of.
+m "To be honest" usually introduces:|a frank opinion|a joke|a goodbye|Use it rarely, or people will wonder about the rest!
+e By the way of parking, there's a garage.|As for parking, there's a garage. / Speaking of parking, there's a garage.|To introduce a topic: as for / speaking of.
+# 60|C1|Style: rhythm, variety and your own voice|الأسلوب: الإيقاع والتنويع وصوتك
+EN Read this aloud: "We tested. We failed. We asked an old man who had never seen a computer, and he found it in four minutes." Short, short, long. Variety wakes the reader.
+EN Three habits: begin sentences in different ways, prefer one exact word to three vague ones, and cut what adds nothing. Then read it aloud. Your ear knows.
+AR نوّع طول الجمل وبداياتها. وكلمة دقيقة أحسن من تلاتة عاديين: whispered بدل said quietly.
+AR احذف الحشو: in order to → to، due to the fact that → because، at this point in time → now.
+EX He ran quickly. → He sprinted.; very tired → exhausted; I came, I saw, I conquered.
+BX due to the fact that → because; We are in a position to offer → We can offer; It failed. We fixed it. Nobody noticed.
+X At this point in time we can't. > We can't at the moment.; The reason is because it's old. > The reason is that it's old.; It's very very important. > It's vital.
+t due to the fact that it rained → ___ it rained|because it rained / because|One word is enough.
+m "very angry" in one word:|furious|angrier|nervous|One exact word.
+m Which opening is most varied for a third sentence? "We arrived at six. We opened the door. ..."|Inside, nothing moved.|We saw nothing.|We looked around.|Changing the start wakes the reader.
+e The reason is because the cable is old.|The reason is that the cable is old.|The reason is that...
+t extremely surprised (one word, starts with "ast") → ___|astonished / astounded|One exact word is stronger.
+t in the event that it breaks → ___ it breaks|if it breaks / if|If.
+o It failed, we fixed it, and nobody noticed.|Three parts, the last one is the surprise.
+m Which has the best ending?|What they needed was not a camera but a key.|They needed a key and not a camera, basically, I think.|A key, not a camera, was needed by them there.|End on the strongest word.
+t We are in a position to deliver on Sunday. → We ___ deliver on Sunday.|We can deliver on Sunday / can|Can.
+m The best final check of a text is to:|read it aloud|count the words|add adjectives|Your ear catches what your eye forgives.
+e He is a man who he never complains.|He is a man who never complains. / He never complains.|Cut the extra pronoun, or the whole phrase.
+t very small (one word, starts with "t") → ___|tiny|One exact word is stronger.
+m Which sentence is the tightest?|We'll reply today.|We will be giving you a reply during today.|A reply shall be given at some point today.|Say it once, say it short.

@@ -1,0 +1,228 @@
+{
+  "day": 12,
+  "week": 2,
+  "date_ar": "الاثنين 4 يناير 2027",
+  "theme": "حل مشكلة العميل · إيجار شقة",
+  "words": [
+    {
+      "w": "assist",
+      "cat": "work",
+      "pos": "verb",
+      "say": "uh-SIST",
+      "ar": "يساعد (رسمي)",
+      "ex": "Two employees assisted the customer.",
+      "ex_ar": "موظفين اتنين ساعدوا العميل.",
+      "past": "assisted"
+    },
+    {
+      "w": "handle",
+      "cat": "work",
+      "pos": "verb",
+      "say": "HAN-dul",
+      "ar": "يتعامل مع / يتولى",
+      "ex": "She handled the problem very well.",
+      "ex_ar": "اتعاملت مع المشكلة كويس جدًا.",
+      "past": "handled"
+    },
+    {
+      "w": "resolve",
+      "cat": "work",
+      "pos": "verb",
+      "say": "ri-ZAHLV",
+      "ar": "يحل (مشكلة أو خلاف)",
+      "ex": "We resolved the issue in one day.",
+      "ex_ar": "حلّينا المشكلة في يوم واحد.",
+      "past": "resolved"
+    },
+    {
+      "w": "escalate",
+      "cat": "work",
+      "pos": "verb",
+      "say": "ES-kuh-layt",
+      "ar": "يرفع المشكلة لمستوى أعلى",
+      "ex": "I escalated the case to my manager.",
+      "ex_ar": "رفعت الحالة لمديري.",
+      "past": "escalated"
+    },
+    {
+      "w": "supervisor",
+      "cat": "work",
+      "pos": "noun",
+      "say": "SOO-per-vy-zer",
+      "ar": "مشرف",
+      "ex": "The customer asked for a supervisor.",
+      "ex_ar": "العميل طلب يكلم مشرف."
+    },
+    {
+      "w": "landlord",
+      "cat": "life",
+      "pos": "noun",
+      "say": "LAND-lord",
+      "ar": "صاحب البيت المؤجَّر",
+      "ex": "Our landlord painted the apartment for us.",
+      "ex_ar": "صاحب البيت دهن لنا الشقة."
+    },
+    {
+      "w": "lease",
+      "cat": "life",
+      "pos": "noun",
+      "say": "LEESS",
+      "ar": "عقد إيجار",
+      "ex": "We signed a one-year lease.",
+      "ex_ar": "مضينا عقد إيجار سنة."
+    },
+    {
+      "w": "move in",
+      "cat": "life",
+      "pos": "phrasal verb",
+      "say": "moov IN",
+      "ar": "يسكن (ينقل لمكان جديد)",
+      "ex": "We moved in at the end of May.",
+      "ex_ar": "سكنّا في آخر مايو.",
+      "past": "moved in"
+    },
+    {
+      "w": "furnished",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "FER-nisht",
+      "ar": "مفروش",
+      "ex": "They rented a furnished apartment.",
+      "ex_ar": "أجّروا شقة مفروشة."
+    },
+    {
+      "w": "utility bill",
+      "cat": "life",
+      "pos": "noun",
+      "say": "yoo-TIL-uh-tee bil",
+      "ar": "فاتورة خدمات (كهربا، مياه)",
+      "ex": "The utility bill was higher in August.",
+      "ex_ar": "فاتورة الكهربا والمياه كانت أعلى في أغسطس."
+    }
+  ],
+  "quiz": [
+    [
+      "The apartment was ______, so we didn't buy a bed or a sofa.",
+      "furnished"
+    ],
+    [
+      "The ______ wants the rent on the first of every month.",
+      "landlord"
+    ],
+    [
+      "I couldn't solve it, so I ______ it to the senior team.",
+      "escalated"
+    ],
+    [
+      "We signed the ______ for two years.",
+      "lease"
+    ],
+    [
+      "We got the keys on Friday and ______ on Saturday.",
+      "moved in"
+    ]
+  ],
+  "sound": {
+    "title": "حرف S اللي بيتنطق Z",
+    "text": "حرف s ساعات بيبقى Z، زي resolve و supervisor. حط إيدك على زورك: لازم يهتز.",
+    "practice": "resolve · supervisor · chores / assist · lease · spill"
+  },
+  "grammar": {
+    "title": "ترتيب الأحداث: when",
+    "text": "when بتربط حدثين في الماضي. لو بدأت بيها حط فاصلة.",
+    "examples": [
+      [
+        "He called. I answered.",
+        "When he called, I answered."
+      ],
+      [
+        "We moved in. We painted.",
+        "When we moved in, we painted."
+      ],
+      [
+        "She asked. I helped.",
+        "I helped when she asked."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "العميل عايز يكلم المدير",
+    "lines": [
+      [
+        "Customer",
+        "I called three times and nobody resolved my problem."
+      ],
+      [
+        "You",
+        "I'm sorry. Let me assist you. Who handled your case?"
+      ],
+      [
+        "Customer",
+        "I don't know, but I want to talk to a supervisor."
+      ],
+      [
+        "You",
+        "I understand. I escalated your case this morning."
+      ],
+      [
+        "Customer",
+        "And what happened?"
+      ],
+      [
+        "You",
+        "My supervisor approved a new device for you."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "Tell me about a problem you handled at work. When it happened, what did you do?",
+    "ar": "استخدم When مرتين على الأقل."
+  },
+  "review": [
+    {
+      "day": 11,
+      "words": [
+        "pitch",
+        "brochure",
+        "demonstrate",
+        "impress",
+        "curious",
+        "unwind",
+        "take a nap",
+        "binge-watch",
+        "stay up late",
+        "cozy"
+      ]
+    },
+    {
+      "day": 9,
+      "words": [
+        "interrupt",
+        "misunderstand",
+        "rephrase",
+        "spell out",
+        "double-check",
+        "oversleep",
+        "set an alarm",
+        "skip",
+        "rush",
+        "grab a bite"
+      ]
+    },
+    {
+      "day": 5,
+      "words": [
+        "complaint",
+        "refund",
+        "compensate",
+        "defective",
+        "apologize",
+        "frustrated",
+        "relieved",
+        "overwhelmed",
+        "embarrassed",
+        "calm down"
+      ]
+    }
+  ]
+}

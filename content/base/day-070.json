@@ -1,0 +1,238 @@
+{
+  "day": 70,
+  "week": 10,
+  "date_ar": "الأربعاء 3 مارس 2027",
+  "theme": "إقفال الاتفاق · صيانة البيت",
+  "words": [
+    {
+      "w": "finalize",
+      "cat": "work",
+      "pos": "verb",
+      "say": "FY-nuh-lyz",
+      "ar": "ينهي الاتفاق نهائيًا",
+      "ex": "The details were finalized over dinner.",
+      "ex_ar": "التفاصيل اتقفلت على العشا.",
+      "past": "finalized"
+    },
+    {
+      "w": "sign off on",
+      "cat": "work",
+      "pos": "phrasal verb",
+      "say": "syn AWF ahn",
+      "ar": "يعتمد / يوافق نهائيًا على",
+      "ex": "The CEO has to sign off on this.",
+      "ex_ar": "المدير التنفيذي لازم يعتمد ده.",
+      "past": "signed off on"
+    },
+    {
+      "w": "amend",
+      "cat": "work",
+      "pos": "verb",
+      "say": "uh-MEND",
+      "ar": "يعدّل (نص رسمي)",
+      "ex": "Two lines were amended before signing.",
+      "ex_ar": "اتعدّل سطرين قبل التوقيع.",
+      "past": "amended"
+    },
+    {
+      "w": "settle on",
+      "cat": "work",
+      "pos": "phrasal verb",
+      "say": "SET-ul ahn",
+      "ar": "يستقر على",
+      "ex": "We settled on a figure that suited everyone.",
+      "ex_ar": "استقرينا على رقم مناسب للكل.",
+      "past": "settled on"
+    },
+    {
+      "w": "mutually beneficial",
+      "cat": "work",
+      "pos": "expression",
+      "say": "MYOO-choo-uh-lee ben-uh-FISH-ul",
+      "ar": "مفيد للطرفين",
+      "ex": "It has to be mutually beneficial, or it won't last.",
+      "ex_ar": "لازم يكون مفيد للطرفين وإلا مش هيستمر."
+    },
+    {
+      "w": "maintenance",
+      "cat": "life",
+      "pos": "noun",
+      "say": "MAYN-tuh-nunss",
+      "ar": "صيانة",
+      "ex": "The building is closed for maintenance.",
+      "ex_ar": "المبنى مقفول للصيانة."
+    },
+    {
+      "w": "appliance",
+      "cat": "life",
+      "pos": "noun",
+      "say": "uh-PLY-unss",
+      "ar": "جهاز منزلي",
+      "ex": "Every appliance was replaced after the flood.",
+      "ex_ar": "كل الأجهزة اتغيّرت بعد الغرق."
+    },
+    {
+      "w": "install",
+      "cat": "life",
+      "pos": "verb",
+      "say": "in-STAWL",
+      "ar": "يركّب",
+      "ex": "We're having new windows installed.",
+      "ex_ar": "بنركّب شبابيك جديدة.",
+      "past": "installed"
+    },
+    {
+      "w": "inspect",
+      "cat": "life",
+      "pos": "verb",
+      "say": "in-SPEKT",
+      "ar": "يفحص",
+      "ex": "The wiring must be inspected every year.",
+      "ex_ar": "الأسلاك لازم تتفحص كل سنة.",
+      "past": "inspected"
+    },
+    {
+      "w": "overcharge",
+      "cat": "life",
+      "pos": "verb",
+      "say": "oh-ver-CHARJ",
+      "ar": "ياخد أكتر من حقه",
+      "ex": "I was overcharged, so I asked for the details.",
+      "ex_ar": "اتاخد مني أكتر من الحق، فطلبت التفاصيل.",
+      "past": "overcharged"
+    }
+  ],
+  "quiz": [
+    [
+      "After looking at ten names, they ______ \"Adam\".",
+      "settled on"
+    ],
+    [
+      "The hotel ______ me for one night I didn't stay.",
+      "overcharged"
+    ],
+    [
+      "A fridge is the most important ______ in the kitchen.",
+      "appliance"
+    ],
+    [
+      "The elevator is under ______. Please use the stairs.",
+      "maintenance"
+    ],
+    [
+      "Safety officers ______ the restaurant yesterday and found no problems.",
+      "inspected"
+    ]
+  ],
+  "sound": {
+    "title": "جمل طويلة بنفَس واحد",
+    "text": "اقرا الجملة على 3 مجموعات، واضغط على كلمة واحدة في كل مجموعة.",
+    "practice": "The details / were FINalized / over DINner."
+  },
+  "grammar": {
+    "title": "مراجعة المبني للمجهول",
+    "text": "is done, was done, has been done, will be done, must be done.",
+    "examples": [
+      [
+        "now",
+        "The contract is being checked."
+      ],
+      [
+        "finished",
+        "The contract has been signed."
+      ],
+      [
+        "future",
+        "The first order will be shipped Monday."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "قفل الصفقة",
+    "lines": [
+      [
+        "Client",
+        "The board has signed off on everything except the start date."
+      ],
+      [
+        "You",
+        "That's great news. What date was suggested?"
+      ],
+      [
+        "Client",
+        "The first of April."
+      ],
+      [
+        "You",
+        "Could it be moved to the fifth? Our installers are fully booked."
+      ],
+      [
+        "Client",
+        "I don't see why not. Can you amend the contract?"
+      ],
+      [
+        "You",
+        "It's being amended as we speak. You'll have it in ten minutes."
+      ],
+      [
+        "Client",
+        "Then we can consider it finalized."
+      ],
+      [
+        "You",
+        "Wonderful. I believe this will be mutually beneficial for years."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "Weekly mission: negotiate a full deal: opening offer, counteroffer, one concession each, and a clear close.",
+    "ar": "سجّل 4 دقايق بالدورين، واستخدم 12 كلمة من الأسبوع."
+  },
+  "review": [
+    {
+      "day": 69,
+      "words": [
+        "partnership",
+        "exclusive",
+        "vendor",
+        "outsource",
+        "long-standing",
+        "file a claim",
+        "coverage",
+        "reimburse",
+        "deductible",
+        "policyholder"
+      ]
+    },
+    {
+      "day": 67,
+      "words": [
+        "ballpark figure",
+        "wiggle room",
+        "lowball",
+        "reasonable",
+        "non-negotiable",
+        "subscription",
+        "auto-renewal",
+        "hidden fees",
+        "opt out of",
+        "fine print"
+      ]
+    },
+    {
+      "day": 63,
+      "words": [
+        "pushy",
+        "subtle",
+        "tactful",
+        "read the room",
+        "gut feeling",
+        "willpower",
+        "discipline",
+        "give in to",
+        "kick a habit",
+        "persevere"
+      ]
+    }
+  ]
+}

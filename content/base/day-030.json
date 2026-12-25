@@ -1,0 +1,232 @@
+{
+  "day": 30,
+  "week": 5,
+  "date_ar": "الجمعة 22 يناير 2027",
+  "theme": "إبداء الرأي في الاجتماع · الخناق والصلح",
+  "words": [
+    {
+      "w": "bring up",
+      "cat": "work",
+      "pos": "phrasal verb",
+      "say": "bring UP",
+      "ar": "يفتح موضوع",
+      "ex": "He brought up the budget at the end.",
+      "ex_ar": "فتح موضوع الميزانية في الآخر.",
+      "past": "brought up"
+    },
+    {
+      "w": "point out",
+      "cat": "work",
+      "pos": "phrasal verb",
+      "say": "poynt OWT",
+      "ar": "يلفت النظر لـ",
+      "ex": "She pointed out two errors in the report.",
+      "ex_ar": "لفتت النظر لغلطتين في التقرير.",
+      "past": "pointed out"
+    },
+    {
+      "w": "suggest",
+      "cat": "work",
+      "pos": "verb",
+      "say": "sug-JEST",
+      "ar": "يقترح",
+      "ex": "I suggested a shorter meeting.",
+      "ex_ar": "اقترحت اجتماع أقصر.",
+      "past": "suggested"
+    },
+    {
+      "w": "disagree",
+      "cat": "work",
+      "pos": "verb",
+      "say": "dis-uh-GREE",
+      "ar": "يختلف في الرأي",
+      "ex": "They disagreed, but they stayed polite.",
+      "ex_ar": "اختلفوا في الرأي، بس فضلوا مؤدبين.",
+      "past": "disagreed"
+    },
+    {
+      "w": "go over",
+      "cat": "work",
+      "pos": "phrasal verb",
+      "say": "goh OH-ver",
+      "ar": "يراجع",
+      "ex": "We went over the numbers together.",
+      "ex_ar": "راجعنا الأرقام مع بعض.",
+      "past": "went over"
+    },
+    {
+      "w": "argue",
+      "cat": "life",
+      "pos": "verb",
+      "say": "AR-gyoo",
+      "ar": "يتخانق بالكلام / يجادل",
+      "ex": "They were arguing when I arrived.",
+      "ex_ar": "كانوا بيتخانقوا لما وصلت.",
+      "past": "argued"
+    },
+    {
+      "w": "make up",
+      "cat": "life",
+      "pos": "phrasal verb",
+      "say": "mayk UP",
+      "ar": "يتصالح",
+      "ex": "We argued, but we made up the same day.",
+      "ex_ar": "اتخانقنا، بس اتصالحنا في نفس اليوم.",
+      "past": "made up"
+    },
+    {
+      "w": "hold a grudge",
+      "cat": "life",
+      "pos": "expression",
+      "say": "hohld uh GRUJ",
+      "ar": "يشيل في قلبه",
+      "ex": "He held a grudge for years.",
+      "ex_ar": "فضل شايل في قلبه سنين.",
+      "past": "held a grudge"
+    },
+    {
+      "w": "forgive",
+      "cat": "life",
+      "pos": "verb",
+      "say": "fer-GIV",
+      "ar": "يسامح",
+      "ex": "She forgave him after he apologized.",
+      "ex_ar": "سامحته بعد ما اعتذر.",
+      "past": "forgave"
+    },
+    {
+      "w": "stubborn",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "STUB-ern",
+      "ar": "عنيد",
+      "ex": "My brother was stubborn as a child.",
+      "ex_ar": "أخويا كان عنيد وهو صغير."
+    }
+  ],
+  "quiz": [
+    [
+      "He never changes his mind. He is so ______.",
+      "stubborn"
+    ],
+    [
+      "They were angry for a week, but yesterday they ______.",
+      "made up"
+    ],
+    [
+      "It was a small mistake, so she ______ him.",
+      "forgave"
+    ],
+    [
+      "The teacher ______ a mistake in my spelling, and I fixed it.",
+      "pointed out"
+    ],
+    [
+      "He is still angry about 2015! He really knows how to ______.",
+      "hold a grudge"
+    ]
+  ],
+  "sound": {
+    "title": "صوت DJ في وسط الكلمة",
+    "text": "حرف g في suggest و grudge و agenda زي الجيم المعطشة.",
+    "practice": "suggest · grudge · agenda · manager · budget"
+  },
+  "grammar": {
+    "title": "حدث قطع حدث: when",
+    "text": "الحدث الطويل was / were + ing، والحدث القصير اللي قطعه ماضي بسيط.",
+    "examples": [
+      [
+        "I was driving. He called.",
+        "I was driving when he called."
+      ],
+      [
+        "We were eating. It rained.",
+        "We were eating when it rained."
+      ],
+      [
+        "They argued. I left.",
+        "They were arguing when I left."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "اختلاف محترم",
+    "lines": [
+      [
+        "Colleague",
+        "I suggest we cut the price by ten percent."
+      ],
+      [
+        "You",
+        "I see your point, but I disagree."
+      ],
+      [
+        "Colleague",
+        "Really? Why?"
+      ],
+      [
+        "You",
+        "When we were going over the numbers, Omar pointed out a problem."
+      ],
+      [
+        "Colleague",
+        "What was it?"
+      ],
+      [
+        "You",
+        "The margin is already low. I'd like to bring up another idea."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "Tell me about a disagreement. What were you doing when it started? How did you make up?",
+    "ar": "استخدم was / were + ing مع when مرتين."
+  },
+  "review": [
+    {
+      "day": 29,
+      "words": [
+        "agenda",
+        "attend",
+        "take minutes",
+        "brief",
+        "participant",
+        "sibling",
+        "in-laws",
+        "raise",
+        "relative",
+        "close-knit"
+      ]
+    },
+    {
+      "day": 27,
+      "words": [
+        "prevent",
+        "recurring",
+        "temporary",
+        "permanent",
+        "workaround",
+        "scenery",
+        "peaceful",
+        "remote",
+        "coastal",
+        "humid"
+      ]
+    },
+    {
+      "day": 23,
+      "words": [
+        "root cause",
+        "oversight",
+        "blame",
+        "admit",
+        "take responsibility",
+        "lobby",
+        "emergency exit",
+        "elevator",
+        "hallway",
+        "floor plan"
+      ]
+    }
+  ]
+}

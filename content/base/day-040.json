@@ -1,0 +1,226 @@
+{
+  "day": 40,
+  "week": 6,
+  "date_ar": "الاثنين 1 فبراير 2027",
+  "theme": "الإصرار والطموح · الشنط والتأمين",
+  "words": [
+    {
+      "w": "motivated",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "MOH-tuh-vay-tid",
+      "ar": "متحمس للشغل",
+      "ex": "The team is more motivated than before.",
+      "ex_ar": "الفريق متحمس أكتر من الأول."
+    },
+    {
+      "w": "ambitious",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "am-BISH-us",
+      "ar": "طموح",
+      "ex": "It's an ambitious plan, but I like it.",
+      "ex_ar": "دي خطة طموحة، بس عاجباني."
+    },
+    {
+      "w": "determined",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "di-TER-mind",
+      "ar": "مصمّم",
+      "ex": "She is determined to pass the test.",
+      "ex_ar": "هي مصمّمة تعدّي الامتحان."
+    },
+    {
+      "w": "setback",
+      "cat": "work",
+      "pos": "noun",
+      "say": "SET-bak",
+      "ar": "عقبة / انتكاسة مؤقتة",
+      "ex": "Losing that client was a setback.",
+      "ex_ar": "خسارة العميل ده كانت انتكاسة."
+    },
+    {
+      "w": "overcome",
+      "cat": "work",
+      "pos": "verb",
+      "say": "oh-ver-KUM",
+      "ar": "يتغلب على",
+      "ex": "We overcame many problems together.",
+      "ex_ar": "اتغلبنا على مشاكل كتير مع بعض.",
+      "past": "overcame"
+    },
+    {
+      "w": "pack light",
+      "cat": "life",
+      "pos": "expression",
+      "say": "pak LYT",
+      "ar": "يسافر بشنطة خفيفة",
+      "ex": "I'm going to pack light this time.",
+      "ex_ar": "هسافر بشنطة خفيفة المرة دي.",
+      "past": "packed light"
+    },
+    {
+      "w": "luggage allowance",
+      "cat": "life",
+      "pos": "noun",
+      "say": "LUG-ij uh-LOW-unss",
+      "ar": "الوزن المسموح للشنط",
+      "ex": "The luggage allowance is 23 kilos.",
+      "ex_ar": "الوزن المسموح 23 كيلو."
+    },
+    {
+      "w": "lost and found",
+      "cat": "life",
+      "pos": "noun",
+      "say": "lawst and FOWND",
+      "ar": "مكتب المفقودات",
+      "ex": "Ask at the lost and found.",
+      "ex_ar": "اسأل في مكتب المفقودات."
+    },
+    {
+      "w": "travel insurance",
+      "cat": "life",
+      "pos": "noun",
+      "say": "TRAV-ul in-SHOOR-unss",
+      "ar": "تأمين سفر",
+      "ex": "Travel insurance will cover the hospital.",
+      "ex_ar": "تأمين السفر هيغطي المستشفى."
+    },
+    {
+      "w": "unpack",
+      "cat": "life",
+      "pos": "verb",
+      "say": "un-PAK",
+      "ar": "يفضّي الشنطة",
+      "ex": "I'll unpack tomorrow. I'm tired.",
+      "ex_ar": "هفضّي الشنطة بكرة. أنا تعبان.",
+      "past": "unpacked"
+    }
+  ],
+  "quiz": [
+    [
+      "I left my jacket on the plane, so I went to the ______ office.",
+      "lost and found"
+    ],
+    [
+      "My bag was 30 kilos. That was over the ______.",
+      "luggage allowance"
+    ],
+    [
+      "He ______ his fear of flying after a special course.",
+      "overcame"
+    ],
+    [
+      "She wants to run her own company at 25. She's very ______.",
+      "ambitious"
+    ],
+    [
+      "We got home from the airport and ______ our bags.",
+      "unpacked"
+    ]
+  ],
+  "sound": {
+    "title": "صوت shus و shul",
+    "text": "ambitious و spacious و potential: كلها فيها SH، مش T ولا C.",
+    "practice": "ambitious · spacious · nutritious · special · potential"
+  },
+  "grammar": {
+    "title": "if + مضارع، will",
+    "text": "لو الشرط ممكن يحصل: if مع مضارع بسيط، والنتيجة will.",
+    "examples": [
+      [
+        "You call him. He comes.",
+        "If you call him, he'll come."
+      ],
+      [
+        "We pack light. We save.",
+        "If we pack light, we'll save money."
+      ],
+      [
+        "It rains. We stay.",
+        "If it rains, we'll stay home."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "بعد شهر صعب",
+    "lines": [
+      [
+        "Manager",
+        "Last month was a setback. How do you feel?"
+      ],
+      [
+        "You",
+        "Disappointed, but I'm determined to fix it."
+      ],
+      [
+        "Manager",
+        "If you need help, I'll support you."
+      ],
+      [
+        "You",
+        "Thanks. If we visit ten clients, we'll close at least three."
+      ],
+      [
+        "Manager",
+        "That's ambitious."
+      ],
+      [
+        "You",
+        "Yes, but the team is motivated, and we overcame worse in 2024."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "What's your biggest goal this year? If you reach it, what will you do? If you have a setback, what will you do?",
+    "ar": "استخدم If + will أربع مرات."
+  },
+  "review": [
+    {
+      "day": 39,
+      "words": [
+        "boost",
+        "maintain",
+        "decline",
+        "fluctuate",
+        "steady",
+        "sightseeing",
+        "souvenir",
+        "guided tour",
+        "breathtaking",
+        "off the beaten path"
+      ]
+    },
+    {
+      "day": 37,
+      "words": [
+        "expand",
+        "growth",
+        "strategy",
+        "potential",
+        "long-term",
+        "boarding pass",
+        "layover",
+        "carry-on",
+        "check in",
+        "aisle seat"
+      ]
+    },
+    {
+      "day": 33,
+      "words": [
+        "postpone",
+        "run late",
+        "wrap up",
+        "time-consuming",
+        "efficient",
+        "lose touch",
+        "run into",
+        "childhood",
+        "nostalgic",
+        "reunion"
+      ]
+    }
+  ]
+}

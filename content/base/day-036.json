@@ -1,0 +1,225 @@
+{
+  "day": 36,
+  "week": 6,
+  "date_ar": "الخميس 28 يناير 2027",
+  "theme": "أهداف المبيعات · التخطيط لرحلة",
+  "words": [
+    {
+      "w": "objective",
+      "cat": "work",
+      "pos": "noun",
+      "say": "ub-JEK-tiv",
+      "ar": "هدف (محدد)",
+      "ex": "Our main objective is going to be growth.",
+      "ex_ar": "هدفنا الأساسي هيبقى النمو."
+    },
+    {
+      "w": "milestone",
+      "cat": "work",
+      "pos": "noun",
+      "say": "MYL-stohn",
+      "ar": "محطة مهمة في الطريق للهدف",
+      "ex": "The 100th client will be a big milestone.",
+      "ex_ar": "العميل رقم 100 هيبقى محطة مهمة."
+    },
+    {
+      "w": "set a goal",
+      "cat": "work",
+      "pos": "expression",
+      "say": "set uh GOHL",
+      "ar": "يحط هدف",
+      "ex": "I'm going to set a goal for every month.",
+      "ex_ar": "هحط هدف لكل شهر.",
+      "past": "set a goal"
+    },
+    {
+      "w": "achievable",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "uh-CHEE-vuh-bul",
+      "ar": "ممكن تحقيقه",
+      "ex": "Is this number really achievable?",
+      "ex_ar": "الرقم ده فعلًا ممكن يتحقق؟"
+    },
+    {
+      "w": "forecast",
+      "cat": "work",
+      "pos": "noun",
+      "say": "FOR-kast",
+      "ar": "توقعات",
+      "ex": "The sales forecast looks good for spring.",
+      "ex_ar": "توقعات المبيعات كويسة للربيع."
+    },
+    {
+      "w": "itinerary",
+      "cat": "life",
+      "pos": "noun",
+      "say": "y-TIN-uh-rair-ee",
+      "ar": "خط سير الرحلة",
+      "ex": "I'm going to email you the itinerary.",
+      "ex_ar": "هبعتلك خط سير الرحلة بالإيميل."
+    },
+    {
+      "w": "book in advance",
+      "cat": "life",
+      "pos": "expression",
+      "say": "book in ud-VANSS",
+      "ar": "يحجز بدري",
+      "ex": "We're going to book in advance this time.",
+      "ex_ar": "هنحجز بدري المرة دي.",
+      "past": "booked in advance"
+    },
+    {
+      "w": "accommodation",
+      "cat": "life",
+      "pos": "noun",
+      "say": "uh-kah-muh-DAY-shun",
+      "ar": "مكان الإقامة",
+      "ex": "Accommodation is going to be expensive in July.",
+      "ex_ar": "الإقامة هتبقى غالية في يوليو."
+    },
+    {
+      "w": "destination",
+      "cat": "life",
+      "pos": "noun",
+      "say": "des-tuh-NAY-shun",
+      "ar": "الوجهة",
+      "ex": "What is your dream destination?",
+      "ex_ar": "إيه الوجهة اللي بتحلم بيها؟"
+    },
+    {
+      "w": "budget",
+      "cat": "life",
+      "pos": "noun",
+      "say": "BUJ-it",
+      "ar": "ميزانية",
+      "ex": "Our budget for the trip is 6,000 riyals.",
+      "ex_ar": "ميزانيتنا للرحلة 6000 ريال."
+    }
+  ],
+  "quiz": [
+    [
+      "Which countries are on your ______? Send me the dates and cities.",
+      "itinerary"
+    ],
+    [
+      "Hotels get full in summer, so it's better to ______.",
+      "book in advance"
+    ],
+    [
+      "Our ______ is small. We can't spend more than 2,000.",
+      "budget"
+    ],
+    [
+      "Be realistic. Choose a goal that is ______.",
+      "achievable"
+    ],
+    [
+      "After a ten-hour flight, we reached our ______.",
+      "destination"
+    ]
+  ],
+  "sound": {
+    "title": "going to = gonna",
+    "text": "في الكلام السريع بتتقال GUH-nuh. اسمعها وافهمها، واكتبها دايمًا going to.",
+    "practice": "I'm gonna call · We're gonna book · She's gonna travel"
+  },
+  "grammar": {
+    "title": "going to للخطة",
+    "text": "لحاجة قررتها قبل كده: am / is / are + going to + فعل.",
+    "examples": [
+      [
+        "I plan to travel.",
+        "I'm going to travel."
+      ],
+      [
+        "He plans to call.",
+        "He's going to call."
+      ],
+      [
+        "We don't plan to sell.",
+        "We aren't going to sell."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "خطة الربع الجاي",
+    "lines": [
+      [
+        "Manager",
+        "What are your objectives for next quarter?"
+      ],
+      [
+        "You",
+        "I'm going to open ten new accounts in Riyadh."
+      ],
+      [
+        "Manager",
+        "Is that achievable?"
+      ],
+      [
+        "You",
+        "I think so. The forecast is strong, and I'm going to visit three clients a week."
+      ],
+      [
+        "Manager",
+        "What's the first milestone?"
+      ],
+      [
+        "You",
+        "Four accounts by the end of April."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "What are you going to do in the next three months, at work and in your personal life?",
+    "ar": "استخدم going to 5 مرات، ومع كل خطة قول السبب."
+  },
+  "review": [
+    {
+      "day": 35,
+      "words": [
+        "summarize",
+        "action item",
+        "take over",
+        "in the loop",
+        "set up",
+        "role model",
+        "look up to",
+        "take after",
+        "upbringing",
+        "bond"
+      ]
+    },
+    {
+      "day": 33,
+      "words": [
+        "postpone",
+        "run late",
+        "wrap up",
+        "time-consuming",
+        "efficient",
+        "lose touch",
+        "run into",
+        "childhood",
+        "nostalgic",
+        "reunion"
+      ]
+    },
+    {
+      "day": 29,
+      "words": [
+        "agenda",
+        "attend",
+        "take minutes",
+        "brief",
+        "participant",
+        "sibling",
+        "in-laws",
+        "raise",
+        "relative",
+        "close-knit"
+      ]
+    }
+  ]
+}

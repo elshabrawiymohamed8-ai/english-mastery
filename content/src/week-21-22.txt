@@ -1,0 +1,284 @@
+# 141 | Strategic Partnerships
+synergy|n|A C1|تكامل بيخلي النتيجة أكبر|extra value from working together|The synergy between sales and service won the deal.|-|create synergy; synergy between|cooperation|-|a synergic of two firms > synergy between two firms|Overused in meetings. Prove it with an example.
+alliance|n|A C1|تحالف|an agreement to work together|The two firms formed an alliance.|-|form an alliance; a strategic alliance|partnership|rivalry|make an ally with them (group) > form an alliance with them|An ally is the partner. The alliance is the agreement.
+complementary|a|A C1|مكمّل لبعضه|different, but good together|Our skills are complementary.|-|complementary skills; complementary products|matching|incompatible|complimentary skills > complementary skills|ComplImentary = free or full of praise.
+joint venture|n|A C1|مشروع مشترك|a business owned by two companies|They set up a joint venture in Dammam.|-|set up a joint venture|partnership|-|a join venture > a joint venture|Shortened to JV.
+exclusivity|n|A C1|حصرية|being the only one allowed to sell something|They asked for exclusivity in three cities.|-|grant exclusivity; an exclusivity clause|sole rights|-|the exclusive of selling > exclusivity|Never give it without a sales target.
+interoperate|v|D C1|يشتغل مع أنظمة تانية|to work together with other systems|The two platforms interoperate through an open standard.|-|interoperate with|work together|-|inter operate each other > interoperate with each other|Adjective: interoperable.
+memorandum|n|C C1|مذكرة تفاهم|a written record of an agreement or message|We signed a memorandum of understanding.|-|a memorandum of understanding|memo|-|a memory random > a memorandum|MOU: usually an intention, not yet a contract.
+reciprocal|a|C C1|متبادل|given by each side to the other|The trust must be reciprocal.|-|a reciprocal agreement; reciprocal trust|mutual|one-sided|a reception trust > reciprocal trust|Verb: reciprocate.
+two-way street|n|C C1|علاقة أخد وعطا|a situation in which both sides must give|Loyalty is a two-way street.|-|a two-way street|-|-|a street for two ways > a two-way street|Said when one side only takes.
+on the same wavelength|x|B C1|على نفس الموجة|understanding each other easily|My sister and I are on the same wavelength.|The two teams were soon on the same wavelength.|be on the same wavelength|in tune|at odds|in the same wave > on the same wavelength|ON the same wavelength.
+R|The Marriage Counsellor of Companies|Strategy interview
+~Mona's business card says "Partnership Consultant". Her husband prefers "marriage counsellor", and she's stopped correcting him.
+~She arrives, as a rule, eighteen months after the wedding. Two firms have formed an alliance. There was a memorandum, a photograph with two pens, and a sentence about synergy. Now they aren't speaking, and each is convinced that it's doing all the work.
+~"I always ask them the same thing," she says. "What did you think you were getting? Not what's written. What you thought." The answers are extraordinary. One company believed that it was buying access to government clients. The other believed that it was getting engineers. Neither had mentioned it at the time, because it seemed impolite.
+~The partnerships that last have something in common, and it isn't friendship. The partners are complementary: each has something that the other lacks and can't easily grow. Two companies with the same strengths don't have a joint venture, she says. They have a race.
+~She's equally unsentimental about exclusivity. "Everybody asks for it on the first day. It's like asking for the house keys on the first date." Her advice is to grant it for one city, for one year, and against a number. If the number is reached, the street is open.
+~I asked whether she'd ever recommended a divorce. Several, she said, and they'd been among her best results. Ending something well leaves a door open. In one case, the two firms got along so much better afterwards that they now send each other clients. "They're finally on the same wavelength," she told me. "They just can't live in the same house."
+?What usually causes the trouble between partners?|Expectations that were never spoken|A lack of money|Too many contracts
+?Why does Mona say that similar companies have "a race"?|They compete instead of completing each other|They grow quickly|They enjoy sport
+?What is her advice on exclusivity?|Limit it and link it to results|Never grant it|Grant it on the first day
+L|Before We Sign|Partnership meeting
+>Lamia: Before we sign, can we each say what we're hoping for? Out loud?
+>Fahad: It's all in the memorandum.
+>Lamia: The memorandum says "strategic cooperation". That could mean anything.
+>Fahad: Fine. Frankly, we want your hospital references. We've never worked in one.
+>Lamia: Thank you. And we want your warehouse in Riyadh. Ours is a cupboard.
+>Fahad: That's all? I thought you were after our clients.
+>Lamia: And I thought you were after our engineers.
+>Fahad: Well, one or two of them...
+>Lamia: Let's write that down: nobody hires the other's people for two years.
+>Fahad: Reciprocal?
+>Lamia: Of course. It's a two-way street.
+>Fahad: You know, I trust you more than I did ten minutes ago.
+?What does Fahad's company need?|Experience in hospitals|A bigger warehouse|New engineers only
+?What new rule do they add?|Neither side may recruit the other's employees|They'll share all clients|They'll meet weekly
+E|That could mean anything = دي ممكن تعني أي حاجة; I thought you were after... = افتكرتك عايز...; Ours is a cupboard = بتاعنا أد الدولاب
+S|3|Propose a partnership to another company: what each side brings, what each side fears and how it could end well.
+W|Write an email proposing a partnership (130 words). Be open about what you want.|Dear Mr. Fahad, // We keep meeting in the same reception rooms, so I'd like to suggest that we stop competing for one kind of project. // You have a warehouse in Riyadh and a team that can be anywhere by eight in the morning. We don't. We have eleven hospital references, which I believe you'd find useful. Our strengths seem to be complementary. // I'd propose a trial: one hospital project, shared equally, with your logistics and our design. We wouldn't ask for exclusivity, and we'd both agree not to hire each other's people. If it works, we can talk about something longer. If it doesn't, we'll have lost a few months and gained a clear picture. // Would you be free for coffee on Monday? // Regards, Lamia
+P|complementary وcomplimentary|الاتنين بيتنطقوا زي بعض: kom-pluh-MEN-tuh-ree. الفرق في الكتابة: E = يكمّل، I = مجاملة أو مجاني.|complementary skills · a complimentary coffee · a reciprocal agreement
+# 142 | Channel Conflict
+cannibalize|v|A C1|منتج جديد ياكل مبيعات القديم|to reduce the sales of your own product|The online shop cannibalized our dealers' sales.|-|cannibalize sales|undermine|-|carnival the sales > cannibalize the sales|A strong image, but normal in marketing.
+price protection|n|A C1|حماية الموزع من نزول السعر|paying partners back when prices fall|Dealers get price protection for 30 days.|-|offer price protection|-|-|the protecting for price > price protection|A key clause for anyone holding stock.
+loyalty|n|A B2|ولاء|continued support for someone|Dealer loyalty takes years to build.|-|customer loyalty; reward loyalty|faithfulness|betrayal|the loyal of clients > the loyalty of clients|Royalty is about kings, or payments to authors!
+intermediary|n|A C1|وسيط|a person or company between two others|We sell directly, without intermediaries.|-|act as an intermediary|middleman|-|intermediate man > an intermediary|More neutral than middleman.
+territorial|a|A C1|بيحمي منطقته|defending your own area|Dealers can be very territorial.|-|be territorial about; territorial rights|possessive|-|he is territory man > he is territorial|Said of cats, dogs and sales managers.
+price list tier|n|A C1|شريحة في قايمة الأسعار|a level of price for a type of buyer|Each price list tier has its own discount.|-|the lowest price list tier|level|-|a tear of prices > a tier of prices|Tier and tear (from crying) sound the same!
+channel portal|n|D C1|بوابة إلكترونية للموزعين|a website for partners and dealers|Dealers register projects on the channel portal.|-|log in to the channel portal|partner portal|-|the door of dealers site > the channel portal|Registered projects prevent most conflicts.
+rock the boat|x|C C1|يعمل مشاكل في وضع مستقر|to upset a calm situation|Nobody wanted to rock the boat before the audit.|-|rock the boat|cause trouble|keep the peace|shake the ship > rock the boat|Often negative: "Don't rock the boat."
+tread carefully|x|C C1|يمشي بحذر|to be very careful about what you do or say|Tread carefully. He's our biggest dealer.|-|tread carefully|be cautious|-|tread with care the steps > tread carefully|Tread rhymes with bed.
+have your cake and eat it|x|B C1|عايز كل حاجة|to want two things that can't go together|He wants to live alone and have dinner cooked for him. He wants to have his cake and eat it.|The brand wants dealers and direct sales. It wants to have its cake and eat it.|have your cake and eat it|-|-|eat the cake and keep > have your cake and eat it|American English adds "too".
+R|The Shop That Sold Too Much|Distribution case
+~In its first month, the online shop sold 400 cameras, and the marketing team bought a cake. In its second month, four dealers stopped ordering.
+~It was hardly a mystery. The shop belonged to the brand, and its prices were 9% lower than the ones on the dealers' own shelves. Abu Nasser, who'd sold the brand for seventeen years, described it to me without raising his voice. "I taught this city that name," he said. "And now a customer stands in my shop, lets me explain everything, and buys it on his phone while I'm wrapping the cable."
+~The managers had seen the danger, to be fair. Someone had written "Dealers may be sensitive" on a slide, and someone else had said that it wasn't the time to rock the boat.
+~The new sales had, in large part, been old sales wearing different clothes. Of the 400 cameras, about 290 would have been sold through a dealer anyway. The shop was cannibalizing the channel, and it was doing so at a lower margin.
+~A brand can sell directly, or it can live through intermediaries, or it can do both with great care. What it can't do is have its cake and eat it. The solution took five months. Online prices rose to the level of the shops. Each online order was credited to the dealer nearest to the customer's address, who also did the installation. And there was price protection, in writing, for anyone holding stock.
+~Abu Nasser is ordering again. Loyalty, he told me, isn't free, but it's cheaper than people think. "They only had to ask," he said. "I'd have told them all this for the price of a tea."
+?Why did dealers stop ordering?|The brand's own shop sold at lower prices|The cameras were faulty|The dealers had retired
+?What was wrong with the success of the first month?|Most of the sales were taken from dealers|The numbers were invented|The cake was expensive
+?How do dealers benefit from online sales now?|They receive credit and installation work|They get free cameras|They can close their shops
+L|A Territorial Problem|Phone call
+>Dealer: Lamia, your people have been in my city.
+>Lamia: Good morning, Abu Nasser. Which people?
+>Dealer: A young man in a very tight suit. He offered the school a price I can't even buy at.
+>Lamia: I didn't know about this. Had you registered the school on the portal?
+>Dealer: In January. I have the number here.
+>Lamia: Then it's yours, and we've broken our own rule. I'm sorry.
+>Dealer: What will you do?
+>Lamia: He'll withdraw the offer today. I'll call the school myself and tell them that you're our partner there.
+>Dealer: And the price? They've seen it now.
+>Lamia: You're right. We'll match it for you on this project, and it comes out of our margin.
+>Dealer: Hmm. You're treading carefully this morning.
+>Lamia: I've read your file. Seventeen years.
+?What proves that the school belongs to Abu Nasser?|He registered it in January|He lives next to it|He has a signed order
+?How does Lamia correct the mistake?|She supports his price and informs the school|She dismisses the young man|She offers him another city
+E|To be fair = عشان نكون منصفين; we've broken our own rule = كسرنا القاعدة بتاعتنا; it comes out of our margin = بيتخصم من ربحنا
+S|3|A dealer is angry because your company sold directly to his client. Calm him, take responsibility and offer a solution.
+W|Write clear rules of engagement between a brand and its dealers (five rules, 120 words).|1. Registration: whoever registers a project on the portal first owns it for 90 days. If there's no activity for 45 days, it becomes free again. // 2. Direct sales: we sell directly only to the eleven accounts named in the appendix. If anyone else contacts us, we'll pass them to the nearest dealer. // 3. Online shop: prices will never be lower than the recommended shop price. The local dealer receives 8% of every online order and does the installation. // 4. Price protection: if we lower a price, we'll credit the difference on stock bought during the previous 30 days. // 5. Disputes: call Lamia. She'll decide within two working days, and her decision applies to our own sales team as well. // These rules may only be changed after the dealers have been heard.
+P|tier / tear|tier (شريحة) وtear (دمعة) نفس النطق: TEER. لكن tear (يمزق) = TAIR.|a price tier · tears of joy · to tear a page
+# 143 | Forecasting
+projection|n|A C1|توقع مبني على أرقام|an estimate of the future based on data|The projection assumes 8% growth.|-|sales projections; a cash projection|estimate|-|a projector of sales > a projection of sales|A projector shows slides. A projection shows the future.
+extrapolate|v|A C1|يستنتج المستقبل من الماضي|to use known facts to guess unknown ones|You can't extrapolate a year from one good week.|-|extrapolate from|infer|-|extra-plate the data > extrapolate from the data|Extrapolate FROM.
+seasonal|a|A B2|موسمي|happening at certain times of the year|Demand for heaters is seasonal.|-|seasonal demand; seasonal work|-|all-year|a season demand > seasonal demand|Seasoned = experienced, or with salt.
+volatile|a|A C1|متقلب|changing suddenly and often|Copper prices are volatile.|-|a volatile market; highly volatile|unstable|stable|a violent price > a volatile price|Chemistry too: volatile liquids.
+margin of error|n|D C1|هامش الخطأ|the amount a figure may be wrong by|The margin of error is plus or minus 5%.|-|within the margin of error|-|-|the margin for wrong > the margin of error|Without it, a number is only half a number.
+baseline|n|D C1|نقطة قياس للمقارنة|a starting point for comparison|Use last year as the baseline.|-|establish a baseline|reference point|-|the line of base > the baseline|Measure it BEFORE you change anything.
+anomaly|n|D C1|حالة شاذة عن النمط|something different from what's normal|The system flags any anomaly in the traffic.|-|detect an anomaly|irregularity|norm|an abnormal > an anomaly|Plural: anomalies.
+moving average|n|D C1|متوسط متحرك|an average that is updated with each new period|A three-month moving average hides the noise.|-|calculate a moving average|-|-|an average that moving > a moving average|Great for smoothing jumpy numbers.
+conservative|a|C C1|متحفظ|careful and not extreme|That's a conservative estimate.|-|a conservative estimate|cautious|optimistic|a preserved estimate > a conservative estimate|"Preservative" is a chemical in food!
+crystal ball|n|B C1|البلورة السحرية|a way of seeing the future|Will it rain in May? I don't have a crystal ball!|I don't have a crystal ball, but orders usually rise in March.|have a crystal ball|-|-|a glass ball of magic > a crystal ball|Usually in "I don't have a crystal ball, but..."
+R|How to Be Wrong Properly|Forecasting essay
+~Every January, my first director asked each of us for a sales forecast, wrote the numbers on a sheet of paper and locked it in his desk. In December, he read it aloud. We dreaded it more than the tax inspector.
+~In my first year, I'd had a splendid October, so I extrapolated from it. I missed my projection by 44%. In my second year, still hurt, I made a conservative guess and beat it easily. I expected to be praised. He was more annoyed than before. "You weren't careful," he said. "You were hiding."
+~It took me some time to see what he meant. A forecast isn't a promise, and it isn't a crystal ball. It's an honest description of what you believe, along with your reasons, so that when you turn out to be wrong, you can find out which belief was mistaken.
+~In my third year, I gave him three numbers. If the ministry's project was approved, 6 million. If it wasn't, 4.2. And if copper prices, which had been volatile since the summer, rose by a fifth, 3.8. Under each one, I'd written what would have to be true.
+~He read it for a long time. "Which one do you believe?" The middle one, I said, with a margin of error of about 10%. The year ended at 4.4.
+~When he retired, he gave me the desk. The sheets were still in the drawer, eleven years of them. What struck me was that he'd also written down a forecast for every one of us. Not of our sales. Of our mistakes. Next to my first year, it said: "Will fall in love with October."
+?Why was the director annoyed in the second year?|The writer had hidden his real expectations|The writer missed his target|The sales were poor
+?According to the text, why are forecasts useful?|They show which of your beliefs were wrong|They guarantee results|They please directors
+?What does "Will fall in love with October" show?|The director had predicted the writer's error|The director liked autumn|The writer got married
+L|Defending a Forecast|Finance meeting
+>Suha: You've got sales going up 30% next year. Where does that come from?
+>Bilal: The last quarter was up 30%, so...
+>Suha: The last quarter included the airport.
+>Bilal: Yes.
+>Suha: Is there going to be another airport?
+>Bilal: Not that I know of.
+>Suha: So what does the baseline look like without it?
+>Bilal: Give me a second. About 9%.
+>Suha: And what's seasonal in that?
+>Bilal: There's always a jump before the end of the year, when people spend their budgets.
+>Suha: So a fair projection would be?
+>Bilal: Seven or eight, with two or three points either way. It doesn't look as good on the slide.
+>Suha: It'll look very good in December.
+?Why is the 30% figure misleading?|One unusual project caused it|It's a typing error|It includes last year's losses
+?What does Suha's last remark mean?|A realistic forecast will prove correct|December is a good month|The slide should be changed later
+E|Where does that come from? = ده جاي منين؟; Not that I know of = على حد علمي لأ; two or three points either way = زيادة أو نقص نقطتين تلاتة
+S|3|Forecast next year for your market. Give three scenarios and say what would have to be true for each.
+W|Write a forecast with three scenarios (120 words). State assumptions and your own best estimate.|Sales next year will depend mainly on one decision that we don't control: whether the ministry approves the schools programme. // If it does, we expect 6 million. This assumes that we win one school in four, as we did in 2024. // If it's postponed, we expect 4.2 million, which is this year's baseline plus 7%. // If it's postponed and copper prices also rise by 20%, clients are likely to delay large cabling jobs, and sales could fall to 3.8 million. // Our best estimate is the second scenario, with a margin of error of 10%. The ministry's announcement is expected in March, and we'll revise the projection within a week of it. We suggest that no new staff be hired before then.
+P|الأرقام العشرية|4.2 = four point two. وبعد point بنقول الأرقام رقم رقم: 3.75 = three point seven five.|four point two million · three point seven five · plus or minus ten percent
+# 144 | Smart Buildings
+retrofit|v|D C1|يركّب تقنية حديثة في مبنى قديم|to add new technology to an old building|We retrofitted 1980s towers with sensors.|-|retrofit a building; retrofit with|upgrade|-|return fit the building > retrofit the building|Also a noun: "a cheap retrofit".
+energy-efficient|a|D B2|موفر للطاقة|using little energy|Energy-efficient lighting paid for itself in a year.|-|energy-efficient lighting|economical|wasteful|efficient of energy lamp > an energy-efficient lamp|Noun: energy efficiency.
+thermostat|n|D B2|منظم الحرارة|a device that controls temperature|Everybody fights over the thermostat.|-|set the thermostat; turn down the thermostat|-|-|the thermo state > the thermostat|Stress on the first part: THUR-muh-stat.
+setpoint|n|D C1|القيمة المضبوط عليها النظام|the value a system tries to keep|Raise the setpoint by one degree.|-|change the setpoint|target value|-|the point of setting > the setpoint|Engineers say this. Office staff say "the temperature".
+building management system|n|D C1|نظام إدارة المباني|software that controls a building's equipment|The building management system controls the air conditioning.|-|connect to the building management system|BMS|-|the system for manage building > the building management system|BMS for short.
+facility|n|A B2|منشأة؛ مرفق|a place or building used for a purpose|The facility opens at six.|-|a storage facility; facilities manager|site|-|a facilitate > a facility|"The facilities" can politely mean the toilets.
+unobtrusive|a|C C1|مش ملفت ولا مزعج|not attracting attention|The sensors are small and unobtrusive.|-|unobtrusive design|discreet|conspicuous|not obstructed > unobtrusive|The opposite of intrusive (day 130).
+tenant|n|A B2|مستأجر|a person who pays rent for a place|The tenants pay for their own electricity.|-|a new tenant; a commercial tenant|renter|landlord|a rented man > a tenant|Tenant pays. Landlord receives.
+integrate|v|D C1|يدمج أنظمة مع بعض|to combine into one system|We integrated access control with the lifts.|-|integrate with; fully integrated|combine|separate|integrate to the system > integrate with the system|Integrate WITH something.
+creature of habit|n|B C1|شخص بيحب روتينه|a person who likes doing the same things|My father is a creature of habit. Tea at five, always.|Tenants are creatures of habit.|a creature of habit|-|-|a creator of habits > a creature of habit|Creature = living thing. Creator = one who makes.
+R|The Building That Learned to Listen|Technology feature
+~On the ninth floor, they were cold. On the fourth, they were hot. Between them, in an office without windows, sat a facilities manager named Samir, who received about thirty complaints a day and could please no more than half of the people at a time.
+~The tower dated from 1988. When its owner decided to retrofit it, he asked for "something smart". What he got, to begin with, was dreadful. The lights went out whenever people sat still, so the accountants learned to wave their arms every six minutes. The blinds rose and fell according to a theory of their own. It was all fully integrated, and everybody hated it.
+~"We'd connected everything to everything," the engineer told me, "except to the people."
+~So they started again, with a notebook. For two weeks, somebody walked around the tower and asked what bothered people. Nobody mentioned lights or blinds. They wanted the lift to come sooner in the morning. They wanted the meeting rooms not to smell of the previous meeting. And they wanted to be able to change the temperature, even if only a little.
+~The building management system does all that now. Lifts wait on the ground floor at ten to eight, because people are creatures of habit. The air is changed after every meeting. And there's a thermostat on every wall, which can move the setpoint by one degree in either direction.
+~Energy costs have dropped by 23%. Complaints are down to two a day. Samir told me a secret, though, and he's given me permission to print it. In the first month, the thermostats weren't connected to anything. The complaints fell all the same.
+?What was wrong with the first version?|It ignored what people really needed|It was too cheap|It used too little technology
+?What did the two-week survey discover?|People wanted small, practical improvements|People loved the automatic blinds|People wanted a new building
+?What does Samir's secret suggest?|Feeling in control can matter as much as the temperature|Thermostats are useless|The engineers were lazy
+L|What Does "Smart" Mean?|Client consultation
+>Owner: I want a smart building. The smartest in the street.
+>Rana: Gladly. What would it do that yours doesn't do now?
+>Owner: Well... everything from the phone.
+>Rana: And who'd be holding the phone?
+>Owner: Me, I suppose. Or Samir.
+>Rana: What does Samir complain about most?
+>Owner: The electricity bill. And the tenants on the fourth floor.
+>Rana: What if the building switched off empty rooms by itself, and the fourth floor could control its own air?
+>Owner: Without a phone?
+>Rana: Without anybody noticing. The best systems are unobtrusive.
+>Owner: That doesn't sound very impressive.
+>Rana: Wait until you see the bill.
+?What does Rana try to find out?|Which problems the building should solve|How much money the owner has|Which phone he uses
+?What does she consider a sign of quality?|People don't notice the system|There are many screens|The app is beautiful
+E|Gladly = بكل سرور; fell all the same = قلّت برضه; Wait until you see the bill = استنى لما تشوف الفاتورة
+S|3|Describe your ideal smart building or home. Which features would be useful, and which would only be impressive?
+W|Write a proposal summary (120 words) for retrofitting an old office tower. Start with people, not technology.|During two weeks in your building, we asked 140 people what bothered them. Three answers came up again and again: the lifts are slow in the morning, the meeting rooms are stuffy, and nobody can control the temperature. // We propose to begin there. Lifts will wait on the ground floor from 7:40. Air will be renewed after each meeting. Every room will have its own thermostat. All of this can be connected to a single building management system without opening the ceilings. // Based on two similar towers, we'd expect energy costs to fall by around 20%, which would repay the investment in less than four years. // We've left out automatic blinds on purpose. In our experience, people argue with them.
+P|الحروف المختصرة|BMS, HVAC: الأولى حروف (bee-em-ES)، والتانية كلمة (AITCH-vak).|BMS · HVAC · IoT · thermostat
+# 145 | Fire and Life Safety
+evacuation|n|D B2|إخلاء|moving people out of a dangerous place|The evacuation took four minutes.|-|an evacuation plan; order an evacuation|-|-|a vacation plan > an evacuation plan|Vacation is a holiday. Very different day!
+smoke detector|n|D B1|كاشف دخان|a device that senses smoke|Test the smoke detector every month.|-|install a smoke detector|smoke alarm|-|a detective of smoke > a smoke detector|A detective solves crimes.
+sprinkler|n|D B2|رشاش إطفاء|a device in the ceiling that sprays water on a fire|Only the sprinkler above the fire opens.|-|a sprinkler system|-|-|a sparkler system > a sprinkler system|In films, they all open at once. In reality, they don't.
+extinguisher|n|D B2|طفاية|a container used to put out small fires|Never hide an extinguisher behind a plant.|-|a fire extinguisher|-|-|a distinguisher > an extinguisher|ik-STING-gwish-er.
+fire drill|n|C B2|تجربة إخلاء|practice for leaving in a fire|We hold a fire drill twice a year.|-|hold a fire drill|evacuation exercise|-|a training of fire > a fire drill|A drill is also the tool that makes holes.
+muster point|n|D C1|نقطة التجمع|the place where people meet after leaving|The muster point is behind the car park.|-|gather at the muster point|assembly point|-|the master point > the muster point|Also called an "assembly point".
+flammable|a|D C1|قابل للاشتعال|burning easily|Keep flammable liquids outside.|-|highly flammable|inflammable|fireproof|inflammable = safe > inflammable = flammable!|Dangerous English: both words mean the same!
+stairwell|n|D C1|بير السلم|the space in a building with the stairs|Keep the stairwell clear.|-|an emergency stairwell|staircase|-|the stairs well good > the stairwell|"Well" here is like a water well.
+vigilance|n|C C1|يقظة|careful attention to danger|Safety needs constant vigilance.|-|constant vigilance|alertness|carelessness|the vigilant of guards > the vigilance of the guards|Adjective: vigilant.
+no smoke without fire|x|B C1|مفيش دخان من غير نار|if people say something bad, it's probably partly true|People are gossiping about them, and there's no smoke without fire.|Three dealers have complained. There's no smoke without fire.|there's no smoke without fire|-|-|no fire without smoke > no smoke without fire|Not always fair! Use it with care.
+R|Four Minutes|Safety report
+~When the alarm rang at the Horizon tower last October, 610 people reached the muster point in four minutes and eleven seconds. A small fire in a kitchen was out before the engines arrived. The newspapers called it a miracle.
+~Khadija, who's responsible for safety there, dislikes the word. "A miracle is what you need when you haven't practised," she says.
+~Two years earlier, the same tower had held its first fire drill. It took nineteen minutes. People finished their emails. They went back for their coats. An entire department walked past two emergency exits in order to leave through the main door, since that was the one they'd come in by. In a real evacuation, she worked out, eighty of them wouldn't have made it.
+~She didn't send a memo. She made a film of the drill and showed it to the staff, without comment, at lunch. It got a lot of laughs in the first minute and none at all in the last.
+~After that, she changed things that looked like details. The extinguisher which had been standing behind a decorative palm was moved to where a frightened person would look. Boxes disappeared from the stairwell. Every new employee, on the first day, leaves the building by the emergency stairs, because the body, she explains, remembers a route better than the head does.
+~What she can't change is that people doubt alarms. We all wait to see what the others are doing. So on every floor, there's now one person whose only job is to stand up first.
+~She refuses to be called a hero. "We were lucky with the fire," she says. "We weren't lucky with the four minutes."
+?Why did people leave through the main door in the first drill?|They used the way they knew|The other exits were locked|Khadija told them to
+?What made the film effective?|People saw their own dangerous behaviour|It was funny from beginning to end|It explained the rules
+?What does Khadija's last sentence mean?|The fast evacuation came from preparation, not luck|The fire lasted four minutes|Luck saved everybody
+L|Reporting a Fire|Emergency phone call
+>Operator: Emergency services. Which service do you need?
+>Karim: Fire. There's smoke coming from the basement of our building.
+>Operator: What's the address?
+>Karim: 14 Coral Street, the Horizon tower. It's next to the big pharmacy.
+>Operator: Is anybody still inside?
+>Karim: We've cleared floors one to nine. We're missing two people from the tenth.
+>Operator: Don't go back in. Do you know what's burning?
+>Karim: Cardboard, I think. But there's paint in the room beside it.
+>Operator: So flammable liquids. How much?
+>Karim: Twenty cans, perhaps. Wait. The two from the tenth have just arrived at the muster point.
+>Operator: Good. Keep everybody together and away from the entrance. They'll be with you in three minutes.
+?What important danger does Karim mention?|There's paint near the fire|The lift is broken|The pharmacy is closed
+?What changes during the call?|The missing people are found|The fire goes out|The fire spreads to the tenth floor
+E|wouldn't have made it = مكانوش هينجوا; We've cleared floors one to nine = أخلينا من الأول للتاسع; They'll be with you in three minutes = هيوصلولكم في ٣ دقايق
+S|3|Call the emergency services: say what's happening, where, who's in danger and what's burning. Then give a safety talk to new staff.
+W|Write clear fire instructions for new employees (110 words). Imagine a reader who's frightened.|If you hear the alarm, stand up. Don't wait to see what the others do. // Leave everything. Your laptop can be replaced. // Use the stairs that you walked down on your first day. They're marked in green. Never take the lift. // If you see smoke, stay low and keep one hand on the wall. If a door is hot, don't open it. Choose another way. // If you find a small fire and an extinguisher is within reach, you may use it once. If that doesn't work, go. // The muster point is behind the car park, beside the blue wall. Give your name to the person in the yellow jacket. If nobody ticks your name, somebody will go in to look for you.
+P|كلمات الطوارئ|extinguisher = ik-STING-gwi-shur. evacuate = i-VAK-yoo-ayt. لازم تطلع منك من غير تفكير.|evacuate · extinguisher · emergency exit · muster point
+# 146 | Society and Generations
+inequality|n|B C1|عدم مساواة|an unfair difference between groups|Inequality grows when good schools are expensive.|The report looks at pay inequality.|social inequality; reduce inequality|-|equality|an unequality > inequality|Adjective: unequal. Noun: inequality. Yes, really.
+privilege|n|B C1|امتياز|a special advantage that only some have|Travelling is a privilege.|It's been a privilege to work with you.|a privilege to; a life of privilege|advantage|-|a previlage > a privilege|A graceful word for farewell speeches.
+stigma|n|B C1|وصمة اجتماعية|a feeling that something is shameful|There's less stigma about therapy today.|There's still a stigma around failure in business.|a social stigma; remove the stigma|shame|-|a stick mark of divorce > the stigma of divorce|The stigma OF or AROUND something.
+cohesion|n|C C1|تماسك|the state of holding together well|Remote work can weaken team cohesion.|-|social cohesion; team cohesion|unity|division|the coherent of team > the cohesion of the team|Cohesion is for groups. Coherence is for ideas.
+generation gap|n|B B2|فجوة الأجيال|the difference between young and old people|The generation gap shows at dinner.|The generation gap affects how teams use email.|bridge the generation gap|-|-|the hole of generations > the generation gap|You can bridge, close or widen it.
+diverse|a|C B2|متنوع|including many different types|A diverse team spots more problems.|-|a diverse team; culturally diverse|varied|uniform|a divers team > a diverse team|Divers swim underwater!
+civic|a|B C1|مدني؛ متعلق بالمواطنة|connected with a town and its people|Voting is a civic duty.|The project won a prize for civic design.|civic duty; civic pride|municipal|-|a civil car > a civic duty|Civil engineer, but civic duty.
+digital divide|n|D C1|الفجوة الرقمية|the gap between people with and without technology|Free wifi in libraries reduces the digital divide.|-|bridge the digital divide|-|-|the digital division line > the digital divide|Age, income and place all play a part.
+volunteer|v|B B2|يتطوع|to offer to do something without pay|She volunteers at a hospital on Fridays.|Nobody volunteered to present first.|volunteer to do; volunteer for|offer|-|volunteer for doing > volunteer to do|Also a noun: "We need three volunteers."
+pass the torch|x|B C1|يسلّم الراية|to give a job or duty to the next person|Grandma passed the torch and let me cook the Eid lunch.|The founder passed the torch to his daughter.|pass the torch to|hand over|-|pass the fire > pass the torch|From the Olympic Games.
+R|The Bank on the Second Floor|Social commentary
+~My mother can cook for forty people without a recipe, settle a family quarrel in one phone call and remember the birthday of every child in our street since 1981. Last spring, the bank closed her branch and told her to use an app.
+~She rang me. It wasn't the app that upset her, she said. It was the young man who'd shown it to her. "It's very easy," he had told her, three times.
+~We talk about the digital divide as though it were a matter of cables and prices. It is, in part. But there's another half, which is about pride. When a skill that everyone else seems to possess is described as "easy", you can't admit that you lack it. There's a stigma attached to asking. So people don't ask. They stop going.
+~It's tempting to conclude that the generation gap is as wide as ever and that nothing can be done until the young grow old and are humiliated in their turn. But consider what happened in a library not far from here. Teenagers had volunteered to teach older people how to use their phones. The first evening was a disaster. They were patient, polite and unbearable.
+~Then the librarian added a rule. Every lesson had to be an exchange. If you were taught how to send a photograph, you had to teach something in return. A boy learned to repair a shirt. A girl was given a complete theory of rice. By the third week, there was a waiting list on both sides.
+~My mother is on her second term. She does her own banking now. She also has a student, a tall and silent boy named Fares, to whom she's passing the torch in the matter of stuffed vine leaves. "He's hopeless," she reports, with enormous satisfaction. "But I never say that it's easy."
+?What had hurt the writer's mother?|Being told that something hard for her was easy|The price of the app|Losing her money
+?What does the writer add to the usual idea of the digital divide?|The role of shame and pride|The cost of cables|The speed of the internet
+?Why did the librarian's rule succeed?|It made both sides teachers and learners|It made the lessons shorter|It paid the teenagers
+?What shows that the mother has understood the experience?|She avoids calling cooking easy|She refuses to teach|She closed her account
+L|Bridging the Gap|Family conversation
+>Grandfather: Why does nobody ring any more? They write "OK" and a little picture.
+>Lina: It's quicker, Grandpa. You can answer when you like.
+>Grandfather: If I wanted an answer when they liked, I'd write to the government.
+>Lina: So what would you prefer?
+>Grandfather: A voice. You can hear if someone's lying in a voice.
+>Lina: What about voice messages? You speak, and I listen on the bus.
+>Grandfather: And you speak back?
+>Lina: Every day, if you want.
+>Grandfather: Show me. And don't say that it's easy.
+>Lina: It isn't. It took me ages to teach Dad.
+>Grandfather: Your father? Ha! He couldn't work the radio.
+?What does the grandfather miss?|Hearing people's voices|Writing letters|Listening to the radio
+?What compromise do they find?|Voice messages|Weekly visits|Shorter texts
+E|in their turn = لما ييجي دورهم; in the matter of = في موضوع; It took me ages = خدت مني وقت طويل
+S|3|Is the generation gap wider now than when your parents were young? Give reasons and an example from your family.
+W|Write an opinion article (160 words): "Technology is dividing the generations." Discuss and give your view.|It's often claimed that technology is dividing the generations, and any family dinner seems to prove it. The young look at their screens, the old look at the young, and the rice gets cold. // Yet I'm not convinced that the screen is to blame. My grandfather complained that the radio had ended conversation, and his own father had probably distrusted the telephone. What divides people isn't the device but the tone in which it's explained. When a skill is called "easy", those who lack it feel ashamed, and shame is far better at separating people than any machine. // There's evidence for a more hopeful view. In projects where older and younger people teach each other, both groups tend to stay. Neither side likes to be a permanent student. // Technology can widen the gap, then, but only if we allow it to replace the conversation about it. My advice would be to ask for help with your phone, and to offer a recipe in return.
+P|volunteer وقرايبها|كلمات آخرها -eer نبرتها على الآخر: volunTEER, engiNEER, caREER.|volunteer · engineer · career · privilege
+# 147 | Deciding Under Uncertainty (Assessment)
+ambiguity|n|C C1|غموض يحتمل أكتر من معنى|the state of having more than one meaning|Remove any ambiguity from the scope.|-|remove ambiguity; tolerate ambiguity|vagueness|clarity|the ambiguous in contract > the ambiguity in the contract|Leaders need to live with it. Contracts don't.
+calculated risk|n|A C1|مخاطرة محسوبة|a risk taken after careful thought|Opening in Tabuk was a calculated risk.|-|take a calculated risk|-|reckless gamble|a counted risk > a calculated risk|The word "calculated" does the persuading.
+tentative|a|C C1|مبدئي ومش نهائي|not certain or final|We have a tentative date in June.|-|a tentative agreement; a tentative step|provisional|definite|an attentive date > a tentative date|Attentive = listening carefully.
+hindsight|n|C C1|النظر للماضي بعد ما حصل|understanding something after it has happened|In hindsight, we should've waited.|-|in hindsight; with the benefit of hindsight|-|foresight|in the back sight > in hindsight|Use it with "should have" and "could have".
+second opinion|n|B B2|رأي تاني|advice from another expert|Get a second opinion before the operation.|I'd like a second opinion on this design.|get a second opinion|-|-|another second view > a second opinion|Not an insult. Good doctors suggest it themselves.
+telemetry|n|D C1|بيانات بتتبعت من الجهاز عن بُعد|data sent automatically from distant equipment|Telemetry from the pumps arrives every minute.|-|collect telemetry; telemetry data|-|-|the telemeter it > telemetry|Uncountable.
+confidence interval|n|D C1|مدى الثقة الإحصائي|a range in which the true value probably lies|The confidence interval is between 40 and 60 faults.|-|a 95% confidence interval|range|-|the interval of confident > the confidence interval|From statistics. Narrow = more certain.
+reversible|a|C C1|ممكن الرجوع فيه|that can be changed back|Is the decision reversible?|-|a reversible decision|-|irreversible|a returnable decision > a reversible decision|Decide quickly when it's reversible and slowly when it isn't.
+drag your feet|x|B C1|يماطل ويتباطأ|to do something slowly because you don't want to|He's dragging his feet about seeing the dentist.|We dragged our feet until the price went up.|drag your feet on; stop dragging your feet|delay|act|pull my legs about it > drag my feet about it|"Pull someone's leg" means joke with them!
+cross that bridge when we come to it|x|B C1|لكل حادث حديث|to deal with a problem only when it happens|What if it rains? We'll cross that bridge when we come to it.|What if they refuse? Let's cross that bridge when we come to it.|cross that bridge when we come to it|-|plan ahead|cross the bridge before arrive > cross that bridge when we come to it|Friendly way to end a "what if" conversation.
+R|Two Kinds of Doors|Assessment article
+~In one of his letters to shareholders, the founder of Amazon divided decisions into two types. Some are doors that open in one direction only: once you've walked through, you can't come back. Others swing both ways. If you don't like what you find, you turn round.
+~The idea is simple, and that's its charm. Its usefulness lies in the mistake that it exposes. Organizations, as they grow, begin to treat every door as if it could never be opened again. The colour of a button goes to a committee. A two-week trial needs four signatures. People who might have learned something by Thursday are still dragging their feet in the name of caution at the end of the quarter.
+~The opposite mistake is rarer but costs more. In 2016, a company that I knew well signed a ten-year lease for a warehouse within an afternoon, because the price was tempting and the owner was charming. With the benefit of hindsight, everybody saw the problem. At the time, only the bookkeeper did, and she asked in vain for a second opinion. That door had closed behind them before they noticed it was a door.
+~So the first question isn't "What should we do?" It's "Can we undo it?" If a decision is reversible, make it early, with perhaps 70% of the information you'd like to have, and watch what happens. If it isn't, slow down, invite the person who always disagrees, and sleep on it twice.
+~There's a third group, which the letter doesn't mention, and which I've come to think is the largest. These are doors that look as though they swing both ways, but grow heavier each month. A temporary password. A tentative agreement with a friend. An interim manager. Nothing prevents you from going back, except that nobody does.
+~Uncertainty can't be removed. It can only be placed somewhere. A calculated risk is one where you know where you've put it.
+?What is the main mistake of large organizations, according to the text?|They treat small, reversible decisions as if they were final|They decide too quickly|They have too few committees
+?What does the warehouse example illustrate?|An irreversible decision made too fast|A successful calculated risk|The danger of high prices
+?What is special about the third group of doors?|Going back gets harder over time, although it seems possible|They can never be opened|They are the least common
+?What does the final paragraph suggest?|You should know where your uncertainty lies|Uncertainty can be eliminated with enough data|All risks should be avoided
+L|How Sure Do We Need to Be?|Management meeting
+>Mona: Should we move support to the new platform? We've been discussing it since February.
+>Ziad: I'd like more data. The confidence interval is still very wide.
+>Mona: How long would it take to narrow it?
+>Ziad: Two months, maybe three.
+>Mona: And what's it costing us to wait?
+>Suha: About 18,000 a month, for two systems.
+>Mona: Ziad, if we moved one branch and hated it, could we move back?
+>Ziad: In a day, more or less.
+>Mona: So it's reversible.
+>Ziad: For one branch, yes. For all twelve, no. The old licence ends in June.
+>Mona: Then let's do one on Sunday. We'll have real telemetry by the end of the month.
+>Suha: And if Ziad's worries turn out to be justified?
+>Mona: Then we'll have found out for the price of one weekend.
+?Why does Ziad hesitate?|He considers the evidence too uncertain|He dislikes the platform|He's too busy
+?What key difference does Ziad point out?|One branch can be moved back, but not all twelve|Suha's figures are wrong|The licence is cheap
+?How does Mona's plan reduce the risk?|It tests the change on a small scale first|It delays the change until June|It cancels the old licence
+E|more or less = تقريبًا; turn out to be justified = تطلع في محلها; in the name of caution = باسم الحذر
+S|3|Describe one reversible and one irreversible decision you've made. With hindsight, did you give each one the right amount of time?
+W|Write a decision memo (150 words) for a choice that must be made with incomplete information.|Decision: whether to move support to the new platform. // What we know: running two systems costs 18,000 riyals a month. Three companies of our size have moved, and two of them are satisfied. // What we don't know: how the platform behaves with more than 500 calls a day. Our estimate has a wide margin of error, and further research would take about three months. // How reversible is it? One branch can be moved back within a day. Once all twelve have moved and the old licence has ended in June, returning would be very expensive. // Recommendation: move one branch this Sunday, collect data for four weeks and decide on the rest by 1 May. The cost of being wrong is a single weekend. The cost of waiting is 54,000. // Remaining risk: the test branch is one of the quieter ones. We'll therefore send it calls from two others during the third week.
+P|الاختلاف بين hindsight وforesight|HINDsight (بعد ما حصل)، FOREsight (قبل ما يحصل). النبرة على الأول.|in hindsight · foresight · a tentative date · more or less

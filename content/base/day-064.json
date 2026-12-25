@@ -1,0 +1,234 @@
+{
+  "day": 64,
+  "week": 10,
+  "date_ar": "الخميس 25 فبراير 2027",
+  "theme": "مفاتيح التفاوض · البنك",
+  "words": [
+    {
+      "w": "leverage",
+      "cat": "work",
+      "pos": "noun",
+      "say": "LEV-er-ij",
+      "ar": "نقطة قوة تضغط بيها",
+      "ex": "Their deadline gives us some leverage.",
+      "ex_ar": "ميعادهم النهائي مدينا نقطة قوة."
+    },
+    {
+      "w": "counteroffer",
+      "cat": "work",
+      "pos": "noun",
+      "say": "KOWN-ter-aw-fer",
+      "ar": "عرض مضاد",
+      "ex": "A counteroffer was sent within the hour.",
+      "ex_ar": "اتبعت عرض مضاد في خلال ساعة."
+    },
+    {
+      "w": "concession",
+      "cat": "work",
+      "pos": "noun",
+      "say": "kun-SESH-un",
+      "ar": "تنازل",
+      "ex": "Never make a concession without getting one back.",
+      "ex_ar": "متتنازلش من غير ما تاخد تنازل قصاده."
+    },
+    {
+      "w": "bottom line",
+      "cat": "work",
+      "pos": "noun",
+      "say": "BAH-tum LYN",
+      "ar": "أقل حاجة ممكن تقبلها / الخلاصة",
+      "ex": "My bottom line was decided before the meeting.",
+      "ex_ar": "أقل حد ليا كان متحدد قبل الاجتماع."
+    },
+    {
+      "w": "hold firm",
+      "cat": "work",
+      "pos": "expression",
+      "say": "hohld FERM",
+      "ar": "يثبت على موقفه",
+      "ex": "We held firm on price but moved on delivery.",
+      "ex_ar": "ثبتنا على السعر واتساهلنا في التوصيل.",
+      "past": "held firm"
+    },
+    {
+      "w": "withdraw",
+      "cat": "life",
+      "pos": "verb",
+      "say": "with-DRAW",
+      "ar": "يسحب (فلوس)",
+      "ex": "The money was withdrawn from an ATM.",
+      "ex_ar": "الفلوس اتسحبت من ماكينة صراف.",
+      "past": "withdrew"
+    },
+    {
+      "w": "deposit",
+      "cat": "life",
+      "pos": "verb",
+      "say": "di-PAH-zit",
+      "ar": "يودع",
+      "ex": "Your salary is deposited on the 27th.",
+      "ex_ar": "مرتبك بيتودع يوم 27.",
+      "past": "deposited"
+    },
+    {
+      "w": "transaction",
+      "cat": "life",
+      "pos": "noun",
+      "say": "tran-ZAK-shun",
+      "ar": "معاملة مالية",
+      "ex": "Every transaction is recorded.",
+      "ex_ar": "كل معاملة بتتسجل."
+    },
+    {
+      "w": "account balance",
+      "cat": "life",
+      "pos": "noun",
+      "say": "uh-KOWNT bal-unss",
+      "ar": "رصيد الحساب",
+      "ex": "My account balance is updated instantly.",
+      "ex_ar": "رصيد حسابي بيتحدّث فورًا."
+    },
+    {
+      "w": "overdraft",
+      "cat": "life",
+      "pos": "noun",
+      "say": "OH-ver-draft",
+      "ar": "سحب على المكشوف",
+      "ex": "You are charged a fee if you use the overdraft.",
+      "ex_ar": "بيتخصم منك رسوم لو سحبت على المكشوف."
+    }
+  ],
+  "quiz": [
+    [
+      "I ______ 300 riyals from the ATM last night.",
+      "withdrew"
+    ],
+    [
+      "They asked for 20 percent off, but we ______ at five.",
+      "held firm"
+    ],
+    [
+      "You can check your ______ in the app before you pay.",
+      "account balance"
+    ],
+    [
+      "He has another job offer, so he has ______ when he asks for more money.",
+      "leverage"
+    ],
+    [
+      "They refused our price and sent a ______ the next day.",
+      "counteroffer"
+    ]
+  ],
+  "sound": {
+    "title": "هدوء التفاوض",
+    "text": "اتكلم أبطأ، وانزل بصوتك في آخر الجملة، واسكت بعد الرقم.",
+    "practice": "Our best price... is ninety thousand. ↓"
+  },
+  "grammar": {
+    "title": "المبني للمجهول: مضارع وماضي",
+    "text": "لما الحدث أهم من اللي عمله: am / is / are / was / were + التصريف التالت.",
+    "examples": [
+      [
+        "They record calls.",
+        "Calls are recorded."
+      ],
+      [
+        "Someone sent it.",
+        "It was sent yesterday."
+      ],
+      [
+        "They charge fees.",
+        "Fees are charged monthly."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "أول جولة تفاوض",
+    "lines": [
+      [
+        "Client",
+        "Your offer was discussed this morning. We like it, but not the price."
+      ],
+      [
+        "You",
+        "I appreciate you being direct. What did you have in mind?"
+      ],
+      [
+        "Client",
+        "Eighty thousand."
+      ],
+      [
+        "You",
+        "That's below my bottom line, I'm afraid. I could do ninety-two."
+      ],
+      [
+        "Client",
+        "Eighty-five, and we sign today."
+      ],
+      [
+        "You",
+        "Here's my counteroffer: ninety, and installation is included."
+      ],
+      [
+        "Client",
+        "You drive a hard bargain."
+      ],
+      [
+        "You",
+        "I held firm on price, but that's a real concession on service."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "Negotiate the price of a used car. What's your bottom line? What concession could you offer?",
+    "ar": "اعمل الدورين، واسكت 3 ثواني بعد كل رقم."
+  },
+  "review": [
+    {
+      "day": 63,
+      "words": [
+        "pushy",
+        "subtle",
+        "tactful",
+        "read the room",
+        "gut feeling",
+        "willpower",
+        "discipline",
+        "give in to",
+        "kick a habit",
+        "persevere"
+      ]
+    },
+    {
+      "day": 61,
+      "words": [
+        "indecisive",
+        "have second thoughts",
+        "get cold feet",
+        "commitment",
+        "peace of mind",
+        "checkup",
+        "blood pressure",
+        "diagnose",
+        "chronic",
+        "immune system"
+      ]
+    },
+    {
+      "day": 57,
+      "words": [
+        "skeptical",
+        "reassure",
+        "empathize with",
+        "valid point",
+        "see eye to eye",
+        "workout",
+        "stamina",
+        "warm up",
+        "pull a muscle",
+        "sore"
+      ]
+    }
+  ]
+}

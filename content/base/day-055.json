@@ -1,0 +1,233 @@
+{
+  "day": 55,
+  "week": 8,
+  "date_ar": "الثلاثاء 16 فبراير 2027",
+  "theme": "كسر الجليد مع العميل · وصف المدن",
+  "words": [
+    {
+      "w": "rapport",
+      "cat": "work",
+      "pos": "noun",
+      "say": "ruh-POR",
+      "ar": "ألفة وتفاهم مع حد",
+      "ex": "We've built a strong rapport over the years.",
+      "ex_ar": "بنينا تفاهم قوي على مر السنين."
+    },
+    {
+      "w": "break the ice",
+      "cat": "work",
+      "pos": "expression",
+      "say": "brayk thee YSS",
+      "ar": "يكسر الجليد",
+      "ex": "A joke about the traffic broke the ice.",
+      "ex_ar": "نكتة عن الزحمة كسرت الجليد.",
+      "past": "broke the ice"
+    },
+    {
+      "w": "small talk",
+      "cat": "work",
+      "pos": "noun",
+      "say": "SMAWL tawk",
+      "ar": "دردشة خفيفة",
+      "ex": "I've never been good at small talk.",
+      "ex_ar": "عمري ما كنت شاطر في الدردشة الخفيفة."
+    },
+    {
+      "w": "first impression",
+      "cat": "work",
+      "pos": "noun",
+      "say": "ferst im-PRESH-un",
+      "ar": "الانطباع الأول",
+      "ex": "You only get one first impression.",
+      "ex_ar": "الانطباع الأول فرصته مرة واحدة بس."
+    },
+    {
+      "w": "come across as",
+      "cat": "work",
+      "pos": "phrasal verb",
+      "say": "kum uh-KRAWSS az",
+      "ar": "يبان للناس إنه",
+      "ex": "He came across as confident, not arrogant.",
+      "ex_ar": "بان إنه واثق، مش مغرور.",
+      "past": "came across as"
+    },
+    {
+      "w": "bustling",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "BUS-ling",
+      "ar": "مليان حركة وحياة",
+      "ex": "It has grown from a village into a bustling city.",
+      "ex_ar": "كبرت من قرية لمدينة مليانة حياة."
+    },
+    {
+      "w": "vibrant",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "VY-brunt",
+      "ar": "نابض بالحياة",
+      "ex": "The old market is still vibrant at night.",
+      "ex_ar": "السوق القديم لسه نابض بالحياة بالليل."
+    },
+    {
+      "w": "cosmopolitan",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "kahz-muh-PAH-luh-tun",
+      "ar": "فيه ناس وثقافات من كل العالم",
+      "ex": "Jeddah has long been a cosmopolitan city.",
+      "ex_ar": "جدة من زمان مدينة فيها كل الجنسيات."
+    },
+    {
+      "w": "hectic",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "HEK-tik",
+      "ar": "مزدحم ومستعجل (يوم أو حياة)",
+      "ex": "Life has been hectic since we moved.",
+      "ex_ar": "الحياة ملخبطة من ساعة ما نقلنا."
+    },
+    {
+      "w": "quaint",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "KWAYNT",
+      "ar": "صغير وقديم وجميل",
+      "ex": "We've found a quaint little café by the river.",
+      "ex_ar": "لقينا كافيه صغير قديم وجميل جنب النهر."
+    }
+  ],
+  "quiz": [
+    [
+      "He told a funny story to ______, and everyone relaxed.",
+      "break the ice"
+    ],
+    [
+      "I had five meetings and no lunch. It was a ______ day.",
+      "hectic"
+    ],
+    [
+      "People from ninety countries live here. It's very ______.",
+      "cosmopolitan"
+    ],
+    [
+      "He's kind, but he ______ rude in that email.",
+      "came across as"
+    ],
+    [
+      "We stayed in a ______ village with tiny stone houses.",
+      "quaint"
+    ]
+  ],
+  "sound": {
+    "title": "T الساكتة",
+    "text": "في bustling و castle و listen و often عند ناس كتير الـ t ساكتة. و rapport الـ t ساكتة برضه.",
+    "practice": "bustling · listen · castle · rapport"
+  },
+  "grammar": {
+    "title": "have been / have gone",
+    "text": "been: راح ورجع. gone: راح ولسه هناك.",
+    "examples": [
+      [
+        "He went and came back.",
+        "He's been to London."
+      ],
+      [
+        "He went and is there now.",
+        "He's gone to London."
+      ],
+      [
+        "a question",
+        "Have you been here before?"
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "أول 3 دقايق في الاجتماع",
+    "lines": [
+      [
+        "You",
+        "Thanks for having me. Have you been in this building long?"
+      ],
+      [
+        "Client",
+        "Only since March. It's been hectic, to be honest."
+      ],
+      [
+        "You",
+        "I can imagine. I've always liked this area. It's so vibrant."
+      ],
+      [
+        "Client",
+        "It is. Have you tried the coffee downstairs?"
+      ],
+      [
+        "You",
+        "Not yet, but I've heard good things."
+      ],
+      [
+        "Client",
+        "Then let's take this meeting there."
+      ],
+      [
+        "You",
+        "Perfect. I've found that the best rapport starts over coffee."
+      ],
+      [
+        "Client",
+        "Ha! That's the best line I've heard all week."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "You're in the lift with a new client. Start a conversation and build rapport in one minute.",
+    "ar": "اعمل الدورين، واستخدم Have you...? تلات مرات."
+  },
+  "review": [
+    {
+      "day": 54,
+      "words": [
+        "eye-catching",
+        "compelling",
+        "jargon",
+        "concise",
+        "body language",
+        "get around",
+        "within walking distance",
+        "ride-hailing",
+        "shuttle",
+        "drop-off point"
+      ]
+    },
+    {
+      "day": 52,
+      "words": [
+        "address a concern",
+        "elaborate on",
+        "in other words",
+        "illustrate",
+        "straightforward",
+        "pull over",
+        "overtake",
+        "swerve",
+        "collision",
+        "near miss"
+      ]
+    },
+    {
+      "day": 48,
+      "words": [
+        "by far",
+        "significantly",
+        "slightly",
+        "nowhere near",
+        "roughly",
+        "track an order",
+        "self-checkout",
+        "loyalty card",
+        "cash on delivery",
+        "wait in line"
+      ]
+    }
+  ]
+}

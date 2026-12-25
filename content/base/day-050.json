@@ -1,0 +1,234 @@
+{
+  "day": 50,
+  "week": 8,
+  "date_ar": "الخميس 11 فبراير 2027",
+  "theme": "تحضير العرض التقديمي · المواصلات",
+  "words": [
+    {
+      "w": "showcase",
+      "cat": "work",
+      "pos": "verb",
+      "say": "SHOH-kayss",
+      "ar": "يستعرض (بأحسن شكل)",
+      "ex": "We've showcased this product at three events.",
+      "ex_ar": "استعرضنا المنتج ده في تلات فعاليات.",
+      "past": "showcased"
+    },
+    {
+      "w": "audience",
+      "cat": "work",
+      "pos": "noun",
+      "say": "AW-dee-unss",
+      "ar": "الجمهور",
+      "ex": "Have you ever spoken to a large audience?",
+      "ex_ar": "عمرك اتكلمت قدام جمهور كبير؟"
+    },
+    {
+      "w": "engage",
+      "cat": "work",
+      "pos": "verb",
+      "say": "in-GAYJ",
+      "ar": "يشد انتباه ويخلي حد يتفاعل",
+      "ex": "A good question engages people in seconds.",
+      "ex_ar": "السؤال الكويس بيشد الناس في ثواني.",
+      "past": "engaged"
+    },
+    {
+      "w": "visual aid",
+      "cat": "work",
+      "pos": "noun",
+      "say": "VIZH-oo-ul ayd",
+      "ar": "وسيلة عرض مرئية",
+      "ex": "I've prepared one simple visual aid.",
+      "ex_ar": "جهّزت وسيلة عرض واحدة بسيطة."
+    },
+    {
+      "w": "rehearse",
+      "cat": "work",
+      "pos": "verb",
+      "say": "ri-HERSS",
+      "ar": "يتدرب على العرض",
+      "ex": "I've rehearsed the opening ten times.",
+      "ex_ar": "اتدربت على الافتتاحية عشر مرات.",
+      "past": "rehearsed"
+    },
+    {
+      "w": "commuter",
+      "cat": "life",
+      "pos": "noun",
+      "say": "kuh-MYOO-ter",
+      "ar": "اللي بيسافر لشغله كل يوم",
+      "ex": "The new line has helped thousands of commuters.",
+      "ex_ar": "الخط الجديد ساعد آلاف من اللي بيروحوا شغلهم."
+    },
+    {
+      "w": "public transport",
+      "cat": "life",
+      "pos": "noun",
+      "say": "PUB-lik TRANSS-port",
+      "ar": "المواصلات العامة",
+      "ex": "I've never used public transport here.",
+      "ex_ar": "عمري ما استخدمت المواصلات العامة هنا."
+    },
+    {
+      "w": "fare",
+      "cat": "life",
+      "pos": "noun",
+      "say": "FAIR",
+      "ar": "أجرة الركوب",
+      "ex": "The fare has gone up twice this year.",
+      "ex_ar": "الأجرة زادت مرتين السنة دي."
+    },
+    {
+      "w": "rush hour",
+      "cat": "life",
+      "pos": "noun",
+      "say": "RUSH ow-er",
+      "ar": "وقت الذروة",
+      "ex": "Rush hour has become much longer.",
+      "ex_ar": "وقت الذروة بقى أطول بكتير."
+    },
+    {
+      "w": "congestion",
+      "cat": "life",
+      "pos": "noun",
+      "say": "kun-JESS-chun",
+      "ar": "تكدّس مروري",
+      "ex": "The metro has reduced congestion downtown.",
+      "ex_ar": "المترو قلّل التكدّس في وسط البلد."
+    }
+  ],
+  "quiz": [
+    [
+      "The streets are full between 7 and 9 a.m. That's ______.",
+      "rush hour"
+    ],
+    [
+      "The bus ______ is only four riyals.",
+      "fare"
+    ],
+    [
+      "She ______ her speech in front of the mirror all night.",
+      "rehearsed"
+    ],
+    [
+      "The whole ______ stood up and clapped.",
+      "audience"
+    ],
+    [
+      "There's always heavy ______ near the stadium on match days.",
+      "congestion"
+    ]
+  ],
+  "sound": {
+    "title": "I've / you've المختصرة",
+    "text": "حرف v خفيف جدًا بس لازم يبقى موجود: I've been مش I been.",
+    "practice": "I've seen · you've met · we've tried · they've left"
+  },
+  "grammar": {
+    "title": "have + التصريف التالت",
+    "text": "لخبرة في حياتك من غير ما تقول إمتى. ever للسؤال و never للنفي.",
+    "examples": [
+      [
+        "in 2023",
+        "I visited Dubai in 2023."
+      ],
+      [
+        "in my life",
+        "I've visited Dubai twice."
+      ],
+      [
+        "a question",
+        "Have you ever been to Dubai?"
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "قبل العرض بيوم",
+    "lines": [
+      [
+        "Colleague",
+        "Big day tomorrow. Have you ever presented to forty people?"
+      ],
+      [
+        "You",
+        "Never. The biggest audience I've had was twelve."
+      ],
+      [
+        "Colleague",
+        "How do you feel?"
+      ],
+      [
+        "You",
+        "Nervous, but I've rehearsed it every day this week."
+      ],
+      [
+        "Colleague",
+        "Have you prepared slides?"
+      ],
+      [
+        "You",
+        "Just one visual aid. I'd rather engage them than read to them."
+      ],
+      [
+        "Colleague",
+        "Smart. How will you start?"
+      ],
+      [
+        "You",
+        "With a question they've all asked themselves."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "Tell me about three things you've done that most people haven't. Then give details about one.",
+    "ar": "ابدأ بـ I've...، ولما تدخل في التفاصيل حوّل للماضي البسيط."
+  },
+  "review": [
+    {
+      "day": 49,
+      "words": [
+        "endorse",
+        "testimonial",
+        "credible",
+        "evidence",
+        "back up",
+        "consumer",
+        "spending habits",
+        "afford",
+        "live within your means",
+        "save up"
+      ]
+    },
+    {
+      "day": 47,
+      "words": [
+        "distinguish",
+        "resemble",
+        "equivalent",
+        "unique selling point",
+        "compatible",
+        "trendy",
+        "timeless",
+        "suit",
+        "go with",
+        "old-fashioned"
+      ]
+    },
+    {
+      "day": 43,
+      "words": [
+        "outperform",
+        "superior",
+        "inferior",
+        "comparable",
+        "specification",
+        "browse",
+        "window shopping",
+        "a steal",
+        "try on",
+        "fitting room"
+      ]
+    }
+  ]
+}

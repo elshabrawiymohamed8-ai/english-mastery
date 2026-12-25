@@ -1,0 +1,224 @@
+{
+  "day": 38,
+  "week": 6,
+  "date_ar": "السبت 30 يناير 2027",
+  "theme": "العملاء المحتملين · في الجمارك",
+  "words": [
+    {
+      "w": "pipeline",
+      "cat": "work",
+      "pos": "noun",
+      "say": "PYP-lyn",
+      "ar": "العملاء اللي لسه في مراحل البيع",
+      "ex": "I'm meeting five clients from my pipeline.",
+      "ex_ar": "هقابل خمس عملاء من اللي شغال عليهم."
+    },
+    {
+      "w": "lead",
+      "cat": "work",
+      "pos": "noun",
+      "say": "LEED",
+      "ar": "بيانات عميل محتمل",
+      "ex": "This lead came from our website.",
+      "ex_ar": "العميل المحتمل ده جه من موقعنا."
+    },
+    {
+      "w": "conversion rate",
+      "cat": "work",
+      "pos": "noun",
+      "say": "kun-VER-zhun rayt",
+      "ar": "نسبة اللي بيشتروا من المهتمين",
+      "ex": "Our conversion rate is going up.",
+      "ex_ar": "نسبة اللي بيشتروا عندنا بتزيد."
+    },
+    {
+      "w": "outreach",
+      "cat": "work",
+      "pos": "noun",
+      "say": "OWT-reech",
+      "ar": "التواصل مع عملاء جداد",
+      "ex": "We're planning more outreach this month.",
+      "ex_ar": "بنخطط لتواصل أكتر مع عملاء جداد الشهر ده."
+    },
+    {
+      "w": "referral",
+      "cat": "work",
+      "pos": "noun",
+      "say": "ri-FER-ul",
+      "ar": "ترشيح من عميل لعميل",
+      "ex": "Half of my new clients come by referral.",
+      "ex_ar": "نص عملائي الجداد بييجوا بترشيح."
+    },
+    {
+      "w": "customs",
+      "cat": "life",
+      "pos": "noun",
+      "say": "KUS-tumz",
+      "ar": "الجمارك",
+      "ex": "We're going through customs now.",
+      "ex_ar": "إحنا بنعدّي من الجمارك دلوقتي."
+    },
+    {
+      "w": "declare",
+      "cat": "life",
+      "pos": "verb",
+      "say": "di-KLAIR",
+      "ar": "يصرّح بـ (في الجمارك)",
+      "ex": "He declared the cash at the airport.",
+      "ex_ar": "صرّح بالفلوس الكاش في المطار.",
+      "past": "declared"
+    },
+    {
+      "w": "currency exchange",
+      "cat": "life",
+      "pos": "noun",
+      "say": "KER-un-see iks-CHAYNJ",
+      "ar": "صرافة",
+      "ex": "The currency exchange closes at ten.",
+      "ex_ar": "الصرافة بتقفل الساعة عشرة."
+    },
+    {
+      "w": "connecting flight",
+      "cat": "life",
+      "pos": "noun",
+      "say": "kuh-NEK-ting flyt",
+      "ar": "رحلة تكملة",
+      "ex": "My connecting flight leaves at midnight.",
+      "ex_ar": "رحلة التكملة بتاعتي بتطلع نص الليل."
+    },
+    {
+      "w": "jet lag",
+      "cat": "life",
+      "pos": "noun",
+      "say": "JET lag",
+      "ar": "تعب فرق التوقيت",
+      "ex": "I always get jet lag after long flights.",
+      "ex_ar": "دايمًا بتعب من فرق التوقيت بعد الرحلات الطويلة."
+    }
+  ],
+  "quiz": [
+    [
+      "I slept all day after my trip to New York because of ______.",
+      "jet lag"
+    ],
+    [
+      "If you carry a lot of money, you must ______ it.",
+      "declare"
+    ],
+    [
+      "I found this dentist by ______. My friend goes to him.",
+      "referral"
+    ],
+    [
+      "Our first plane was late, so we missed our ______.",
+      "connecting flight"
+    ],
+    [
+      "I need riyals. Is there a ______ in the airport?",
+      "currency exchange"
+    ]
+  ],
+  "sound": {
+    "title": "L في آخر الكلمة",
+    "text": "لسانك يفضل ورا سنانك وصوت الـ L يبقى تقيل: referral, deal, sell.",
+    "practice": "referral · deal · sell · potential · mutual"
+  },
+  "grammar": {
+    "title": "المضارع المستمر للمواعيد",
+    "text": "لميعاد متفق عليه بيوم أو ساعة: am / is / are + ing.",
+    "examples": [
+      [
+        "an appointment",
+        "I'm meeting Ali at three."
+      ],
+      [
+        "a flight",
+        "We're flying on Sunday."
+      ],
+      [
+        "not free",
+        "I'm not working tomorrow."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "متابعة العملاء المحتملين",
+    "lines": [
+      [
+        "Manager",
+        "How is your pipeline this week?"
+      ],
+      [
+        "You",
+        "Strong. I'm meeting two new leads tomorrow."
+      ],
+      [
+        "Manager",
+        "Where did they come from?"
+      ],
+      [
+        "You",
+        "One is a referral, and the other came from our outreach."
+      ],
+      [
+        "Manager",
+        "What's your conversion rate now?"
+      ],
+      [
+        "You",
+        "Around 20 percent. I'm working on it."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "What are you doing this week? Tell me your real appointments, day by day.",
+    "ar": "استخدم المضارع المستمر للمواعيد: On Monday I'm meeting..."
+  },
+  "review": [
+    {
+      "day": 37,
+      "words": [
+        "expand",
+        "growth",
+        "strategy",
+        "potential",
+        "long-term",
+        "boarding pass",
+        "layover",
+        "carry-on",
+        "check in",
+        "aisle seat"
+      ]
+    },
+    {
+      "day": 35,
+      "words": [
+        "summarize",
+        "action item",
+        "take over",
+        "in the loop",
+        "set up",
+        "role model",
+        "look up to",
+        "take after",
+        "upbringing",
+        "bond"
+      ]
+    },
+    {
+      "day": 31,
+      "words": [
+        "deadline",
+        "assign",
+        "delegate",
+        "responsible for",
+        "progress report",
+        "considerate",
+        "selfish",
+        "generous",
+        "jealous",
+        "easygoing"
+      ]
+    }
+  ]
+}

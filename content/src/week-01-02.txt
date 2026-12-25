@@ -1,0 +1,342 @@
+# 1 | Persuading a Client · Everyday Hassles
+negotiate|A B1|to discuss something in order to reach an agreement|We negotiated a lower price for 200 cameras.|negotiate a price; negotiate terms; negotiate with a supplier|bargain|accept|We negotiated about the price > We negotiated the price|You negotiate a price, but you negotiate with a person.
+convince|A B1|to make someone believe or do something|The demo convinced the client to choose our system.|convince a client; fully convinced|persuade|discourage|I convinced him that he buys it > I convinced him to buy it|Use convince + person + to do.
+objection|A B2|a reason why someone does not want to agree|The main objection was the price, not the quality.|raise an objection; handle an objection|concern|agreement|objection on the price > objection to the price|In sales, an objection is normal. It means the client is still listening.
+reluctant|A B2|not willing and slow to do something|The client was reluctant to change suppliers.|reluctant to sign; a reluctant buyer|unwilling|eager|I'm reluctant for signing > I'm reluctant to sign|Softer and more professional than saying "He doesn't want to".
+close a deal|A B1|to finish a sale successfully|We closed the deal with the hotel after two meetings.|close a big deal; help close the deal|finalize a sale|lose a deal|I closed a deal to the client > I closed a deal with the client|You can also say "close" alone: "We closed on Monday."
+run out of|B B1|to have no more of something|We ran out of cable on the first day of the installation.|run out of time; run out of stock; run out of money|use up|have plenty of|The time ran out of us > We ran out of time|The person or company is the subject, not the thing.
+put off|B B1|to delay something to a later time|Please don't put off the site visit again.|put off a meeting; put off a decision|postpone; delay|bring forward|I put off to call him > I put off calling him|Use an -ing verb after it. In formal emails, write postpone.
+end up|B B1|to finally be in a situation you did not plan|We ended up paying for express shipping.|end up doing; end up with|finally be|-|We ended up to pay > We ended up paying|Often used for a result you did not want.
+exhausted|B B1|extremely tired|The technicians were exhausted after the night shift.|completely exhausted; feel exhausted|worn out|energetic|very exhausted > absolutely exhausted|It already means "very tired", so do not add very.
+inconvenient|B B1|causing small problems or not suitable for you|Is Tuesday morning inconvenient for your team?|an inconvenient time; inconvenient for someone|unsuitable|convenient|inconvenient to me > inconvenient for me|A polite way to refuse a time: "I'm afraid that's a little inconvenient."
+R|The Client Who Said No Twice|Short article
+~Omar sells security cameras for a company in Riyadh. Last month, he visited a small hotel. The owner, Mr. Hadi, was reluctant to change his old system. His first objection was the price. His second was the timing. "We are full this week," he said. "It's inconvenient."
+~Omar did not argue. He asked one question: "What happened the last time a guest lost something?" Mr. Hadi stopped smiling. The old cameras were broken that day, and the hotel ended up paying the guest.
+~They negotiated for an hour. Omar agreed to install the new system at night, so the guests were not disturbed. Mr. Hadi was convinced. By the end of the week, Omar was exhausted, but he closed the deal.
+?Why was the timing a problem?|The hotel was full|Omar was on holiday|The cameras were not in stock
+?What made Mr. Hadi change his mind?|Remembering a problem that cost him money|A bigger discount|Advice from another hotel
+?What did Omar agree to do?|Install the system at night|Pay the guest|Repair the old cameras
+L|A Client Worried About the Price
+?What were the client's two problems?|The price and the delivery date|The quality and the colour|The payment and the contract
+?What does the salesperson offer?|Sunday delivery and 5% off|Free delivery and a longer warranty|A new product
+E|To be honest = بصراحة; What if we...? = إيه رأيك لو؟; take 5% off = نخصم ٥٪
+W|Write 4 or 5 sentences about a time you convinced someone. Use at least three of today's words.|Last year I met a client who was reluctant to buy from us. His main objection was the delivery time. I negotiated with our warehouse and we ended up delivering in three days. He was convinced, and we closed the deal that afternoon.
+# 2 | First Contact · Being on Time
+reach out|A B1|to contact someone, often for the first time|I'm reaching out to introduce our company.|reach out to a client; reach out by email|contact|ignore|I reached out him > I reached out to him|Friendly and very common in business emails.
+inquire|C B2|to ask for information formally|I'm writing to inquire about your PoE switches.|inquire about a product; inquire whether|ask|reply|I inquired the price > I inquired about the price|Formal. In conversation, say ask about. British spelling: enquire.
+requirement|A B1|something that you need or must have|One requirement is 30 days of video storage.|meet a requirement; technical requirements|need|option|requirement of storage > requirement for storage|Ask new clients: "What are your main requirements?"
+prospect|A B2|a possible future customer|She called twelve prospects this week.|a new prospect; a qualified prospect|potential customer|existing customer|I have a prospect with the bank (deal) > The bank is a prospect|A lead is a name. A prospect is someone who may really buy.
+schedule|C B1|to plan something for a particular time|Can we schedule the installation for Sunday?|schedule a meeting; schedule a call|arrange|cancel|schedule a meeting in Monday > schedule a meeting for Monday|Also a noun: "I have a busy schedule."
+show up|B B1|to arrive, especially when people expect you|Only one supplier showed up for the site visit.|show up late; show up on time|arrive|be absent|He didn't showed up > He didn't show up|Informal. "He didn't show up" suggests you were annoyed.
+on short notice|B B2|with very little warning before something happens|Thank you for meeting us on short notice.|meet on short notice; cancel on short notice|at the last minute|well in advance|in a short notice > on short notice|British English says "at short notice".
+punctual|B B1|arriving at the right time, not late|Our installation team is punctual and polite.|always punctual; a punctual employee|on time|late|He is punctual on time > He is punctual|It describes a person's habit, not one event.
+stuck in traffic|B B1|not able to move because of too many cars|Sorry, I'm stuck in traffic. I'll be ten minutes late.|get stuck in traffic; still stuck in traffic|delayed on the road|-|I stuck in the traffic > I'm stuck in traffic|Do not say "the traffic" in this expression.
+make it|B B1|to manage to arrive or be present|I'm afraid I can't make it to the meeting.|make it on time; make it to a meeting|attend; get there|miss|I can't make it for come > I can't make it|A friendly way to refuse: "Sorry, I can't make it on Friday."
+R|A Good First Email|Email
+~Subject: Cameras for your new warehouse
+~Dear Ms. Noura,
+~My name is Omar, and I work with NorthGate Systems. I'm reaching out because I read that your company is opening a new warehouse in Jeddah. We help companies protect large buildings with cameras and access control.
+~Every warehouse is different, so I would like to understand your requirements first. Could we schedule a fifteen-minute call next week? I am free on Monday or Wednesday morning. If you can't make it on those days, please suggest another time.
+~I know you are busy, so I promise to be punctual and brief.
+~Kind regards, Omar
+?Why is Omar writing to Ms. Noura?|Her company is opening a new warehouse|She asked him for a price|He wants a job at her company
+?What does he ask for?|A short phone call|A visit to Jeddah|A list of products
+?What does he want to understand first?|What her company needs|How much money she has|Who her supplier is
+L|The First Call with a Prospect
+?What was wrong with the client's last supplier?|Deliveries were late|Prices were high|Nobody answered the phone
+?When will they meet?|Tomorrow at four|Next week|Today at two
+E|What is your main requirement? = إيه أهم حاجة محتاجها؟; That's short notice = ده وقت ضيق; I can make it at four = أقدر أكون موجود الساعة ٤
+W|Write a short first email to a prospect. Say who you are, why you are writing, and suggest a call.|Dear Mr. Khaled, // My name is Ali, and I work for a company that supplies network equipment. I'm reaching out because your new office opens soon. I would like to learn about your requirements. Could we schedule a short call on Tuesday? // Kind regards, Ali
+# 3 | Quotes and Payment · Running Errands
+quote|A B1|a price that a company offers for a job or product|Please send me a quote for 40 indoor cameras.|send a quote; request a quote; a detailed quote|quotation|-|a quote of cameras > a quote for cameras|Quotation is more formal. The verb is also quote: "We quoted 9,000."
+estimate|A B1|a careful guess about cost, size or time|This is only an estimate. The final price depends on the site.|a rough estimate; give an estimate|approximation|exact figure|estimate about the cost > estimate of the cost|An estimate can change. A quote is usually fixed.
+affordable|A B1|not too expensive for people to buy|We offer affordable systems for small shops.|an affordable price; affordable for families|reasonably priced|expensive|a cheap solution (to a client) > an affordable solution|Cheap can suggest bad quality. Affordable sounds positive.
+upfront|A B2|paid before the work starts|We ask for 30% upfront and the rest on delivery.|pay upfront; an upfront payment|in advance|on delivery|pay by upfront > pay upfront|Also means honest: "She was upfront about the delay."
+installment|A B2|one of several regular payments for something|The hotel paid in four equal installments.|pay in installments; a monthly installment|part payment|lump sum|pay by installments monthly > pay in monthly installments|British spelling: instalment.
+run errands|B B1|to make short trips to do small jobs|I'm running errands near your office. Can I drop off the samples?|run a few errands; have errands to run|do small jobs|-|make errands > run errands|Bank, pharmacy, dry cleaner: these are all errands.
+drop off|B B1|to take someone or something to a place and leave|The courier dropped off the samples at reception.|drop off a package; drop off the kids|deliver|pick up|drop off it > drop it off|Put it or them in the middle.
+pick up|B B1|to collect someone or something|You can pick up the order from our warehouse.|pick up an order; pick someone up from the airport|collect|drop off|pick up me > pick me up|Also means improve: "Sales picked up in March."
+detour|B B2|a longer way that you take to avoid a problem|The truck took a detour because the road was closed.|take a detour; make a detour|longer route|direct route|do a detour > take a detour|You can use it for conversations too: "Sorry for the detour. Back to the price."
+shortcut|B B1|a quicker way to go somewhere or do something|There is no shortcut to building trust with a client.|take a shortcut; a shortcut to|quick way|long way|shortcut for success > shortcut to success|On a computer, a shortcut is a quick key.
+R|Quote or Estimate?|Short article
+~Many small companies use the words quote and estimate as if they were the same. They are not. An estimate is a careful guess. It helps the client plan, but the final price can change. A quote is a promise. When the client accepts it, the price is fixed.
+~Problems start when a seller sends an estimate and the client reads it as a quote. Last year, one installer estimated 8,000 riyals for a job. On the day, he found that the old cables were useless. The price went up to 11,000, and the client was furious.
+~There is no shortcut here. Visit the site first, write down what is included, and say clearly what the client pays upfront. If the total is high, offer installments. An affordable plan is often better than a cheap price.
+?What is the main difference between the two words?|A quote is fixed, but an estimate can change|A quote is cheaper than an estimate|An estimate is only for large projects
+?Why did the installer's price go up?|He had to replace the old cables|The client asked for more cameras|He forgot to add tax
+?What does the writer advise first?|Visit the site|Give a discount|Ask for full payment
+L|Paying in Installments
+?How much does the client pay at the start?|25%|30%|Nothing
+?How will the client get the order?|Collect it or have it delivered to the office|Only by courier|From a shop near the office
+E|Is this your final quote? = ده آخر سعر؟; pay upfront = يدفع مقدم; The rest is in three installments = الباقي على ٣ أقساط
+W|Write a short message to a client. Send your quote and explain the payment plan.|Dear Ms. Huda, // Please find our quote for 20 cameras attached. The total is 18,000 riyals, including installation. You pay 30% upfront and the rest in two installments. The price is valid for two weeks. Please call me if anything is unclear. // Best regards, Sami
+# 4 | Product Strengths · Things That Break
+durable|A B2|strong and able to last a long time|These cameras are durable enough for desert heat.|a durable material; highly durable|long-lasting|fragile|durable against years > durable for years|Good for describing outdoor equipment.
+feature|A B1|an important part or function of a product|The most useful feature is night vision.|a key feature; a new feature; safety features|function|-|the feature of it is good > it has good features|A feature is what it has. A benefit is what the client gains.
+benefit|A B1|a good result or advantage that you get|The main benefit is lower maintenance costs.|a real benefit; benefit from|advantage|drawback|benefit of our service (verb) > benefit from our service|Clients buy benefits, not features.
+reliable|A B1|something or someone you can trust to work well|We need a reliable internet connection for the cameras.|a reliable supplier; highly reliable|dependable|unreliable|reliable on > reliable|A person can be reliable too: "She's very reliable."
+guarantee|A B1|a promise that something will work or happen|We guarantee delivery within ten days.|a two-year guarantee; guarantee quality|warranty|-|guarantee for you the quality > guarantee the quality|Be careful: only guarantee what you control.
+break down|B B1|to stop working because of a problem|The old recorder broke down during the weekend.|the car broke down; keep breaking down|stop working|work properly|The car broke > The car broke down|Use it for machines and cars, not for cups or windows.
+leak|B B1|when liquid or gas comes out of a hole by mistake|Water leaked into the outdoor camera.|a water leak; the pipe is leaking|drip|-|The water is leaking the pipe > The pipe is leaking|Information can leak too: "The price list leaked."
+get rid of|B B1|to throw away or remove something you do not want|We want to get rid of the old analog system.|get rid of old furniture; get rid of a problem|remove|keep|get rid from > get rid of|Informal. In a report, write remove or replace.
+replace|D B1|to put a new thing in the place of an old one|We replaced ten analog cameras with IP cameras.|replace a part; replace A with B|substitute|keep|replace it by a new one > replace it with a new one|Remember: replace the OLD with the NEW.
+worn out|B B2|too old or used to work well; very tired|The cables were worn out after fifteen years.|worn-out shoes; completely worn out|old and damaged|brand new|worn from old > worn out|It describes things and people: "I'm worn out today."
+R|Features Tell, Benefits Sell|Short article
+~A new salesperson often starts like this: "This camera has four megapixels, H.265 and an IP67 case." The client nods politely and thinks about lunch.
+~An experienced salesperson talks about the same camera differently: "You can read a car's number plate at night. You need half the storage, so you save money every month. And the camera is durable, so rain and dust are not a problem."
+~The features are the same. The second version explains the benefit of each one. There is an easy trick: after every feature, say "which means that". The case is IP67, which means that water can't leak inside. The lens is good at night, which means that you can replace two guards with one reliable system.
+~Try it with your own product today. If you cannot finish the sentence, the client doesn't need that feature.
+?What is the problem with the first salesperson?|He only lists technical details|He talks too slowly|He gives the wrong price
+?What does the phrase "which means that" help you do?|Connect a feature to a benefit|Compare two competitors|Finish the meeting
+?What should you do if you can't finish the sentence?|Accept that the feature isn't important to the client|Learn more technical words|Offer a discount
+L|Comparing with an Old Machine
+?What was wrong with the old machine?|It broke down every month|It was too slow|It was too big
+?How long is the guarantee on the new one?|Two years|One year|Five years
+E|worn out = متهالك; That's a real benefit = دي ميزة حقيقية; What other features does it have? = فيه مميزات إيه تاني؟
+W|Describe one product you sell. Give two features and explain the benefit of each with "which means that".|We sell a small network recorder. It has a four-terabyte disk, which means that the client can keep one month of video. It is also silent and durable, which means that it can stay in a small office for years. It is a reliable choice for shops.
+# 5 | Complaints · Feelings
+complaint|A B1|a statement that something is wrong or not good enough|We received a complaint about the installation team.|make a complaint; handle a complaint|criticism|praise|I want to do a complaint > I want to make a complaint|The verb is complain: "He complained about the noise."
+refund|A B1|money that is given back to you|We gave a full refund because the item was faulty.|a full refund; ask for a refund|repayment|charge|refund the customer his money back > refund the customer|As a verb: "They refunded the deposit."
+compensate|A B2|to give something to someone because of loss or damage|We compensated the client for the two-day delay.|compensate someone for a delay|make up for|-|compensate him by the delay > compensate him for the delay|Compensate a person FOR a problem WITH something.
+defective|D B2|not working because it was made badly|Three of the power supplies were defective.|a defective product; a defective part|faulty|in perfect condition|The product has defective > The product is defective|Faulty is more common in British English.
+apologize|C B1|to say sorry|I apologize for the late reply.|apologize for a mistake; apologize to a client|say sorry|-|I apologize about the delay > I apologize for the delay|Apologize TO a person FOR a problem.
+frustrated|B B1|annoyed because you cannot do what you want|The client was frustrated because the app kept closing.|feel frustrated; frustrated with|annoyed|satisfied|I'm frustrating > I'm frustrated|-ed describes the person. -ing describes the thing.
+relieved|B B1|happy because a worry has gone|We were relieved when the shipment finally cleared customs.|relieved to hear; feel relieved|reassured|worried|I relieved to hear that > I was relieved to hear that|"What a relief!" is a natural reaction to good news.
+overwhelmed|B B2|having too much to deal with|The support team is overwhelmed with calls this week.|feel overwhelmed; overwhelmed by work|snowed under|in control|I overwhelmed in work > I'm overwhelmed with work|A professional way to say you have too much work.
+embarrassed|B B1|feeling shy or ashamed about something|I was embarrassed when I called the client by the wrong name.|feel embarrassed; embarrassed about|ashamed|proud|I'm embarrassing > I'm embarrassed|"An embarrassing mistake", but "I was embarrassed".
+calm down|B B1|to become relaxed after being angry or upset|Let him calm down before you explain the solution.|calm someone down; try to calm down|relax|get upset|Calm down! (to a client) > I understand why you're upset|Never tell an angry client to calm down. It makes things worse.
+R|The Box with the Wrong Cameras|Short story
+~On Thursday afternoon, Reem's phone rang. It was a school manager, and he was frustrated. The cameras had arrived, but four of them were defective, and the school was opening on Sunday.
+~Reem felt overwhelmed. Her boss was travelling and the warehouse was closed. She wanted to explain that it was not her mistake. Instead, she took a breath and said, "I apologize. You're right to be upset. Let me solve this today."
+~She called a technician who lived near the warehouse. He opened it, tested four new cameras and dropped them at the school at nine in the evening. To compensate the client, Reem added one free year of support.
+~The manager calmed down. On Sunday, he sent a message: "Problems happen. What matters is how people answer." Reem was relieved, and she kept that message on her wall.
+?Why was the timing difficult?|The school was opening in a few days|It was the first day of school|The client was travelling
+?What did Reem NOT do?|Explain that it wasn't her fault|Say sorry|Call a technician
+?What did the manager's message mean?|A good response is more important than a perfect start|He wanted another discount|He planned to change suppliers
+L|An Unhappy Client
+?What was the problem?|The printer was faulty|The printer was late|The printer was too expensive
+?What will the client probably get?|A new printer and free ink|A refund only|A repair next week
+E|You were right to call us = عندك حق إنك كلمتنا; it was a lot of trouble = كانت لخبطة كبيرة; give you a refund = نرجعلك فلوسك
+W|A client received a defective item. Write a short reply: apologize, offer a solution and give a time.|Dear Mr. Adel, // I apologize for the defective camera you received. I understand how frustrating this is. We will replace it tomorrow before noon, and there is no extra charge. To compensate you for the trouble, we have added three months of support. // Kind regards, Reem
+# 6 | Shipping and Delivery · Personal Decisions
+shipment|A B1|goods that are sent together|The shipment of switches arrives on Tuesday.|track a shipment; a delayed shipment|delivery|-|The shipment was shipped > The shipment was sent|Shipment is the goods. Shipping is the service or cost.
+invoice|A B1|a document that shows how much a customer must pay|Please send the invoice to our finance team.|issue an invoice; pay an invoice; an unpaid invoice|bill|-|make an invoice for the client > issue an invoice to the client|A quote comes before the sale. An invoice comes after.
+on track|A B1|going as planned|The project is on track for the end of March.|stay on track; back on track|on schedule|behind schedule|The project is in track > The project is on track|A quick, positive answer to "How is the project going?"
+dispatch|A B2|to send goods or people somewhere|We dispatched the order from Dammam this morning.|dispatch an order; dispatch a technician|send out|receive|dispatch the order for you > dispatch the order to you|More formal than send. Common in delivery messages.
+keep in touch|C B1|to continue to communicate with someone|Let's keep in touch about the next project.|keep in touch with a client; keep in touch by email|stay in contact|lose touch|keep in touch to him > keep in touch with him|A warm way to end a meeting.
+figure out|B B1|to find the answer or understand something|Our engineer figured out why the signal was weak.|figure out the problem; figure out how to|work out|-|figure out it > figure it out|Informal but fine in most offices.
+regret|B B1|to feel sorry about something you did|He regretted choosing the cheapest installer.|regret a decision; regret doing|feel sorry about|be glad about|I regret to buy it > I regret buying it|"We regret to inform you" is formal, for bad news only.
+look forward to|C B1|to feel happy about something that will happen|I look forward to meeting your team on Monday.|look forward to hearing from you|be excited about|dread|I look forward to hear from you > I look forward to hearing from you|To is a preposition here, so use -ing.
+turn down|B B1|to refuse an offer or request|They turned down our first offer.|turn down an offer; turn down a job|reject; decline|accept|turn down from the offer > turn down the offer|Decline is the polite, formal word.
+worth it|B B1|good enough for the time, money or effort|The training was expensive, but it was worth it.|definitely worth it; not worth it|worthwhile|a waste of time|It worths it > It's worth it|Worth is not a verb. Always use be: "It's worth visiting."
+R|Order Update|Email
+~Subject: Your order 4471 is on its way
+~Dear Mr. Faris,
+~Good news. We dispatched your shipment of 60 cameras from Dubai this morning. It should reach your office on Wednesday, so the project is still on track.
+~You may notice one change. The factory ran out of the white model, and we did not want to delay you. We figured out a solution: twelve of the cameras are grey, and you will pay 10% less for them. If you prefer to turn down this option, please tell me before noon tomorrow, and we will send white ones next week.
+~The invoice is attached. The payment date has not changed.
+~I look forward to hearing from you.
+~Best regards, Sara
+?What is different about the order?|Some cameras are a different colour|Some cameras are missing|It will arrive a week late
+?What does the client get because of the change?|A lower price on twelve cameras|A later payment date|Free installation
+?What must the client do if he is not happy?|Contact Sara before noon tomorrow|Return the whole order|Refuse to pay the invoice
+L|Where Is My Order?
+?Why was the shipment late?|There was a mistake on a document|The truck broke down|It was out of stock
+?When will it arrive?|Tomorrow at ten|On Sunday|On Saturday
+E|It was due on Sunday = كان مفروض يوصل الأحد; Let me check = خليني أشوف; I'll keep in touch = هفضل على تواصل معاك
+W|Write a short delivery update to a client. Say when you dispatched the order and when it will arrive.|Dear Ms. Lina, // We dispatched your order this morning. It should arrive on Tuesday before three o'clock. Everything is on track, and the invoice is attached. The driver will call you one hour before delivery. I look forward to hearing from you. // Best regards, Tarek
+# 7 | Earning Trust · Friends and Relationships
+loyal|A B1|always supporting the same person or company|Loyal customers get priority support.|a loyal customer; stay loyal to|faithful|disloyal|loyal with the brand > loyal to the brand|The noun is loyalty: "customer loyalty".
+trustworthy|A B2|able to be trusted|Clients buy from people who seem trustworthy.|a trustworthy partner; seem trustworthy|honest|dishonest|He is a trusty man > He is a trustworthy man|Stronger than nice. It is about honesty.
+reputation|A B2|the opinion that people have about someone or something|The company has a good reputation for after-sales service.|build a reputation; damage a reputation|name|-|He has a good reputation of quality > He has a good reputation for quality|A reputation FOR something, WITH someone.
+exceed expectations|A B2|to be better than people hoped|The new system exceeded the client's expectations.|exceed all expectations; exceed someone's expectations|go beyond|disappoint|exceed about my expectations > exceed my expectations|A strong phrase for a CV or a report.
+repeat customer|A B1|someone who buys from the same place again|Half of our revenue comes from repeat customers.|win repeat customers; reward repeat customers|regular customer|first-time buyer|a repeated customer > a repeat customer|A repeat customer costs less than a new one.
+get along with|B B1|to have a friendly relationship with|I get along well with our main supplier.|get along well with; get along with colleagues|get on with|clash with|I get along my boss > I get along with my boss|British English often says "get on with".
+catch up with|B B1|to meet and share news; to reach the same level|Let's catch up next week about the hospital project.|catch up with a friend; catch up on work|meet up with|-|I catched up with him > I caught up with him|Catch up WITH a person, but catch up ON work.
+acquaintance|B B2|someone you know a little, not a close friend|An acquaintance at the ministry introduced us.|a business acquaintance; a mutual acquaintance|contact|close friend|He is my acquaintance friend > He is an acquaintance|More polite and exact than "someone I know".
+hospitable|B B2|friendly and generous to visitors|Our hosts in Jeddah were very hospitable.|hospitable people; a hospitable family|welcoming|unfriendly|They are very hospital > They are very hospitable|The noun is hospitality: "Thank you for your hospitality."
+hang out|B B1|to spend relaxed time with people|After the exhibition, we hung out with the team from Cairo.|hang out with friends; a place to hang out|spend time|-|We hanged out > We hung out|Informal. With clients, say "spend time together".
+R|Why Customers Come Back|Short article
+~Finding a new customer is expensive. You advertise, you call, you visit, and most people still say no. A repeat customer is different. They already know your name, and they already trust you.
+~So why do people come back? Price is only part of the answer. In interviews, loyal customers often mention small things. The technician was polite. Someone called a week later to check that everything was working. The company admitted a mistake quickly.
+~These things exceed expectations because most companies stop caring after the payment. A good reputation grows slowly, one conversation at a time, and an unhappy customer can damage it in one evening on social media.
+~You don't have to be friends with your clients. But you should be trustworthy, answer the phone, and remember what they told you last time.
+?According to the text, why is a repeat customer valuable?|They already know and trust the company|They always pay more|They never have problems
+?What do loyal customers often remember?|Small signs of care|The lowest price|The company's advertising
+?What is the writer's opinion about reputation?|It takes time to build and is easy to damage|It depends only on the product|It is less important than price
+L|A Former Client Returns
+?How did the client first hear that the company was good?|From someone they know|From an advert|From a website
+?How does the client feel about the product?|Very happy|Disappointed|Not sure
+E|It's great to see a repeat customer = جميل إننا نشوف عميل رجع تاني; I'm happy to hear that = مبسوط إني أسمع كده; Please thank him for me = اشكره بالنيابة عني
+W|Write a thank-you message to a loyal customer. Mention one thing you like about working with them.|Dear Mr. Nabil, // Thank you for choosing us again. You have been a loyal customer for three years, and we enjoy working with your team because you always explain your needs clearly. We hope the new system exceeds your expectations. Please call me any time. // Warm regards, Dina
+# 8 | Handling Phone Calls · Tidying the House
+get back to|C B1|to reply to someone later|I'll check the stock and get back to you by noon.|get back to someone on; get back to you shortly|reply to|ignore|I'll back to you > I'll get back to you|Always add a time. It sounds much more reliable.
+hang up|C B1|to end a phone call|Don't hang up. I'm connecting you to support.|hang up the phone; hang up on someone|end the call|pick up|He hanged up on me > He hung up on me|"He hung up ON me" means he was rude.
+put on hold|C B1|to make someone wait on the phone; to pause a plan|Can I put you on hold for a moment?|put a caller on hold; put a project on hold|ask to wait|resume|put on hold him > put him on hold|A project can be on hold too.
+voicemail|C B1|a recorded phone message|I left a voicemail about the site visit.|leave a voicemail; check your voicemail|voice message|-|I let a voicemail > I left a voicemail|Say your name, number and reason in the first ten seconds.
+clarify|C B2|to make something clear and easy to understand|Could you clarify the payment terms?|clarify a point; clarify the details|explain|confuse|clarify me the point > clarify the point for me|Very useful in meetings: "Just to clarify, ..."
+tidy up|B B1|to make a place clean and organized|The team tidied up the site before leaving.|tidy up the kitchen; tidy up after yourself|clean up|make a mess|tidy up it > tidy it up|You can tidy up a document: fix small mistakes.
+household chores|B B1|regular jobs at home like cleaning and washing|Smart devices can reduce household chores.|do household chores; share the chores|housework|-|make the household chores > do the household chores|Chores is countable. Housework is not.
+spill|B B1|to let a liquid fall by accident|Someone spilled coffee on the control panel.|spill coffee; spill water on|knock over|-|I spilled the coffee over my shirt by fault > I accidentally spilled coffee on my shirt|"Spill the beans" means to tell a secret.
+mess|B B1|a dirty or untidy situation|The cabling behind the rack is a mess.|make a mess; what a mess|disorder|order|do a mess > make a mess|You can also "mess up" a job: do it badly.
+wipe|B B1|to clean something with a cloth|Wipe the lens with a soft, dry cloth.|wipe the table; wipe down|clean|-|wipe the lens by a cloth > wipe the lens with a cloth|To wipe a disk means to delete everything on it.
+R|Five Rules for Better Business Calls|Tips
+~Good phone manners are simple, but many companies forget them.
+~First, answer before the fourth ring and say your name. Second, never put a caller on hold without asking. "Can I put you on hold for a minute?" is enough. If it takes longer, come back and tell them. Third, clarify the important details before you hang up: names, numbers and dates.
+~Fourth, if you don't know the answer, don't guess. Say, "Let me check and get back to you before three." Then do it, even if you have no news yet. Fifth, keep your voicemail message short. Nobody wants to listen for two minutes before they can speak.
+~None of these rules costs money. But when a client has to choose between two suppliers with similar prices, the one who answers the phone well often wins.
+?What should you do before putting someone on hold?|Ask for permission|Take their number|End the call
+?What should you do if you promised to call back but have no news?|Call anyway|Wait until you know|Send the problem to a colleague
+?Why does the writer mention two suppliers?|To show that phone service can decide a sale|To compare their prices|To explain why calls are expensive
+L|The Call That Was Cut Off
+?Why did the client hang up in the morning?|He waited too long|The price was too high|He had the wrong number
+?What does the price include?|Delivery and setup|Only delivery|Training
+E|somebody put me on hold = حد خلاني أستنى على الخط; I'm sorry about that = آسف على اللي حصل; Can you clarify the price? = ممكن توضح السعر؟
+W|You missed a client's call. Write a short message to apologize and say when you will call back.|Hello Mr. Saad, // I'm sorry I missed your call this morning. I listened to your voicemail, and I understand you need to clarify the delivery date. I'm checking it with our warehouse now, and I'll get back to you before two o'clock today. // Thanks, Yara
+# 9 | Avoiding Misunderstandings · Rushed Mornings
+interrupt|C B1|to stop someone while they are speaking or working|Sorry to interrupt, but the client is on the phone.|interrupt a meeting; interrupt someone|cut in|let someone finish|Sorry for interrupt you > Sorry to interrupt you|"Sorry to interrupt" is the polite way to enter a conversation.
+misunderstand|C B1|to understand something in the wrong way|I think I misunderstood your requirement.|completely misunderstand; misunderstand a message|get wrong|understand|You misunderstood me! > Maybe I didn't explain it clearly|It is more diplomatic to blame your explanation than the client.
+rephrase|C B2|to say something again in different words|Let me rephrase the question.|rephrase a question; let me rephrase that|reword|repeat|rephrase it by another way > rephrase it|Useful when you make a mistake in English. Just rephrase.
+spell out|C B2|to explain something very clearly and in detail|The contract spells out what is included.|spell out the terms; spell out a word|explain in detail|hint|spell out me the name > spell the name out for me|Two meanings: say each letter, or explain in detail.
+double-check|C B1|to check something again to be sure|Please double-check the quantities before we order.|double-check the numbers; double-check with|verify|assume|double-check from the number > double-check the number|Sounds careful, not doubtful.
+oversleep|B B1|to sleep longer than you planned|The driver overslept, so the delivery was late.|oversleep and miss|sleep in|wake up early|I overslept my alarm > I overslept|Oversleep is by accident. Sleep in is on purpose.
+set an alarm|B B1|to prepare a clock or system to make a sound|Set the alarm before you leave the showroom.|set an alarm for six; set the alarm|-|turn off the alarm|make an alarm at 6 > set an alarm for 6|You set a phone alarm and a security alarm.
+skip|B B1|to not do or have something you normally do|Let's skip the introduction and go to the prices.|skip breakfast; skip a meeting; skip a step|miss out|attend|I skipped from breakfast > I skipped breakfast|Skipping a safety step on site is dangerous.
+rush|B B1|to do something or go somewhere too quickly|Don't rush the client. Give him time to think.|rush to work; in a rush; rush a decision|hurry|take your time|I'm in rush > I'm in a rush|"No rush" means you can take your time.
+grab a bite|B B1|to eat something quickly|Shall we grab a bite before the site visit?|grab a bite to eat; grab a quick bite|have a snack|-|grab a bite of eat > grab a bite to eat|Informal and friendly. Fine with a client you know well.
+R|Twelve or Twenty?|Short story
+~Yousef overslept on Monday. He skipped breakfast, rushed to the office and answered the phone while he was still taking off his jacket.
+~"We need twenty outdoor cameras," the client said. A truck passed at that moment. Yousef heard "twelve". He was in a rush, so he did not double-check. He wrote 12 on the order and sent it.
+~On Wednesday, the installation team arrived at the client's factory with eight cameras missing. The client was polite, but he had already stopped the production line for the day.
+~Now Yousef has a small note on his screen. It says: "Numbers: repeat, rephrase, write." At the end of every call, he says, "Let me repeat that to make sure I didn't misunderstand." It takes ten seconds. The mistake cost his company two days.
+?Why did Yousef write the wrong number?|He misheard it and didn't check|The client changed the order|His pen stopped working
+?Why was the mistake serious for the client?|The production line had stopped|The cameras were broken|The price was higher
+?What does Yousef do now?|Repeats important details on every call|Sends a colleague to answer the phone|Arrives at work an hour early
+L|A Mix-up with an Order
+?How many boxes did the client order?|Twenty|Twelve|Ten
+?What will the salesperson do next?|Confirm everything in an email|Come to the office|Send twelve more boxes
+E|The line was bad = الخط كان وحش; Let me rephrase = خليني أقولها بطريقة تانية; I'll spell out everything = هكتب كل حاجة بالتفصيل
+W|Write a message to a client to confirm an order after a phone call. Repeat the numbers clearly.|Dear Mr. Majed, // Thank you for your call. Let me double-check the details: twenty outdoor cameras, black, delivered to your factory on Wednesday at nine. If I misunderstood anything, please tell me today. I'll send the invoice after your confirmation. // Regards, Yousef
+# 10 | Urgent Problems · Power and Appliances
+respond|C B1|to answer or react|We respond to urgent requests within two hours.|respond to an email; respond quickly|reply|ignore|respond on the email > respond to the email|The noun is response: "a quick response".
+inform|C B1|to tell someone officially|Please inform the client about the new date.|inform someone of; keep someone informed|notify|hide from|inform to the client > inform the client|Formal. "Keep me informed" is polite and natural.
+concern|C B1|a worry; something important to someone|I understand your concern about data security.|raise a concern; a major concern|worry|-|I have a concern from the price > I have a concern about the price|A polite word for a problem or objection.
+urgent|C B1|needing attention immediately|This is urgent: the main gate camera is offline.|an urgent request; urgent repairs|pressing|not important|It's very urgently > It's very urgent|Use it rarely, or people stop believing you.
+transfer|C B1|to move someone or something to another place|I'll transfer you to the technical department.|transfer a call; transfer money; transfer data|move|-|transfer you for the manager > transfer you to the manager|Also for money: "a bank transfer".
+plug in|D B1|to connect a device to electricity or another device|Plug in the switch and wait for the green light.|plug in a charger; plug it in|connect|unplug|plug in it > plug it in|"Plug and play" means it works as soon as you connect it.
+switch off|D B1|to stop a device using a button|Switch off the power before you open the cabinet.|switch off the lights; switch it off|turn off|switch on|close the light > switch off the light|Never say "close" or "open" for lights and devices.
+power outage|D B2|a time when there is no electricity|The UPS protects the cameras during a power outage.|a sudden power outage; during an outage|blackout|-|The electricity cut > There was a power outage|British English says "power cut".
+out of order|B B1|not working (a public machine)|The access card reader on the third floor is out of order.|the lift is out of order|broken|in working order|My phone is out of order > My phone isn't working|Use it for public machines, not personal things.
+repair|D B1|to fix something that is broken|Our technician repaired the gate motor on site.|repair a device; under repair|fix|damage|I repaired my car at the garage > I had my car repaired at the garage|Fix is informal. Repair is better in a report.
+R|Service Report: Main Gate|Report
+~Client: Al Noor Medical Centre. Date: 11 March. Technician: Bilal.
+~The client informed us at 7:40 that the gate camera and the card reader were out of order. The request was marked urgent, and we responded at 8:25.
+~The cause was a power outage during the night. When the electricity returned, the voltage was too high and damaged one power supply. The camera itself was not damaged.
+~Work done: I switched off the main power, replaced the power supply, plugged in the devices again and tested both of them for thirty minutes. Everything is working.
+~The client raised one concern: this was the second outage this month. I recommend a small UPS for the gate cabinet. It would protect the devices and keep them running for about two hours. Repairing the damage each time will cost more than the UPS.
+?How long did the team take to respond?|45 minutes|Two hours|One day
+?What was damaged?|A power supply|The camera|The card reader
+?Why does Bilal recommend a UPS?|To avoid paying for repeated repairs|To make the camera clearer|Because the client asked for one
+L|The Power Is Out at the Client's Site
+?What happened first?|The electricity went off|The client called a technician|The system was updated
+?What did the technical team do last week?|Fixed the same kind of problem|Installed the system|Visited another client
+E|I understand your concern = فاهم قلقك; I'll inform the technical team = هبلّغ الفريق الفني; Can you transfer me? = ممكن تحوّلني؟
+W|Write a short service report: what the problem was, what you did, and what you recommend.|The client informed us that two cameras were out of order after a power outage. We responded within one hour. The technician replaced a damaged power supply, plugged in the cameras and tested them. Both are working now. We recommend installing a UPS to protect the system in the future.
+# 11 | Introducing a Product · Relaxing
+pitch|A B2|to try to sell an idea or product by talking about it|She pitched the access control system in five minutes.|pitch an idea; a sales pitch|present|-|I pitched to the product > I pitched the product to them|Also a noun: "a two-minute pitch".
+brochure|A B1|a small book with information and pictures about a product|I'll leave a brochure with the technical details.|a product brochure; hand out brochures|leaflet|-|a brochure for our products (pronounced bro-chor) > say BROH-shoor|A brochure opens doors, but a conversation closes deals.
+demonstrate|A B1|to show how something works|Let me demonstrate how the face recognition works.|demonstrate a product; demonstrate how to|show|-|demonstrate you the product > demonstrate the product to you|The noun is demonstration, or demo for short.
+impress|A B1|to make someone admire you or something|The speed of the search impressed the security manager.|impress a client; impressed with|win over|disappoint|I'm impressed from the quality > I'm impressed with the quality|"I'm impressed" is a sincere compliment.
+curious|B B1|wanting to know or learn something|I'm curious: how do you store the video now?|curious about; curious to know|interested|uninterested|I'm curious in > I'm curious about|"I'm curious" makes a sales question sound friendly.
+unwind|B B2|to relax after work or stress|After the exhibition, we needed a day to unwind.|unwind after work; a way to unwind|relax|stress out|I unwinded > I unwound|The past is irregular: unwound, rhymes with sound.
+take a nap|B B1|to sleep for a short time in the day|He took a short nap before the night installation.|take a short nap; a twenty-minute nap|have a rest|-|I make a nap > I take a nap|Napping at your desk is not the same as a break!
+binge-watch|B B2|to watch many episodes one after another|I binge-watched a series on negotiation last weekend.|binge-watch a series; binge-watch all night|-|-|I binge-watched on the series > I binge-watched the series|Good for English practice if you turn on English subtitles.
+stay up late|B B1|to go to bed later than usual|We stayed up late to finish the tender documents.|stay up late working; stay up late watching|-|go to bed early|stay up to late > stay up late|Add an -ing verb: "stay up late studying".
+cozy|B B1|warm, comfortable and relaxing|The meeting room is small but cozy.|a cozy room; a cozy evening|comfortable|unwelcoming|I feel cozy with him > I feel comfortable with him|Use it for places, not for people. British spelling: cosy.
+R|A Demo That Worked|Case study
+~A furniture chain with nine shops wanted to know how many people entered each shop. Two suppliers came to pitch their systems on the same day.
+~The first brought a forty-page brochure and talked for an hour. The managers were polite, but nobody asked a question.
+~The second supplier brought one camera and a laptop. She put the camera above the meeting room door and said, "Please walk in and out. I'm curious to see if it can count you." People laughed, stood up and tried it. The number on the screen was right every time. Then she demonstrated one simple report: busy hours, by shop.
+~The managers were impressed because they could see their own problem on the screen. The second supplier's price was 12% higher. She won the contract.
+?How was the second pitch different?|People could try the product themselves|It was longer and more detailed|It had a lower price
+?What did the client need to know?|The number of visitors to each shop|How to stop theft|Which furniture sold best
+?What is the main lesson?|Show the solution to the client's own problem|Always bring a brochure|Offer the lowest price
+L|After the Presentation
+?What impressed the clients most?|How fast it was|How cheap it was|How it looked
+?What will probably happen next?|The clients will call this week|They will visit the factory|They will ask for a new model
+E|How was the meeting? = الاجتماع كان عامل إزاي؟; Did anything impress them? = فيه حاجة عجبتهم؟; They promised to call = وعدوا إنهم هيتصلوا
+W|Write a 60-second pitch for one product. Start with a question about the client's problem.|How many hours does your team lose looking for old video? Our recorder finds a person or a car in seconds. You choose the time and the colour, and it shows you the result. Last month it impressed a shopping mall that used to need two hours per search. Can I demonstrate it in your office?
+# 12 | Solving a Client's Problem · Renting a Home
+assist|C B1|to help, in a formal way|Our engineers can assist you during the installation.|assist a customer; assist with|help|-|assist you to the setup > assist you with the setup|"How may I assist you?" is formal service language.
+handle|A B1|to deal with a situation, job or person|Rana handles all our government projects.|handle a complaint; handle pressure|deal with|avoid|handle with the problem > handle the problem|No preposition: "I'll handle it."
+resolve|A B2|to find a solution to a problem|We resolved the issue within one day.|resolve an issue; resolve a dispute|solve|-|resolve for the problem > resolve the problem|Slightly more formal than solve. Great in reports.
+escalate|A B2|to send a problem to a higher level|If it isn't fixed today, I'll escalate it to the manufacturer.|escalate an issue; escalate to management|pass up|settle|escalate the issue for the manager > escalate the issue to the manager|Tell your client before you escalate, not after.
+supervisor|A B1|a person who is in charge of workers|The site supervisor signed the delivery note.|a site supervisor; report to a supervisor|team leader|-|my supervisor on work > my supervisor at work|The verb is supervise.
+landlord|B B1|a person who owns a home and rents it to you|We need the landlord's permission to drill the walls.|pay the landlord; a helpful landlord|owner|tenant|the landlord of me > my landlord|The person who rents is the tenant.
+lease|B B2|a legal agreement to rent something|The shop's lease ends in December.|sign a lease; a one-year lease|rental agreement|-|I leased my flat from the tenant > I leased my flat to a tenant|Companies lease cars and equipment too.
+move in|B B1|to start living or working in a new place|The client moves in next month, so the network must be ready.|move in with; ready to move in|settle in|move out|move in to the new house > move into the new house|Move in (no object), move into (with a place).
+furnished|B B1|with furniture already in it|They rented a furnished office for six months.|a fully furnished flat; partly furnished|equipped|unfurnished|a flat with furnitures > a furnished flat|Furniture is uncountable: never "furnitures".
+utility bill|B B2|a regular bill for electricity, water or gas|Smart sensors reduced the utility bills by 15%.|pay the utility bills; a high utility bill|-|-|the bill of electricity > the electricity bill|You often need one as proof of address.
+R|When Should You Escalate?|Workplace advice
+~Some employees escalate every small problem to their supervisor. Others wait until the client is shouting. Both are mistakes.
+~A simple test can help. Ask yourself three questions. Can I resolve this with the tools and permission I have? Can I resolve it before the client's deadline? Will waiting make it worse? If the answers are yes, yes and no, handle it yourself.
+~If you do need to escalate, do it well. Don't just forward a long email and write "Please see below". Your supervisor needs four things: what happened, what you have already tried, what the client wants, and what decision you need. Five lines are enough.
+~Finally, inform the client. "I've asked my manager to assist us, and I will call you at four" sounds far better than silence. Escalating is not failing. Hiding a problem is.
+?According to the text, when should you handle a problem yourself?|When you can fix it in time and waiting isn't risky|When the client is not angry|When your supervisor is busy
+?What is wrong with writing only "Please see below"?|It makes the manager search for the important facts|It is impolite to clients|It is too formal
+?What does the writer think about escalating?|It can be the right professional choice|It shows that you failed|It should happen every time
+L|The Client Wants the Manager
+?How many times did the client call before?|Three|Two|Once
+?What is the final solution?|A new device|A refund|A free repair
+E|Who handled your case? = مين اللي مسك موضوعك؟; I want to talk to a supervisor = عايز أكلم المشرف; I escalated your case = رفعت موضوعك لمستوى أعلى
+W|Write five lines to your manager to escalate a problem. Say what happened, what you tried and what you need.|Hi Sara, // Al Noor Hospital reported that six cameras are offline. I restarted the system and replaced one switch, but the issue is not resolved. The client needs them back before Thursday. I think the switch model is the problem. Can you approve two new switches today? // Omar
+# 13 | Keeping Commitments · Raising Children
+commit to|A B2|to promise to do something|We can't commit to a date before the site survey.|commit to a deadline; commit to a plan|promise|avoid|commit to finish it > commit to finishing it|To is a preposition here: use a noun or -ing.
+remind|C B1|to help someone remember|Could you remind me about the payment terms?|remind someone to; remind someone about|prompt|-|remember me to call > remind me to call|You remember by yourself. Other people remind you.
+arrange|C B1|to plan and organize something|I'll arrange a visit to a similar site.|arrange a meeting; arrange for someone to|organize|cancel|arrange to him a meeting > arrange a meeting for him|Common in service: "We can arrange delivery."
+call off|C B1|to cancel an event|The client called off the meeting an hour before it started.|call off a meeting; call off the deal|cancel|go ahead with|call off it > call it off|Cancelled forever: call off. Moved to later: put off.
+availability|C B2|the times when you are free; whether something can be had|Please check the availability of the 32-port switch.|check availability; limited availability|-|unavailability|What's your available? > What's your availability?|Use it for people's time and for stock.
+look after|B B1|to take care of someone or something|Hamza looks after our key accounts.|look after children; look after a client|take care of|neglect|look after about him > look after him|Not the same as look for, which means search.
+spoil|B B2|to damage something, or give a child too much|A late delivery can spoil a good relationship.|spoil a child; spoil the surprise|ruin|improve|The milk is spoiled by itself > The milk has gone bad|"A spoiled child" gets everything they want.
+grow up|B B1|to become an adult|The founder grew up in a family of traders.|grow up in Cairo; grow up with|become an adult|-|I was grown up in Mansoura > I grew up in Mansoura|For plants, prices and companies, use grow without up.
+behave|B B1|to act in a particular way|The system behaves differently after the update.|behave well; behave badly; behave yourself|act|misbehave|behave a good way > behave well|Engineers use it for machines too.
+strict|B B1|making people follow rules exactly|The airport has strict rules about access cards.|strict rules; strict parents; a strict deadline|firm|relaxed|strict on the rules with me > strict with me about the rules|Strict WITH a person, strict ABOUT a rule.
+R|Promise Less, Deliver More|Opinion
+~When I was a child, my father had one strict rule: never promise something you can't do. If he said he would come to a football match, he came. If he wasn't sure, he said, "I'll try, but I can't commit to it."
+~I remember this rule at work. Many salespeople say yes to everything because they are afraid of losing the client. "Friday? No problem!" Then Friday comes, and they call off the delivery. The client remembers the broken promise, not the friendly smile.
+~I prefer to give a date that I know we can meet. Sometimes the client is disappointed for a minute. But when we arrive one day early, he is surprised and happy.
+~My children are growing up now, and I have the same rule with them. It isn't always easy. They have excellent memories, and they remind me of everything I say.
+?What did the writer's father do when he was not sure?|He said he couldn't promise|He refused to answer|He made a promise anyway
+?Why do some salespeople promise too much?|They fear losing the client|Their managers tell them to|They forget the date
+?What result does the writer describe?|Being early makes a stronger impression|Clients never accept a later date|Children forget promises quickly
+L|Changing an Appointment
+?Who cancelled the meeting?|The client's assistant|The salesperson|The client
+?When is the new meeting?|Wednesday at 11:30|Wednesday at two|Thursday at eleven
+E|I wanted to remind you about... = حبيت أفكرك بـ; What is your availability on Wednesday? = فاضي إمتى يوم الأربعاء؟; I'll commit to it = هلتزم بيه
+W|You must move a meeting to another day. Write a polite message with an apology and two new options.|Dear Ms. Salma, // I'm sorry, but I have to call off our meeting tomorrow because of an urgent site visit. Could we arrange another time? I'm available on Wednesday at eleven or Thursday at two. I will commit to whichever time suits you. // Thank you for understanding, Karim
+# 14 | Productivity · Routines and Habits
+productive|A B1|achieving a lot in the time you have|We had a productive meeting with the consultant.|a productive day; highly productive|efficient|unproductive|I was product today > I was productive today|A productive meeting ends with decisions.
+workload|A B2|the amount of work that a person has|My workload doubles before the end of the quarter.|a heavy workload; manage your workload|amount of work|-|a big workload of works > a heavy workload|We say heavy, not big.
+prioritize|A B2|to decide which things are most important and do them first|We prioritized the hospital because it was urgent.|prioritize tasks; prioritize safety|put first|ignore|prioritize to do > prioritize doing|From the noun priority: "Safety is our priority."
+accomplish|A B2|to succeed in doing something|The team accomplished three installations in one week.|accomplish a goal; accomplish a task|achieve|fail|accomplish in my goal > accomplish my goal|More formal than do or finish.
+take a break|B B1|to stop working for a short time|Let's take a ten-minute break and then discuss prices.|take a short break; a coffee break|pause|keep going|make a break > take a break|Useful in long negotiations: "Shall we take a break?"
+get used to|B B1|to become familiar with something new|The guards got used to the new software in two days.|get used to working; get used to the idea|adapt to|-|I got used to wake up early > I got used to waking up early|To is a preposition here, so use -ing or a noun.
+commute|B B2|to travel regularly to and from work|He commutes from Khobar to Dammam every day.|a long commute; commute by car|travel to work|work from home|I commute to my work every day by going > I commute to work every day|Also a noun: "My commute takes 40 minutes."
+on a daily basis|B B2|every day|The system backs up the video on a daily basis.|on a weekly basis; on a regular basis|every day|rarely|in a daily basis > on a daily basis|A bit formal. In conversation, say every day.
+procrastinate|B B2|to delay doing something you should do|Don't procrastinate on follow-ups. Call the same day.|tend to procrastinate; stop procrastinating|put things off|act now|I procrastinate to write it > I procrastinate instead of writing it|The noun is procrastination.
+work-life balance|B B1|a good division of time between work and personal life|Flexible hours improved the team's work-life balance.|a healthy work-life balance; improve your work-life balance|-|-|a balance of the life and work > a work-life balance|A common topic in job interviews.
+R|One Hour That Changes the Day|Assessment article
+~Laila manages sales for a technology distributor. Two years ago, her workload was so heavy that she worked every evening. She answered emails all day, but she felt that she accomplished nothing.
+~Then a colleague gave her a simple idea: protect the first hour. Now, from eight to nine, Laila closes her email, puts her phone in a drawer and does the one task that matters most. On Sundays she prioritizes the week. On other days, she prepares quotes or calls difficult clients, the jobs she used to procrastinate on.
+~It wasn't easy at first. Colleagues came to her desk, and she had to explain her new habit. After a month, they got used to it. Two of them even copied her.
+~Laila still has busy days, and she still commutes for fifty minutes. But she usually goes home at five. "I don't work less," she says. "I just stopped giving my best hour to other people's emails."
+?What was Laila's problem two years ago?|She worked long hours but achieved little|She had no clients|Her colleagues didn't help her
+?What does Laila do between eight and nine?|Her most important task|Meetings with her team|Emails to clients
+?How did her colleagues react in the end?|They accepted it and some copied it|They complained to her manager|They stopped speaking to her
+?What does Laila mean in the last sentence?|She uses her best time for important work|She refuses to answer emails|She works fewer hours than others
+L|The End of a Long Week
+?How did the speaker manage the workload?|By doing the big tasks first and taking breaks|By working at night|By asking a friend for help
+?What did the friend do all week?|Delayed work and watched videos|Accomplished every goal|Travelled for work
+?What do we learn about the speaker's past?|They had the same bad habit before|They never had a problem with time|They used to work in another company
+E|How did you manage it? = عملتها إزاي؟; I prioritized the big tasks = بدأت بالمهام الكبيرة; I got used to a better routine = اتعودت على روتين أحسن
+W|Describe your normal working day and one habit you want to change. Write 70 to 90 words.|I usually start work at eight and check my messages first. On a daily basis, I prepare quotes, visit clients and follow up on orders. My workload is heavy at the end of the month. One habit I want to change is procrastinating on difficult calls. From next week, I will prioritize them and make them before ten. I also want to take a real break at lunch, because I'm more productive after it.

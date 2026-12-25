@@ -1,0 +1,198 @@
+{
+  "day": 2,
+  "week": 1,
+  "date_ar": "الجمعة 25 ديسمبر 2026",
+  "theme": "أول تواصل مع العميل · الالتزام بالمواعيد",
+  "words": [
+    {
+      "w": "reach out",
+      "cat": "work",
+      "pos": "phrasal verb",
+      "say": "reech OUT",
+      "ar": "يتواصل مع حد (يبادر هو)",
+      "ex": "I reached out to ten new customers last week.",
+      "ex_ar": "تواصلت مع عشر عملاء جداد الأسبوع اللي فات.",
+      "past": "reached out"
+    },
+    {
+      "w": "inquire",
+      "cat": "work",
+      "pos": "verb",
+      "say": "in-KWY-er",
+      "ar": "يستفسر",
+      "ex": "She inquired about our prices by email.",
+      "ex_ar": "استفسرت عن أسعارنا بالإيميل.",
+      "past": "inquired"
+    },
+    {
+      "w": "requirement",
+      "cat": "work",
+      "pos": "noun",
+      "say": "ri-KWY-er-ment",
+      "ar": "متطلب / شرط مطلوب",
+      "ex": "Speed was their main requirement.",
+      "ex_ar": "السرعة كانت أهم متطلب عندهم."
+    },
+    {
+      "w": "prospect",
+      "cat": "work",
+      "pos": "noun",
+      "say": "PRAH-spekt",
+      "ar": "عميل محتمل",
+      "ex": "He was only a prospect, but now he is a customer.",
+      "ex_ar": "كان مجرد عميل محتمل، ودلوقتي بقى عميل."
+    },
+    {
+      "w": "schedule",
+      "cat": "work",
+      "pos": "verb",
+      "say": "SKEH-jool",
+      "ar": "يحدد ميعاد / يجدول",
+      "ex": "We scheduled a demo for Tuesday.",
+      "ex_ar": "حددنا ميعاد لعرض تجريبي يوم التلات.",
+      "past": "scheduled"
+    },
+    {
+      "w": "show up",
+      "cat": "life",
+      "pos": "phrasal verb",
+      "say": "shoh UP",
+      "ar": "ييجي / يظهر",
+      "ex": "He showed up thirty minutes late.",
+      "ex_ar": "جه متأخر نص ساعة.",
+      "past": "showed up"
+    },
+    {
+      "w": "on short notice",
+      "cat": "life",
+      "pos": "expression",
+      "say": "on short NOH-tiss",
+      "ar": "من غير إنذار كافي / على غفلة",
+      "ex": "The meeting was on short notice, so I wasn't ready.",
+      "ex_ar": "الاجتماع كان على غفلة، فمكنتش جاهز."
+    },
+    {
+      "w": "punctual",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "PUNK-choo-ul",
+      "ar": "ملتزم بالمواعيد",
+      "ex": "My old manager was always punctual.",
+      "ex_ar": "مديري القديم كان دايمًا ملتزم بالمواعيد."
+    },
+    {
+      "w": "stuck in traffic",
+      "cat": "life",
+      "pos": "expression",
+      "say": "STUK in TRAF-ik",
+      "ar": "محبوس في الزحمة",
+      "ex": "Sorry I'm late. I was stuck in traffic.",
+      "ex_ar": "آسف على التأخير. كنت محبوس في الزحمة."
+    },
+    {
+      "w": "make it",
+      "cat": "life",
+      "pos": "expression",
+      "say": "MAYK it",
+      "ar": "يلحق / يقدر ييجي",
+      "ex": "I left late, but I made it on time.",
+      "ex_ar": "خرجت متأخر، بس لحقت الميعاد.",
+      "past": "made it"
+    }
+  ],
+  "sound": {
+    "title": "صوت V وصوت F",
+    "text": "في الاتنين سنانك اللي فوق بتلمس شفتك اللي تحت. الفرق إن V فيها اهتزاز في الزور و F هوا بس.",
+    "practice": "very · leave · available   |   ferry · leaf · traffic"
+  },
+  "grammar": {
+    "title": "wasn't / weren't",
+    "text": "للنفي في الماضي حط not بعد was أو were. في الكلام بنختصرهم.",
+    "examples": [
+      [
+        "I was late.",
+        "I wasn't late."
+      ],
+      [
+        "They were ready.",
+        "They weren't ready."
+      ],
+      [
+        "He was punctual.",
+        "He wasn't punctual."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "أول مكالمة مع عميل محتمل",
+    "lines": [
+      [
+        "You",
+        "Hello, this is Sami. You inquired about our products last week."
+      ],
+      [
+        "Customer",
+        "Yes, I did. Sorry, I wasn't at my desk when you reached out."
+      ],
+      [
+        "You",
+        "No problem. What is your main requirement?"
+      ],
+      [
+        "Customer",
+        "Fast delivery. Our last supplier wasn't punctual."
+      ],
+      [
+        "You",
+        "I understand. Can we schedule a meeting for tomorrow?"
+      ],
+      [
+        "Customer",
+        "That's short notice, but I can make it at four."
+      ]
+    ]
+  },
+  "quiz": [
+    [
+      "We waited for an hour, but he never ______.",
+      "showed up"
+    ],
+    [
+      "I was ______ for two hours because of an accident on the road.",
+      "stuck in traffic"
+    ],
+    [
+      "She is very ______. She is never late.",
+      "punctual"
+    ],
+    [
+      "The class started at 9, and I ran and ______ at 8:59.",
+      "made it"
+    ],
+    [
+      "A driving license is a ______ for this job.",
+      "requirement"
+    ]
+  ],
+  "speak": {
+    "q": "Were you late for something this month? Where were you? Why weren't you on time?",
+    "ar": "اتكلم دقيقة، واستخدم wasn't أو weren't مرتين على الأقل."
+  },
+  "review": [
+    {
+      "day": 1,
+      "words": [
+        "negotiate",
+        "convince",
+        "objection",
+        "reluctant",
+        "close a deal",
+        "run out of",
+        "put off",
+        "end up",
+        "exhausted",
+        "inconvenient"
+      ]
+    }
+  ]
+}

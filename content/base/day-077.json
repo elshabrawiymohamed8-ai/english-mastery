@@ -1,0 +1,236 @@
+{
+  "day": 77,
+  "week": 11,
+  "date_ar": "الأربعاء 10 مارس 2027",
+  "theme": "إنك تبقى خبير · رحلتك مع الإنجليزي",
+  "words": [
+    {
+      "w": "go the extra mile",
+      "cat": "work",
+      "pos": "expression",
+      "say": "goh thee EK-struh MYL",
+      "ar": "يعمل أكتر من المطلوب منه",
+      "ex": "Clients remember people who go the extra mile.",
+      "ex_ar": "العملاء بيفتكروا اللي بيعمل أكتر من المطلوب.",
+      "past": "went the extra mile"
+    },
+    {
+      "w": "think outside the box",
+      "cat": "work",
+      "pos": "expression",
+      "say": "thingk owt-SYD thuh BAHKSS",
+      "ar": "يفكر بره الصندوق",
+      "ex": "We had to think outside the box to survive.",
+      "ex_ar": "اضطرينا نفكر بره الصندوق عشان نكمّل.",
+      "past": "thought outside the box"
+    },
+    {
+      "w": "game changer",
+      "cat": "work",
+      "pos": "noun",
+      "say": "GAYM chayn-jer",
+      "ar": "حاجة قلبت الموازين",
+      "ex": "Speaking every day has been a game changer.",
+      "ex_ar": "الكلام كل يوم قلب الموازين."
+    },
+    {
+      "w": "keep up with",
+      "cat": "work",
+      "pos": "phrasal verb",
+      "say": "keep UP with",
+      "ar": "يلحق على / يواكب",
+      "ex": "It's hard to keep up with new technology.",
+      "ex_ar": "صعب تواكب التكنولوجيا الجديدة.",
+      "past": "kept up with"
+    },
+    {
+      "w": "expertise",
+      "cat": "work",
+      "pos": "noun",
+      "say": "ek-sper-TEEZ",
+      "ar": "خبرة متخصصة",
+      "ex": "They hired her for her expertise in retail.",
+      "ex_ar": "عيّنوها عشان خبرتها في التجزئة."
+    },
+    {
+      "w": "articulate",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "ar-TIK-yuh-lut",
+      "ar": "بيعبّر عن نفسه بوضوح",
+      "ex": "She's one of the most articulate speakers I know.",
+      "ex_ar": "من أكتر الناس اللي أعرفهم بتعبّر بوضوح."
+    },
+    {
+      "w": "get the hang of",
+      "cat": "life",
+      "pos": "expression",
+      "say": "get thuh HANG uv",
+      "ar": "يمسك سر الحاجة ويتعودها",
+      "ex": "It took a month, but I got the hang of it.",
+      "ex_ar": "أخدت شهر، بس مسكت سرها.",
+      "past": "got the hang of"
+    },
+    {
+      "w": "slip of the tongue",
+      "cat": "life",
+      "pos": "noun",
+      "say": "SLIP uv thuh TUNG",
+      "ar": "زلة لسان",
+      "ex": "Sorry, that was a slip of the tongue.",
+      "ex_ar": "آسف، كانت زلة لسان."
+    },
+    {
+      "w": "on the tip of my tongue",
+      "cat": "life",
+      "pos": "expression",
+      "say": "ahn thuh TIP uv my TUNG",
+      "ar": "على طرف لساني",
+      "ex": "Wait, the word is on the tip of my tongue.",
+      "ex_ar": "استنى، الكلمة على طرف لساني."
+    },
+    {
+      "w": "come a long way",
+      "cat": "life",
+      "pos": "expression",
+      "say": "kum uh lawng WAY",
+      "ar": "يتطور كتير عن الأول",
+      "ex": "You've come a long way since December.",
+      "ex_ar": "اتطورت كتير من ديسمبر.",
+      "past": "came a long way"
+    }
+  ],
+  "quiz": [
+    [
+      "I know her name! It's ______... Sara! No, Salma!",
+      "on the tip of my tongue"
+    ],
+    [
+      "He called me by my brother's name. It was a ______.",
+      "slip of the tongue"
+    ],
+    [
+      "Riding a bike is hard at first, but you'll soon ______ it.",
+      "get the hang of"
+    ],
+    [
+      "He drove two hours to deliver the part himself. He really ______.",
+      "went the extra mile"
+    ],
+    [
+      "She walks so fast that I can't ______ her.",
+      "keep up with"
+    ]
+  ],
+  "sound": {
+    "title": "الطلاقة مش السرعة",
+    "text": "اتكلم على مهلك ووصّل الكلمات. ولو نسيت كلمة، قول حاجة تكسب وقت.",
+    "practice": "Let me think... · How can I put it? · What I mean is..."
+  },
+  "grammar": {
+    "title": "مراجعة كبيرة للأزمنة",
+    "text": "كل زمن وشغلته، في قصة واحدة عنك.",
+    "examples": [
+      [
+        "before",
+        "I used to be afraid of speaking."
+      ],
+      [
+        "until now",
+        "I've learned 770 words."
+      ],
+      [
+        "next",
+        "I'm going to keep going."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "بعد 11 أسبوع",
+    "lines": [
+      [
+        "Friend",
+        "Your English has come a long way! What was the game changer?"
+      ],
+      [
+        "You",
+        "Honestly? Recording myself every week. I hated it at first."
+      ],
+      [
+        "Friend",
+        "I would have given up."
+      ],
+      [
+        "You",
+        "I nearly did in January. Then I got the hang of the past tense."
+      ],
+      [
+        "Friend",
+        "Do you still forget words?"
+      ],
+      [
+        "You",
+        "All the time! They're on the tip of my tongue, so I explain them another way."
+      ],
+      [
+        "Friend",
+        "That's what articulate people do."
+      ],
+      [
+        "You",
+        "And if I say something wrong, I laugh and carry on."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "Weekly mission: tell your story in five minutes: who you were, what you've achieved, what you regret, and what's next.",
+    "ar": "سجّلها من غير ورقة، وقارنها بتسجيل اليوم الأول."
+  },
+  "review": [
+    {
+      "day": 76,
+      "words": [
+        "ask for a raise",
+        "promotion",
+        "appraisal",
+        "qualification",
+        "resign",
+        "resilient",
+        "bounce back",
+        "hardship",
+        "against all odds",
+        "persistent"
+      ]
+    },
+    {
+      "day": 74,
+      "words": [
+        "nevertheless",
+        "therefore",
+        "whereas",
+        "furthermore",
+        "consequently",
+        "rumor",
+        "headline",
+        "go viral",
+        "exaggerate",
+        "misleading"
+      ]
+    },
+    {
+      "day": 70,
+      "words": [
+        "finalize",
+        "sign off on",
+        "amend",
+        "settle on",
+        "mutually beneficial",
+        "maintenance",
+        "appliance",
+        "install",
+        "inspect",
+        "overcharge"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "day": 28,
+  "week": 4,
+  "date_ar": "الأربعاء 20 يناير 2027",
+  "theme": "التعلم من رأي العميل · مكان المناسبة",
+  "words": [
+    {
+      "w": "survey",
+      "cat": "work",
+      "pos": "noun",
+      "say": "SER-vay",
+      "ar": "استبيان",
+      "ex": "Did many people answer the survey?",
+      "ex_ar": "ناس كتير جاوبت على الاستبيان؟"
+    },
+    {
+      "w": "take into account",
+      "cat": "work",
+      "pos": "expression",
+      "say": "tayk IN-too uh-KOWNT",
+      "ar": "ياخد في الاعتبار",
+      "ex": "We took the shipping cost into account.",
+      "ex_ar": "أخدنا تكلفة الشحن في الاعتبار.",
+      "past": "took into account"
+    },
+    {
+      "w": "acknowledge",
+      "cat": "work",
+      "pos": "verb",
+      "say": "uk-NAH-lij",
+      "ar": "يقر بـ / يعترف بوجود",
+      "ex": "He acknowledged the problem and thanked us.",
+      "ex_ar": "أقر بوجود المشكلة وشكرنا.",
+      "past": "acknowledged"
+    },
+    {
+      "w": "follow through",
+      "cat": "work",
+      "pos": "phrasal verb",
+      "say": "FAH-loh THROO",
+      "ar": "ينفّذ اللي وعد بيه للآخر",
+      "ex": "She followed through on every promise.",
+      "ex_ar": "نفّذت كل وعد وعدته.",
+      "past": "followed through"
+    },
+    {
+      "w": "constructive",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "kun-STRUK-tiv",
+      "ar": "بنّاء (نقد)",
+      "ex": "His comments were honest and constructive.",
+      "ex_ar": "تعليقاته كانت صريحة وبنّاءة."
+    },
+    {
+      "w": "atmosphere",
+      "cat": "life",
+      "pos": "noun",
+      "say": "AT-muss-feer",
+      "ar": "جو المكان",
+      "ex": "The atmosphere was warm and friendly.",
+      "ex_ar": "جو المكان كان دافي وودود."
+    },
+    {
+      "w": "venue",
+      "cat": "life",
+      "pos": "noun",
+      "say": "VEN-yoo",
+      "ar": "مكان إقامة حدث",
+      "ex": "The venue didn't have enough parking.",
+      "ex_ar": "المكان مكانش فيه ركن كفاية."
+    },
+    {
+      "w": "packed",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "PAKT",
+      "ar": "مليان على الآخر",
+      "ex": "The hall was packed by seven o'clock.",
+      "ex_ar": "القاعة كانت مليانة على الآخر الساعة سبعة."
+    },
+    {
+      "w": "run-down",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "run-DOWN",
+      "ar": "متهالك",
+      "ex": "It was a run-down hotel near the station.",
+      "ex_ar": "كان فندق متهالك جنب المحطة."
+    },
+    {
+      "w": "well-maintained",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "wel mayn-TAYND",
+      "ar": "متصان كويس",
+      "ex": "The garden was well-maintained.",
+      "ex_ar": "الجنينة كانت متصانة كويس."
+    }
+  ],
+  "quiz": [
+    [
+      "There were no empty seats. The theater was ______.",
+      "packed"
+    ],
+    [
+      "The old motel was ______, with broken windows and dirty walls.",
+      "run-down"
+    ],
+    [
+      "He makes promises, but last month he ______ on only one.",
+      "followed through"
+    ],
+    [
+      "The wedding ______ was a hall by the sea.",
+      "venue"
+    ],
+    [
+      "Criticism helps me when it is ______.",
+      "constructive"
+    ]
+  ],
+  "sound": {
+    "title": "النغمة في السؤال",
+    "text": "سؤال yes/no صوتك يطلع في آخره. سؤال Wh صوتك ينزل في آخره.",
+    "practice": "Did you call? ↑ · Where did you go? ↓"
+  },
+  "grammar": {
+    "title": "مراجعة الماضي كله",
+    "text": "جملة، ونفي، وسؤال: worked, didn't work, did it work?",
+    "examples": [
+      [
+        "We knew.",
+        "We didn't know."
+      ],
+      [
+        "She came.",
+        "Did she come?"
+      ],
+      [
+        "There were seats.",
+        "Were there any seats?"
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "بعد الاستبيان",
+    "lines": [
+      [
+        "Manager",
+        "Did you read the survey results?"
+      ],
+      [
+        "You",
+        "Yes, I did. There were 40 answers, and most were constructive."
+      ],
+      [
+        "Manager",
+        "What did customers complain about?"
+      ],
+      [
+        "You",
+        "They said we didn't follow through after the sale."
+      ],
+      [
+        "Manager",
+        "That's fair. We should acknowledge it."
+      ],
+      [
+        "You",
+        "I agree. I took their comments into account in the new plan."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "Weekly mission: tell me about a customer problem. What went wrong? What did you do? Did it work?",
+    "ar": "سجّل دقيقتين، وقارن التسجيل بتسجيل الأسبوع الأول."
+  },
+  "review": [
+    {
+      "day": 27,
+      "words": [
+        "prevent",
+        "recurring",
+        "temporary",
+        "permanent",
+        "workaround",
+        "scenery",
+        "peaceful",
+        "remote",
+        "coastal",
+        "humid"
+      ]
+    },
+    {
+      "day": 25,
+      "words": [
+        "make up for",
+        "goodwill",
+        "waive",
+        "store credit",
+        "exchange",
+        "construction site",
+        "demolish",
+        "abandoned",
+        "collapse",
+        "vacant"
+      ]
+    },
+    {
+      "day": 21,
+      "words": [
+        "win over",
+        "hesitate",
+        "make an offer",
+        "walk away",
+        "mutual",
+        "host",
+        "feast",
+        "treat",
+        "bring along",
+        "homemade"
+      ]
+    }
+  ]
+}

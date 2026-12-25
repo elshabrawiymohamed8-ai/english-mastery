@@ -1,0 +1,234 @@
+{
+  "day": 53,
+  "week": 8,
+  "date_ar": "الأحد 14 فبراير 2027",
+  "theme": "تفصيل الحل على العميل · المدينة والبيئة",
+  "words": [
+    {
+      "w": "tailor",
+      "cat": "work",
+      "pos": "verb",
+      "say": "TAY-ler",
+      "ar": "يفصّل على احتياج العميل",
+      "ex": "We've tailored this plan to small clinics.",
+      "ex_ar": "فصّلنا الباقة دي على العيادات الصغيرة.",
+      "past": "tailored"
+    },
+    {
+      "w": "pain point",
+      "cat": "work",
+      "pos": "noun",
+      "say": "PAYN poynt",
+      "ar": "المشكلة اللي واجعة العميل",
+      "ex": "Slow approval has been their main pain point.",
+      "ex_ar": "بطء الموافقات هو أكتر حاجة تاعباهم."
+    },
+    {
+      "w": "streamline",
+      "cat": "work",
+      "pos": "verb",
+      "say": "STREEM-lyn",
+      "ar": "يبسّط الإجراءات ويسرّعها",
+      "ex": "They've streamlined the whole ordering process.",
+      "ex_ar": "بسّطوا عملية الطلب كلها.",
+      "past": "streamlined"
+    },
+    {
+      "w": "hassle-free",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "HASS-ul free",
+      "ar": "من غير وجع دماغ",
+      "ex": "Our clients have enjoyed hassle-free returns.",
+      "ex_ar": "عملاءنا بيرجّعوا المنتجات من غير وجع دماغ."
+    },
+    {
+      "w": "customize",
+      "cat": "work",
+      "pos": "verb",
+      "say": "KUS-tuh-myz",
+      "ar": "يخصّص حسب الطلب",
+      "ex": "You can customize the colors and the size.",
+      "ex_ar": "تقدر تخصّص الألوان والمقاس.",
+      "past": "customized"
+    },
+    {
+      "w": "infrastructure",
+      "cat": "life",
+      "pos": "noun",
+      "say": "IN-fruh-struk-cher",
+      "ar": "البنية التحتية",
+      "ex": "The infrastructure has improved a lot.",
+      "ex_ar": "البنية التحتية اتحسنت كتير."
+    },
+    {
+      "w": "sustainable",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "suh-STAY-nuh-bul",
+      "ar": "مستدام",
+      "ex": "The city has invested in sustainable energy.",
+      "ex_ar": "المدينة استثمرت في طاقة مستدامة."
+    },
+    {
+      "w": "pollution",
+      "cat": "life",
+      "pos": "noun",
+      "say": "puh-LOO-shun",
+      "ar": "تلوث",
+      "ex": "Air pollution has fallen since the ban.",
+      "ex_ar": "تلوث الهوا قل من وقت المنع."
+    },
+    {
+      "w": "overcrowded",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "oh-ver-KROW-did",
+      "ar": "زحمة زيادة عن اللازم",
+      "ex": "Classrooms have become overcrowded.",
+      "ex_ar": "الفصول بقت زحمة زيادة عن اللزوم."
+    },
+    {
+      "w": "green space",
+      "cat": "life",
+      "pos": "noun",
+      "say": "green SPAYSS",
+      "ar": "مساحة خضرا",
+      "ex": "They've added green space to every district.",
+      "ex_ar": "زوّدوا مساحات خضرا في كل حي."
+    }
+  ],
+  "quiz": [
+    [
+      "Thirty people in a room for fifteen? It's ______!",
+      "overcrowded"
+    ],
+    [
+      "The factory smoke is a major cause of air ______.",
+      "pollution"
+    ],
+    [
+      "Children need ______ where they can run and play.",
+      "green space"
+    ],
+    [
+      "We booked online, showed a code, and walked in. It was ______.",
+      "hassle-free"
+    ],
+    [
+      "He ______ his presentation to each audience, so nobody got bored.",
+      "tailored"
+    ]
+  ],
+  "sound": {
+    "title": "التجميعات str و spr",
+    "text": "من غير حركة زيادة في الأول ولا في النص.",
+    "practice": "streamline · infrastructure · straightforward · strategy"
+  },
+  "grammar": {
+    "title": "نتيجة دلوقتي",
+    "text": "لو الحدث خلص بس نتيجته موجودة دلوقتي، استخدم have.",
+    "examples": [
+      [
+        "He lost his key (then).",
+        "He's lost his key. He can't get in."
+      ],
+      [
+        "They built a park.",
+        "They've built a park. You can visit it."
+      ],
+      [
+        "Prices rose.",
+        "Prices have risen. It's expensive now."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "اكتشاف احتياج العميل",
+    "lines": [
+      [
+        "You",
+        "Before I show you anything, what has frustrated you most this year?"
+      ],
+      [
+        "Client",
+        "Paperwork. My team has spent hours on it every week."
+      ],
+      [
+        "You",
+        "So that's the real pain point. How have you handled it so far?"
+      ],
+      [
+        "Client",
+        "We've hired another person, but it hasn't helped."
+      ],
+      [
+        "You",
+        "What if we streamlined it instead? We've done that for two clinics."
+      ],
+      [
+        "Client",
+        "Is it hard to customize?"
+      ],
+      [
+        "You",
+        "Not at all. We've tailored the forms to each clinic in a day."
+      ],
+      [
+        "Client",
+        "If it's really hassle-free, I'm interested."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "How has your city changed in the last ten years? What have they built? What has got worse?",
+    "ar": "اتكلم دقيقتين، وكل تغيير قول نتيجته دلوقتي."
+  },
+  "review": [
+    {
+      "day": 52,
+      "words": [
+        "address a concern",
+        "elaborate on",
+        "in other words",
+        "illustrate",
+        "straightforward",
+        "pull over",
+        "overtake",
+        "swerve",
+        "collision",
+        "near miss"
+      ]
+    },
+    {
+      "day": 50,
+      "words": [
+        "showcase",
+        "audience",
+        "engage",
+        "visual aid",
+        "rehearse",
+        "commuter",
+        "public transport",
+        "fare",
+        "rush hour",
+        "congestion"
+      ]
+    },
+    {
+      "day": 46,
+      "words": [
+        "value for money",
+        "premium",
+        "entry-level",
+        "high-end",
+        "mid-range",
+        "fabric",
+        "loose-fitting",
+        "shrink",
+        "fade",
+        "stain"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "day": 71,
+  "week": 11,
+  "date_ar": "الخميس 4 مارس 2027",
+  "theme": "كتابة إيميل احترافي · تجارب غيّرتك",
+  "words": [
+    {
+      "w": "regarding",
+      "cat": "work",
+      "pos": "expression",
+      "say": "ri-GAR-ding",
+      "ar": "بخصوص",
+      "ex": "I'm writing regarding your order of 3 March.",
+      "ex_ar": "بكتبلك بخصوص طلبك بتاريخ 3 مارس."
+    },
+    {
+      "w": "as per",
+      "cat": "work",
+      "pos": "expression",
+      "say": "az PER",
+      "ar": "حسب / بناءً على",
+      "ex": "As per our call, I've attached the new quote.",
+      "ex_ar": "بناءً على مكالمتنا، أرفقت عرض السعر الجديد."
+    },
+    {
+      "w": "at your earliest convenience",
+      "cat": "work",
+      "pos": "expression",
+      "say": "ER-lee-ust kun-VEEN-yunss",
+      "ar": "في أقرب وقت يناسبك",
+      "ex": "Please reply at your earliest convenience.",
+      "ex_ar": "برجاء الرد في أقرب وقت يناسبك."
+    },
+    {
+      "w": "attachment",
+      "cat": "work",
+      "pos": "noun",
+      "say": "uh-TACH-ment",
+      "ar": "ملف مرفق",
+      "ex": "He said the attachment wouldn't open.",
+      "ex_ar": "قال إن الملف المرفق مبيفتحش."
+    },
+    {
+      "w": "forward",
+      "cat": "work",
+      "pos": "verb",
+      "say": "FOR-werd",
+      "ar": "يعيد إرسال رسالة لحد",
+      "ex": "She forwarded your email to the finance team.",
+      "ex_ar": "حوّلت إيميلك لفريق المالية.",
+      "past": "forwarded"
+    },
+    {
+      "w": "comfort zone",
+      "cat": "life",
+      "pos": "noun",
+      "say": "KUM-fert zohn",
+      "ar": "منطقة الراحة",
+      "ex": "He told me to step out of my comfort zone.",
+      "ex_ar": "قالي أخرج من منطقة الراحة بتاعتي."
+    },
+    {
+      "w": "once in a lifetime",
+      "cat": "life",
+      "pos": "expression",
+      "say": "WUNSS in uh LYF-tym",
+      "ar": "بتحصل مرة في العمر",
+      "ex": "It was a once in a lifetime experience.",
+      "ex_ar": "كانت تجربة بتحصل مرة في العمر."
+    },
+    {
+      "w": "thrilling",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "THRIL-ing",
+      "ar": "مثير جدًا",
+      "ex": "The final minutes were absolutely thrilling.",
+      "ex_ar": "الدقايق الأخيرة كانت مثيرة جدًا."
+    },
+    {
+      "w": "take up",
+      "cat": "life",
+      "pos": "phrasal verb",
+      "say": "tayk UP",
+      "ar": "يبدأ هواية جديدة",
+      "ex": "She said she had taken up painting.",
+      "ex_ar": "قالت إنها بدأت ترسم.",
+      "past": "took up"
+    },
+    {
+      "w": "passionate about",
+      "cat": "life",
+      "pos": "expression",
+      "say": "PASH-un-ut uh-BOWT",
+      "ar": "شغوف بـ",
+      "ex": "I've always been passionate about cooking.",
+      "ex_ar": "طول عمري شغوف بالطبخ."
+    }
+  ],
+  "quiz": [
+    [
+      "I never try new things. I need to leave my ______.",
+      "comfort zone"
+    ],
+    [
+      "I can't open the ______. Could you send the file again?",
+      "attachment"
+    ],
+    [
+      "At sixty, my father ______ the guitar. Now he plays every day.",
+      "took up"
+    ],
+    [
+      "She talks about animals all day. She's ______ them.",
+      "passionate about"
+    ],
+    [
+      "The ride was so ______ that I screamed the whole time.",
+      "thrilling"
+    ]
+  ],
+  "sound": {
+    "title": "صوت TH مع R",
+    "text": "في thrilling و through و three: لسانك بين سنانك وبعدين يرجع لورا.",
+    "practice": "thrilling · through · three · threat · throw"
+  },
+  "grammar": {
+    "title": "نقل الكلام: said (that)",
+    "text": "لما تنقل كلام حد، ارجع بالفعل خطوة للماضي.",
+    "examples": [
+      [
+        "\"I am busy.\"",
+        "He said he was busy."
+      ],
+      [
+        "\"We need time.\"",
+        "They said they needed time."
+      ],
+      [
+        "\"I will call.\"",
+        "She said she would call."
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "ملخص مكالمة مع مديرك",
+    "lines": [
+      [
+        "Manager",
+        "Did you speak to Mr. Hassan regarding the renewal?"
+      ],
+      [
+        "You",
+        "Yes. He said he was happy with the service."
+      ],
+      [
+        "Manager",
+        "And the price?"
+      ],
+      [
+        "You",
+        "He said it was fair, but that he needed his partner's approval."
+      ],
+      [
+        "Manager",
+        "Did he say when we'd hear back?"
+      ],
+      [
+        "You",
+        "He told me he would reply by Tuesday."
+      ],
+      [
+        "Manager",
+        "Good. Put that in an email, as per our usual process."
+      ],
+      [
+        "You",
+        "Already done. I forwarded you a copy."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "Report your last call with a client. What did they say? What did you tell them?",
+    "ar": "استخدم he said he... و she told me she... 6 مرات."
+  },
+  "review": [
+    {
+      "day": 70,
+      "words": [
+        "finalize",
+        "sign off on",
+        "amend",
+        "settle on",
+        "mutually beneficial",
+        "maintenance",
+        "appliance",
+        "install",
+        "inspect",
+        "overcharge"
+      ]
+    },
+    {
+      "day": 68,
+      "words": [
+        "stall",
+        "bluff",
+        "ultimatum",
+        "tactic",
+        "on the table",
+        "fraud",
+        "scam",
+        "identity theft",
+        "suspicious",
+        "verify"
+      ]
+    },
+    {
+      "day": 64,
+      "words": [
+        "leverage",
+        "counteroffer",
+        "concession",
+        "bottom line",
+        "hold firm",
+        "withdraw",
+        "deposit",
+        "transaction",
+        "account balance",
+        "overdraft"
+      ]
+    }
+  ]
+}

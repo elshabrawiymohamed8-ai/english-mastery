@@ -1,0 +1,235 @@
+{
+  "day": 47,
+  "week": 7,
+  "date_ar": "الاثنين 8 فبراير 2027",
+  "theme": "إيه اللي بيميّزك · الموضة والذوق",
+  "words": [
+    {
+      "w": "distinguish",
+      "cat": "work",
+      "pos": "verb",
+      "say": "dis-TING-gwish",
+      "ar": "يميّز",
+      "ex": "What distinguishes us is our after-sales service.",
+      "ex_ar": "اللي بيميّزنا خدمة ما بعد البيع.",
+      "past": "distinguished"
+    },
+    {
+      "w": "resemble",
+      "cat": "work",
+      "pos": "verb",
+      "say": "ri-ZEM-bul",
+      "ar": "يشبه",
+      "ex": "The copy closely resembled the original.",
+      "ex_ar": "النسخة كانت شبه الأصل جدًا.",
+      "past": "resembled"
+    },
+    {
+      "w": "equivalent",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "i-KWIV-uh-lunt",
+      "ar": "معادل / مكافئ",
+      "ex": "Two of theirs are equivalent to one of ours.",
+      "ex_ar": "اتنين من بتاعهم يعادلوا واحد من بتاعنا."
+    },
+    {
+      "w": "unique selling point",
+      "cat": "work",
+      "pos": "noun",
+      "say": "yoo-NEEK SEL-ing poynt",
+      "ar": "الميزة اللي مش عند حد غيرك",
+      "ex": "Our unique selling point is same-day repair.",
+      "ex_ar": "الميزة اللي عندنا لوحدنا التصليح في نفس اليوم."
+    },
+    {
+      "w": "compatible",
+      "cat": "work",
+      "pos": "adjective",
+      "say": "kum-PAT-uh-bul",
+      "ar": "متوافق مع",
+      "ex": "It's compatible with every phone made since 2020.",
+      "ex_ar": "متوافق مع كل موبايل اتصنع من 2020."
+    },
+    {
+      "w": "trendy",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "TREN-dee",
+      "ar": "ماشي مع الموضة",
+      "ex": "The café is trendier than it is comfortable.",
+      "ex_ar": "الكافيه موضة أكتر ما هو مريح."
+    },
+    {
+      "w": "timeless",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "TYM-less",
+      "ar": "ذوقه ميقدمش أبدًا",
+      "ex": "A white shirt is simple and timeless.",
+      "ex_ar": "القميص الأبيض بسيط وميقدمش أبدًا."
+    },
+    {
+      "w": "suit",
+      "cat": "life",
+      "pos": "verb",
+      "say": "SOOT",
+      "ar": "يليق على (شخص)",
+      "ex": "Blue suits you far better than gray.",
+      "ex_ar": "الأزرق لايق عليك أكتر بكتير من الرمادي.",
+      "past": "suited"
+    },
+    {
+      "w": "go with",
+      "cat": "life",
+      "pos": "phrasal verb",
+      "say": "GOH with",
+      "ar": "يمشي مع (لون أو قطعة)",
+      "ex": "Those shoes don't go with that belt.",
+      "ex_ar": "الجزمة دي مش ماشية مع الحزام ده.",
+      "past": "went with"
+    },
+    {
+      "w": "old-fashioned",
+      "cat": "life",
+      "pos": "adjective",
+      "say": "ohld FASH-und",
+      "ar": "موضة قديمة",
+      "ex": "His style is a bit old-fashioned, but I like it.",
+      "ex_ar": "ستايله موضة قديمة شوية، بس عاجبني."
+    }
+  ],
+  "quiz": [
+    [
+      "As a boy, he ______ his grandfather. They had the same nose and smile.",
+      "resembled"
+    ],
+    [
+      "One mile is ______ to about 1.6 kilometers.",
+      "equivalent"
+    ],
+    [
+      "Wear the green one. Green colors ______ you.",
+      "suit"
+    ],
+    [
+      "The charger isn't ______ with my laptop. The plug is different.",
+      "compatible"
+    ],
+    [
+      "Fashion changes every year, but this design is ______.",
+      "timeless"
+    ]
+  ],
+  "sound": {
+    "title": "صوت KW",
+    "text": "في equivalent و quote و quality الـ qu بتتنطق KW بشفايف مدوّرة.",
+    "practice": "equivalent · quote · quality · distinguish · quick"
+  },
+  "grammar": {
+    "title": "تقوية المقارنة",
+    "text": "قبل المقارنة: much, far, a lot, a bit, slightly. ومتقولش very better.",
+    "examples": [
+      [
+        "a big gap",
+        "It's far better than before."
+      ],
+      [
+        "a small gap",
+        "It's slightly heavier."
+      ],
+      [
+        "wrong: very faster",
+        "right: much faster"
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "سؤال صعب من مدير مشتريات",
+    "lines": [
+      [
+        "Client",
+        "You all sell the same thing. What distinguishes you?"
+      ],
+      [
+        "You",
+        "The products resemble each other, I agree. The service doesn't."
+      ],
+      [
+        "Client",
+        "Everyone says that."
+      ],
+      [
+        "You",
+        "Fair enough. Here's a number: our repairs are 40 percent faster."
+      ],
+      [
+        "Client",
+        "Is that your unique selling point?"
+      ],
+      [
+        "You",
+        "Yes, that and the fact that we're compatible with your current system."
+      ],
+      [
+        "Client",
+        "So there's no need to replace anything?"
+      ],
+      [
+        "You",
+        "Nothing at all. That makes switching far cheaper than you'd expect."
+      ]
+    ]
+  },
+  "speak": {
+    "q": "What is your unique selling point, as a salesperson? What distinguishes you from others?",
+    "ar": "اتكلم 90 ثانية بثقة، ومتبالغش."
+  },
+  "review": [
+    {
+      "day": 46,
+      "words": [
+        "value for money",
+        "premium",
+        "entry-level",
+        "high-end",
+        "mid-range",
+        "fabric",
+        "loose-fitting",
+        "shrink",
+        "fade",
+        "stain"
+      ]
+    },
+    {
+      "day": 44,
+      "words": [
+        "versatile",
+        "compact",
+        "cutting-edge",
+        "outdated",
+        "user-friendly",
+        "impulse buy",
+        "splurge on",
+        "budget-friendly",
+        "second-hand",
+        "return policy"
+      ]
+    },
+    {
+      "day": 40,
+      "words": [
+        "motivated",
+        "ambitious",
+        "determined",
+        "setback",
+        "overcome",
+        "pack light",
+        "luggage allowance",
+        "lost and found",
+        "travel insurance",
+        "unpack"
+      ]
+    }
+  ]
+}
