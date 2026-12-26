@@ -5,6 +5,11 @@ The files in `content/` are the source. `python3 tools/build.py` checks them and
 ## Days: `content/src/week-NN-NN.txt`
 Days 1 to 77 take their words, dialogue and speaking prompt from `content/base/day-NNN.json`. The text files add the rest. Days 78 to 180 are complete in the text files. Copy the pattern of an existing day: a line `# day | theme`, then ten word lines, then reading, listening, speaking and writing.
 
+## Synonyms and opposites: `content/src/related-N.txt`
+One file per stage: 1 is days 1 to 60, 2 is 61 to 120, 3 is 121 to 180. One line for every word that has synonyms or opposites, in the same order as in the day files:
+`word|meaning~when;meaning~when|meaning~when`. The meaning is Arabic. "When" says when to choose that word: in Arabic in stage 1, in simple English in stages 2 and 3. Stage 1 has a fourth field, the usage note in Arabic.
+A new item starts after `;` with no space. `; ` with a space is a normal semicolon.
+
 ## Pronunciation: `content/src/pron.txt`
 `word|ARPABET`, only for words that the CMU dictionary lacks. IPA and the Arabic approximation are generated from it.
 

@@ -105,16 +105,25 @@ export function question(it, onAnswer, onNext, { quiet } = {}) {
 // ---------- words ----------
 const lvTag = w => h('span.tag', {}, `${w.lv || 'My word'}`);
 /** Everything the course knows about a word. */
+/**
+ * Arabic help fades with the course. Stage 1 explains synonyms and opposites in Arabic, stage 2 gives the
+ * Arabic meaning with an English explanation, and stage 3 keeps all the Arabic behind one button.
+ */
 export function wordCard(w, { compact } = {}) {
-  const row = (label, v) => v && v.length ? h('div.kv', {}, h('dt', {}, label), h('dd', {}, v)) : null;
-  return h('article.word', {},
+  const stage = E.stageOf(w.d)?.n, first = stage === 1, tap = stage === 3 && !compact;
+  const row = (label, arLabel, v) => v && v.length ? h('div.kv', {}, h('dt', {}, label, first && ar(arLabel, 'span')), h('dd', {}, v)) : null;
+  const related = (words, info) => words?.map((x, i) => h('div.rel', {}, h('p', {}, h('b', { lang: 'en' }, x), ' ', ar(info?.[i]?.[0], 'span')),
+    info?.[i] && (first ? ar(info[i][1]) : h('p.when', {}, cap(info[i][1])))));
+  const card = h('article.word', { class: tap ? 'tap' : '' },
     h('header', {}, h('div', {}, h('h2.lemma', { lang: 'en' }, w.w), h('p.dim', {}, [w.pos, w.past && `past: ${w.past}`].filter(Boolean).join(' · '))), sayBtn(w.w)),
     h('p.pron', {}, w.ipa && h('span', {}, w.ipa), w.say && arx(w.say), lvTag(w)),
     arx(w.ar, 'p.mean'), h('p.def', {}, cap(w.de)),
+    tap && btn('Show the Arabic', e => { card.classList.remove('tap'); e.currentTarget.remove(); }, 'ghost'),
     w.ex && h('div.eg', {}, h('p', {}, w.ex, ' ', sayBtn(w.ex, 'Listen to the example')), w.exAr && ar(w.exAr)),
     w.bx && h('div.eg', {}, h('span.lab', {}, 'At work'), h('p', {}, w.bx, ' ', sayBtn(w.bx, 'Listen to the example'))),
-    !compact && h('dl', {}, row('Goes with', w.co?.length && w.co.join(' · ')), row('Similar', w.sy?.length && w.sy.join(', ')), row('Opposite', w.an?.length && w.an.join(', ')),
-      row('Common mistake', w.x?.length === 2 && [h('s', {}, w.x[0]), h('br'), h('b', {}, w.x[1])]), row('How to use it', w.no)));
+    !compact && h('dl', {}, row('Goes with', 'بتيجي مع', w.co?.length && w.co.join(' · ')), row('Similar', 'مرادف', related(w.sy, w.syn)), row('Opposite', 'العكس', related(w.an, w.ann)),
+      row('Common mistake', 'غلطة شائعة', w.x?.length === 2 && [h('s', {}, w.x[0]), h('br'), h('b', {}, w.x[1])]), row('How to use it', 'إزاي تستخدمها', w.no && [h('p', {}, w.no), ar(w.noAr)])));
+  return card;
 }
 /** Teach new words one by one, then check them at once. */
 export function learnWords(ids, onDone) {

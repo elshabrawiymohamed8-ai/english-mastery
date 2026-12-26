@@ -40,3 +40,11 @@ test('content: 180 days, no repeated word, every day complete', () => {
   for (const d of D) { assert.equal(d.words.length, 10); assert(d.read.body.length && d.read.q.length >= 2 && d.listen.lines.length >= 4 && d.listen.q.length >= 2 && d.speak.q && d.write.q && d.write.model && d.gram && d.tip.text, 'day ' + d.d); }
   for (const w of V) for (const k of ['w', 'ar', 'de', 'ipa', 'say', 'pos', 'lv', 'ex', 'no', 'cat']) assert(w[k], w.w + ' ' + k);
 });
+test('content: every synonym and opposite has a meaning and says when to use it; Arabic explanations end after stage 1', () => {
+  const arabic = /[\u0600-\u06FF]/;
+  for (const w of J('vocabulary')) for (const [words, info] of [[w.sy, w.syn], [w.an, w.ann]]) {
+    assert.equal((info || []).length, words.length, w.w);
+    for (const [meaning, when] of info || []) { assert.match(meaning, arabic, w.w); assert.equal(arabic.test(when), w.d <= 60, `${w.w}: ${when}`); }
+    if (w.d <= 60 && w.no) assert.match(w.noAr, arabic, w.w);
+  }
+});

@@ -1,0 +1,458 @@
+nuance|رهافة~a hidden quality of the whole thing, not one small difference|
+connotation|ارتباط~any idea a word brings; a connotation also has a feeling|المعنى الحرفي~the dictionary meaning
+convey|يعبّر~about your own feelings; convey is that others receive them|يخفي~when you hide what you mean
+blunt|مباشر~neutral or positive; no hurt in it|لبق~when you choose soft words
+imply|يقترح~softer; it can also be a clear idea or offer|يصرّح~when you say it in clear words
+granular|مفصّل~everyday word; granular is common with data and settings|عام / واسع~when you see only the big picture
+tolerance range|هامش~extra space you add for safety; also profit|
+word choice|الصياغة~the full sentence, not single words|
+leeway|حرية تصرف~very formal; for judges and officials|
+read between the lines|يستنتج~neutral; from facts, not only from words|ياخد الكلام على ظاهره~when you believe only the words
+inspire|يحفّز~push someone to act; inspire touches the heart|يحبط~when you kill the energy
+steer|يرشد~you know the way and show it; steer is about control|
+top-down||من تحت لفوق~when ideas start with the team
+buy-in|دعم~they help you; buy-in means they also believe in it|مقاومة~when the team is against it
+clarity||لخبطة~when nobody is sure
+roadmap|خطة~any size; a roadmap shows stages over a long time|
+rally|يوحّد~calmer and longer; rally is for one big effort|يفرّق~when you make two camps
+overarching|عام~without details; overarching connects many parts|ثانوي~when it is small and less important
+micromanage|يسيطر~can be good or bad; micromanage is always bad|يفوّض~when you trust others with the task
+empower|يمكّن~for tools and systems too: it makes something possible|يقيّد~when you take freedom away
+autonomy|استقلال~full freedom; autonomy is inside a company or system|سيطرة~when someone else decides
+entrust|يسلّم~only give; there is no idea of trust|
+second-guess|يسأل ويراجع~fair and open; second-guess comes later and annoys|يثق~when you accept the decision
+admin rights|امتيازات~the formal IT term; there are many levels|
+check in with|يتواصل بسرعة~very common in offices; it may have no topic|
+let go|يفلت~for the hand, or for news and products|يتمسك~when you do not want to lose it
+saturated|مليان~any space; saturated is for markets and water|لسه محدش استغله~when nobody sells there yet
+untapped|غير مستغل~the same, but colder and more technical|مشبّع~when there are too many sellers
+emerging|نامي~for countries; emerging says it is just starting|راسخ~when it has been there for years
+barrier to entry|عقبة~any problem; not only at the start|
+disrupt|يحوّل~positive and planned; disrupt is sudden|يحافظ على~when you keep things as they are
+rule-based||متكيف~when the system learns and changes
+speculate|يخمّن~quick and informal; for small things|يعرف~when you have the facts
+in light of|نظرًا لـ~shorter; it fits any fact|بغض النظر عن~when the fact changes nothing
+unsupervised|من غير حد معاه~for bags, sites and vehicles|تحت إشراف~when someone watches the work
+obsolete|قديم~old but it may still work; obsolete is finished|حالي~when it is the latest one
+augment|يحسّن~about quality; augment is about adding|يقلّل~when you make it smaller
+ethical|أخلاقي~personal right and wrong; ethical is for professions|غير أخلاقي~when it breaks the rules of the profession
+hype|مبالغة~one false statement; hype is the noise around a product|
+here to stay|دائم~formal; for contracts and jobs|مؤقت~when it will end soon
+jack of all trades|بيعمل كل حاجة كويس~a real compliment; the idiom is not always|متخصص~when he does one thing very well
+flaw|ضعف~for people and teams; a flaw is in a design or idea|قوة~when it is the best part
+premise|افتراض~may be hidden; a premise is said openly in an argument|
+hypothesis|نظرية~already tested many times; a hypothesis is not|
+plausible|يتصدّق~for people and stories; plausible is for reasons|مش منطقي~when nobody could believe it
+correlate|يكون مرتبط~simple words; good outside statistics|
+scrutinize|يفحص~neutral; scrutinize looks for mistakes|يبص بسرعة~when you look for one second
+jump to conclusions|يفترض~neutral; not always too fast|
+downstream|بعدين~about time only; downstream is a later step|في المراحل الأولى~when it is near the start
+sleep on it|يفكر كويس~no need to wait until tomorrow|يقرر دلوقتي~when there is no time
+sway|يأثر~general and slow; sway changes a vote or a choice|
+appeal|جذب~stronger; for places and people|
+credibility|جدارة بالثقة~about character; credibility is about knowledge too|
+counterargument|اعتراض~may have no reason behind it|
+frame|يعرض~neutral; frame chooses the angle|
+compelled|مُلزَم~by law or good manners; compelled comes from inside|
+proof of concept|مشروع تجريبي~real users for some weeks; a proof of concept only shows it works|
+at stake|في خطر~it is already weak; at stake means you can lose it|
+soft spot|مودّة~the formal word for the same warm feeling|
+pushback|مقاومة~deeper and longer; pushback is in one discussion|دعم~when people say yes
+defuse|يهدّي~about people; defuse is about the situation|يشعلل~when you make it hotter
+concede|يعترف~about a mistake; concede is about a point|يصر~when you do not move
+rebuttal|حجة مضادة~a different argument; a rebuttal answers yours|
+smokescreen|غطا~general; a smokescreen is made on purpose|
+underlying|جذري~only before "cause" or "problem"|سطحي~when it is only what you see first
+probe|يستكشف~friendlier; probe can feel like an exam|
+mitigate|يقلّل~everyday word; mitigate is for risk and damage|يسوّئ~when it becomes more serious
+exposure|قابلية للضرر~the weak point itself; exposure is how open you are|حماية~when you are covered
+worst-case scenario||أحسن احتمال~when all goes well
+liability|مسؤولية~a duty or a role; liability is about law and money|
+single point of failure|حلقة ضعيفة~everyday words; also for people|وجود بديل~when a second part takes over
+likelihood|احتمال~a number in statistics; likelihood is softer|
+err on the side of caution|ياخد باله~plain and short|يجازف~when you accept the risk
+complacent|واثق زيادة~too sure before you start; complacent comes after success|يقظ~when you keep watching
+put all your eggs in one basket||ينوّع~when you spread your risk
+regulation|قاعدة~from a company or a game; a regulation is from the state|
+comply|يطيع~a person or an order; comply is for standards|يخالف~when you break the law
+consent|إذن~someone lets you do it; consent is that you agree yourself|رفض~when the answer is no
+anonymize||يحدد هوية~when you say who the person is
+proportionate|معقول~general; proportionate compares two sizes|زيادة عن اللازم~when it is far too much
+penalty|عقاب~for people and crimes; a penalty is in a contract|مكافأة~when you did well
+intrusive|متعدي~stronger; also in medicine|متحفظ وغير ملفت~when nobody notices it
+mind your own business||يتدخل~when you enter other people's matters
+subscription model||شراء لمرة واحدة~when you pay only once
+on-premises|داخلي~about people or teams, not only servers|سحابي~when it runs on the internet
+hybrid|مختلط~any two things together; hybrid is one designed system|
+vendor lock-in|اعتماد~neutral; lock-in means it is hard to leave|مرونة~when you can change easily
+migrate|ينقل~everyday word; migrate is for systems and data|
+reluctance|تردد~short, before you act; reluctance is that you do not want to|حماس~when you cannot wait to start
+trade in|يستبدل~give one, get one; there is no price difference in it|
+head in the clouds||واقعي~when you are practical
+entrepreneur|مؤسس~of one company; an entrepreneur is a type of person|موظف~when you work for someone
+bootstrap|يموّل بنفسه~the formal term; bootstrap also means small and hard|
+venture|مؤسسة~any company; a venture is new and risky|
+pivot|يغيّر~small or slow; a pivot is a new direction for the company|يثابر~when you stay with the plan
+minimum viable product|نموذج أولي~for testing inside; an MVP goes to real buyers|
+overestimate|يدي أكبر من قيمته~about quality: an overrated film|يقلل في التقدير~when your number is too low
+grit|تصميم~for one goal; grit is for years|
+composure|هدوء~the general word; composure is calm under pressure|هلع~when fear controls you
+candid|صريح~the same, a bit stronger; common before "opinion"|متحفظ~when you say little
+retract|يسحب~for money, offers and people too|يأكد~when you say it again
+off the record|بسرية~you want no one to know; not only the press|للنشر~when they can write it
+spokesperson|ممثل~acts for you; a spokesperson only talks for you|
+backlash|رد فعل~good or bad; a backlash is angry|تأييد~when people like it
+system-wide||موضعي~when it is only in one part
+phrase|يصوغ~the same; more often in the passive: well worded|
+transition|تغيير نظام~the switch itself; a transition takes time|
+resistance|معارضة~open and organized; resistance can be silent|قبول~when people say it is fine
+embrace|يرحّب بـ~you are glad it came; embrace is that you also use it|يرفض~when you say no
+phase out|يوقف إنتاج~at once or not; phase out is always step by step|يدخّل~when you bring in a new thing
+disruption|مقاطعة~short; a disruption is bigger|استمرارية~when nothing stops
+adoption|معدل الإقبال~a number: how many people use it|رفض~when nobody uses it
+sandbox|بيئة اختبار~the plain term; good for clients|النظام الشغال فعلًا~the one real users work on
+interim|مؤقت~general; interim is until the final one comes|دائم~when it will not change
+teething problems|مشاكل أولية~formal, for reports|
+underperform||يتفوق~when the result is better than others
+merit|قيمة~about money too; merit is about quality|
+shortcoming|ضعف~general and more direct; shortcoming is polite|قوة~when it is what you do well
+sugarcoat|يلطّف~positive; you are kind but still honest|
+affirm|يأكد~for facts and dates; affirm is stronger and formal|ينكر~when you say it is not true
+caseload|حجم الشغل~all your work; a caseload is a number of clients|
+exemplary|ممتاز~very good; exemplary means others should copy it|ضعيف~when the work is bad
+unprecedented|عمره ما اتسمع بيه~informal; it shows surprise|شائع~when it happens all the time
+unflappable|هادي~for one moment; unflappable is a character|متوتر~when small things worry you
+triage|ترتيب الأولويات~for any list; triage is when it is urgent|
+chain of command|تدرج وظيفي~the levels; the chain is who gives orders to whom|
+pull together|يتحد~formal; also for countries|يتفكك~when the team breaks
+debrief|مراجعة~any time and any topic; a debrief is just after the event|شرح قبل المهمة~when it is before you start
+fallout|عواقب~good or bad; fallout is only bad|
+composed|هادي~general; composed means you control it|مضطرب~when everybody can see the stress
+weather the storm|ينجو~very serious; the idiom is softer|
+topology|توزيع~of a room or page; topology is for networks|
+segment|يقسّم~any parts; a segment has something in common|يدمج~when you make one from two
+hub|مركز~the middle, or a building; a hub connects things|
+hard-wired|سلكي~simple: wired internet; hard-wired is fixed for good|لاسلكي~when there is no cable
+overengineer|يعقّد زيادة~for plans and rules too, not only designs|يبسّط~when you remove parts
+robustness|قوة~general; robustness means it works in bad conditions|هشاشة~when it breaks easily
+as the crow flies|في خط مستقيم~plain words, good in a report|
+simplicity||تعقيد~when there are too many parts
+well-being|رعاية~often money or help from the state|
+inactive|كثير القعود~about sitting; inactive is also for accounts|نشيط~when you move a lot
+ailment|مرض~can be serious; an ailment is small|
+lethargic|بطيء~for systems and markets too; lethargic is for people|مليان طاقة~when you feel strong
+crash|يقع~a building or a person; crash is for computers and cars|
+in small doses|باعتدال~more formal; for food and habits|
+slouch||يقعد مفرود~when your back is straight
+occupational|متعلق بالشغل~everyday words; occupational is legal and medical|
+sensor fatigue|تآكل~for tyres, shoes and any part|
+overdo it|يعدّي الحد~often about words and behaviour, not tiredness|يهدّي على نفسه~when you rest
+transparency|صراحة~for people; transparency is for companies and data|سرية~when things are hidden
+look the other way|يتعامى~the same; more formal of the two|يواجه~when you speak about it
+whistleblower|مُخبر~works for the police; often negative|
+paper trail|سجل التدقيق~for systems; it is made automatically|
+tamper with|يتدخل في~general; tamper is secret and on purpose|
+moral|أخلاقي~rules of a job; moral is inside each person|غير أخلاقي~when it is wrong
+have a clear conscience||ضميره بيأنبه~when you did something bad
+upside|ميزة~formal; upside is common in spoken business|عيب~when it is the bad side
+dilemma|ورطة~a bad situation; a dilemma is two hard choices|
+snag list|قايمة ملاحظات~the American term|
+tip the balance|يحسم~plain; the idiom means one small thing did it|
+inevitable|لا مفر منه~for costs and delays; inevitable is stronger|ممكن تجنبه~when you could stop it
+lifetime cost||سعر الشراء~what you pay on the first day
+wireless range|مدى~how far something can get; also for arms and adverts|
+sit on the fence|يتردد~for a second; the idiom is that you never choose|ينحاز لطرف~when you support one
+synergy|تعاون~just working together; synergy gives more than the sum|
+alliance|شراكة~closer, with shared money; an alliance is looser|تنافس~when you fight for the same client
+complementary|ماشي مع بعض~the same colour or style; complementary parts are different|غير متوافق~when they cannot work together
+joint venture|شراكة~general; a joint venture is often a new company|
+exclusivity|حقوق حصرية~the legal words in a contract|
+interoperate|يشتغلوا مع بعض~for people too; simple English|
+memorandum|مذكرة داخلية~short, inside one office|
+reciprocal|متبادل~both feel or have it; reciprocal is give and get back|من طرف واحد~when only one side gives
+on the same wavelength|متناغم~more formal; also for music|مختلفين~when you never agree
+cannibalize|يضعّف~general; cannibalize is your own product doing it|
+loyalty|وفاء~stronger; for marriage and belief|خيانة~when someone breaks your trust
+intermediary|وسيط~less formal; can sound negative|
+territorial|تملّكي~about people and things; territorial is about an area|
+price list tier|مستوى~general word, also for games and language|
+channel portal|بوابة الشركاء~the name most vendors use|
+rock the boat|يعمل مشاكل~stronger and more serious|يحافظ على الهدوء~when you say nothing to avoid a fight
+tread carefully|يكون حذر~plain and formal|
+projection|تقدير~for one cost now; a projection is for the future|
+extrapolate|يستنتج~from words or signs; extrapolate is from numbers|
+seasonal||طول السنة~when it never stops
+volatile|غير مستقر~for buildings and people too; volatile changes fast|مستقر~when it stays the same
+baseline|نقطة مرجعية~any point to compare with; a baseline is the start|
+anomaly|عدم انتظام~often about money or rules, and more serious|المعتاد~when it is normal
+conservative|حذر~about people; conservative is also about numbers|متفائل~when you expect the best
+retrofit|يرقّي~any improvement; a retrofit is in an old building|
+energy-efficient|موفّر~saves money; energy-efficient saves power|مبذّر~when it uses too much
+setpoint|القيمة المستهدفة~plain words for people who are not engineers|
+building management system|نظام إدارة المباني~the short name; everybody on site says it|
+facility|موقع~the place or land; a facility is what is built there|
+unobtrusive|متحفظ~about people who keep secrets too|لافت للنظر~when everybody sees it
+tenant|مستأجر~informal and American; also for cars|مالك العقار~the one who gets the rent
+integrate|يجمع~put side by side; integrate makes them one system|يفصل~when each one works alone
+smoke detector|إنذار دخان~the home device that makes the noise|
+fire drill|تمرين إخلاء~for any danger, not only fire|
+muster point|نقطة تجمع~more common in offices; muster is for sites and ships|
+flammable|قابل للاشتعال~the same meaning! Avoid it, people think it is safe|مقاوم للحريق~when it does not burn
+stairwell|السلم~the steps; a stairwell is the space around them|
+vigilance|انتباه~for a moment; vigilance is for a long time|إهمال~when nobody is watching
+inequality||مساواة~when all have the same rights
+privilege|ميزة~any plus; a privilege is only for some people|
+stigma|خجل~what you feel; stigma is what society thinks|
+cohesion|وحدة~one goal or one nation; cohesion is how well parts hold|انقسام~when there are two camps
+diverse|متنوع~for food and tasks; diverse is for people and backgrounds|متشابه~when all are the same
+civic|بلدي~about the city office; civic is about citizens|
+volunteer|يعرض~you only say you can; a volunteer does it free|
+pass the torch|يسلّم~plain; for keys and files too|
+ambiguity|عدم وضوح~no clear meaning; ambiguity has two or more|وضوح~when there is one meaning
+calculated risk||مقامرة متهورة~when you do not think first
+tentative|مؤقت لحد التأكيد~official; used for permits and bookings|مؤكد~when it will not change
+hindsight||بُعد نظر~when you see it before it happens
+confidence interval|مدى~any low and high number; no statistics in it|
+reversible||ملوش رجعة~when you cannot go back
+drag your feet|يأخّر~neutral; the idiom says it is on purpose|يتصرف~when you do it now
+cross that bridge when we come to it||يخطط مسبقًا~when you prepare early
+reservation price|سعر الانسحاب~the term people use in real talks|
+impasse|طريق مسدود~the same; more common in the news|انفراجة~when talks move again
+bargaining chip|نقطة قوة~power in general; a chip is one thing you can give|
+sweeten the deal|يحسّن العرض~plain and formal|
+stipulate|يحدد~gives details; stipulate makes it a condition|
+in good faith|بأمانة~everyday word; in good faith is for contracts|بسوء نية~when you want to cheat
+unbundle|يفصل~general; unbundle is for products and prices|يجمّع في باقة~when you sell them together
+real-time|مباشر~for events and video; real-time is for data|متأخر~when it comes later
+amendment|تغيير~any size; an amendment is written and official|
+indemnity|تعويض~money after a loss; an indemnity is the promise before it|
+loophole|ثغرة~any empty space; a loophole is in a law|
+null and void|غير صالح~for tickets and passwords too|ساري~when you can still use it
+terminate|ينهي~everyday word; terminate is legal and can sound cold|يجدد~when you continue for a new period
+electronic signature|توقيع إلكتروني~the short form, the same thing|
+signed, sealed and delivered|خلص~plain and short|معلّق~when you still wait
+mediate|يتدخل~you may take one side; a mediator does not|
+impartial|محايد~takes no side at all; impartial judges fairly|متحيز~when you prefer one side
+reconcile|يسوّي~end a dispute, or pay a bill|
+grievance|شكوى~from a customer; a grievance is from an employee|
+middle ground|حل وسط~the final agreement; middle ground is the area|تطرف~when a view is very far from the others
+olive branch|عرض سلام~plain words; also a small gift|
+hear out||يقاطع~when you stop someone speaking
+third-party|خارجي~from outside; third-party is a separate company|داخلي~when your own team does it
+let bygones be bygones|يسامح وينسى~simpler; for friends and family|يشيل في قلبه~when you stay angry
+prequalify||يتم استبعاده~when you cannot take part
+disqualify|يستبعد~for any reason; disqualify is for breaking a rule|يتأهل~when you meet the conditions
+dark horse|حد من بره~not from the group; it can also mean little chance|المرشح الأوفر حظًا~when all expect him to win
+down to the wire||وفاضل وقت~when you finish early
+collateral|ضمان~the British word for the same thing|
+liquidity|التدفق النقدي~money that moves in and out; liquidity is what you have now|
+insolvent|مفلس~declared by a court; insolvent comes before it|قادر يسدد~when it can pay its debts
+advance payment|عربون~the first part of a big price|
+stretched|محمّل زيادة~worse; it already does not work|مرتاح~when there is time and money
+keep your head above water|يمشّي حاله~calmer; you are not in danger|يفلس~when the business closes
+urban|خاص بالمدينة~everyday word: city life; urban is for planning|ريفي~when it is in the country
+sprawl|انتشار~any growth; sprawl is ugly and without a plan|
+livable||مينفعش العيش فيه~when nobody can stay there
+traffic flow||شلل مروري~when no car can move
+revitalize|يجدّد~for contracts too; revitalize brings life back|يهمل~when nobody takes care
+municipality|سلطة محلية~the British term|
+coherent|منطقي~the reason is good; coherent means the parts connect|مفكك~when the ideas do not connect
+substantiate|يثبت~stronger; there is no doubt left|يثبت العكس~when you show it is false
+anecdotal||علمي~when it comes from tests
+synthesize|يجمع~put together; synthesize makes a new idea|يفكك~when you study each part
+sceptical|متشكك~not sure about a fact; also "it is doubtful"|مقتنع~when you believe it
+on balance|بشكل عام~friendlier; good in speech|
+overstate|يبالغ~more common; often to be funny|يقلل من الحجم~when you say less than the truth
+anecdote|حكاية~any length, true or not; an anecdote is short and true|
+protagonist|بطل~brave and good; a protagonist can be bad|الخصم~the one against the hero
+suspense|توتر~in real life too; suspense is in stories|
+vivid|ملفت~gets your attention; vivid makes a picture in your mind|مبهم~when you cannot picture it
+relatable|مألوف~you saw it before; relatable is that you feel it too|
+narrate|يحكي~everyday word; narrate is for films and books|
+use case|سيناريو~what may happen; a use case is how a product helps|
+cut a long story short|باختصار~quicker; good in emails|
+captivate|يبهر~very interested; captivate is that you cannot look away|يزهّق~when people want to leave
+stage fright|توتر~before any event; stage fright is only for an audience|
+teleprompter|شاشة القراءة~the British word|
+podium|ستاند~general; also at an exhibition|
+steal the show||محدش ياخد باله منه~when nobody sees you
+lapel microphone|مايك مشبك~informal; the word technicians use|
+resonate|يلمس وتر~the idiom for the same idea; more poetic|
+butterflies in your stomach|يكون متوتر~plain words, for formal English|
+opening line||الجملة الختامية~the last thing you say
+hypothetical|خيالي~not real, for children and stories|فعلي~when it really happened
+deflect|يتجنب~you stay away; deflect sends it to another place|يواجه~when you answer it directly
+elaborate|يوسّع~makes it bigger; also for companies|يلخّص~when you give only the main idea
+caveat|شرط~must happen first; a caveat is only a warning|
+hold your ground|يتمسك بموقفه~the same; often about prices and policies|يتراجع~when you accept the other side
+put on the spot|يحرج~about the feeling; not always a question|
+off the top of my head|تقريبًا~for numbers, and good in writing|
+edge case|استثناء~breaks the rule; an edge case is only very rare|الحالة المعتادة~what happens most of the time
+legend|مفتاح الخريطة~the everyday word; common in British English|
+at a glance|فورًا~about time; at a glance is about seeing|
+annotate|يكتب بيانات~only names; annotate adds comments|
+data point|رقم~the number itself; also a chart in a report|
+disproportionate|زيادة عن اللازم~too much; disproportionate compares two things|متناسب~when the size is right
+visualize|يتخيل~informal: picture this; only in the mind|
+grid|شبكة~for computers and people; the grid is for power|
+blackout|قطع كهربا~shorter and smaller; the British everyday word|
+standby|احتياطي~stored for later; standby is ready to start|
+round the clock|طول اليوم~written on signs and adverts; more modern|
+curriculum|مقرر المادة~for one course; a curriculum is for the whole school|
+rote learning|حفظ~neutral; rote learning is without understanding|
+literacy||أمية~when people cannot read
+vocational|عملي~useful in real life; vocational is for a job|أكاديمي~when it is university study
+e-learning|تعلم أونلاين~more common today|تدريب حضوري~when you sit with a trainer
+brush up on|يراجع~British; before an exam|
+pick someone's brain|يستشير~formal; often a paid expert|
+retain|يحتفظ بـ~everyday word; retain is for staff, clients and facts|يخسر~when they leave you
+layman's terms|لغة بسيطة~simpler; use this one with clients|مصطلحات متخصصة~when only experts understand
+concept|فكرة~small or new; a concept is a full principle|
+oversimplify||يعقّد زيادة~when you add too many details
+grasp|يفهم~general; grasp is the moment you get a hard idea|يفوته المعنى~when you do not get it
+abstract|نظري~from study, not practice; abstract is hard to picture|ملموس~when you can see and touch it
+schematic|رسم توضيحي~any drawing; a schematic is for circuits|
+under the hood|ورا الكواليس~about people and events; under the hood is for machines|على السطح~when you see only the outside
+penny drops|فجأة فهمتها~modern and common; use it about yourself|
+protégé||المرشد~the one who teaches
+nurture|يطوّر~for products and skills; nurture is with care|يهمل~when you forget about it
+knowledge transfer|تسليم~of the whole job: files, keys and contacts|
+tacit knowledge|خبرة عملية~informal; you can teach most of it|معرفة مكتوبة~when it is in a manual
+wisdom||حماقة~when someone does not think
+take someone under your wing|يرشد~the formal verb, for official programs|
+mentorship|توجيه~for one question; mentorship is a long relationship|
+norm|معيار~written and measured; a norm is what people usually do|استثناء~when it is not usual
+cross-cultural|بين الثقافات~about dialogue; cross-cultural often compares|
+faux pas|غلطة كبيرة~any stupid mistake; a faux pas is about manners|
+unspoken|ضمني~formal; for text and contracts too|صريح~when it is said or written
+assimilate|يندمج~you join and keep your culture; assimilate is to become the same|
+go both ways|يكون متبادل~formal and shorter|
+offset|فرق~general; an offset is measured from a fixed point|
+lose face|يتهان~much stronger and more painful|يحفظ ماء وشه~when you keep your respect
+intrinsic|داخلي~for feelings: inner peace; intrinsic is for value and motivation|خارجي~when it comes from money or others
+morale|روح~courage and energy; morale is how the team feels now|
+complacency||يقظة~when you stay careful
+recognition|تقدير~a private thank-you; recognition is often public|
+aspire|يهدف~for a clear target; aspire is a big dream|
+perk|ميزة وظيفية~insurance and leave; a perk is a small extra|
+self-paced||ميعاد ثابت~when the course sets the time
+light a fire under|يحفّز~positive and kind; the idiom is push hard|
+clash|خلاف~longer and more serious; a clash can be two dates|انسجام~when all goes well together
+de-escalate|يهدّي~for one person; de-escalate is for a whole conflict|يصعّد~when it gets bigger
+provoke|يحرّض~push people to violence; much stronger|يهدّئ~when you make someone feel better
+defensive||متقبّل~when you listen to criticism
+confrontational|عدواني~stronger; can be physical|متعاون~when you try to help
+tension|ضغط~from too much work; tension is between people|راحة~when everybody is relaxed
+crosstalk|تشويش~from any source; crosstalk is from the next cable|
+bury the hatchet|يتصالح~plain; also for countries|يفضل زعلان~when you do not forgive
+digitize|يعمل سكان~only a picture of the page; digitize makes it usable data|
+paperless|رقمي~wider; a digital office can still print|
+agile|مرن~accepts change; agile also moves fast|جامد~when nothing can change
+workflow|عملية~general; a workflow is who does what next|
+bandwagon|اتجاه~neutral; bandwagon says people only follow|
+cognitive|ذهني~everyday word: mental health; cognitive is scientific|
+heuristic|قاعدة تقريبية~use this one in daily speech|
+subconscious|مش واخد باله~you simply do not know; not deep in the mind|واعي~when you know what you do
+impulse|رغبة ملحّة~a strong wish; you may not act on it|خطة~when you think first
+perception|انطباع~the first quick feeling; a perception can last|الواقع~what is really true
+hunch|إحساس داخلي~stronger; you feel it in your body|
+exploit|يستفيد من~can be positive: take advantage of the offer|
+hand-me-down|حاجة مستعملة~from a shop or a stranger; no family in it|
+dubious|مش متأكد~about a result; dubious is about honesty|موثوق~when you can trust it
+allegedly|المفروض~people say so; allegedly is for crimes and the news|بالتأكيد~when it is proved
+omit|يسيب~everyday English; omit is for forms and reports|يضيف~when you put it in
+corroborate|يأكد~general; corroborate needs a second source|يناقض~when the second story is different
+one-sided|متحيز~about a person's mind; one-sided is about a story|متوازن~when both sides speak
+cross-check|يتحقق~one source is enough; cross-check uses two|
+sponsored content|إعلان على شكل مقال~the press word; it looks like an article|
+take with a pinch of salt|يشك~plain and stronger|يصدّق تمامًا~when you believe every word
+merger|دمج~very formal; also for unions and cities|انفصال شركة~when one company becomes two
+acquisition|استيلاء~can be unfriendly; acquisition is neutral|بيع~when you give it away for money
+valuation|تقدير~quick and rough; a valuation is by an expert|
+shareholder|مستثمر~puts money in anything; a shareholder owns shares|
+severance pay|تعويض~for any loss, or your full salary package|
+too many cooks spoil the broth||كتر الإيدين تخفف الشغل~when more people make it easier
+organic growth||استحواذ~when you grow by buying a company
+headcount|عدد الموظفين~plain words, for an email|
+franchise|ترخيص~only a permission; a franchise is the full brand and system|
+replicate|يعيد إنتاج~for sound, pictures and tests|
+elastic|مرن~for people and plans; elastic is for material and demand|جامد~when it does not change
+spread yourself too thin|يلتزم بزيادة~about promises; the idiom is about time and energy|يركّز~when you do one thing
+breakthrough||انتكاسة~when you go back a step
+iterate|يحسّن بالتدريج~small changes; iterate repeats the full cycle|
+trial and error|تجربة~planned and scientific; trial and error is simple tries|
+ingenuity|قدرة على الاختراع~new ideas; ingenuity solves a problem with little|
+incremental|تدريجي~for change in general; incremental is step by step|جذري~when all changes at once
+spearhead|يقود~general; spearhead is to be the first and push|
+conventional|تقليدي~from culture and history; conventional is the usual way|غير تقليدي~when it surprises people
+serendipity|حظ~good or bad; serendipity is always a happy surprise|
+back to the drawing board|يبدأ من جديد~plain; not always after a failure|
+retention||فقد العملاء~when they leave
+proactive||رد فعل~when you wait for the problem
+renewal|تمديد~a little more time; a renewal is a new period|انتهاء~when the date passes
+advocate|داعم~likes you; an advocate tells others|ناقد~when he speaks against you
+at-risk|ضعيف ومعرّض~for people, buildings and systems; at-risk is for accounts|آمن~when there is no danger
+delight|يرضي~simple: make happy; delight is much more|يخيّب الظن~when you give less than you promised
+out of sight, out of mind||البُعد يزود الغلاوة~when distance makes love stronger
+renewable||أحفوري~when it is oil, gas or coal
+power consumption|استهلاك الطاقة~wider: gas and fuel too|
+recyclable|يستخدم تاني~the same item again; recyclable becomes a new material|يترمي بعد الاستخدام~when you use it once
+landfill|مقلب زبالة~informal; often illegal or dirty|
+stewardship|عناية~everyday word; stewardship is for things you do not own|إهمال~when nobody is responsible
+refurbish|يجدّد مبنى~for buildings; refurbish is for devices too|يكهّن~when you throw it away
+tarnish|يضر~general; tarnish is for a name or metal|يلمّع~when you make it shine
+scandal|غضب شديد~the anger of people; a scandal is the event|
+vouch for|يضمن~a legal promise; vouch for is personal|
+integrity|أمانة~you tell the truth; integrity is that you do right, always|عدم أمانة~when someone lies or cheats
+esteemed|محترم~everyday word; esteemed is for formal letters|
+press release|بيان~shorter; it can be spoken|
+notification|تنبيه~urgent; a notification can wait|
+firsthand|مباشرة~from anyone, without a middle step|من حد تاني~when somebody told you
+unintended consequence|أثر جانبي~for medicine and software|
+interdependent|مرتبطين~linked, but each can work alone|مستقل~when it needs nobody
+holistic|شامل~it has all the parts; holistic is how the parts work together|متقطع~when you fix one piece at a time
+short-sighted|ضيق الأفق~does not accept other ideas; short-sighted forgets the future|بعيد النظر~when you think years ahead
+far-reaching|واسع~about size: extensive damage; far-reaching is about effects|محدود~when only a few people feel it
+paradox|تناقض~one of the two is false; in a paradox both can be true|
+quick fix|حل مؤقت~neutral; quick fix is a small criticism|حل دائم~when the problem does not return
+can't see the forest for the trees||يشوف الصورة الكاملة~when you understand the whole
+brevity|إيجاز~short but complete; brevity is only short|إطالة~when there are too many words
+crux|قلب الموضوع~more common; also about feelings|موضوع جانبي~when it is not important now
+gist|جوهر~the deep nature; the gist is only the main idea|
+takeaway|درس~from experience, often a hard one|
+boil down to|يرجع لـ~the same; softer and very common|
+cut to the chase|يدخل في الموضوع~more polite; safe at work|يلف ويدور~when you talk around it
+high-level|عام~can be not clear; high-level is for reports and talks|مفصّل~when you see every step
+drill down|يبحث في~informal; for stories and problems|يبص من بعيد~when you go back to the big picture
+time is of the essence|يكون عاجل~plain; for daily messages|خد راحتك~when there is no hurry
+thought leader|مرجع في المجال~stronger: people accept his word|تابع~when he only repeats others
+op-ed|مقال رأي~the clear term for everybody|
+authoritative|نهائي~the last word; nothing can be added|غير موثوق~when it is often wrong
+provocative|يخلي الواحد يفكر~positive; no risk to upset people|باهت~when it says nothing new
+contrarian||بيمشي مع الناس~when he agrees with everybody
+white paper|تقرير~what happened; a white paper explains and sells an idea|
+platitude|كليشيه~any tired phrase, also in films|
+engagement|مشاركة~you take part; engagement is with interest|لا مبالاة~when people do not care
+mother tongue|اللغة الأم~the modern, neutral term|لغة أجنبية~when you learn it later
+bilingual||بيتكلم لغة واحدة~when you speak only one
+dialect||اللغة الفصحى الموحدة~the form in books and news
+idiomatic|طبيعي~general; idiomatic is only for language|حرفي~when you translate each word
+speech recognition|التعرف على الصوت~often about who speaks, not the words|
+machine translation||ترجمة بشرية~when a person does it
+self-conscious|محرج~after one event; self-conscious is all the time|على راحته~when you feel relaxed
+get your tongue around|ينطق~plain; it does not say it is hard|
+traction|زخم~you are already moving fast; traction is the start|
+hurdle|عائق~can stop you; you can jump over a hurdle|
+investor|ممول~informal; also a person who only supports|
+rollout|إطلاق~one day; a rollout is step by step|
+proof point|دليل~general, also for courts; a proof point is for sales|
+live demo|عرض عملي~formal; it can also be a video|
+clincher|عامل حاسم~formal; good in a report|
+knock it out of the park|يتفوق~formal; for CVs and reviews|
+mastery|تمكّن~of a language: a good command of English|
+perseverance|إصرار~can annoy people; perseverance is always praise|
+self-assured|واثق~general; also about a result: confident of winning|مش واثق في نفسه~when you doubt yourself
+uncharted territory|المجهول~more dramatic; for books and speeches|منطقة مألوفة~when you did it before
+gratifying|مُرضي~for food and work; gratifying is about being proud|محبط~when nothing works
+embark on|ينطلق في~the same; also for a real trip|يختم~when you reach the end
+continuous improvement||ركود~when nothing gets better

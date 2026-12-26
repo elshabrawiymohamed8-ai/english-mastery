@@ -149,6 +149,25 @@ for n, d in sorted(days.items()):
     d["biz"] = [(n - 1) // 4 + 1, (n - 1) % 4] if n <= 176 else None
 if not partial and sorted(days) != list(range(1, 181)): err.append(f"days missing: {sorted(set(range(1,181))-set(days))}")
 
+# ---------- synonyms and opposites: Arabic meaning and when to use each ----------
+def related(s, at):
+    out = [x.split("~") for x in re.split(r";(?! )", s) if x]  # "; " inside a sentence is a plain semicolon
+    if any(len(x) != 2 or not all(y.strip() for y in x) for x in out): err.append(f"{at}: need meaning~when: {s[:60]}")
+    return [[y.strip() for y in x] for x in out]
+byword, done = {w["w"]: w for w in vocab}, set()
+for stage in (1, 2, 3):
+    for ln, l in enumerate(open(SRC / f"related-{stage}.txt", encoding="utf-8"), 1):
+        p = split(l); at = f"related-{stage}.txt:{ln}"
+        if len(p) != (4 if stage == 1 else 3): err.append(f"{at}: {len(p)} fields"); continue
+        w = byword.get(p[0])
+        if not w or p[0] in done:
+            if not partial or w: err.append(f"{at}: unknown or repeated word {p[0]}")
+            continue
+        done.add(p[0]); w["syn"], w["ann"] = related(p[1], at), related(p[2], at)
+        if (len(w["syn"]), len(w["ann"])) != (len(w["sy"]), len(w["an"])): err.append(f"{at}: {p[0]} has {len(w['sy'])} synonyms and {len(w['an'])} opposites")
+        if stage == 1 and w["no"]: w["noAr"] = p[3] or err.append(f"{at}: no Arabic note")
+err += [f"no related entry: {w['w']}" for w in vocab if (w["sy"] or w["an"]) and w["w"] not in done]
+
 # ---------- grammar ----------
 def exercise(l, at):
     k, rest = l[0], split(l[2:])
