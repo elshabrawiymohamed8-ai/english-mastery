@@ -1,5 +1,5 @@
 // Offline support. VERSION and FILES are written by tools/release.py; run it after every change in docs/.
-const VERSION = '408c5ec91b';
+const VERSION = '646286da62';
 const FILES = [
   './',
   'css/app.css',

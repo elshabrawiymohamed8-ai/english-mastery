@@ -1,7 +1,7 @@
 // Placement, weekly, monthly and stage tests. Answers are checked at the end, not one by one.
 import { h, fill, ar, arx, pct, plural, sample, shuffle, niceDate, dstr, addDays, confirmBox, toast, cap } from '../util.js';
 import { S, get, set, del, put, setSetting } from '../db.js';
-import { C, exam, day, word, WEEKS, weekDays, textLevel, lesson } from '../content.js';
+import { C, exam, day, word, WEEKS, weekDays, textLevel, lesson, levelOf } from '../content.js';
 import * as E from '../engine.js';
 import * as P from '../parts.js';
 import * as A from '../audio.js';
@@ -18,7 +18,7 @@ export function weekTest(w, only) {
   if (!only || only === 'grammar') sec.push({ k: 'items', title: 'Grammar', items: sample([...g.values()].flat(), 10) });
   if (!only || only === 'reading') sec.push({ k: 'read', title: last.read.title, body: last.read.body, items: comp(last.read.q, 'reading', lv).map(q => ({ ...q, from: last.read.title })) });
   if (!only || only === 'listening') sec.push({ k: 'listen', title: last.listen.title, lines: last.listen.lines, items: comp(last.listen.q, 'listening', lv).map(q => ({ ...q, from: last.listen.title })) });
-  return { id: `week-${w}${only ? '-' + only : ''}`, test: 'week' + w + (only || ''), week: w, title: `Week ${w}${only ? ': ' + only : ''} test`, sections: sec, day: last.d };
+  return { id: `week-${w}${only ? '-' + only : ''}`, test: 'week' + w + (only || ''), week: w, title: `Test ${w}${only ? ': ' + only : ''}`, sections: sec, day: last.d };
 }
 export function examTest(id) {
   const x = exam(id); if (!x) return null;
@@ -62,10 +62,10 @@ function advice(r) {
   const at = lv => { const l = r.ev.filter(e => e.lv === lv); return pct(l.reduce((a, e) => a + e.ok, 0), l.reduce((a, e) => a + e.n, 0)); }, b1 = at('B1'), b2 = at('B2'), c1 = at('C1');
   const gap = r.ev.filter(e => e.lv === 'B1' && e.ok / e.n < 0.7).map(e => e.sk);
   const start = b1 >= 80 && b2 >= 80 && c1 >= 70 ? 121 : b1 >= 80 && b2 >= 75 ? 61 : 1;
-  const text = b1 < 60 ? 'Several B1 skills are not secure yet. Start with day 1, and take the first three grammar lessons slowly, because they repair the past tense.' : start === 1 ? 'You are in the right place: start with day 1.' : `You already show ${start === 61 ? 'B2' : 'strong B2'} ability. You can begin at day ${start}, or start from day 1 to close gaps.`;
-  const arT = b1 < 60 ? 'في مهارات من B1 محتاجة تثبيت. ابدأ من يوم ١ وخد أول ٣ دروس قواعد براحتك، لأنها بتصلّح الماضي.' : start === 1 ? 'أنت في المكان الصح: ابدأ من يوم ١.' : `مستواك أعلى من البداية. تقدر تبدأ من يوم ${start}.`;
+  const text = b1 < 60 ? 'Several B1 skills are not secure yet. Start with level 1, and take the first three grammar lessons slowly, because they repair the past tense.' : start === 1 ? 'You are in the right place: start with level 1.' : `You already show ${start === 61 ? 'B2' : 'strong B2'} ability. You can begin at level ${levelOf(start)}, or start from level 1 to close gaps.`;
+  const arT = b1 < 60 ? 'في مهارات من B1 محتاجة تثبيت. ابدأ من المستوى ١ وخد أول ٣ دروس قواعد براحتك، لأنها بتصلّح الماضي.' : start === 1 ? 'أنت في المكان الصح: ابدأ من المستوى ١.' : `مستواك أعلى من البداية. تقدر تبدأ من المستوى ${levelOf(start)}.`;
   const choose = d => async () => { await setSetting('startDay', d); go('#/daily'); };
-  return h('section.next', {}, h('h3', {}, 'Where to start'), h('p', {}, `B1 questions ${b1}% · B2 ${b2}% · C1 ${c1}%`), h('p', {}, text), ar(arT), gap.length ? h('p', {}, `Weak at B1: ${gap.join(', ')}.`) : null, h('div.row', {}, P.btn(`Start at day ${start}`, choose(start), 'primary'), start > 1 && P.btn('Start at day 1', choose(1), 'ghost')));
+  return h('section.next', {}, h('h3', {}, 'Where to start'), h('p', {}, `B1 questions ${b1}% · B2 ${b2}% · C1 ${c1}%`), h('p', {}, text), ar(arT), gap.length ? h('p', {}, `Weak at B1: ${gap.join(', ')}.`) : null, h('div.row', {}, P.btn(`Start at level ${levelOf(start)}`, choose(start), 'primary'), start > 1 && P.btn('Start at level 1', choose(1), 'ghost')));
 }
 export function resultView(r) {
   const by = {}; for (const e of r.ev || []) { const b = by[e.sk] ||= { ok: 0, n: 0, l: [] }; b.ok += e.ok; b.n += e.n; b.l.push(`${e.lv} ${e.ok}/${e.n}`); }
@@ -82,16 +82,16 @@ export function testPage(id, w, part) {
     fill(root, h('p.kicker', {}, 'Test'), h('h1', {}, t.title), h('p', {}, `About ${minutes} minutes. You see the answers at the end, and you can close the test and continue later.`), ar('حوالي ' + minutes + ' دقيقة. الإجابات بتظهر في الآخر، وتقدر تقفل وتكمل بعدين.'), h('ul', {}, t.sections.map(s => h('li', {}, s.k === 'read' ? 'Reading: ' + s.title : s.k === 'listen' ? 'Listening: ' + s.title : s.title, s.items ? `, ${plural(s.items.length, 'question')}` : ', self-assessed'))), warn && h('p.warn', {}, warn), last && h('p.dim', {}, `Last result: ${last.score}% on ${niceDate(last.date)}. `, h('a.link', { href: '#/result/' + last.id }, 'Open')),
       h('div.foot', {}, P.btn(open ? 'Continue the test' : 'Start the test', () => { fill(root, runTest(t)); scrollTo(0, 0); }, 'primary'), open && P.btn('Start again', async () => { await del('kv', 'test:' + t.id); fill(root, runTest(t)); }, 'ghost')), onlyList); return root; };
   if (id === 'week') { w = +w; if (!(w >= 1 && w <= WEEKS) || (part && !KINDS[part])) return null; const t = weekTest(w, part);
-    return intro(t, part ? { vocabulary: 8, grammar: 5, reading: 5, listening: 5 }[part] : 20, E.currentDay() < t.day ? `This test covers week ${w}, which you haven't finished yet.` : null, !part && h('section', {}, h('h3', {}, 'Or take one part'), h('ul.list', {}, Object.entries(KINDS).map(([k, l]) => { const b = E.results('week' + w + k).pop(); return h('li', {}, h('a', { href: `#/test/week/${w}/${k}` }, h('b', {}, l), h('i', {}, b ? b.score + '%' : ''))); })))); }
+    return intro(t, part ? { vocabulary: 8, grammar: 5, reading: 5, listening: 5 }[part] : 20, E.currentDay() < t.day ? `This test covers lessons ${weekDays(w)[0]} to ${t.day}, which you haven't finished yet.` : null, !part && h('section', {}, h('h3', {}, 'Or take one part'), h('ul.list', {}, Object.entries(KINDS).map(([k, l]) => { const b = E.results('week' + w + k).pop(); return h('li', {}, h('a', { href: `#/test/week/${w}/${k}` }, h('b', {}, l), h('i', {}, b ? b.score + '%' : ''))); })))); }
   const t = examTest(id); if (!t) return null; const x = exam(id);
-  return intro(t, id === 'placement' ? 25 : /m[246]/.test(id) ? 45 : 30, x.day && E.currentDay() < x.day - 2 ? `This test is meant for day ${x.day}. If you take it now, its questions won't be new later, so the result will say less.` : null);
+  return intro(t, id === 'placement' ? 25 : /m[246]/.test(id) ? 45 : 30, x.day && E.currentDay() < x.day - 2 ? `This test is meant for the end of level ${levelOf(x.day)}. If you take it now, its questions won't be new later, so the result will say less.` : null);
 }
 export function tests() {
   const li = (href, t, note, r) => h('li', {}, h('a', { href }, h('span', {}, h('b', {}, t), h('small.dim', {}, note)), h('i', {}, r ? r.score + '%' : '')));
   const all = E.results().reverse(), last = id => E.results(id).pop(), cur = Math.ceil(E.currentDay() / 7);
   return h('div', {}, h('h1', {}, 'Tests'), h('p', {}, 'Tests are the only thing that can move your level. Lessons alone never do.'), ar('مستواك بيتغير بنتيجة الاختبارات بس، مش بعدد الدروس.'),
     h('section', {}, h('ul.list', {}, li('#/test/placement', 'Placement test', 'Where you stand now', last('placement')))),
-    h('section', {}, h('h3', {}, 'Monthly and stage tests'), h('ul.list', {}, C.exams.filter(e => e.day).map(e => li('#/test/' + e.id, e.title, `After day ${e.day}`, last(e.id))))),
-    h('section', {}, h('h3', {}, 'Weekly tests'), h('ul.list', {}, li('#/test/week/' + cur, `Week ${cur}`, 'Current week', last('week' + cur))), h('details', {}, h('summary', {}, 'All 26 weeks'), h('ul.list', {}, Array.from({ length: WEEKS }, (_, i) => li('#/test/week/' + (i + 1), `Week ${i + 1}`, `Days ${weekDays(i + 1)[0]} to ${weekDays(i + 1).pop()}`, last('week' + (i + 1))))))),
+    h('section', {}, h('h3', {}, 'Level tests'), h('ul.list', {}, C.exams.filter(e => e.day).map(e => li('#/test/' + e.id, e.title, `After level ${levelOf(e.day)}`, last(e.id))))),
+    h('section', {}, h('h3', {}, 'Tests every 7 lessons'), h('ul.list', {}, li('#/test/week/' + cur, `Test ${cur}`, 'Your current lessons', last('week' + cur))), h('details', {}, h('summary', {}, 'All 26 tests'), h('ul.list', {}, Array.from({ length: WEEKS }, (_, i) => li('#/test/week/' + (i + 1), `Test ${i + 1}`, `Lessons ${weekDays(i + 1)[0]} to ${weekDays(i + 1).pop()}`, last('week' + (i + 1))))))),
     all.length ? h('section', {}, h('h3', {}, 'History'), h('ul.list', {}, all.slice(0, 40).map(r => li('#/result/' + encodeURIComponent(r.id), r.title, niceDate(r.date), r)))) : null);
 }

@@ -1,7 +1,7 @@
 {
   "name": "English Mastery: B1 to C1",
   "short_name": "English",
-  "description": "A personal English course: 180 days, 1,800 words, works offline.",
+  "description": "A personal English course: 12 levels, 1,800 words, works offline.",
   "id": "./", "start_url": "./", "scope": "./",
   "display": "standalone", "background_color": "#0f1719", "theme_color": "#0f1719", "lang": "en",
   "icons": [

@@ -1,6 +1,6 @@
 # English Mastery: B1 to C1
 
-A personal English course that runs in the browser: 180 days, 1,800 words, 60 grammar lessons, 44 business topics, 26 weekly tests, 6 monthly and stage tests, and a placement test. Plain HTML, CSS and JavaScript. No server, account, paid service or AI interface.
+A personal English course that runs in the browser: 180 lessons in 12 levels, 1,800 words, 60 grammar lessons, 44 business topics, a test every 7 lessons, 6 level tests, and a placement test. Plain HTML, CSS and JavaScript. No server, account, paid service or AI interface.
 
 ## Publish on GitHub Pages
 1. Put this folder in a GitHub repository. On the free plan, Pages needs a **public** repository.
@@ -24,11 +24,14 @@ Progress is stored only in the browser of one device. There is no automatic sync
 - **Restore or move to another device:** Settings → *Import a backup*. It replaces the data on that device, after a confirmation. A damaged file is refused.
 - Deleting the app icon or clearing website data deletes the progress.
 
-## Weekly PDF
-Progress → *Weekly PDF reports* → choose a week → *Print or save as PDF*. *Vocabulary only* prints just the words.
+## PDF reports
+Progress → *PDF reports* → choose a report → *Print or save as PDF*. *Vocabulary only* prints just the words.
 
-## How the level is decided
-Lessons never change the level. Only first attempts in weekly, monthly, stage and placement tests count (a repeat counts again after 30 days). A skill shows a level with at least 70% on questions of that level and every level below. B2 and C1 are shown as reached only after the stage 2 or stage 3 test is passed too. Speaking and writing are rated by the student, and are marked as such.
+## Points and levels
+One course word is one point. The counter starts at 1,800 and goes down the first time a new word is remembered: in an exercise, on a flashcard, or with *I already know it*. Points are never taken away. Every 150 points finish one of the 12 levels. If the placement test lets you start later, the skipped lessons don't count as points left. In the code and the data, a lesson is still called a day.
+
+## How the CEFR level is decided
+Lessons never change the level. Only first attempts in tests count (a repeat counts again after 30 days). A skill shows a level with at least 70% on questions of that level and every level below. B2 and C1 are shown as reached only after the level 8 or level 12 test is passed too. Speaking and writing are rated by the student, and are marked as such.
 
 ## Limits, and the free alternative
 | Not possible for free and offline | What the app does |

@@ -32,7 +32,7 @@ const BP = [['Expressions', 'Words, useful phrases and exercises'], ['Dialogue',
 const bdone = id => S.lessons.get('b' + id)?.done || {};
 export function business() {
   const cur = day(E.currentDay()).biz;
-  return h('div', {}, h('h1', {}, 'Business English'), h('p', {}, '44 situations from technology sales, projects and management.'), cur && h('p', {}, h('a.link', { href: '#/business/' + cur[0] }, `Today: ${topic(cur[0]).title}`)),
+  return h('div', {}, h('h1', {}, 'Business English'), h('p', {}, '44 situations from technology sales, projects and management.'), cur && h('p', {}, h('a.link', { href: '#/business/' + cur[0] }, `Up next: ${topic(cur[0]).title}`)),
     C.modules.map(m => { const ts = C.topics.filter(t => t.mod === m.id), n = ts.reduce((a, t) => a + Object.keys(bdone(t.id)).length, 0); return h('details', { open: cur && topic(cur[0]).mod === m.id }, h('summary', {}, `${m.title} `, h('span.dim', {}, `${pct(n, ts.length * 4)}%`)), ar(m.ar), h('ul.list', {}, ts.map((t, i) => row('#/business/' + t.id, i + 1, t.title, '', `${Object.keys(bdone(t.id)).length}/4`)))); }));
 }
 export function businessPage(id, part) {
@@ -58,7 +58,7 @@ export function businessPage(id, part) {
 export function speaking() {
   const d = E.currentDay(), x = day(d), last = [...S.speaking.values()].sort((a, b) => b.id > a.id ? 1 : -1).slice(0, 5), prompts = l => C.days.filter(q => q.speak.lvl === l);
   const done = q => S.days.get(q.d)?.done.speak;
-  return h('div', {}, h('h1', {}, 'Speaking'), h('section.hero.small', {}, h('p.kicker', {}, `Today · ${P.SPEAK_LEVELS[x.speak.lvl][0]}`), h('p.task', {}, cap(x.speak.q)), P.btn('Speak now', () => go(`#/do/${d}/speak`), 'primary')),
+  return h('div', {}, h('h1', {}, 'Speaking'), h('section.hero.small', {}, h('p.kicker', {}, `Up next · ${P.SPEAK_LEVELS[x.speak.lvl][0]}`), h('p.task', {}, cap(x.speak.q)), P.btn('Speak now', () => go(`#/do/${d}/speak`), 'primary')),
     h('section', {}, h('h3', {}, 'Pronunciation'), h('p', {}, 'Tips for Arabic speakers, with words to repeat.'), P.btn('Open the pronunciation room', () => go('#/pronunciation'), 'ghost')),
     h('section', {}, h('h3', {}, 'All prompts'), [1, 2, 3].map(l => h('details', {}, h('summary', {}, `${l}. ${P.SPEAK_LEVELS[l][0]} `, h('span.dim', {}, `${prompts(l).filter(done).length} of ${prompts(l).length}`)), h('ul.list', {}, prompts(l).map(q => row(`#/do/${q.d}/speak`, q.d, cap(q.speak.q), '', done(q) ? '✓' : ''))))), h('details', {}, h('summary', {}, 'Business role-plays ', h('span.dim', {}, '44')), h('ul.list', {}, C.topics.map(t => row(`#/business/${t.id}/2`, t.id, t.title, t.sc, bdone(t.id)[2] ? '✓' : ''))))),
     last.length ? h('section', {}, h('h3', {}, 'Your latest speaking tasks'), h('ul.list', {}, last.map(s => h('li', {}, h('div', {}, h('span', {}, h('b', {}, cap(s.q)), h('small.dim', {}, `${niceDate(s.date)} · ${s.secs} seconds · own rating ${s.score}%`))))))) : null);
@@ -77,20 +77,20 @@ export function listening(_, params) {
   const d = E.currentDay(), f = params.get('type') || '', groups = [...new Set(C.days.map(x => group(x.listen.type)))].sort(), done = x => S.days.get(x.d)?.done.listen;
   const list = C.days.filter(x => !f || group(x.listen.type) === f);
   return h('div', {}, h('h1', {}, 'Listening'), h('p', {}, '180 lessons and 44 business dialogues, read by the voices of your device. For natural human voices, use the free links below as well.'), ar('الصوت هنا بيطلع من جهازك وبيشتغل من غير نت. اسمع كمان من المواقع المجانية تحت عشان تتعود على أصوات بشرية.'),
-    h('section.hero.small', {}, h('p.kicker', {}, 'Today'), h('p.task', {}, day(d).listen.title), P.btn('Listen', () => go(d % 7 ? `#/do/${d}/listen` : `#/test/week/${d / 7}`), 'primary')),
+    h('section.hero.small', {}, h('p.kicker', {}, 'Up next'), h('p.task', {}, day(d).listen.title), P.btn('Listen', () => go(d % 7 ? `#/do/${d}/listen` : `#/test/week/${d / 7}`), 'primary')),
     h('div.chips', {}, h('a.chip', { href: '#/listening', 'aria-current': f ? null : 'true' }, 'All'), groups.map(g => h('a.chip', { href: '#/listening?type=' + encodeURIComponent(g), 'aria-current': f === g ? 'true' : null }, g))),
-    stages(list, x => row(x.d % 7 ? `#/do/${x.d}/listen` : `#/test/week/${x.d / 7}`, x.d, x.d % 7 ? x.listen.title : `Weekly listening test ${x.d / 7}`, x.d % 7 ? x.listen.type : '', done(x) ? '✓' : ''), d, !!f),
+    stages(list, x => row(x.d % 7 ? `#/do/${x.d}/listen` : `#/test/week/${x.d / 7}`, x.d, x.d % 7 ? x.listen.title : `Listening test ${x.d / 7}`, x.d % 7 ? x.listen.type : '', done(x) ? '✓' : ''), d, !!f),
     h('section', {}, h('h3', {}, 'Free human audio (needs internet)'), h('ul.list', {}, LINKS.map(([t, u]) => h('li', {}, h('a', { href: u, target: '_blank', rel: 'noopener noreferrer' }, h('span', {}, h('b', {}, t)), h('i', {}, '↗')))))));
 }
-const stages = (list, make, cur, open) => [[1, 60, 'Days 1 to 60'], [61, 120, 'Days 61 to 120'], [121, 180, 'Days 121 to 180']].map(([a, b, t]) => { const l = list.filter(x => x.d >= a && x.d <= b); return l.length ? h('details', { open: open || (cur >= a && cur <= b) }, h('summary', {}, t + ' ', h('span.dim', {}, l.length)), h('ul.list', {}, l.map(make))) : null; });
+const stages = (list, make, cur, open) => [[1, 60, 'Levels 1 to 4'], [61, 120, 'Levels 5 to 8'], [121, 180, 'Levels 9 to 12']].map(([a, b, t]) => { const l = list.filter(x => x.d >= a && x.d <= b); return l.length ? h('details', { open: open || (cur >= a && cur <= b) }, h('summary', {}, t + ' ', h('span.dim', {}, l.length)), h('ul.list', {}, l.map(make))) : null; });
 export function reading() {
   const d = E.currentDay(), done = x => S.days.get(x.d)?.done.read;
-  return h('div', {}, h('h1', {}, 'Reading'), h('p', {}, 'Articles, emails, reports and opinion texts. Tap any underlined word for its meaning.'), h('section.hero.small', {}, h('p.kicker', {}, `Today · ${day(d).read.type}`), h('p.task', {}, day(d).read.title), P.btn('Read', () => go(d % 7 ? `#/do/${d}/read` : `#/test/week/${d / 7}`), 'primary')),
-    stages(C.days, x => row(x.d % 7 ? `#/do/${x.d}/read` : `#/test/week/${x.d / 7}`, x.d, x.d % 7 ? x.read.title : `Weekly reading test ${x.d / 7}`, x.d % 7 ? `${x.read.type} · ${textLevel(x.d)}` : '', done(x) ? '✓' : ''), d));
+  return h('div', {}, h('h1', {}, 'Reading'), h('p', {}, 'Articles, emails, reports and opinion texts. Tap any underlined word for its meaning.'), h('section.hero.small', {}, h('p.kicker', {}, `Up next · ${day(d).read.type}`), h('p.task', {}, day(d).read.title), P.btn('Read', () => go(d % 7 ? `#/do/${d}/read` : `#/test/week/${d / 7}`), 'primary')),
+    stages(C.days, x => row(x.d % 7 ? `#/do/${x.d}/read` : `#/test/week/${x.d / 7}`, x.d, x.d % 7 ? x.read.title : `Reading test ${x.d / 7}`, x.d % 7 ? `${x.read.type} · ${textLevel(x.d)}` : '', done(x) ? '✓' : ''), d));
 }
 export function writing() {
   const d = E.currentDay(), done = x => S.days.get(x.d)?.done.write, mine = [...S.writings.values()].sort((a, b) => b.date > a.date ? 1 : a.date > b.date ? -1 : 0);
-  return h('div', {}, h('h1', {}, 'Writing'), h('section.hero.small', {}, h('p.kicker', {}, 'Today'), h('p.task', {}, cap(day(d).write.q)), P.btn('Write', () => go(`#/do/${d}/write`), 'primary')),
+  return h('div', {}, h('h1', {}, 'Writing'), h('section.hero.small', {}, h('p.kicker', {}, 'Up next'), h('p.task', {}, cap(day(d).write.q)), P.btn('Write', () => go(`#/do/${d}/write`), 'primary')),
     mine.length ? h('details', {}, h('summary', {}, 'My texts ', h('span.dim', {}, mine.length)), mine.slice(0, 60).map(w => h('details.text', {}, h('summary', {}, w.title, ' ', h('span.dim', {}, niceDate(w.date))), w.q && h('p.dim', {}, cap(w.q)), h('p.mine', {}, w.text), w.score != null && h('p.dim', {}, `Own rating ${w.score}%`)))) : null,
     stages(C.days, x => row(`#/do/${x.d}/write`, x.d, cap(x.write.q), '', done(x) ? '✓' : ''), d), h('details', {}, h('summary', {}, 'Business writing ', h('span.dim', {}, '44')), h('ul.list', {}, C.topics.map(t => row(`#/business/${t.id}/3`, t.id, t.title, t.w.q, bdone(t.id)[3] ? '✓' : '')))));
 }

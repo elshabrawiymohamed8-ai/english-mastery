@@ -158,7 +158,7 @@ export function flashcards(ids, { onDone, practice } = {}) {
     const id = queue[0], w = word(id), c = S.cards.get(id);
     const g = grade => () => {
       tally[grade]++;
-      if (!practice || grade === 'again') E.grade(id, grade); else E.log({ rev: 1 });
+      if (!practice || grade === 'again') E.grade(id, grade); else { E.earn(id); E.log({ rev: 1 }); }
       queue.shift(); if (grade === 'again') queue.splice(Math.min(4, queue.length), 0, id); else seen++;
       show();
     };

@@ -1,15 +1,16 @@
 // Learning logic: progress, review queue, streak, adaptive difficulty, level evidence, recommendations.
 import { S, get, set, put, setting } from './db.js';
-import { C, day, lesson, word, LEVELS, STAGES, WEEKS, weekDays, textLevel } from './content.js';
+import { C, day, lesson, word, LEVELS, STAGES, WEEKS, weekDays, textLevel, levelOf, LEVEL_POINTS, LEVEL_COUNT } from './content.js';
 import { dstr, addDays, daysBetween, weekStart, pct, shuffle, plural } from './util.js';
 import { newCard, next, status, isDue } from './srs.js';
 import { sentence } from './answers.js';
 
 // ---------- activity ----------
-const blankDay = id => ({ id, sec: 0, items: 0, right: 0, rev: 0, neww: 0, sessions: [] });
+const blankDay = id => ({ id, sec: 0, items: 0, right: 0, rev: 0, neww: 0, pts: 0, sessions: [] });
 export const today = () => S.activity.get(dstr()) || blankDay(dstr());
 export function log(change) {
   const t = { ...today() };
+  t.pts ??= t.neww; // days saved before points existed
   for (const [k, v] of Object.entries(change)) t[k] = k === 'sessions' ? [...t.sessions, v] : t[k] + v;
   return put('activity', t);
 }
@@ -31,7 +32,7 @@ export function streak() {
 export function week(start = weekStart()) {
   const list = Array.from({ length: 7 }, (_, i) => S.activity.get(addDays(start, i)) || blankDay(addDays(start, i)));
   const sum = k => list.reduce((a, x) => a + x[k], 0);
-  return { list, days: list.filter(isActive).length, words: sum('neww'), rev: sum('rev'), min: Math.round(sum('sec') / 60), items: sum('items'), right: sum('right') };
+  return { list, days: list.filter(isActive).length, words: sum('neww'), pts: list.reduce((a, x) => a + (x.pts ?? x.neww), 0), rev: sum('rev'), min: Math.round(sum('sec') / 60), items: sum('items'), right: sum('right') };
 }
 
 // ---------- course position ----------
@@ -50,15 +51,41 @@ export const courseDone = () => { for (let d = setting('startDay'); d <= 180; d+
 export const daysDone = () => C.days.filter(x => S.days.has(x.d) && core(x.d)).length;
 export const stageOf = d => STAGES.find(s => d >= s.from && d <= s.to);
 
+// ---------- points ----------
+// One course word is one point. It is earned the first time the word is remembered, and it is never taken away.
+export const hasPoint = c => !!c && !!(c.pt || c.reps > 0);
+/** Points left to C1, and the place inside the current level. Lessons skipped by the placement test don't count as left. */
+export function points() {
+  const from = setting('startDay'); let left = 0;
+  for (const w of C.words) if (w.d >= from && !hasPoint(S.cards.get(w.id))) left++;
+  const at = C.words.length - left, lv = Math.min(LEVEL_COUNT, Math.floor(at / LEVEL_POINTS) + 1), into = at - (lv - 1) * LEVEL_POINTS;
+  return { left, at, lv, into, next: LEVEL_POINTS - into, total: C.words.length };
+}
+export function earn(id, card = S.cards.get(id)) {
+  if (!card) return;
+  const w = C.byId.get(id), fresh = w && !hasPoint(S.cards.get(id)); if (!fresh && card === S.cards.get(id)) return;
+  put('cards', { ...card, pt: true });
+  if (!fresh) return;
+  log({ pts: 1 });
+  if (w.d >= setting('startDay')) dispatchEvent(new CustomEvent('point', { detail: points() }));
+}
+/** Words learned before points existed keep their full value. Runs once, and after restoring an old backup. */
+export async function startPoints() {
+  if (get('points')) return;
+  for (const c of S.cards.values()) if (!c.pt) await put('cards', { ...c, pt: true });
+  await set('points', 1);
+}
+
 // ---------- words ----------
 export function learn(id, known) {
   if (S.cards.has(id)) return;
   const c = newCard(id);
   // A word the student already knows is checked once in three weeks instead of being taught.
-  put('cards', known ? { ...c, reps: 3, ivl: 21, grade: 'easy', known: true, due: addDays(dstr(), 21) } : { ...c, grade: null, due: dstr() });
   log({ neww: 1 });
+  if (known) earn(id, { ...c, reps: 3, ivl: 21, grade: 'easy', known: true, due: addDays(dstr(), 21) });
+  else put('cards', { ...c, grade: null, due: dstr() });
 }
-export function grade(id, g) { const c = next(S.cards.get(id), g); put('cards', c); log({ rev: 1 }); return c; }
+export function grade(id, g) { const old = S.cards.get(id), c = next(old, g); if (g === 'again') put('cards', { ...c, pt: hasPoint(old) }); else earn(id, c); log({ rev: 1 }); return S.cards.get(id); }
 export const cards = () => [...S.cards.values()].filter(c => word(c.id));
 export function due() {
   const t = dstr();
@@ -89,6 +116,7 @@ export function answer(item, ok, user, near) {
     const g = S.grammar.get(item.ref.id) || { id: item.ref.id, parts: {}, n: 0, ok: 0, last: '' };
     put('grammar', { ...g, n: g.n + 1, ok: g.ok + (ok ? 1 : 0), last: (g.last + (ok ? '1' : '0')).slice(-12) });
   }
+  if (ok && item.ref?.k === 'w') earn(item.ref.id);
   if (item.mistake) return redo(item.mistake, ok);
   if (ok) return;
   if (item.ref?.k === 'w' && S.cards.has(item.ref.id)) { const c = S.cards.get(item.ref.id); put('cards', { ...c, due: dstr(), ef: Math.max(1.3, c.ef - 0.1) }); }
@@ -193,8 +221,8 @@ export function recommend() {
   const weak = weakGrammar()[0];
   if (weak) push(`"${lesson(weak).title}" is at ${Math.round(100 * grammarAcc(weak))}%. Read the second explanation and do the extra practice.`, `درس "${lesson(weak).ar_title}" محتاج شرح تاني وتمارين زيادة.`, `#/grammar/${weak}/extra`, 'Extra practice');
   if (dueMistakes().length >= 3) push(`${dueMistakes().length} of your own mistakes are ready to be corrected.`, 'أخطاءك جاهزة إنك تصلحها.', '#/mistakes/practice', 'Fix mistakes');
-  for (const x of C.exams) if (x.day && d > x.day && !results(x.id).length) { push(`You've passed day ${x.day}. Take the ${x.title.toLowerCase()} now.`, `خلصت يوم ${x.day}. خد الاختبار دلوقتي.`, `#/test/${x.id}`, 'Take the test'); break; }
-  if (w > 1 && !results().some(r => r.week === w - 1)) push(`Week ${w - 1} is finished, but its test isn't.`, `الأسبوع ${w - 1} خلص بس اختباره لسه.`, `#/test/week/${w - 1}`, 'Weekly test');
+  for (const x of C.exams) if (x.day && d > x.day && !results(x.id).length) { push(`You've finished level ${levelOf(x.day)}. Take its test now.`, `خلصت المستوى ${levelOf(x.day)}. خد اختباره دلوقتي.`, `#/test/${x.id}`, 'Take the test'); break; }
+  if (w > 1 && !results().some(r => r.week === w - 1)) push(`You finished lessons ${weekDays(w - 1)[0]} to ${weekDays(w - 1).pop()}. Take test ${w - 1} on them.`, `خلصت الدروس من ${weekDays(w - 1)[0]} لـ ${weekDays(w - 1).pop()}. خد اختبار ${w - 1} عليها.`, `#/test/week/${w - 1}`, 'Take the test');
   if (e.assessed) {
     const order = ['A2', ...LEVELS], low = [...SKILLS].sort((a, b) => order.indexOf(e.per[a]) - order.indexOf(e.per[b]))[0], hi = Math.max(...SKILLS.map(s => order.indexOf(e.per[s])));
     if (order.indexOf(e.per[low]) < hi) push(`${low[0].toUpperCase() + low.slice(1)} is your lowest skill at the moment. Add one ${low} lesson this week.`, 'دي أضعف مهارة عندك دلوقتي. زوّد فيها درس الأسبوع ده.', { vocabulary: '#/flashcards', grammar: '#/grammar', reading: '#/reading', listening: '#/listening' }[low], 'Practise ' + low);
@@ -203,7 +231,7 @@ export function recommend() {
   if (quiet) push('No speaking practice in the last seven days. Two minutes a day is enough.', 'بقالك أسبوع متكلمتش إنجليزي. دقيقتين في اليوم كفاية.', '#/speaking', 'Speak now');
   if (challenge() > 0) push('Your last answers were nearly all right, so exercises now ask you to type more and choose less.', 'إجاباتك ممتازة، فالتمارين بقت أصعب شوية.', '#/daily', 'Continue');
   if (challenge() < 0) push('The last exercises were hard. New ones start with easier formats, and a grammar review would help.', 'آخر تمارين كانت صعبة، فهنبدأ بالأسهل.', '#/grammar', 'Review grammar');
-  if (!out.length) push(`Continue with day ${d}: ${day(d).theme}.`, 'كمّل درس النهارده.', '#/daily', 'Today\'s lesson');
+  if (!out.length) push(`Continue with lesson ${d}: ${day(d).theme}.`, 'كمّل الدرس اللي عليك.', '#/daily', 'Next lesson');
   return out;
 }
 /** One personal recommendation per calendar week, kept so that it can be read again. */
@@ -232,9 +260,9 @@ export const BADGES = [
   ['sp25', 'Out loud', '25 speaking tasks', () => S.speaking.size >= 25],
   ['wr25', 'In writing', '25 texts written', () => S.writings.size >= 25],
   ['fix20', 'Corrected', 'Fix 20 of your own mistakes', () => [...S.mistakes.values()].filter(m => m.status === 'fixed').length >= 20],
-  ['st1', 'Stage 1 passed', '70% in the stage 1 test', () => results('m2').some(r => r.score >= 70)],
-  ['st2', 'Stage 2 passed', '70% in the stage 2 test', () => results('m4').some(r => r.score >= 70)],
-  ['st3', 'Stage 3 passed', '70% in the stage 3 test', () => results('m6').some(r => r.score >= 70)]];
+  ['st1', 'Level 4 test passed', '70% in the level 4 test', () => results('m2').some(r => r.score >= 70)],
+  ['st2', 'Level 8 test passed', '70% in the level 8 test', () => results('m4').some(r => r.score >= 70)],
+  ['st3', 'Level 12 test passed', '70% in the level 12 test', () => results('m6').some(r => r.score >= 70)]];
 /** Store the date of newly reached milestones and return the new ones. */
 export function awards() {
   const got = get('badges', {}), fresh = BADGES.filter(([id, , , test]) => !got[id] && test());
@@ -245,8 +273,7 @@ export function cheer() {
   const s = streak(), a = today();
   const done = ['That was real practice, not just reading.', 'Ten honest minutes beat one perfect plan.', 'You used English today. That is how fluency is built.', 'Good work. The words you found hard will come back at the right time.'];
   if (a.sessions.length) return done[(s.total + a.sessions.length) % done.length];
-  if (s.n >= 2) return `${plural(s.n, 'day')} in a row. Ten minutes keep it going.`;
-  if (s.total) return 'Start with ten minutes. Everything you learned is still here.';
+  if (s.total) return 'Every word you remember brings C1 one point closer.';
   return 'Ten minutes are enough to begin.';
 }
 export { WEEKS, weekDays, textLevel, shuffle };

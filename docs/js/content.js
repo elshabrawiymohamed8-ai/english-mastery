@@ -22,6 +22,10 @@ export const STAGES = [
   { n: 1, from: 1, to: 60, name: 'B1 to B2', ar: 'من B1 لـ B2', lv: 'B2' },
   { n: 2, from: 61, to: 120, name: 'B2 development', ar: 'تقوية B2', lv: 'B2' },
   { n: 3, from: 121, to: 180, name: 'B2 to C1', ar: 'من B2 لـ C1', lv: 'C1' }];
+/** Twelve levels of 15 lessons. A lesson teaches ten words, so a level is worth 150 points. */
+export const LEVEL_LESSONS = 15, LEVEL_POINTS = 150, LEVEL_COUNT = 12;
+export const levelOf = d => Math.ceil(d / LEVEL_LESSONS);
+export const levelDays = n => Array.from({ length: LEVEL_LESSONS }, (_, i) => (n - 1) * LEVEL_LESSONS + i + 1);
 export const CATS = { business: 'Business', everyday: 'Everyday', communication: 'Communication', technology: 'Technology' };
 export const textLevel = d => d <= 40 ? 'B1' : d <= 115 ? 'B2' : 'C1';
 export const WEEKS = Math.ceil(180 / 7);

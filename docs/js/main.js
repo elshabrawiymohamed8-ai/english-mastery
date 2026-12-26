@@ -13,7 +13,7 @@ import * as T from './views/tests.js';
 import * as R from './views/review.js';
 import { settings, applySettings } from './views/settings.js';
 
-const NAV = [['', 'home', 'Home'], ['daily', 'daily', 'Daily Learning'], ['vocabulary', 'vocabulary', 'Vocabulary'], ['flashcards', 'flashcards', 'Flashcards'], ['grammar', 'grammar', 'Grammar'], ['business', 'business', 'Business English'], ['speaking', 'speaking', 'Speaking'], ['listening', 'listening', 'Listening'], ['reading', 'reading', 'Reading'], ['writing', 'writing', 'Writing'], ['tests', 'tests', 'Tests'], ['mistakes', 'mistakes', 'My Mistakes'], ['progress', 'progress', 'Progress'], ['settings', 'settings', 'Settings']];
+const NAV = [['', 'home', 'Home'], ['daily', 'daily', 'Learn'], ['vocabulary', 'vocabulary', 'Vocabulary'], ['flashcards', 'flashcards', 'Flashcards'], ['grammar', 'grammar', 'Grammar'], ['business', 'business', 'Business English'], ['speaking', 'speaking', 'Speaking'], ['listening', 'listening', 'Listening'], ['reading', 'reading', 'Reading'], ['writing', 'writing', 'Writing'], ['tests', 'tests', 'Tests'], ['mistakes', 'mistakes', 'My Mistakes'], ['progress', 'progress', 'Progress'], ['settings', 'settings', 'Settings']];
 const OWNER = { session: 'daily', do: 'daily', day: 'daily', plan: 'daily', word: 'vocabulary', cards: 'flashcards', pronunciation: 'speaking', test: 'tests', result: 'tests', report: 'progress' };
 const VIEWS = { '': L.home, daily: L.daily, session: L.session, do: L.doPart, day: L.dayPage, plan: L.plan, vocabulary: W.vocabulary, word: W.wordPage, flashcards: W.flashHome, cards: W.cardsRun, grammar: (id, m) => id ? Ac.grammarPage(id, m) : Ac.grammar(), business: (id, p) => id ? Ac.businessPage(id, p) : Ac.business(), speaking: Ac.speaking, pronunciation: Ac.pronunciation, listening: Ac.listening, reading: Ac.reading, writing: Ac.writing, tests: T.tests, test: T.testPage, result: T.result, mistakes: (p, q) => p === 'practice' ? R.practice() : R.mistakes(p, q), progress: R.progress, report: R.report, settings };
 const PARAMS = new Set(['vocabulary', 'listening', 'mistakes']);
@@ -22,7 +22,7 @@ const main = document.getElementById('main'), side = document.getElementById('si
 const link = ([to, ic, label]) => h('a', { href: '#/' + to, 'data-to': to }, icon(ic), h('span', {}, label));
 function drawNav() {
   fill(side, h('p.brand', {}, 'English Mastery'), NAV.map(link));
-  fill(tabs, ['', 'daily', 'flashcards', 'progress'].map(k => { const n = NAV.find(x => x[0] === k); return link([n[0], n[1], { daily: 'Daily', flashcards: 'Cards' }[k] || n[2]]); }), h('button', { type: 'button', 'aria-expanded': 'false', onclick: e => { const o = more.toggleAttribute('data-open'); e.currentTarget.setAttribute('aria-expanded', o); } }, icon('more'), h('span', {}, 'More')));
+  fill(tabs, ['', 'daily', 'flashcards', 'progress'].map(k => { const n = NAV.find(x => x[0] === k); return link([n[0], n[1], { flashcards: 'Cards' }[k] || n[2]]); }), h('button', { type: 'button', 'aria-expanded': 'false', onclick: e => { const o = more.toggleAttribute('data-open'); e.currentTarget.setAttribute('aria-expanded', o); } }, icon('more'), h('span', {}, 'More')));
   fill(more, NAV.filter(n => !['', 'daily', 'flashcards', 'progress'].includes(n[0])).map(link));
 }
 function render() {
@@ -36,6 +36,15 @@ function render() {
   const cur = OWNER[name] ?? name; document.querySelectorAll('[data-to]').forEach(a => a.dataset.to === cur ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   document.title = `${NAV.find(n => n[0] === cur)?.[2] || 'Home'} · English Mastery`; scrollTo(0, 0);
 }
+/** Show every new point at once, wherever the word was remembered. */
+let pill = null, pillTimer = 0;
+addEventListener('point', ({ detail: x }) => {
+  const up = x.into === 0 || x.left === 0, was = x.left === 0 ? x.lv : x.lv - 1;
+  if (pill?.isConnected && pill.classList.contains('up') && !up) return;
+  pill?.remove(); clearTimeout(pillTimer);
+  pill = h('div.point', { class: up ? 'up' : '', role: 'status' }, h('b', {}, up ? `Level ${was} complete` : '+1'), h('span', {}, x.left ? `${x.left.toLocaleString('en-US')} to C1` : 'All points done. Take the C1 test.'));
+  document.body.append(pill); pillTimer = setTimeout(() => pill.remove(), up ? 6000 : 1800);
+});
 /** Count study time: the gaps between two actions, up to one minute each. */
 function clock() {
   let last = 0, sec = 0;
@@ -56,7 +65,7 @@ function worker() {
 }
 (async () => {
   try {
-    await Promise.all([start(), loadContent()]); collectNames(); applySettings();
+    await Promise.all([start(), loadContent()]); await E.startPoints(); collectNames(); applySettings();
     if (get('lastCheck')?.date !== dstr() && S.activity.size) await integrity();
     E.checkBreak(); E.weekly(); drawNav(); addEventListener('hashchange', render); render();
     // A link to the page that is already open starts it again.

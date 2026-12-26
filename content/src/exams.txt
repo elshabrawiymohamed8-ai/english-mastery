@@ -82,7 +82,7 @@ L Between the Lines|C1
 ? What does Rana criticize?|He appeared to agree when he didn't|He invited the wrong person|He spoke too much|He misunderstood the colours
 W Write 80 to 150 words about a problem you solved at work. What happened, what did you do, and what would you do differently now?|Last spring, a client called me at seven in the morning. All of his cameras had stopped, and he was opening his shop at nine. // I drove there at once and checked the power first, because that is usually the reason. It wasn't. After half an hour, I found out that somebody had moved a small box in order to clean behind it, and had pulled out a cable. We were finished by eight, and he made me breakfast. // If it happened again, I would ask one question on the phone before leaving: "Has anybody moved or cleaned anything since yesterday?" It would have saved me an hour. Since then, I've put a label on every important cable. It says: "Please don't move me. I'm working."
 S Speak for one to two minutes: introduce yourself, describe a normal day at work, and explain what you'd like to do better in English.
-# m1|Month 1 test|30|B1
+# m1|Level 2 test|30|B1
 B1 When I arrived, everybody ___ lunch.|was having|has|is having|have had
 B1 We ___ the client yet.|haven't called|didn't called|don't call|haven't call
 B1 I met a man who ___ three restaurants. He's very busy.|owns|own|owning|is own
@@ -123,7 +123,7 @@ L Booking a Technician|B1
 ? How are people getting in at the moment?|Through the back door|Through the window|With a key|They can't
 W Write an email (80 to 120 words) to a client whose delivery is late. Apologize, explain why, and give a new date.|Dear Mr. Rashid, // I'm sorry to tell you that your 24 cameras won't arrive tomorrow. They've been held at the port since Sunday, because one document was missing. We sent it this morning. // The new delivery date is Thursday 14 May, between nine and eleven. I've checked it with the port myself. // To help you in the meantime, Bilal can bring four cameras from our own store today, so that you can cover the main gate. Would two o'clock suit you? // I know that you'd planned the installation for tomorrow, and I'm sorry for the trouble. I'll call you on Wednesday evening to confirm. // Kind regards, Karim
 S Tell a story from work in one to two minutes. Use the past from beginning to end: what happened, what you did, how it ended.
-# m2|Stage 1 test: B1 to B2|60|B2
+# m2|Level 4 test: B2|60|B2
 B1 If we ___ a bigger van, we'd do it in one trip.|had|have|will have|would have
 B1 The goods ___ on Sunday.|will be delivered|will deliver|are deliver|delivered be
 B1 The man ___ called this morning is a consultant.|who|which|he|what
@@ -188,7 +188,7 @@ L At the Doctor's|B1
 ? When should he come back?|If it still hurts after ten days|On Sunday|Tomorrow morning|In two weeks
 W Write a message (120 to 150 words) to a client who says that your price is too high. Show understanding, justify your price and offer a choice.|Dear Ms. Salma, // Thank you for telling me openly that our offer is above your budget. I'd rather hear that than nothing at all. // Our price is about 9% higher than the other one you mentioned. There are two reasons for this. We guarantee all cameras for three years, including the six outdoors, whereas most companies only cover the indoor ones. In addition, our technicians would work in the evening, so you wouldn't have to close the reception. // If your budget is fixed, I can suggest two ways of reducing the total. We could leave the parking area until next year, which would save 7,000 riyals. Or we could use a smaller recorder, although you'd then keep the video for 14 days and not 30. // Which of these would suit you better? I'm free on Sunday if you'd like to talk it through. // Kind regards, Tarek
 S Your client says the price is too high. Speak for two minutes: show understanding, explain your value, and offer two options.
-# m3|Month 3 test|90|B2
+# m3|Level 6 test|90|B2
 B2 If they'd told us earlier, we ___ the plan.|could have changed|could change|can have changed|would changed
 B2 He must ___ his keys. The door's locked.|have forgotten|forget|had forgotten|be forgotten
 B2 The road ___ at the moment, so take the bridge.|is being repaired|is repairing|has repaired|repairs
@@ -235,7 +235,7 @@ L A Fault That Comes and Goes|B2
 ? How does Rana find the cause?|She asks step by step what else happens then|She replaces the camera|She visits at night|She calls the cleaners
 W Write a report (130 to 170 words) about a technical problem: what happened, the cause, the solution and how to prevent it.|Report: loss of picture at the Coral clinic, 3 to 14 March // What happened: every evening between 18:00 and 18:30, the picture from all nine cameras was lost for about ten minutes. Nothing was recorded during that time. // Cause: the cleaners plugged their machine into the socket behind the reception, which also supplies the recorder. The machine needs so much power that the recorder restarted. There was a sign, "Do not use", but it was only in English. // Solution: on 14 March, the recorder was connected to its own line. No interruptions have been reported since then. // Prevention: we recommend that all important sockets be covered and marked with a symbol, not with words. In future, our technicians will ask during the handover who works in the building after closing time. The cleaners should have been asked much earlier. They'd noticed the problem on the first day, and nobody had thought of talking to them.
 S Explain a technical problem and its solution to a client who isn't technical. Two minutes, no abbreviations.
-# m4|Stage 2 test: strong B2|120|B2
+# m4|Level 8 test: strong B2|120|B2
 B2 I don't mind ___ late, as long as I'm told in advance.|being asked to stay|to be asked staying|asking to be stay|be asked to stay
 B2 I regret ___ him about it. He was very upset.|telling|to tell|tell|have told
 B2 They've agreed to reduce the price, ___ that we pay in advance.|provided|unless|in case|despite
@@ -301,7 +301,7 @@ L Changing Suppliers|B2
 ? What does Suha suggest?|Talking to the supplier first|Changing immediately|Writing a fifth email|Reducing the order
 W Write a proposal (150 to 200 words) to your management for one improvement in your company. Include costs, benefits, one risk and a recommendation.|Proposal: one conversation before every installation // At present, our technicians receive a drawing and an address. They meet the client on the first day of the work, and questions that should've been asked weeks earlier are asked with the ladder already standing. In the past six months, 9 of our 31 installations took longer than planned, and in seven of these cases the reason was something that the client had known all along. // I propose that the responsible technician visit every site for one hour before the equipment is ordered. // The cost would be around 60 hours a year, or roughly 9,000 riyals. Against this, the delays of the last six months cost us 26,000. // The main risk is that visits will be skipped when we're busy, that's to say, precisely when we need them. To prevent this, no order should be placed without a photograph from the visit. // I recommend that we try this from March to May and count the delays. If their number hasn't fallen by half, we should stop.
 S Present a proposal to your management in two to three minutes. Include one number, one risk and a clear recommendation.
-# m5|Month 5 test|150|C1
+# m5|Level 10 test|150|C1
 C1 Under no circumstances ___ this door be locked.|should|you should|it should|to
 C1 ___ you require further details, please contact me.|Should|Had|Were|Would
 C1 It was only then ___ I understood.|that|when that|which|did
@@ -346,7 +346,7 @@ L The Uncomfortable Partner|C1
 ? How will Mona interpret an objection?|As a sign that something is being hidden|As good negotiation|As a misunderstanding|As a compliment
 W Write an opinion article (180 to 220 words): "Technology will make experience worthless." To what extent do you agree?|There is an old driver in our company who can hear from the sound of a van that it'll break down on Thursday. We've now got software that does the same, and it doesn't need tea. It would be easy to conclude that his experience has lost its value. // Part of it has. Whatever consists of recognizing patterns can sooner or later be taught to a machine, and the machine won't forget it over the holidays. To pretend otherwise would be sentimental. // Yet experience was never only a collection of patterns. The driver also knows which client will be angry about a delay and which one will offer you lunch. He knows when the software is wrong, since he's seen the road that it's talking about. More importantly, he knows which questions are worth asking, and I've yet to meet a program that rang me up because something seemed odd. // I'd therefore put it differently. Technology makes some experience worthless and the rest more valuable. Those who've merely repeated one year twenty times have every reason to worry. Those who've spent twenty years becoming curious will find that they've just been given a very fast assistant. // I asked the driver what he thought of it. He listened to the engine for a moment. "Wednesday," he said.
 S Discuss for three minutes: is experience worth more or less than it was twenty years ago? Give both sides, then your conclusion.
-# m6|Stage 3 test: C1|180|C1
+# m6|Level 12 test: C1|180|C1
 C1 Not only ___ late, but they had also forgotten the drawings.|did they arrive|they arrived|they did arrive|arrived they
 C1 ___ it not been for the guard, we'd have lost everything.|Had|If|Should|Was
 C1 The company is thought ___ money for years.|to have been losing|that it loses|losing|to lost

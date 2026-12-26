@@ -50,7 +50,7 @@ export function del(store, id) {
 export const get = (id, fallback) => S.kv.has(id) ? S.kv.get(id).v : fallback;
 export const set = (id, v) => put('kv', { id, v });
 
-const DEFAULTS = { mode: 'quick', arabic: true, cardIpa: true, rate: 0.95, voice: '', weekDays: 5, weekWords: 50, startDay: 1, textSize: 1 };
+const DEFAULTS = { mode: 'quick', arabic: true, cardIpa: true, rate: 0.95, voice: '', weekWords: 50, startDay: 1, textSize: 1 };
 export const setting = k => ({ ...DEFAULTS, ...get('settings', {}) })[k];
 export const setSetting = (k, v) => set('settings', { ...get('settings', {}), [k]: v });
 
